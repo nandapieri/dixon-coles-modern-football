@@ -144,3 +144,90 @@ def test_test_data_loaded_only_after_validation_selection(tmp_path,monkeypatch):
     assert walks[1][-1].decay_xi==.0018
     with pytest.raises(ValueError,match='Only development'):
         original_loader(tmp_path,'ongoing_2026_27')
+
+
+def test_task05_archive_is_created_once_and_checksum_protected(tmp_path):
+    import json
+    processed=tmp_path/'data/processed'
+    tables=tmp_path/'results/tables'
+    processed.mkdir(parents=True); tables.mkdir(parents=True)
+    manifest={'decay_grid':models.DECAY_GRID,'selected_xi':.0036}
+    (processed/'modelling_manifest.json').write_text(json.dumps(manifest))
+    for name in ['validation_predictions','test_predictions','validation_metrics','test_metrics','decay_selection']:
+        (tables/f'premier_league_{name}.csv').write_text('original\n1\n')
+    archive=models.preserve_task05(tmp_path)
+    original=(archive/'premier_league_test_predictions.csv').read_bytes()
+    (tables/'premier_league_test_predictions.csv').write_text('changed current outputs\n')
+    assert models.preserve_task05(tmp_path)==archive
+    assert (archive/'premier_league_test_predictions.csv').read_bytes()==original
+    (archive/'premier_league_test_predictions.csv').write_text('tampered\n')
+    with pytest.raises(ValueError,match='archive changed'):
+        models.preserve_task05(tmp_path)
+
+
+def test_cached_histories_must_match_current_eligible_matches(monkeypatch):
+    data=fixtures(12)
+    monkeypatch.setattr(models,'fit_model',lambda *args:object())
+    monkeypatch.setattr(models,'predict_outcomes',lambda *args:(np.array([.5,.3,.2]),1.))
+    initial=data.iloc[:8].copy(); evaluation=data.iloc[8:].reset_index(drop=True)
+    predictions=models.walk_forward(initial,evaluation,(models.ModelSpec('poisson'),))
+    models.check_prediction_history(predictions,initial,evaluation)
+    changed=predictions.copy(); changed.loc[0,'n_training']+=1
+    with pytest.raises(ValueError,match='histories'):
+        models.check_prediction_history(changed,initial,evaluation)
+    with pytest.raises(ValueError,match='coverage'):
+        models.check_prediction_history(predictions.iloc[1:],initial,evaluation)
+
+
+def test_refinement_adds_only_requested_candidates_and_freezes_before_test(tmp_path,monkeypatch):
+    import json
+    events=[]
+    archive=tmp_path/'data/processed/task05_modelling'
+    archive.mkdir(parents=True)
+    (tmp_path/'results/tables').mkdir(parents=True)
+    (archive/'modelling_manifest.json').write_text(json.dumps({'input_sha256':{},'selected_xi':.0036}))
+    old_specs=(models.ModelSpec('poisson'),models.ModelSpec('dixon_coles'),
+        *(models.ModelSpec('dixon_coles_weighted',xi) for xi in models.DECAY_GRID))
+    def predictions(specs):
+        return pd.DataFrame([{'model':s.model,'configuration':s.name,'decay_xi':s.decay_xi,
+                              'p_home':.5,'p_draw':.3,'p_away':.2} for s in specs])
+    original_baselines=predictions(old_specs[:2])
+    def loader(root,partition):
+        if partition=='test':
+            assert 'selected' in events
+        events.append(('load',partition))
+        return fixtures(8)
+    def reader(path):
+        if 'test' in path.name:
+            assert 'selected' in events
+            return predictions((*old_specs[:2],models.ModelSpec('dixon_coles_weighted',.0036)))
+        return predictions(old_specs)
+    def walker(initial,evaluation,specs,progress):
+        events.append(('walk',specs))
+        return predictions(specs)
+    def summary(data):
+        result=data[['model','configuration','decay_xi']].copy()
+        result['n_scored']=8
+        result['log_loss']=[1 if xi==.005 else 1.2 for xi in result.decay_xi]
+        return result,['fixture']
+    select=models.select_decay
+    def selector(metrics):
+        assert ('load','test') not in events
+        events.append('selected')
+        return select(metrics)
+    monkeypatch.setattr(models,'input_hashes',lambda root:{})
+    monkeypatch.setattr(models,'preserve_task05',lambda root:archive)
+    monkeypatch.setattr(models,'load_partition',loader)
+    monkeypatch.setattr(models,'read_predictions',reader)
+    monkeypatch.setattr(models,'walk_forward',walker)
+    monkeypatch.setattr(models,'check_prediction_history',lambda *args:None)
+    monkeypatch.setattr(models,'evaluation_summary',summary)
+    monkeypatch.setattr(models,'select_decay',selector)
+    results=models.run_decay_refinement(tmp_path,progress=None)
+    walks=[e[1] for e in events if isinstance(e,tuple) and e[0]=='walk']
+    assert [s.decay_xi for s in walks[0]]==[.005,.007]
+    assert len(walks[1])==1 and walks[1][0].decay_xi==.005
+    assert results['selected_xi']==.005
+    assert set(results['premier_league_validation_metrics'].decay_xi)==set(models.REFINED_DECAY_GRID)
+    current=results['premier_league_test_predictions']
+    pd.testing.assert_frame_equal(current[current.model.ne('dixon_coles_weighted')].reset_index(drop=True),original_baselines)

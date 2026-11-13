@@ -207,3 +207,152 @@ def run_experiment(root: Path, progress=print) -> dict:
                     input_sha256=before)
     (root / 'data/processed/modelling_manifest.json').write_text(json.dumps(manifest, indent=2) + '\n')
     return dict(**tables, selected_xi=selected_xi)
+
+
+REFINED_DECAY_GRID = (*DECAY_GRID, 0.005, 0.007)
+
+
+def read_predictions(path: Path) -> pd.DataFrame:
+    """Read archived predictions without changing Python round-trip float values."""
+    import csv
+    with path.open(newline='') as stream:
+        table = pd.DataFrame(csv.DictReader(stream))
+    for column in ('date', 'training_first_date', 'training_last_date'):
+        table[column] = pd.to_datetime(table[column])
+    for column in ('source_row', 'n_training'):
+        table[column] = table[column].astype(int)
+    for column in ('decay_xi', 'raw_grid_mass', 'p_home', 'p_draw', 'p_away'):
+        table[column] = table[column].map(lambda value: float(value) if value else np.nan)
+    return table
+
+
+def preserve_task05(root: Path) -> Path:
+    """Create once, then checksum-verify the original comparison before overwriting.
+
+    Aggregate snapshots are versionable; match-level snapshots remain under the
+    already ignored data/processed directory. Existing archives are never replaced.
+    """
+    import shutil
+    from importlib.metadata import version
+
+    root = Path(root)
+    local = root / 'data/processed/task05_modelling'
+    aggregates = root / 'results/tables/task05'
+    metadata_path = aggregates / 'archive_manifest.json'
+    if metadata_path.exists():
+        metadata = json.loads(metadata_path.read_text())
+        for relative, expected in metadata['archived_sha256'].items():
+            if sha256(root / relative) != expected:
+                raise ValueError(f'Task 05 archive changed: {relative}')
+        return local
+    original = root / 'data/processed/modelling_manifest.json'
+    metadata = json.loads(original.read_text())
+    if tuple(metadata['decay_grid']) != DECAY_GRID or metadata['selected_xi'] != 0.0036:
+        raise ValueError('Task 05 originals required before first refinement; archive is absent')
+    sources = [original,
+        *(root / f'results/tables/premier_league_{part}_predictions.csv'
+          for part in ('validation', 'test')),
+        *(root / f'results/tables/premier_league_{name}.csv'
+          for name in ('validation_metrics', 'test_metrics', 'decay_selection'))]
+    if local.exists() or aggregates.exists():
+        raise ValueError('Partial Task 05 archive exists; refusing to replace historical files')
+    if not all(path.is_file() for path in sources):
+        raise FileNotFoundError('Task 05 output required for preservation')
+    local.mkdir(parents=True)
+    aggregates.mkdir(parents=True)
+    archived = {}
+    for source in sources:
+        destination = ((local if 'predictions' in source.name or source.suffix == '.json'
+                        else aggregates) / source.name)
+        shutil.copyfile(source, destination)
+        archived[str(destination.relative_to(root))] = sha256(destination)
+    archive_metadata = dict(task='Task 05', decay_grid=DECAY_GRID, selected_xi=0.0036,
+        max_goals=MAX_GOALS, fit_options=FIT_OPTIONS, penaltyblog_version=version('penaltyblog'),
+        original_implementation_commit='3cbf4d2', archived_sha256=archived,
+        local_prediction_policy='Match-level archives in data/processed/task05_modelling are Git-ignored.')
+    metadata_path.write_text(json.dumps(archive_metadata, indent=2) + '\n')
+    return local
+
+
+def check_prediction_history(predictions: pd.DataFrame, initial: pd.DataFrame,
+                             evaluation: pd.DataFrame) -> None:
+    """Validate cached histories and fixture coverage against the current inputs."""
+    combined = chronological(pd.concat([initial, evaluation], ignore_index=True))
+    expected_ids = set(match_ids(evaluation))
+    truth = dict(zip(match_ids(evaluation), evaluation.full_time_result))
+    for _, group in predictions.groupby('configuration'):
+        if len(group) != len(evaluation) or set(group.match_id) != expected_ids:
+            raise ValueError('Archived prediction fixture coverage does not match inputs')
+    if any(truth.get(row.match_id) != row.observed_outcome for row in predictions.itertuples()):
+        raise ValueError('Archived observed outcomes do not match inputs')
+    for day, group in predictions.groupby('date'):
+        eligible = history_before(combined, day)
+        fingerprint = hashlib.sha256('\n'.join(match_ids(eligible)).encode()).hexdigest()
+        if (not group.n_training.eq(len(eligible)).all()
+                or not group.training_last_date.eq(eligible.date.max()).all()
+                or not group.training_first_date.eq(eligible.date.min()).all()
+                or not group.training_sha256.eq(fingerprint).all()):
+            raise ValueError('Inconsistent cached prediction histories')
+
+
+def run_decay_refinement(root: Path, progress=print) -> dict:
+    """Add only xi=.005/.007 validation fits; select before new weighted test fits.
+
+    Original predictions are reused verbatim numerically. Baseline metrics are
+    recomputed on the new common cohort; historical tables remain archived.
+    """
+    root = Path(root).resolve()
+    before = input_hashes(root)
+    archive = preserve_task05(root)
+    original_manifest = json.loads((archive / 'modelling_manifest.json').read_text())
+    if before != original_manifest['input_sha256']:
+        raise ValueError('Current source datasets differ from the Task 05 inputs')
+    development = load_partition(root, 'development')
+    validation = load_partition(root, 'validation')
+    old_validation = read_predictions(archive / 'premier_league_validation_predictions.csv')
+    check_prediction_history(old_validation, development, validation)
+    additions = walk_forward(development, validation,
+        tuple(ModelSpec('dixon_coles_weighted', xi) for xi in (0.005, 0.007)), progress)
+    validation_predictions = pd.concat([old_validation, additions], ignore_index=True)
+    validation_metrics, validation_cohort = evaluation_summary(validation_predictions)
+    selected_xi, selection = select_decay(validation_metrics)
+    selection['half_life_days'] = selection.decay_xi.map(
+        lambda xi: np.inf if xi == 0 else np.log(2) / xi)
+    selection['upper_boundary'] = selection.decay_xi.eq(max(REFINED_DECAY_GRID))
+    destination = root / 'results/tables'
+    # Freeze the validation choice before any test prediction/data is parsed.
+    selection.to_csv(destination / 'premier_league_decay_selection.csv', index=False,
+                     float_format='%.17g')
+    if progress:
+        progress(f'Refined validation selection frozen: xi={selected_xi:g} per day; loading test now.')
+    test = load_partition(root, 'test')
+    test_history = chronological(pd.concat([development, validation], ignore_index=True))
+    old_test = read_predictions(archive / 'premier_league_test_predictions.csv')
+    baselines = old_test[old_test.model.isin(['poisson', 'dixon_coles'])].copy()
+    check_prediction_history(baselines, test_history, test)
+    if selected_xi == original_manifest['selected_xi']:
+        weighted = old_test[old_test.model.eq('dixon_coles_weighted')].copy()
+    else:
+        weighted = walk_forward(test_history, test,
+            (ModelSpec('dixon_coles_weighted', selected_xi),), progress)
+    test_predictions = pd.concat([baselines, weighted], ignore_index=True)
+    check_prediction_history(validation_predictions, development, validation)
+    check_prediction_history(test_predictions, test_history, test)
+    test_metrics, test_cohort = evaluation_summary(test_predictions)
+    if before != input_hashes(root):
+        raise RuntimeError('An input dataset changed during refinement')
+    tables = {'premier_league_validation_predictions': validation_predictions,
+              'premier_league_validation_metrics': validation_metrics,
+              'premier_league_decay_selection': selection,
+              'premier_league_test_predictions': test_predictions,
+              'premier_league_test_metrics': test_metrics}
+    for name, table in tables.items():
+        table.to_csv(destination / f'{name}.csv', index=False,
+                     date_format='%Y-%m-%d', float_format='%.17g')
+    manifest = dict(task='Task 06', selected_xi=selected_xi, decay_grid=REFINED_DECAY_GRID,
+                    selection_partition='validation_2024_25', selection_metric='log_loss',
+                    max_goals=MAX_GOALS, fit_options=FIT_OPTIONS,
+                    validation_common_cohort=validation_cohort, test_common_cohort=test_cohort,
+                    input_sha256=before, task05_archive='results/tables/task05/archive_manifest.json')
+    (root / 'data/processed/modelling_manifest.json').write_text(json.dumps(manifest, indent=2) + '\n')
+    return dict(**tables, selected_xi=selected_xi)
