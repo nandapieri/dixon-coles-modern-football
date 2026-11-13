@@ -51,8 +51,10 @@ strictly earlier results, with an expanding training window. Same-date matches
 never train each other's predictions.
 
 Decay is selected by 2024/25 validation log loss from a predefined grid
-`0, 0.0009, 0.0018, 0.0036` per day and frozen before loading 2025/26 test outcomes.
-The selected value is **0.0036 per day** (half-life approximately **193 days**).
+`0, 0.0009, 0.0018, 0.0036, 0.005, 0.007` per day and frozen before loading
+2025/26 test outcomes for the refinement. Task 06 added only the last two values.
+The selected value is **0.005 per day** (half-life approximately **139 days**),
+an interior value of this grid. The original Task 05 selection was 0.0036 per day.
 All models use the same eligible histories and library-normalized score grids.
 Log loss and RPS (H/D/A ordering) use common successful prediction cohorts:
 **379/380 validation matches** and **375/380 test matches**. Every expected
@@ -63,10 +65,23 @@ unavailable-team prediction per configuration, plus one unweighted Dixon-Coles
 nonconvergent fit affecting four fixtures. Predictions are not replaced. Aggregate
 metrics and decay selection are in `results/tables/premier_league_*metrics.csv`
 and `premier_league_decay_selection.csv`; match-level predictions remain local.
+The validation cohort is common across all eight configurations (six weighted
+decays and two baselines). Final test metrics use the intersection of the three
+final configurations; baseline metrics are recalculated on that same cohort.
+
+Task 05 aggregate tables and an archive checksum manifest are preserved in
+`results/tables/task05/`; original prediction CSVs and the original modelling
+manifest are preserved locally in `data/processed/task05_modelling/`. Original
+Poisson and unweighted Dixon-Coles predictions are reused without changing their
+values or failure records. `run_experiment` and `DECAY_GRID` retain the original
+Task 05 procedure; `run_decay_refinement` and `REFINED_DECAY_GRID` implement Task 06.
+The archive manifest identifies the original implementation commit for reproduction.
 
 These are descriptive results for E0 only. Small numerical differences do not
-establish superiority or significance. Decay selection is at the largest grid
-value, and failed fixtures limit complete-season interpretation. Calibration,
+establish superiority or significance. The refined optimum is not at the upper
+boundary, but the grid is small and failed fixtures limit complete-season
+interpretation. The same test season has already been examined in Task 05; this
+refinement is not an independent confirmatory study. Calibration,
 statistical uncertainty, robustness analysis, and other-league comparisons remain
 planned; no betting-market analysis has been performed.
 
@@ -112,7 +127,8 @@ included in `docs/` as a research reference.
 │       ├── matches_test.csv
 │       ├── matches_ongoing_2026_27.csv
 │       ├── preparation_manifest.json
-│       └── modelling_manifest.json
+│       ├── modelling_manifest.json
+│       └── task05_modelling/       # Local historical prediction snapshots
 ├── docs/
 │   ├── .gitkeep
 │   ├── data_audit_report.md
@@ -139,7 +155,8 @@ included in `docs/` as a research reference.
 │       ├── premier_league_validation_metrics.csv
 │       ├── premier_league_decay_selection.csv
 │       ├── premier_league_test_predictions.csv        # Local
-│       └── premier_league_test_metrics.csv
+│       ├── premier_league_test_metrics.csv
+│       └── task05/                # Historical aggregate tables and archive manifest
 ├── src/
 │   └── dixon_coles_modern/
 │       ├── __init__.py
@@ -198,8 +215,10 @@ outputs in `data/processed/` stay excluded from Git. Development covers
 Preparation preserves source team names and includes completed, valid matches only.
 
 Run `notebooks/03_statistical_models.ipynb` to rerun the E0 expanding-window
-comparison. It loads the prepared development/validation partitions, freezes the
-validation-selected decay, then loads and evaluates test. Runtime depends on the
+comparison with the Task 06 refinement. It verifies the Task 05 archive, loads
+the prepared development/validation partitions, evaluates the two new decays,
+freezes the validation-selected decay, then loads test outcomes and evaluates
+only the selected weighted configuration. Archived baseline predictions are reused. Runtime depends on the
 number of date-wise fits. Local predictions and `modelling_manifest.json` retain
 coverage, failures, historical-training signatures and source-file hashes.
 
@@ -227,7 +246,7 @@ leave the environment. All installations should remain inside `.venv`.
 - [x] Data quality audit
 - [x] Data preparation
 - [ ] Exploratory data analysis
-- [x] Statistical modelling — initial E0 comparison
+- [x] Statistical modelling — initial E0 comparison and temporal decay refinement
 - [x] Model evaluation — initial E0 log loss and RPS; calibration remains planned
 - [ ] Robustness analysis
 - [ ] Scientific manuscript
