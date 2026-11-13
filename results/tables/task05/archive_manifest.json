@@ -1,0 +1,26 @@
+{
+  "task": "Task 05",
+  "decay_grid": [
+    0.0,
+    0.0009,
+    0.0018,
+    0.0036
+  ],
+  "selected_xi": 0.0036,
+  "max_goals": 20,
+  "fit_options": {
+    "maxiter": 1000,
+    "ftol": 1e-08
+  },
+  "penaltyblog_version": "1.13.1",
+  "original_implementation_commit": "3cbf4d2",
+  "archived_sha256": {
+    "data/processed/task05_modelling/modelling_manifest.json": "5ad4f7a77c9444f9d3f2e503cac314e07271241c5193d3bc26a38be3762317b1",
+    "data/processed/task05_modelling/premier_league_validation_predictions.csv": "6e6b71d2342eba519face77af71ccf74266aad4c81a4b8ceb1d11beb1c02a820",
+    "data/processed/task05_modelling/premier_league_test_predictions.csv": "45e73f1c18ef059ca9e6da69f4211c0b4be250caf46432c9af01e2dbd56fc0bc",
+    "results/tables/task05/premier_league_validation_metrics.csv": "7ffd4af0251a79c0b2ca79c0f38c213694090a4a0bd017e82e002ecd8df0cd59",
+    "results/tables/task05/premier_league_test_metrics.csv": "f7b372e0d8543af30400ce95e217d3043e66bf181d66099a78d1d73dfd1ccc98",
+    "results/tables/task05/premier_league_decay_selection.csv": "f17c2be223a0965eea9a401596ff51432904f154fbe501efe259e3c8c2bd3d00"
+  },
+  "local_prediction_policy": "Match-level archives in data/processed/task05_modelling are Git-ignored."
+}
