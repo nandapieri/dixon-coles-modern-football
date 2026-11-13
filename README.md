@@ -31,10 +31,12 @@ The data source is [Football-Data.co.uk](https://www.football-data.co.uk/), whic
 provides historical football results and betting odds. Seven Excel files are
 currently stored locally in `data/raw/`, covering seasons **2020/21–2026/27**.
 The supplied data includes match dates, teams, final scores, and historical
-betting odds. Field availability and data quality have not yet been audited.
+betting odds. The first diagnostic audit is documented in
+[`docs/data_audit_report.md`](docs/data_audit_report.md); it does not establish
+external source accuracy or complete fixture coverage.
 
 The **2026/27 season is ongoing** and will be treated separately from completed
-seasons. No dataset statistics or quality assessment are reported at this stage.
+seasons. Audit counts and limitations are reported separately from model evaluation.
 
 ## 4. Methodology — Planned
 
@@ -84,21 +86,30 @@ included in `docs/` as a research reference.
 │       └── .gitkeep
 ├── docs/
 │   ├── .gitkeep
+│   ├── data_audit_report.md
 │   └── Modelling Association Football Scores and Inefficiencies in the Football Betting Market.pdf
 ├── notebooks/
-│   └── .gitkeep
+│   ├── .gitkeep
+│   └── 01_data_audit.ipynb
 ├── paper/
 │   └── .gitkeep
 ├── results/
 │   ├── figures/
 │   │   └── .gitkeep
 │   └── tables/
-│       └── .gitkeep
+│       ├── .gitkeep
+│       ├── data_inventory.csv
+│       ├── data_quality_summary.csv
+│       ├── duplicate_report.csv
+│       ├── team_consistency_report.csv
+│       └── odds_coverage.csv
 ├── src/
 │   └── dixon_coles_modern/
-│       └── __init__.py
+│       ├── __init__.py
+│       └── audit.py
 ├── tests/
-│   └── test_environment.py
+│   ├── test_environment.py
+│   └── test_audit.py
 ├── .gitignore
 ├── .python-version
 ├── README.md
@@ -131,7 +142,11 @@ python -m pip install --no-deps --no-build-isolation -e .
 In VS Code, open the project folder and install the recommended Python and Jupyter
 extensions. Use **Python: Select Interpreter** to choose `.venv/bin/python`.
 When opening a notebook, use its kernel picker to select **Python Environments**
-and the same interpreter. No research notebooks have been created yet.
+and the same interpreter. Run all cells in `notebooks/01_data_audit.ipynb` to
+regenerate the diagnostic audit tables and report. Execution works from the root
+or `notebooks/`; all seven raw workbooks are required. Row-level diagnostic
+pointers are written locally to Git-ignored `data/processed/audit_diagnostics.json`;
+no processed match dataset is created.
 
 The existing environment also has a kernel named **Python (dixon-coles-modern)**.
 To recreate this optional environment-local registration after rebuilding `.venv`:
@@ -140,7 +155,7 @@ To recreate this optional environment-local registration after rebuilding `.venv
 python -m ipykernel install --sys-prefix --name dixon-coles-modern --display-name "Python (dixon-coles-modern)"
 ```
 
-Run the minimal environment smoke tests:
+Run the environment smoke tests and focused audit validation tests:
 
 ```bash
 python -m pytest
@@ -154,7 +169,7 @@ leave the environment. All installations should remain inside `.venv`.
 - [x] Project initialization
 - [x] Raw data collected
 - [x] Original paper added to local documentation
-- [ ] Data quality audit
+- [x] Data quality audit
 - [ ] Exploratory data analysis
 - [ ] Statistical modelling
 - [ ] Model evaluation
@@ -162,7 +177,8 @@ leave the environment. All installations should remain inside `.venv`.
 - [ ] Scientific manuscript
 
 Collection indicates local file availability, not validated data quality or
-complete coverage of the ongoing season. No scientific analysis is complete.
+complete coverage of the ongoing season. The audit is diagnostic only; no
+football-performance analysis, modelling, or model evaluation is complete.
 
 ## 9. References
 
