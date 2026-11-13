@@ -12,7 +12,7 @@ from penaltyblog.models import DixonColesGoalModel, PoissonGoalsModel, dixon_col
 
 from .audit import sha256
 from .evaluation import check_probabilities, evaluation_summary, select_decay
-from .prepare import SOURCE_KEY, chronological, validate_prepared
+from .prepare import LEAGUES, SOURCE_KEY, chronological, validate_prepared
 
 # Fixed before inspecting validation or test performance: xi has units day^-1.
 DECAY_GRID = (0.0, 0.0009, 0.0018, 0.0036)
@@ -47,6 +47,8 @@ def history_before(history: pd.DataFrame, prediction_date) -> pd.DataFrame:
 def fit_model(history: pd.DataFrame, prediction_date, spec: ModelSpec):
     """Construct and fit a fresh supported library model, with no fallback/retry."""
     prediction_date = pd.Timestamp(prediction_date).normalize()
+    if history.league.nunique() != 1:
+        raise ValueError('Model training cannot mix league histories')
     if history.empty or not (history.date < prediction_date).all():
         raise ValueError('Training history must be nonempty and strictly before prediction date')
     weights = None
@@ -86,18 +88,20 @@ def match_ids(frame: pd.DataFrame) -> pd.Series:
 
 
 def walk_forward(initial_history: pd.DataFrame, evaluation: pd.DataFrame,
-                 specs: tuple[ModelSpec, ...], progress=None) -> pd.DataFrame:
+                 specs: tuple[ModelSpec, ...], progress=None, league: str = 'E0') -> pd.DataFrame:
     """Refit every spec per date on exactly the same eligible historical rows.
 
     All matches on a date are predicted before any of their results are added.
     Errors are explicit rows with NaN probabilities; KeyboardInterrupt propagates.
     """
+    if league not in LEAGUES:
+        raise ValueError('Unsupported league')
     if not specs or len({s.name for s in specs}) != len(specs):
         raise ValueError('Expected unique model specifications')
     for data in (initial_history, evaluation):
         validate_prepared(data)
-        if data.empty or not data.league.eq('E0').all():
-            raise ValueError('Only nonempty Premier League data is eligible')
+        if data.empty or not data.league.eq(league).all():
+            raise ValueError('Only nonempty data from the requested league is eligible')
         if data.season.eq('2026/27').any():
             raise ValueError('Ongoing 2026/27 is forbidden in this evaluation')
     if initial_history.date.max() >= evaluation.date.min():
@@ -146,9 +150,11 @@ def walk_forward(initial_history: pd.DataFrame, evaluation: pd.DataFrame,
     return result
 
 
-def load_partition(root: Path, partition: str) -> pd.DataFrame:
+def load_partition(root: Path, partition: str, league: str = 'E0') -> pd.DataFrame:
     if partition not in ('development', 'validation', 'test'):
         raise ValueError('Only development, validation and test partitions are allowed')
+    if league not in LEAGUES:
+        raise ValueError('Unsupported league')
     data = pd.read_csv(Path(root) / f'data/processed/matches_{partition}.csv',
                        parse_dates=['date'], keep_default_na=False)
     validate_prepared(data)
@@ -156,7 +162,10 @@ def load_partition(root: Path, partition: str) -> pd.DataFrame:
                 'validation': {'2024/25'}, 'test': {'2025/26'}}[partition]
     if set(data.season) != expected:
         raise ValueError('Unexpected partition seasons')
-    return chronological(data.loc[data.league.eq('E0')].copy())
+    selected = chronological(data.loc[data.league.eq(league)].copy())
+    if selected.empty:
+        raise ValueError(f'No prepared matches for {league}')
+    return selected
 
 
 def input_hashes(root: Path) -> dict:
@@ -356,3 +365,99 @@ def run_decay_refinement(root: Path, progress=print) -> dict:
                     input_sha256=before, task05_archive='results/tables/task05/archive_manifest.json')
     (root / 'data/processed/modelling_manifest.json').write_text(json.dumps(manifest, indent=2) + '\n')
     return dict(**tables, selected_xi=selected_xi)
+
+
+NEW_LEAGUES = ('SP1', 'D1', 'I1', 'F1')
+
+
+def e0_output_hashes(root: Path) -> dict:
+    """Protect the complete existing E0 comparison, including historical artifacts."""
+    paths = [*sorted((root / 'results/tables').glob('premier_league_*.csv')),
+             *sorted((root / 'results/tables/task05').glob('*')),
+             root / 'notebooks/03_statistical_models.ipynb',
+             root / 'data/processed/modelling_manifest.json',
+             *sorted((root / 'data/processed/task05_modelling').glob('*'))]
+    return {str(p.relative_to(root)): sha256(p) for p in paths if p.is_file()}
+
+
+def run_multi_league(root: Path, progress=print) -> dict:
+    """Run the unchanged procedure independently in four leagues; import frozen E0.
+
+    Each league freezes validation-only selection before its test is loaded.
+    E0 prediction/metric/selection artifacts are read and integrity-checked only.
+    """
+    root = Path(root).resolve()
+    before, e0_before = input_hashes(root), e0_output_hashes(root)
+    e0_manifest = json.loads((root / 'data/processed/modelling_manifest.json').read_text())
+    if e0_manifest['selected_xi'] != .005 or before != e0_manifest['input_sha256']:
+        raise ValueError('Expected unchanged Task 06 E0 artifacts and source inputs')
+    destination = root / 'results/tables'
+    validation_predictions = [read_predictions(destination / 'premier_league_validation_predictions.csv')]
+    test_predictions = [read_predictions(destination / 'premier_league_test_predictions.csv')]
+    validation_metrics = [pd.read_csv(destination / 'premier_league_validation_metrics.csv').assign(league='E0')]
+    test_metrics = [pd.read_csv(destination / 'premier_league_test_metrics.csv').assign(league='E0')]
+    selections = [pd.read_csv(destination / 'premier_league_decay_selection.csv').assign(league='E0')]
+    frozen, cohorts = {'E0': .005}, {}
+    # Verify the existing E0 cohort and histories without fitting or selecting it again.
+    e0_development, e0_validation = load_partition(root, 'development'), load_partition(root, 'validation')
+    e0_test = load_partition(root, 'test')
+    check_prediction_history(validation_predictions[0], e0_development, e0_validation)
+    check_prediction_history(test_predictions[0], chronological(pd.concat(
+        [e0_development, e0_validation], ignore_index=True)), e0_test)
+    for phase, predictions, saved in (
+        ('validation', validation_predictions[0], validation_metrics[0]),
+        ('test', test_predictions[0], test_metrics[0])):
+        recomputed, common = evaluation_summary(predictions)
+        pd.testing.assert_frame_equal(recomputed, saved.drop(columns='league'),
+                                      check_dtype=False, rtol=1e-12, atol=1e-12)
+        cohorts[f'E0_{phase}'] = common
+    specs = (ModelSpec('poisson'), ModelSpec('dixon_coles'),
+             *(ModelSpec('dixon_coles_weighted', xi) for xi in REFINED_DECAY_GRID))
+    for league in NEW_LEAGUES:
+        def report(message):
+            if progress:
+                progress(f'{league}: {message}')
+        development = load_partition(root, 'development', league)
+        validation = load_partition(root, 'validation', league)
+        report('validation expanding-window fits starting')
+        vp = walk_forward(development, validation, specs, report, league=league)
+        vm, validation_cohort = evaluation_summary(vp)
+        xi, selection = select_decay(vm)
+        frozen[league] = xi
+        selection['league'] = league
+        selection['half_life_days'] = selection.decay_xi.map(
+            lambda value: np.inf if value == 0 else np.log(2) / value)
+        selection['upper_boundary'] = selection.decay_xi.eq(max(REFINED_DECAY_GRID))
+        report(f'validation-only selection frozen: xi={xi:g}; loading test now')
+        test = load_partition(root, 'test', league)
+        history = chronological(pd.concat([development, validation], ignore_index=True))
+        final_specs = (ModelSpec('poisson'), ModelSpec('dixon_coles'),
+                       ModelSpec('dixon_coles_weighted', xi))
+        tp = walk_forward(history, test, final_specs, report, league=league)
+        tm, test_cohort = evaluation_summary(tp)
+        check_prediction_history(vp, development, validation)
+        check_prediction_history(tp, history, test)
+        validation_predictions.append(vp)
+        test_predictions.append(tp)
+        validation_metrics.append(vm.assign(league=league))
+        test_metrics.append(tm.assign(league=league))
+        selections.append(selection)
+        cohorts[f'{league}_validation'], cohorts[f'{league}_test'] = validation_cohort, test_cohort
+    if input_hashes(root) != before or e0_output_hashes(root) != e0_before:
+        raise RuntimeError('An input dataset or existing E0 artifact changed')
+    tables = {'multi_league_decay_selection': pd.concat(selections, ignore_index=True),
+              'multi_league_validation_metrics': pd.concat(validation_metrics, ignore_index=True),
+              'multi_league_test_metrics': pd.concat(test_metrics, ignore_index=True),
+              'multi_league_test_predictions': pd.concat(test_predictions, ignore_index=True)}
+    for name, table in tables.items():
+        table.to_csv(destination / f'{name}.csv', index=False,
+                     date_format='%Y-%m-%d', float_format='%.17g')
+    local_validation = pd.concat(validation_predictions, ignore_index=True)
+    local_validation.to_csv(root / 'data/processed/multi_league_validation_predictions.csv',
+                           index=False, date_format='%Y-%m-%d', float_format='%.17g')
+    manifest = dict(selected_xi=frozen, decay_grid=REFINED_DECAY_GRID, max_goals=MAX_GOALS,
+                    fit_options=FIT_OPTIONS, selection_partition='validation_2024_25',
+                    selection_metric='log_loss', common_cohorts=cohorts,
+                    input_sha256=before, preserved_e0_sha256=e0_before)
+    (root / 'data/processed/multi_league_manifest.json').write_text(json.dumps(manifest, indent=2) + '\n')
+    return dict(**tables, validation_predictions=local_validation, selected_xi=frozen)
