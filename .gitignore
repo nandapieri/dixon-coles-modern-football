@@ -33,3 +33,4 @@ secrets/
 # Match-level model predictions remain local; aggregate metrics are versioned.
 results/tables/premier_league_validation_predictions.csv
 results/tables/premier_league_test_predictions.csv
+results/tables/multi_league_test_predictions.csv
