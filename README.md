@@ -41,16 +41,34 @@ and development/validation/test partitions are documented in
 [`docs/data_preparation.md`](docs/data_preparation.md). Audit and preparation
 results are reported separately from model evaluation.
 
-## 4. Methodology — Planned
+## 4. Methodology and Current Scope
 
-The planned comparison comprises an independent Poisson model, a Dixon-Coles
-model, and a temporally weighted Dixon-Coles model. Chronological validation will
-be used to assess predictions on unseen matches. Planned evaluation includes
-probability calibration, log loss, ranked probability score, and statistical
-uncertainty around performance estimates and comparisons.
+The initial Premier League comparison is implemented in
+[`notebooks/03_statistical_models.ipynb`](notebooks/03_statistical_models.ipynb):
+independent Poisson, unweighted Dixon-Coles and temporally weighted Dixon-Coles,
+using the installed penaltyblog API. Models refit per match date using only
+strictly earlier results, with an expanding training window. Same-date matches
+never train each other's predictions.
 
-These methods have not yet been implemented or evaluated. Detailed modelling,
-validation, and uncertainty estimation procedures remain to be established.
+Decay is selected by 2024/25 validation log loss from a predefined grid
+`0, 0.0009, 0.0018, 0.0036` per day and frozen before loading 2025/26 test outcomes.
+The selected value is **0.0036 per day** (half-life approximately **193 days**).
+All models use the same eligible histories and library-normalized score grids.
+Log loss and RPS (H/D/A ordering) use common successful prediction cohorts:
+**379/380 validation matches** and **375/380 test matches**. Every expected
+fixture retains a local prediction row, including failure status and diagnostics.
+
+Validation has one unavailable-team prediction per configuration. Test has one
+unavailable-team prediction per configuration, plus one unweighted Dixon-Coles
+nonconvergent fit affecting four fixtures. Predictions are not replaced. Aggregate
+metrics and decay selection are in `results/tables/premier_league_*metrics.csv`
+and `premier_league_decay_selection.csv`; match-level predictions remain local.
+
+These are descriptive results for E0 only. Small numerical differences do not
+establish superiority or significance. Decay selection is at the largest grid
+value, and failed fixtures limit complete-season interpretation. Calibration,
+statistical uncertainty, robustness analysis, and other-league comparisons remain
+planned; no betting-market analysis has been performed.
 
 ## 5. Technology Stack
 
@@ -93,7 +111,8 @@ included in `docs/` as a research reference.
 │       ├── matches_validation.csv
 │       ├── matches_test.csv
 │       ├── matches_ongoing_2026_27.csv
-│       └── preparation_manifest.json
+│       ├── preparation_manifest.json
+│       └── modelling_manifest.json
 ├── docs/
 │   ├── .gitkeep
 │   ├── data_audit_report.md
@@ -102,7 +121,8 @@ included in `docs/` as a research reference.
 ├── notebooks/
 │   ├── .gitkeep
 │   ├── 01_data_audit.ipynb
-│   └── 02_data_preparation.ipynb
+│   ├── 02_data_preparation.ipynb
+│   └── 03_statistical_models.ipynb
 ├── paper/
 │   └── .gitkeep
 ├── results/
@@ -114,16 +134,25 @@ included in `docs/` as a research reference.
 │       ├── data_quality_summary.csv
 │       ├── duplicate_report.csv
 │       ├── team_consistency_report.csv
-│       └── odds_coverage.csv
+│       ├── odds_coverage.csv
+│       ├── premier_league_validation_predictions.csv  # Local
+│       ├── premier_league_validation_metrics.csv
+│       ├── premier_league_decay_selection.csv
+│       ├── premier_league_test_predictions.csv        # Local
+│       └── premier_league_test_metrics.csv
 ├── src/
 │   └── dixon_coles_modern/
 │       ├── __init__.py
 │       ├── audit.py
-│       └── prepare.py
+│       ├── prepare.py
+│       ├── models.py
+│       └── evaluation.py
 ├── tests/
 │   ├── test_environment.py
 │   ├── test_audit.py
-│   └── test_prepare.py
+│   ├── test_prepare.py
+│   ├── test_models.py
+│   └── test_evaluation.py
 ├── .gitignore
 ├── .python-version
 ├── README.md
@@ -168,6 +197,12 @@ outputs in `data/processed/` stay excluded from Git. Development covers
 2020/21–2023/24, validation 2024/25, and test 2025/26; ongoing 2026/27 stays separate.
 Preparation preserves source team names and includes completed, valid matches only.
 
+Run `notebooks/03_statistical_models.ipynb` to rerun the E0 expanding-window
+comparison. It loads the prepared development/validation partitions, freezes the
+validation-selected decay, then loads and evaluates test. Runtime depends on the
+number of date-wise fits. Local predictions and `modelling_manifest.json` retain
+coverage, failures, historical-training signatures and source-file hashes.
+
 The existing environment also has a kernel named **Python (dixon-coles-modern)**.
 To recreate this optional environment-local registration after rebuilding `.venv`:
 
@@ -175,7 +210,7 @@ To recreate this optional environment-local registration after rebuilding `.venv
 python -m ipykernel install --sys-prefix --name dixon-coles-modern --display-name "Python (dixon-coles-modern)"
 ```
 
-Run the environment, audit, and preparation tests:
+Run all environment, data, model integration, and metric tests:
 
 ```bash
 python -m pytest
@@ -192,14 +227,15 @@ leave the environment. All installations should remain inside `.venv`.
 - [x] Data quality audit
 - [x] Data preparation
 - [ ] Exploratory data analysis
-- [ ] Statistical modelling
-- [ ] Model evaluation
+- [x] Statistical modelling — initial E0 comparison
+- [x] Model evaluation — initial E0 log loss and RPS; calibration remains planned
 - [ ] Robustness analysis
 - [ ] Scientific manuscript
 
 Collection indicates local file availability, not validated data quality or
-complete coverage of the ongoing season. The audit is diagnostic only; no
-football-performance analysis, modelling, or model evaluation is complete.
+complete coverage of the ongoing season. Initial model evaluation covers E0 only,
+with explicit failure accounting. No statistical inference or research conclusions
+have been established.
 
 ## 9. References
 
@@ -223,5 +259,6 @@ and environment smoke tests. The dependency lock captures the initial environmen
 other operating systems or architectures may require a different resolution.
 Preparation procedures and counts are documented in `docs/data_preparation.md`;
 source provenance and hashes are retained in the local prepared datasets and
-manifest. Analysis reproduction instructions will be added as those stages are
-developed. No complete analysis workflow is available yet.
+manifest. The executed modelling notebook documents the initial E0 evaluation;
+its match-level prediction CSVs are excluded from Git. Aggregate metrics are
+versioned. Further inference, calibration and paper preparation remain incomplete.
