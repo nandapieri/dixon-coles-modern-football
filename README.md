@@ -36,7 +36,10 @@ betting odds. The first diagnostic audit is documented in
 external source accuracy or complete fixture coverage.
 
 The **2026/27 season is ongoing** and will be treated separately from completed
-seasons. Audit counts and limitations are reported separately from model evaluation.
+seasons. Preparation currently covers E0, SP1, D1, I1, and F1. Rules, match counts,
+and development/validation/test partitions are documented in
+[`docs/data_preparation.md`](docs/data_preparation.md). Audit and preparation
+results are reported separately from model evaluation.
 
 ## 4. Methodology — Planned
 
@@ -82,15 +85,24 @@ included in `docs/` as a research reference.
 │   │   ├── all-euro-data-2024-2025.xlsx
 │   │   ├── all-euro-data-2025-2026.xlsx
 │   │   └── all-euro-data-2026-2027.xlsx
-│   └── processed/
-│       └── .gitkeep
+│   └── processed/                # Local, Git-ignored outputs
+│       ├── .gitkeep
+│       ├── audit_diagnostics.json
+│       ├── matches_all.csv
+│       ├── matches_development.csv
+│       ├── matches_validation.csv
+│       ├── matches_test.csv
+│       ├── matches_ongoing_2026_27.csv
+│       └── preparation_manifest.json
 ├── docs/
 │   ├── .gitkeep
 │   ├── data_audit_report.md
+│   ├── data_preparation.md
 │   └── Modelling Association Football Scores and Inefficiencies in the Football Betting Market.pdf
 ├── notebooks/
 │   ├── .gitkeep
-│   └── 01_data_audit.ipynb
+│   ├── 01_data_audit.ipynb
+│   └── 02_data_preparation.ipynb
 ├── paper/
 │   └── .gitkeep
 ├── results/
@@ -106,10 +118,12 @@ included in `docs/` as a research reference.
 ├── src/
 │   └── dixon_coles_modern/
 │       ├── __init__.py
-│       └── audit.py
+│       ├── audit.py
+│       └── prepare.py
 ├── tests/
 │   ├── test_environment.py
-│   └── test_audit.py
+│   ├── test_audit.py
+│   └── test_prepare.py
 ├── .gitignore
 ├── .python-version
 ├── README.md
@@ -146,7 +160,13 @@ and the same interpreter. Run all cells in `notebooks/01_data_audit.ipynb` to
 regenerate the diagnostic audit tables and report. Execution works from the root
 or `notebooks/`; all seven raw workbooks are required. Row-level diagnostic
 pointers are written locally to Git-ignored `data/processed/audit_diagnostics.json`;
-no processed match dataset is created.
+the audit creates no processed match dataset.
+
+Run all cells in `notebooks/02_data_preparation.ipynb` to prepare the five selected
+leagues and regenerate the five match CSVs and local provenance manifest. All
+outputs in `data/processed/` stay excluded from Git. Development covers
+2020/21–2023/24, validation 2024/25, and test 2025/26; ongoing 2026/27 stays separate.
+Preparation preserves source team names and includes completed, valid matches only.
 
 The existing environment also has a kernel named **Python (dixon-coles-modern)**.
 To recreate this optional environment-local registration after rebuilding `.venv`:
@@ -155,7 +175,7 @@ To recreate this optional environment-local registration after rebuilding `.venv
 python -m ipykernel install --sys-prefix --name dixon-coles-modern --display-name "Python (dixon-coles-modern)"
 ```
 
-Run the environment smoke tests and focused audit validation tests:
+Run the environment, audit, and preparation tests:
 
 ```bash
 python -m pytest
@@ -170,6 +190,7 @@ leave the environment. All installations should remain inside `.venv`.
 - [x] Raw data collected
 - [x] Original paper added to local documentation
 - [x] Data quality audit
+- [x] Data preparation
 - [ ] Exploratory data analysis
 - [ ] Statistical modelling
 - [ ] Model evaluation
@@ -200,6 +221,7 @@ permissions are asserted here.
 The repository records the Python version, dependency versions, package structure,
 and environment smoke tests. The dependency lock captures the initial environment;
 other operating systems or architectures may require a different resolution.
-Data provenance, preparation procedures, and analysis reproduction instructions
-will be documented as those stages are developed. No complete analysis workflow
-is available yet.
+Preparation procedures and counts are documented in `docs/data_preparation.md`;
+source provenance and hashes are retained in the local prepared datasets and
+manifest. Analysis reproduction instructions will be added as those stages are
+developed. No complete analysis workflow is available yet.
