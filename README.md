@@ -77,13 +77,24 @@ values or failure records. `run_experiment` and `DECAY_GRID` retain the original
 Task 05 procedure; `run_decay_refinement` and `REFINED_DECAY_GRID` implement Task 06.
 The archive manifest identifies the original implementation commit for reproduction.
 
-These are descriptive results for E0 only. Small numerical differences do not
+These Task 05–06 results describe E0. Small numerical differences do not
 establish superiority or significance. The refined optimum is not at the upper
 boundary, but the grid is small and failed fixtures limit complete-season
 interpretation. The same test season has already been examined in Task 05; this
 refinement is not an independent confirmatory study. Calibration,
-statistical uncertainty, robustness analysis, and other-league comparisons remain
+statistical uncertainty and robustness analysis remain
 planned; no betting-market analysis has been performed.
+
+Task 07 extends the identical procedure independently to SP1, D1, I1 and F1 in
+[`notebooks/04_multi_league_evaluation.ipynb`](notebooks/04_multi_league_evaluation.ipynb).
+Each new league selects from the same six-value decay grid using only 2024/25
+validation log loss, then freezes its choice for 2025/26. League histories never
+mix. Existing E0 results, its xi=0.005 selection and historical artifacts are
+imported without refitting or retuning. Within-league comparisons use common
+successful fixtures and explicit failure counts. The five-league tables and
+limitations are in [`docs/multi_league_results.md`](docs/multi_league_results.md),
+with two test-performance figures in `results/figures/`. No pooled metric,
+statistical inference, calibration study, or betting analysis is reported.
 
 ## 5. Technology Stack
 
@@ -128,22 +139,28 @@ included in `docs/` as a research reference.
 │       ├── matches_ongoing_2026_27.csv
 │       ├── preparation_manifest.json
 │       ├── modelling_manifest.json
-│       └── task05_modelling/       # Local historical prediction snapshots
+│       ├── task05_modelling/       # Local historical prediction snapshots
+│       ├── multi_league_validation_predictions.csv
+│       └── multi_league_manifest.json
 ├── docs/
 │   ├── .gitkeep
 │   ├── data_audit_report.md
 │   ├── data_preparation.md
+│   ├── multi_league_results.md
 │   └── Modelling Association Football Scores and Inefficiencies in the Football Betting Market.pdf
 ├── notebooks/
 │   ├── .gitkeep
 │   ├── 01_data_audit.ipynb
 │   ├── 02_data_preparation.ipynb
-│   └── 03_statistical_models.ipynb
+│   ├── 03_statistical_models.ipynb
+│   └── 04_multi_league_evaluation.ipynb
 ├── paper/
 │   └── .gitkeep
 ├── results/
 │   ├── figures/
-│   │   └── .gitkeep
+│   │   ├── .gitkeep
+│   │   ├── multi_league_log_loss.png
+│   │   └── multi_league_rps.png
 │   └── tables/
 │       ├── .gitkeep
 │       ├── data_inventory.csv
@@ -156,7 +173,11 @@ included in `docs/` as a research reference.
 │       ├── premier_league_decay_selection.csv
 │       ├── premier_league_test_predictions.csv        # Local
 │       ├── premier_league_test_metrics.csv
-│       └── task05/                # Historical aggregate tables and archive manifest
+│       ├── task05/                # Historical aggregate tables and archive manifest
+│       ├── multi_league_decay_selection.csv
+│       ├── multi_league_validation_metrics.csv
+│       ├── multi_league_test_metrics.csv
+│       └── multi_league_test_predictions.csv         # Local
 ├── src/
 │   └── dixon_coles_modern/
 │       ├── __init__.py
@@ -169,7 +190,8 @@ included in `docs/` as a research reference.
 │   ├── test_audit.py
 │   ├── test_prepare.py
 │   ├── test_models.py
-│   └── test_evaluation.py
+│   ├── test_evaluation.py
+│   └── test_multi_league.py
 ├── .gitignore
 ├── .python-version
 ├── README.md
@@ -222,6 +244,12 @@ only the selected weighted configuration. Archived baseline predictions are reus
 number of date-wise fits. Local predictions and `modelling_manifest.json` retain
 coverage, failures, historical-training signatures and source-file hashes.
 
+Run `notebooks/04_multi_league_evaluation.ipynb` for the four new league evaluations
+and the existing E0 reference. It checks E0/source hashes, saves aggregate tables,
+local test predictions, the two figures, and the multi-league report. Existing
+E0 prediction files from Task 06 are required; the multi-league runner does not
+recreate or overwrite them.
+
 The existing environment also has a kernel named **Python (dixon-coles-modern)**.
 To recreate this optional environment-local registration after rebuilding `.venv`:
 
@@ -246,13 +274,13 @@ leave the environment. All installations should remain inside `.venv`.
 - [x] Data quality audit
 - [x] Data preparation
 - [ ] Exploratory data analysis
-- [x] Statistical modelling — initial E0 comparison and temporal decay refinement
-- [x] Model evaluation — initial E0 log loss and RPS; calibration remains planned
+- [x] Statistical modelling — five-league comparison, including E0 decay refinement
+- [x] Model evaluation — five-league log loss and RPS; calibration remains planned
 - [ ] Robustness analysis
 - [ ] Scientific manuscript
 
 Collection indicates local file availability, not validated data quality or
-complete coverage of the ongoing season. Initial model evaluation covers E0 only,
+complete coverage of the ongoing season. Model evaluation covers five leagues,
 with explicit failure accounting. No statistical inference or research conclusions
 have been established.
 
