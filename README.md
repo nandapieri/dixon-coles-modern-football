@@ -93,8 +93,26 @@ mix. Existing E0 results, its xi=0.005 selection and historical artifacts are
 imported without refitting or retuning. Within-league comparisons use common
 successful fixtures and explicit failure counts. The five-league tables and
 limitations are in [`docs/multi_league_results.md`](docs/multi_league_results.md),
-with two test-performance figures in `results/figures/`. No pooled metric,
-statistical inference, calibration study, or betting analysis is reported.
+with two test-performance figures in `results/figures/`. That task reports no
+pooled metric, inference, calibration study, or betting analysis.
+
+Task 08 uses the existing frozen test predictions in
+[`notebooks/05_statistical_inference.ipynb`](notebooks/05_statistical_inference.ipynb),
+without refitting or regenerating predictions. Comparison A is Poisson versus
+unweighted Dixon-Coles; B is unweighted versus weighted Dixon-Coles. Each uses
+pairwise valid cases, with differences defined as baseline minus candidate loss.
+The five-league pooled estimates weight each eligible match equally.
+
+Inference uses 5,000 paired calendar-week bootstrap replications (Monday–Sunday,
+within league), fixed base seed 20261113, percentile 95% intervals, and two-sided
+null-centered bootstrap tests. Holm corrects the two pooled comparisons separately
+for log loss and RPS. None rejects zero mean difference at 0.05 after correction;
+all league-specific exploratory intervals also include zero. This does not prove
+equivalence. Coverage, model failures (especially D1), approximate block dependence,
+fixed-forecast uncertainty, and prior inspection of 2025/26 limit interpretation.
+Full results and assumptions are in
+[`docs/statistical_inference_results.md`](docs/statistical_inference_results.md).
+No additional modelling or manuscript writing was undertaken.
 
 ## 5. Technology Stack
 
@@ -141,26 +159,31 @@ included in `docs/` as a research reference.
 │       ├── modelling_manifest.json
 │       ├── task05_modelling/       # Local historical prediction snapshots
 │       ├── multi_league_validation_predictions.csv
-│       └── multi_league_manifest.json
+│       ├── multi_league_manifest.json
+│       └── inference_manifest.json
 ├── docs/
 │   ├── .gitkeep
 │   ├── data_audit_report.md
 │   ├── data_preparation.md
 │   ├── multi_league_results.md
+│   ├── statistical_inference_results.md
 │   └── Modelling Association Football Scores and Inefficiencies in the Football Betting Market.pdf
 ├── notebooks/
 │   ├── .gitkeep
 │   ├── 01_data_audit.ipynb
 │   ├── 02_data_preparation.ipynb
 │   ├── 03_statistical_models.ipynb
-│   └── 04_multi_league_evaluation.ipynb
+│   ├── 04_multi_league_evaluation.ipynb
+│   └── 05_statistical_inference.ipynb
 ├── paper/
 │   └── .gitkeep
 ├── results/
 │   ├── figures/
 │   │   ├── .gitkeep
 │   │   ├── multi_league_log_loss.png
-│   │   └── multi_league_rps.png
+│   │   ├── multi_league_rps.png
+│   │   ├── log_loss_differences_ci.png
+│   │   └── rps_differences_ci.png
 │   └── tables/
 │       ├── .gitkeep
 │       ├── data_inventory.csv
@@ -177,21 +200,26 @@ included in `docs/` as a research reference.
 │       ├── multi_league_decay_selection.csv
 │       ├── multi_league_validation_metrics.csv
 │       ├── multi_league_test_metrics.csv
-│       └── multi_league_test_predictions.csv         # Local
+│       ├── multi_league_test_predictions.csv         # Local
+│       ├── statistical_inference_by_league.csv
+│       ├── statistical_inference_pooled.csv
+│       └── prediction_coverage.csv
 ├── src/
 │   └── dixon_coles_modern/
 │       ├── __init__.py
 │       ├── audit.py
 │       ├── prepare.py
 │       ├── models.py
-│       └── evaluation.py
+│       ├── evaluation.py
+│       └── inference.py
 ├── tests/
 │   ├── test_environment.py
 │   ├── test_audit.py
 │   ├── test_prepare.py
 │   ├── test_models.py
 │   ├── test_evaluation.py
-│   └── test_multi_league.py
+│   ├── test_multi_league.py
+│   └── test_inference.py
 ├── .gitignore
 ├── .python-version
 ├── README.md
@@ -250,6 +278,12 @@ local test predictions, the two figures, and the multi-league report. Existing
 E0 prediction files from Task 06 are required; the multi-league runner does not
 recreate or overwrite them.
 
+Run `notebooks/05_statistical_inference.ipynb` for paired block-bootstrap inference
+on the already saved final forecasts. Both the multi-league and Task 06 E0 test
+prediction files are required; E0 overlap is verified and included once. Missing
+files cause an error rather than prediction reconstruction. The notebook writes
+three aggregate CSVs, two interval figures, the report and a local integrity manifest.
+
 The existing environment also has a kernel named **Python (dixon-coles-modern)**.
 To recreate this optional environment-local registration after rebuilding `.venv`:
 
@@ -276,13 +310,16 @@ leave the environment. All installations should remain inside `.venv`.
 - [ ] Exploratory data analysis
 - [x] Statistical modelling — five-league comparison, including E0 decay refinement
 - [x] Model evaluation — five-league log loss and RPS; calibration remains planned
+- [x] Statistical inference — paired calendar-week bootstrap
 - [ ] Robustness analysis
 - [ ] Scientific manuscript
 
 Collection indicates local file availability, not validated data quality or
 complete coverage of the ongoing season. Model evaluation covers five leagues,
-with explicit failure accounting. No statistical inference or research conclusions
-have been established.
+with explicit failure accounting. Initial paired inference is complete under
+the documented bootstrap assumptions; no evidence of improvement remains after
+the specified pooled Holm correction. This is not proof of equivalence or a
+general conclusion about classical models.
 
 ## 9. References
 
@@ -308,4 +345,5 @@ Preparation procedures and counts are documented in `docs/data_preparation.md`;
 source provenance and hashes are retained in the local prepared datasets and
 manifest. The executed modelling notebook documents the initial E0 evaluation;
 its match-level prediction CSVs are excluded from Git. Aggregate metrics are
-versioned. Further inference, calibration and paper preparation remain incomplete.
+versioned. Initial paired inference is documented separately; further robustness
+analysis, calibration and paper preparation remain incomplete.
