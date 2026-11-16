@@ -1,0 +1,11 @@
+comparison,league,baseline,candidate,total_eligible_fixtures,paired_matches,excluded_matches,coverage_pct,baseline_missing_or_invalid,candidate_missing_or_invalid,both_missing_or_invalid
+A,D1,poisson,dixon_coles,306,274,32,89.542483660130728,1,32,1
+A,E0,poisson,dixon_coles,380,375,5,98.68421052631578,1,5,1
+A,F1,poisson,dixon_coles,306,305,1,99.673202614379079,1,1,1
+A,I1,poisson,dixon_coles,380,377,3,99.210526315789465,1,3,1
+A,SP1,poisson,dixon_coles,380,379,1,99.73684210526315,1,1,1
+B,D1,dixon_coles,dixon_coles_weighted,306,249,57,81.372549019607845,32,26,1
+B,E0,dixon_coles,dixon_coles_weighted,380,375,5,98.68421052631578,5,1,1
+B,F1,dixon_coles,dixon_coles_weighted,306,305,1,99.673202614379079,1,1,1
+B,I1,dixon_coles,dixon_coles_weighted,380,377,3,99.210526315789465,3,1,1
+B,SP1,dixon_coles,dixon_coles_weighted,380,379,1,99.73684210526315,1,1,1
