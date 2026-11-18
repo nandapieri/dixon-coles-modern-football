@@ -13,6 +13,38 @@ The study is a contemporary evaluation inspired by *Modelling Association Footba
 Scores and Inefficiencies in the Football Betting Market* (Dixon & Coles, 1997),
 not an exact replication of the original paper's historical experiments.
 
+## Results at a glance
+
+In the 2025/26 test season, unweighted Dixon-Coles had lower multiclass log loss
+than independent Poisson in all five leagues. Time weighting lowered log loss
+further in La Liga and Serie A. Each league’s figures use the same successful
+fixtures for all three models. [Final test metrics](results/tables/multi_league_test_metrics.csv)
+
+The pooled paired comparisons used the available fixture pairs for each model
+comparison. Positive differences favor the candidate.
+
+| Comparison | Paired matches | Mean log-loss improvement | 95% bootstrap CI |
+| --- | ---: | ---: | ---: |
+| Independent Poisson → Dixon-Coles | 1,710 | +0.001759 | [−0.000068, +0.003640] |
+| Dixon-Coles → Time-weighted Dixon-Coles | 1,685 | +0.000045 | [−0.005585, +0.005790] |
+
+Both intervals include zero, and neither pooled log-loss comparison reached
+statistical significance after Holm adjustment.
+[Pooled estimates](results/tables/statistical_inference_pooled.csv) ·
+[Inference methods and limitations](docs/statistical_inference_results.md)
+
+## Medium figures
+
+The executed [visualization notebook](notebooks/06_medium_visualizations.ipynb)
+generates three publication-ready, 300 DPI PNGs for *Is Dixon-Coles Still Better
+Than Poisson? Testing a 1997 Football Model in 2026*.
+
+| Figure | What it shows |
+| --- | --- |
+| [Low-score probabilities](results/figures/medium_01_low_score_probabilities.png) | Four exact-score forecasts for Arsenal–Liverpool on 8 January 2026. Both original models were reconstructed from strictly earlier matches and matched the archived 1X2 forecasts exactly. |
+| [Model performance](results/figures/medium_02_model_performance.png) | Final 2025/26 log loss for three models across five leagues, with common-sample match counts. |
+| [Statistical uncertainty](results/figures/medium_03_statistical_uncertainty.png) | The two pooled paired log-loss estimates and their existing 95% bootstrap intervals. |
+
 ## 2. Research Objectives
 
 The investigation will address four questions:
@@ -81,9 +113,8 @@ These Task 05–06 results describe E0. Small numerical differences do not
 establish superiority or significance. The refined optimum is not at the upper
 boundary, but the grid is small and failed fixtures limit complete-season
 interpretation. The same test season has already been examined in Task 05; this
-refinement is not an independent confirmatory study. Calibration,
-statistical uncertainty and robustness analysis remain
-planned; no betting-market analysis has been performed.
+refinement is not an independent confirmatory study. Calibration, robustness
+and betting-market analysis remain outside the completed evaluation.
 
 Task 07 extends the identical procedure independently to SP1, D1, I1 and F1 in
 [`notebooks/04_multi_league_evaluation.ipynb`](notebooks/04_multi_league_evaluation.ipynb).
@@ -174,7 +205,8 @@ included in `docs/` as a research reference.
 │   ├── 02_data_preparation.ipynb
 │   ├── 03_statistical_models.ipynb
 │   ├── 04_multi_league_evaluation.ipynb
-│   └── 05_statistical_inference.ipynb
+│   ├── 05_statistical_inference.ipynb
+│   └── 06_medium_visualizations.ipynb
 ├── paper/
 │   └── .gitkeep
 ├── results/
@@ -183,6 +215,9 @@ included in `docs/` as a research reference.
 │   │   ├── multi_league_log_loss.png
 │   │   ├── multi_league_rps.png
 │   │   ├── log_loss_differences_ci.png
+│   │   ├── medium_01_low_score_probabilities.png
+│   │   ├── medium_02_model_performance.png
+│   │   ├── medium_03_statistical_uncertainty.png
 │   │   └── rps_differences_ci.png
 │   └── tables/
 │       ├── .gitkeep
@@ -284,6 +319,12 @@ prediction files are required; E0 overlap is verified and included once. Missing
 files cause an error rather than prediction reconstruction. The notebook writes
 three aggregate CSVs, two interval figures, the report and a local integrity manifest.
 
+Run [notebook 06](notebooks/06_medium_visualizations.ipynb) to regenerate the
+three Medium PNGs. It requires the prepared development, validation and test
+partitions, both local final prediction CSVs, and the versioned multi-league
+metrics and pooled inference CSVs. It verifies the reconstructed fixture against
+the archived prediction and checks the research files’ hashes after export.
+
 The existing environment also has a kernel named **Python (dixon-coles-modern)**.
 To recreate this optional environment-local registration after rebuilding `.venv`:
 
@@ -311,6 +352,7 @@ leave the environment. All installations should remain inside `.venv`.
 - [x] Statistical modelling — five-league comparison, including E0 decay refinement
 - [x] Model evaluation — five-league log loss and RPS; calibration remains planned
 - [x] Statistical inference — paired calendar-week bootstrap
+- [x] Publication figures — three Medium PNGs and an executed visualization notebook
 - [ ] Robustness analysis
 - [ ] Scientific manuscript
 
