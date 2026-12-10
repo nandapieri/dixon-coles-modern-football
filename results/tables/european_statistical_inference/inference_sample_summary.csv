@@ -1,0 +1,12 @@
+league,country,competition,group,n_matches,test_n,A_paired_matches,B_paired_matches,test_three_model_n,selected_decay_xi,poisson_n_successful,dixon_coles_n_successful,dixon_coles_weighted_n_successful,analysis_id,sample,A_pair_coverage_pct,B_pair_coverage_pct,three_model_coverage_pct
+D1,Germany,Bundesliga,original,1530,306,274,249,249,0.0009,305,274,280,frozen_european_sample,all_11,89.54248366013071,81.37254901960785,81.37254901960785
+D2,Germany,2. Bundesliga,additional,1530,306,306,306,306,0.0009,306,306,306,frozen_european_sample,all_11,100.0,100.0,100.0
+E0,England,Premier League,original,1900,380,375,375,375,0.005,379,375,379,frozen_european_sample,all_11,98.6842105263158,98.6842105263158,98.6842105263158
+E2,England,League One,additional,2760,552,549,549,549,0.0036,549,549,549,frozen_european_sample,all_11,99.45652173913044,99.45652173913044,99.45652173913044
+F1,France,Ligue 1,original,1752,306,305,305,305,0.0018,305,305,305,frozen_european_sample,all_11,99.67320261437908,99.67320261437908,99.67320261437908
+I1,Italy,Serie A,original,1900,380,377,377,377,0.0009,379,377,379,frozen_european_sample,all_11,99.21052631578948,99.21052631578948,99.21052631578948
+I2,Italy,Serie B,additional,1900,380,378,378,378,0.0018,378,378,378,frozen_european_sample,all_11,99.47368421052632,99.47368421052632,99.47368421052632
+N1,Netherlands,Eredivisie,additional,1530,306,304,304,304,0.0,305,304,304,frozen_european_sample,all_11,99.34640522875817,99.34640522875817,99.34640522875817
+P1,Portugal,Primeira Liga,additional,1530,306,305,305,305,0.0,305,305,305,frozen_european_sample,all_11,99.67320261437908,99.67320261437908,99.67320261437908
+SP1,Spain,La Liga,original,1900,380,379,379,379,0.0018,379,379,379,frozen_european_sample,all_11,99.73684210526316,99.73684210526316,99.73684210526316
+SP2,Spain,Segunda División,additional,2310,462,460,460,460,0.0018,460,460,460,frozen_european_sample,all_11,99.56709956709956,99.56709956709956,99.56709956709956
