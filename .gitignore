@@ -34,3 +34,5 @@ secrets/
 results/tables/premier_league_validation_predictions.csv
 results/tables/premier_league_test_predictions.csv
 results/tables/multi_league_test_predictions.csv
+
+results/tables/extended_evaluation/test_predictions_extended.csv
