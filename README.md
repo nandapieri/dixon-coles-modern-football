@@ -389,3 +389,7 @@ manifest. The executed modelling notebook documents the initial E0 evaluation;
 its match-level prediction CSVs are excluded from Git. Aggregate metrics are
 versioned. Initial paired inference is documented separately; further robustness
 analysis, calibration and paper preparation remain incomplete.
+
+## Study 3 planning
+
+[Task 14 competition calendars and coverage audit](docs/study3_calendar.md)

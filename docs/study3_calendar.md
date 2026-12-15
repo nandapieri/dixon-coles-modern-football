@@ -1,0 +1,50 @@
+# Task 14 · Study 3 calendar and historical coverage
+
+## 5.1 Scope and evidence at 15 December 2026
+
+Working candidates are the six non-European entries in the [Football-Data worldwide catalogue](https://football-data.co.uk/all_new_data.php). This is a source-based assumption pending Task 16. USA denotes the US–Canadian MLS. [Argentina was previously examined](research_scope_decision.md) and must be reported separately.
+
+The [cycle inventory](study3_cycles.csv) gives individual start and end dates, provider season identifiers, source counts and screened counts. Read it with the exceptions below. Observed dates are the earliest and latest recorded kickoffs, including playoffs where supplied. Screened dates bound the proposed match population. Dates assume British provider times converted to Buenos Aires, São Paulo, Shanghai, Tokyo, Mexico City or US Eastern time. They are estimates of local match dates, especially for multi-zone leagues. An observed endpoint alone cannot establish official closure. For open cycles there is no actual end date yet.
+
+## 5.2 Provisional four-cycle development, one-cycle validation and one-cycle test
+
+Each number counts distinct dated, scored fixtures with consistent H/D/A results after the exclusions below. These are screening counts pending official reconciliation. No incomplete cycle enters a primary test. A hold means the named window is for planning only.
+
+| Competition and official calendar | Development | Validation | Test | Latest completed cycle and disposition |
+|---|---|---|---|---|
+| Argentina Primera División, annual | 2021–24 · 2,244 | 2025 · 510 | 2026 · 508 observed, **hold** | 2026 closed, two missing. Latest count-complete pair is 2025 |
+| Brazil Campeonato Brasileiro Série A, annual | 2021–24 · 1,520 | 2025 · 380 | 2026 · 380 | 2026 closed, pairings complete |
+| Chinese Super League, annual | 2021–24 · 953 | 2025 · 240 | 2026 · 240 | 2026 closed, pairings complete. Development requires format review |
+| Japan J1 League, annual through 2025 | 2020–23 · 1,298 | 2024 · 380 | 2025 · 380 | 2025 last full cycle, pairings complete |
+| Mexico Liga MX, cross-year, qualifying rounds | 2020/21–2023/24 · 1,223 | 2024/25 · 306 | 2025/26 · 306 | 2025/26 closed, regular pairings complete. Full format on hold |
+| MLS, annual, regular rounds | 2021–24 · 1,921 | 2025 · 510 | 2026 · 510 regular, **hold** | 2025 last closed cycle, 2026 postseason ongoing |
+
+## 5.3–5.4 Completion, exceptions and alternatives
+
+**Argentina.** The 2021, 2022 and 2024 labels combine Copa de la Liga Profesional then Liga Profesional. In 2023 the league came first. Exclude the 1 December 2023 Gimnasia–Colón relegation decider. Review the changing relegation regime, including the 2024 suspension and expansion from 28 to 30 clubs. From 2025 pair Apertura and Clausura of the same year, each with 240 group fixtures and 15 knockouts. Exclude the separate Trofeo de Campeones. The 2026 cycle ran **22 January–12 December**. Recover [Estudiantes–Lanús, Apertura round 10](https://estudiantesdelaplata.com/volvio-a-tropezar-en-casa/) and the [Rosario Central–River Clausura final](https://www.ligaprofesional.ar/notas/primera/2026/12/12/rosario-central-river-la-gran-final). Verify regulation scores against the [LPF schedule](https://www.ligaprofesional.ar/?p=75980) before using knockouts.
+
+Fallback development 2019/20 Superliga plus 2021–23 (1,939), validation 2024 (581), test 2025 (510). This skips the exceptional 2020 Copa Diego Maradona, which ended in January 2021. It introduces a gap and changes tournament composition. If six consecutive comparable years are essential, defer Argentina until coverage is repaired.
+
+**Brazil.** All 380 ordered pairs occur once per year, including the 2024 flood-interrupted season. The [CBF closing round](https://www.cbf.com.br/futebol-brasileiro/noticias/campeonato-brasileiro-serie-a/a/brasileirao-2026-define-vagas-de-competicoes-conmebol-e-rebaixamento-nesta-quarta-feira) matches the observed 2 December finish after an unusually early January opening. Confirm rescheduled dates and disciplinary outcomes against CBF match reports. No outstanding pairing deficit.
+
+**China.** The 2021 staged competition spills into 4 January 2022. Remove four interdivision playoff games on 8 and 12 January. In 2022 the field grew to 18 before returning to 16. Quarantine the Dalian Pro–Guangzhou City reversal and eight December awards identified in the [season ledger](https://www.rsssf.org/tablesc/china2022.html), including the [cancelled title fixtures](https://www.scmp.com/sport/football/article/3205065/chinese-super-league-wuhan-three-towns-crowned-champions-after-final-matches-cancelled-over-health). All 306 slots appear, 297 remain. Confirm the original on-field result and non-played games with CFA records. The [2026 final round](https://www.nampa.org/text/23061015) was 8 November. If staged or administratively disrupted development is unacceptable, defer until six ordinary cycles are available from 2023 onward. Four recent seasons alone would shorten development.
+
+**Japan.** Use 2020–25, retaining the completed but interrupted 2020 season with suspended relegation. Membership moved from 18 to 20 in 2021, back to 18 in 2022 and to 20 in 2024. Four 2022 promotion playoff rows extend the file past the 5 November regular finish. Exclude them. The [J1 100 Year Vision League](https://en.wikipedia.org/wiki/J1_100_Year_Vision_League) ran **6 February–7 June 2026** with regional groups, placement playoffs and no ordinary promotion or relegation. It has no separate label in this download. Archive its [fixtures](https://fbref.com/en/comps/25/2026/schedule/2026-J1-League-Scores-and-Fixtures) separately if needed. [J1 2026/27](https://www.jleague.jp/en/outline/j1/) began 7 August and is scheduled through 6 June 2027. Its 177 rows are partial. An alternative after closure is 2021–24 development, 2025 validation and 2026/27 test. Skipping the bridge changes elapsed training time and team continuity.
+
+**Mexico.** Map each Y/Y+1 label to Apertura Y then Clausura Y+1 (Guardianes 2020 and Guardianes 2021 for the first pair). Never split a pair between folds. The opening tournament can begin in June. Sort actual dates before selecting the first 153 fixtures in each half and verify every unordered pair exactly once. Exclude the [abandoned Querétaro–Atlas match](https://www.tudn.com/futbol/liga-mx/queretaro-pierde-0-3-mesa-atlas-barras-sancionadas). Repechaje, play-in rules and suspended promotion/relegation limit comparability. The [FMF regulations](https://fmf.mx/docs/reglamentos/497.pdf) distinguish Apertura 2025 play-in from Clausura 2026. A full postseason design requires recovering [Juárez–Pachuca on 23 November 2025](https://es.wikipedia.org/wiki/Torneo_Apertura_2025_%28M%C3%A9xico%29) and checking every leg. The 2025/26 file has 336 of 337 expected rows. The next pair remains open through Clausura 2027. The snapshot stops at the [Apertura final first leg](https://www.nmas.com.mx/deportes/futbol/final-de-vuelta-chivas-vs-cruz-azul-fecha-y-horario-partido-campeon-liga-mx-2026/). Verify the return leg on refresh.
+
+**MLS.** Expansion and changing playoff series alter match totals. Each club has 34 regular games in 2021–26. The [official bracket](https://www.mlssoccer.com/news/who-s-left-audi-2026-mls-cup-playoffs-teams-matchups-results) shows two completed conference finals absent from the file (New England–Charlotte and Vancouver–St. Louis). The Cup final is scheduled for **18 December 2026**, the only open annual cycle expected to close by year-end. Refresh after closure. Keep the [2027 Sprint Season](https://www.mlssoccer.com/news/major-league-soccer-announces-2027-sprint-season-schedule) separate ahead of the calendar change.
+
+The consecutive 2020–23 / 2024 / 2025 fallback includes [cancelled games and points-per-game qualification](https://www.mlssoccer.com/news/mls-announces-audi-2020-mls-cup-playoffs-qualification-update). The 324 mixed 2020 rows are quarantined. A regular-round alternative skips 2020 and uses 2019 plus 2021–23 (1,836), 2024 (493), 2025 (510). A consecutive pre-interruption alternative uses 2014–17 (1,377), 2018 (391), 2019 (408), at the cost of much older data.
+
+## 5.5–5.6 Acquisition and verification
+
+The [retrieval manifest](study3_sources.csv) records the full historical CSVs, hashes and retrieval date. The catalogue indicated an 11 December update. Preserve the ignored originals in `data/raw/study3/` independently of the earlier Argentine archive. Run `.venv/bin/python scripts/study3_calendar.py` from the repository root against those files to regenerate both tables. The date is fixed to this snapshot. Compare hashes before rerunning and archive any refresh separately. Earlier records remain available for coverage checks, alternative windows, sensitivity work and Study 4.
+
+Structural checks detect missing pairs in round robins and unequal MLS appearances. They cannot establish every fixture's identity, postponement history or completion status. Before admission, reconcile official match IDs, dates, stage, clubs, regulation scores and awards for each season. Resolve aliases and resumptions using actual completion time, quarantine unresolved games and repeat the checks. No independent exhaustive federation ledger has been obtained for all six leagues.
+
+## 5.7–5.8 Comparability and decision point
+
+Carry forward the European models, metrics, chronological training rules and validation-only parameter selection unchanged. Freeze each prediction before kickoff using only results then available. Keep simultaneous fixtures together and prevent later rounds from informing earlier ones. Different absolute dates, interruptions, home conditions and stage composition limit geographical comparisons. A common calendar-period sensitivity analysis remains a proposal only.
+
+Task 16 will freeze competitions, periods, stage eligibility, transitions and sensitivity design before fitting. Use calendar and coverage evidence alone. No predictive results entered these assignments.
