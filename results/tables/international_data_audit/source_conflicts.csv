@@ -1,0 +1,8 @@
+code,match_date,source_x,locator_x,source_y,locator_y,competition_stage_x,flags_x,flags_y
+BRA,2023-07-29,FD,BRA.csv:4340,HF,fixtures.parquet:37028,regular,,identity_conflict_season
+BRA,2023-10-08,FD,BRA.csv:4438,HF,fixtures.parquet:37126,regular,,identity_conflict_season|team_double_booked
+CHN,2020-11-10,FD,CHN.csv:1594,HF,fixtures.parquet:285706,unknown,regulation_unknown,
+MEX,2022-03-05,FD,MEX.csv:3200,HF,fixtures.parquet:138279,regular,abandoned_awarded,abandoned_awarded
+USA,2013-09-27,FD,USA.csv:618,HF,fixtures.parquet:258091,unknown,regulation_unknown,
+USA,2020-11-24,FD,USA.csv:3264,HF,fixtures.parquet:140776,unknown,regulation_unknown,
+USA,2023-11-25,FD,USA.csv:4749,HF,fixtures.parquet:42767,postseason,stage_postseason|regulation_unknown,stage_postseason

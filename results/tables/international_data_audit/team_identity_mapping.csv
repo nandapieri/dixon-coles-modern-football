@@ -1,0 +1,1569 @@
+code,source,team,source_team_id,first,last,appearances,untrusted,comparison_key,collision
+ALG,HF,AIN Fakroun,4588.0,2013-08-24,2014-05-24,30,0,ainfakroun,False
+ALG,HF,AS AIN Mlila,1664.0,2018-08-11,2021-08-24,90,0,asainmlila,False
+ALG,HF,ASM Oran,4590.0,2014-08-16,2016-05-27,60,0,asmoran,False
+ALG,HF,ASO Chlef,1640.0,2011-09-10,2026-06-05,333,0,asochlef,False
+ALG,HF,Ben Aknoun,1653.0,2023-09-16,2026-06-06,61,0,benaknoun,False
+ALG,HF,Blida,4591.0,2015-08-15,2018-05-19,60,0,blida,False
+ALG,HF,Bordj BOU Arreridj,1662.0,2012-09-15,2021-08-24,150,0,bordjbouarreridj,False
+ALG,HF,CA Batna,4586.0,2011-09-10,2017-06-14,90,0,cabatna,False
+ALG,HF,CR Belouizdad,1648.0,2011-09-10,2026-06-05,454,0,crbelouizdad,False
+ALG,HF,CS Constantine,1641.0,2011-09-10,2026-06-05,454,0,csconstantine,False
+ALG,HF,ES Setif,1649.0,2011-09-10,2026-06-05,454,0,essetif,False
+ALG,HF,El Bayadh,1650.0,2022-08-27,2026-06-05,120,0,elbayadh,False
+ALG,HF,El Eulma,4585.0,2011-09-10,2015-05-29,120,0,eleulma,False
+ALG,HF,HB Chelghoum Laïd,1655.0,2021-10-29,2023-07-15,64,0,hbchelghoumlaid,False
+ALG,HF,Hussein Dey,1657.0,2011-09-10,2022-06-14,274,0,husseindey,False
+ALG,HF,JS Kabylie,1637.0,2011-09-06,2026-06-05,455,0,jskabylie,False
+ALG,HF,JS Saoura,1644.0,2016-08-20,2026-06-05,274,0,jssaoura,False
+ALG,HF,JSM Bejaia,4587.0,2011-09-10,2014-05-24,90,0,jsmbejaia,False
+ALG,HF,JSM Skikda,1661.0,2012-09-15,2021-08-28,188,0,jsmskikda,False
+ALG,HF,Khenchela,1647.0,2022-08-26,2026-06-05,120,0,khenchela,False
+ALG,HF,Khroub,100000936.0,2011-09-10,2012-05-19,30,0,khroub,False
+ALG,HF,MB Rouisset,4593.0,2025-08-21,2026-06-05,30,0,mbrouisset,False
+ALG,HF,MC Alger,1638.0,2011-09-06,2026-06-05,455,0,mcalger,False
+ALG,HF,MC Oran,1643.0,2011-09-10,2026-06-06,454,0,mcoran,False
+ALG,HF,MC Saida,100000934.0,2011-09-10,2012-05-19,30,0,mcsaida,False
+ALG,HF,MO Bejaia,4589.0,2013-08-24,2019-05-26,150,0,mobejaia,False
+ALG,HF,Mostaganem,1642.0,2024-09-28,2026-06-05,60,0,mostaganem,False
+ALG,HF,NC Magra,1646.0,2019-08-15,2025-06-21,184,0,ncmagra,False
+ALG,HF,Olympique Akbou,1645.0,2024-09-20,2026-06-06,60,0,olympiqueakbou,False
+ALG,HF,Olympique Medea,1659.0,2016-08-20,2022-06-10,162,0,olympiquemedea,False
+ALG,HF,Paradou AC,1639.0,2017-08-26,2026-06-05,272,0,paradouac,False
+ALG,HF,RC Arba,1656.0,2013-08-24,2023-07-15,154,0,rcarba,False
+ALG,HF,RC Relizane,1660.0,2015-08-15,2022-06-10,132,0,rcrelizane,False
+ALG,HF,Tadjenant,4592.0,2015-08-15,2019-05-26,120,0,tadjenant,False
+ALG,HF,US Biskra,1652.0,2017-08-25,2025-06-20,214,0,usbiskra,False
+ALG,HF,US Souf,1654.0,2023-09-23,2024-06-14,30,0,ussouf,False
+ALG,HF,USM Alger,1651.0,2011-09-10,2026-06-06,455,0,usmalger,False
+ALG,HF,USM Bel Abbes,1663.0,2012-09-07,2021-08-24,209,0,usmbelabbes,False
+ALG,HF,Usm El Harrach,4584.0,2011-09-10,2018-05-19,210,0,usmelharrach,False
+ALG,HF,WA Tlemcen,1658.0,2011-09-10,2022-06-11,132,0,watlemcen,False
+ARG,FD,Aldosivi,,2015-02-13,2026-11-05,282,0,aldosivi,False
+ARG,FD,All Boys,,2012-08-05,2014-05-16,76,0,allboys,False
+ARG,FD,Argentinos Jrs,,2012-08-03,2026-11-21,445,0,argentinosjrs,False
+ARG,FD,Arsenal Sarandi,,2012-08-03,2023-11-26,352,0,arsenalsarandi,False
+ARG,FD,Atl. Rafaela,,2012-08-04,2017-06-25,172,0,atlrafaela,False
+ARG,FD,Atl. Tucuman,,2016-02-07,2026-11-06,357,0,atltucuman,False
+ARG,FD,Banfield,,2014-08-08,2026-11-06,411,0,banfield,False
+ARG,FD,Barracas Central,,2022-02-10,2026-11-29,193,0,barracascentral,False
+ARG,FD,Belgrano,,2012-08-05,2026-11-20,378,0,belgrano,False
+ARG,FD,Boca Juniors,,2012-08-04,2026-12-06,500,0,bocajuniors,False
+ARG,FD,Central Cordoba,,2019-07-28,2026-11-08,261,0,centralcordoba,False
+ARG,FD,Chacarita Juniors,,2017-09-10,2018-05-11,27,0,chacaritajuniors,False
+ARG,FD,Colon Santa FE,,2012-08-04,2022-06-15,300,0,colonsantafe,True
+ARG,FD,Colon Santa Fe,,2022-06-19,2023-12-01,66,0,colonsantafe,True
+ARG,FD,Crucero del Norte,,2015-02-14,2015-11-09,30,0,crucerodelnorte,False
+ARG,FD,Defensa y Justicia,,2014-08-09,2026-11-21,409,0,defensayjusticia,False
+ARG,FD,Dep. Riestra,,2024-01-25,2026-11-06,107,0,depriestra,False
+ARG,FD,Estudiantes L.P.,,2012-08-06,2026-11-07,496,0,estudianteslp,False
+ARG,FD,Estudiantes Rio Cuarto,,2026-01-25,2026-11-07,32,0,estudiantesriocuarto,False
+ARG,FD,Gimnasia L.P.,,2013-08-04,2026-11-29,455,0,gimnasialp,False
+ARG,FD,Gimnasia Mendoza,,2026-01-22,2026-11-22,33,0,gimnasiamendoza,False
+ARG,FD,Godoy Cruz,,2012-08-05,2025-11-15,454,0,godoycruz,False
+ARG,FD,Huracan,,2015-02-15,2026-11-22,394,0,huracan,False
+ARG,FD,Ind. Rivadavia,,2024-01-26,2026-11-25,108,0,indrivadavia,False
+ARG,FD,Independiente,,2012-08-04,2026-12-06,456,0,independiente,False
+ARG,FD,Instituto,,2023-01-29,2026-11-28,149,0,instituto,False
+ARG,FD,Lanus,,2012-08-04,2026-11-22,489,0,lanus,False
+ARG,FD,Newells Old Boys,,2012-08-04,2026-11-23,485,0,newellsoldboys,False
+ARG,FD,Nueva Chicago,,2015-02-16,2015-11-09,30,0,nuevachicago,False
+ARG,FD,Olimpo Bahia Blanca,,2013-08-04,2018-05-12,163,0,olimpobahiablanca,False
+ARG,FD,Patronato,,2016-02-06,2022-10-23,211,0,patronato,False
+ARG,FD,Platense,,2021-02-21,2026-11-06,232,0,platense,False
+ARG,FD,Quilmes,,2012-08-04,2017-06-27,172,0,quilmes,False
+ARG,FD,Racing Club,,2012-08-04,2026-11-06,498,0,racingclub,False
+ARG,FD,River Plate,,2012-08-05,2026-12-06,498,0,riverplate,False
+ARG,FD,Rosario Central,,2013-08-04,2026-12-06,457,0,rosariocentral,False
+ARG,FD,San Lorenzo,,2012-08-05,2026-11-06,489,0,sanlorenzo,False
+ARG,FD,San Martin S.J.,,2012-08-05,2025-11-15,199,0,sanmartinsj,False
+ARG,FD,San Martin T.,,2018-08-20,2019-04-05,25,0,sanmartint,False
+ARG,FD,Sarmiento Junin,,2015-02-15,2026-11-06,301,0,sarmientojunin,False
+ARG,FD,Talleres Cordoba,,2016-08-27,2026-11-07,344,0,tallerescordoba,False
+ARG,FD,Temperley,,2015-02-14,2018-05-12,103,0,temperley,False
+ARG,FD,Tigre,,2012-08-06,2026-11-06,417,0,tigre,False
+ARG,FD,Union de Santa Fe,,2012-08-03,2026-11-06,429,0,uniondesantafe,False
+ARG,FD,Velez Sarsfield,,2012-08-03,2026-11-28,493,0,velezsarsfield,False
+ARG,HF,Aldosivi,975.0,2015-02-13,2026-11-08,301,35,aldosivi,False
+ARG,HF,All Boys,704.0,2012-08-04,2014-05-16,78,78,allboys,False
+ARG,HF,Argentinos Jrs,694.0,2012-08-03,2026-11-08,486,163,argentinosjrs,False
+ARG,HF,Arsenal Sarandi,691.0,2012-08-02,2023-11-25,379,152,arsenalsarandi,False
+ARG,HF,Atl. Rafaela,696.0,2012-08-03,2017-06-24,177,177,atlrafaela,False
+ARG,HF,Atl. Tucuman,723.0,2016-02-07,2026-11-08,402,89,atltucuman,False
+ARG,HF,Atletico DE Rafaela,4440.0,2015-02-15,2017-06-25,60,0,atleticoderafaela,False
+ARG,HF,Banfield,714.0,2014-08-07,2026-11-08,452,105,banfield,False
+ARG,HF,Barracas Central,729.0,2022-02-10,2026-11-08,212,50,barracascentral,False
+ARG,HF,Belgrano,708.0,2012-08-04,2026-11-08,417,180,belgrano,False
+ARG,HF,Boca Juniors,700.0,2012-08-03,2026-11-08,570,215,bocajuniors,False
+ARG,HF,Central Cordoba,727.0,2019-07-28,2026-11-08,289,56,centralcordoba,False
+ARG,HF,Chacarita Juniors,4442.0,2017-09-10,2018-05-11,29,2,chacaritajuniors,False
+ARG,HF,Colon Santa Fe,730.0,2012-08-03,2023-11-30,404,146,colonsantafe,False
+ARG,HF,Crucero Del Norte,4439.0,2015-02-14,2015-11-09,36,6,crucerodelnorte,False
+ARG,HF,Defensa y Justicia,715.0,2014-08-09,2026-11-08,459,115,defensayjusticia,False
+ARG,HF,Dep. Riestra,732.0,2024-01-24,2026-03-24,90,90,depriestra,False
+ARG,HF,Deportivo Riestra,972.0,2024-05-12,2026-11-08,93,0,deportivoriestra,False
+ARG,HF,Estudiantes L.P.,710.0,2012-08-06,2026-11-08,547,193,estudianteslp,False
+ARG,HF,Estudiantes Rio Cuarto,735.0,2026-01-25,2026-03-21,11,11,estudiantesriocuarto,False
+ARG,HF,Estudiantes de Rio Cuarto,4445.0,2026-01-25,2026-11-08,32,0,estudiantesderiocuarto,False
+ARG,HF,Gimnasia L.P.,712.0,2013-08-03,2026-11-08,494,143,gimnasialp,False
+ARG,HF,Gimnasia M.,4444.0,2026-01-22,2026-11-08,32,0,gimnasiam,False
+ARG,HF,Gimnasia Mendoza,734.0,2026-01-22,2026-03-20,12,12,gimnasiamendoza,False
+ARG,HF,Godoy Cruz,703.0,2012-08-04,2025-11-15,500,189,godoycruz,False
+ARG,HF,Huracan,719.0,2015-02-15,2026-11-08,447,98,huracan,False
+ARG,HF,Ind. Rivadavia,733.0,2024-01-26,2026-03-22,89,89,indrivadavia,False
+ARG,HF,Independ. Rivadavia,973.0,2024-05-12,2026-11-08,93,0,independrivadavia,False
+ARG,HF,Independiente,702.0,2012-08-04,2026-11-08,507,155,independiente,True
+ARG,HF,Independiente,1097.0,2012-08-04,2026-03-16,430,430,independiente,True
+ARG,HF,Instituto,731.0,2023-01-28,2026-11-08,171,52,instituto,False
+ARG,HF,Lanus,698.0,2012-08-03,2026-11-08,542,193,lanus,False
+ARG,HF,Newells Old Boys,701.0,2012-08-04,2026-11-08,542,198,newellsoldboys,False
+ARG,HF,Nueva Chicago,4441.0,2015-02-16,2015-11-09,32,2,nuevachicago,False
+ARG,HF,Olimpo Bahia Blanca,4435.0,2013-08-03,2018-05-12,175,85,olimpobahiablanca,False
+ARG,HF,Patronato,974.0,2016-02-05,2022-10-23,234,39,patronato,False
+ARG,HF,Platense,728.0,2021-02-21,2026-11-08,256,55,platense,False
+ARG,HF,Quilmes,4437.0,2012-08-03,2017-06-27,182,121,quilmes,False
+ARG,HF,Racing Club,695.0,2012-08-03,2026-11-08,567,209,racingclub,False
+ARG,HF,River Plate,707.0,2012-08-04,2026-11-08,576,224,riverplate,False
+ARG,HF,Rosario Central,713.0,2013-08-04,2026-11-08,501,151,rosariocentral,False
+ARG,HF,San Lorenzo,705.0,2012-08-04,2026-11-08,536,188,sanlorenzo,False
+ARG,HF,San Martin S.J.,4436.0,2012-08-04,2025-11-15,218,73,sanmartinsj,False
+ARG,HF,San Martin T.,726.0,2018-08-19,2019-04-05,26,26,sanmartint,False
+ARG,HF,San Martin Tucuman,4443.0,2018-08-20,2019-04-05,25,0,sanmartintucuman,False
+ARG,HF,Sarmiento Junin,720.0,2015-02-15,2026-11-08,342,85,sarmientojunin,False
+ARG,HF,Talleres Cordoba,724.0,2016-08-27,2026-11-08,383,67,tallerescordoba,False
+ARG,HF,Temperley,4438.0,2015-02-14,2018-05-12,115,28,temperley,False
+ARG,HF,Tigre,709.0,2012-08-06,2026-11-08,457,179,tigre,False
+ARG,HF,Union de Santa Fe,692.0,2012-08-02,2026-11-08,463,116,uniondesantafe,False
+ARG,HF,Velez Sarsfield,693.0,2012-08-03,2026-11-08,555,208,velezsarsfield,False
+AUS,HF,Adelaide United,1595.0,2011-10-09,2026-05-15,418,0,adelaideunited,False
+AUS,HF,Auckland,1585.0,2024-10-19,2026-05-23,58,0,auckland,False
+AUS,HF,Brisbane Roar,1586.0,2011-10-08,2026-04-25,414,0,brisbaneroar,False
+AUS,HF,Central Coast Mariners,1583.0,2011-10-08,2026-04-25,413,0,centralcoastmariners,False
+AUS,HF,Gold Coast United,100010216.0,2011-10-09,2012-03-25,27,0,goldcoastunited,False
+AUS,HF,Macarthur,1593.0,2020-12-30,2026-04-24,160,0,macarthur,False
+AUS,HF,Melbourne City,1588.0,2011-10-08,2026-05-02,422,0,melbournecity,False
+AUS,HF,Melbourne Victory,1584.0,2011-10-08,2026-05-02,423,0,melbournevictory,False
+AUS,HF,Newcastle Jets,1587.0,2011-10-08,2026-05-16,403,0,newcastlejets,False
+AUS,HF,Perth Glory,1594.0,2011-10-09,2026-04-25,409,0,perthglory,False
+AUS,HF,Sydney,1590.0,2011-10-08,2026-05-23,420,0,sydney,False
+AUS,HF,Wellington Phoenix,1591.0,2011-10-09,2026-04-24,408,0,wellingtonphoenix,False
+AUS,HF,Western Sydney Wanderers,1589.0,2012-10-06,2026-04-25,381,0,westernsydneywanderers,False
+AUS,HF,Western United,1592.0,2019-10-13,2025-05-24,166,0,westernunited,False
+BRA,FD,America MG,,2016-05-15,2023-12-06,190,0,americamg,False
+BRA,FD,Athletico-PR,,2013-05-26,2026-12-02,494,0,athleticopr,False
+BRA,FD,Atletico GO,,2012-05-20,2024-12-08,228,0,atleticogo,False
+BRA,FD,Atletico-MG,,2012-05-20,2026-12-02,570,0,atleticomg,False
+BRA,FD,Avai,,2015-05-10,2022-11-12,152,0,avai,False
+BRA,FD,Bahia,,2012-05-20,2026-12-02,456,0,bahia,False
+BRA,FD,Botafogo RJ,,2012-05-20,2026-12-02,494,0,botafogorj,False
+BRA,FD,Bragantino,,2020-08-09,2026-12-02,266,0,bragantino,False
+BRA,FD,CSA,,2019-04-28,2019-12-08,38,0,csa,False
+BRA,FD,Ceara,,2018-04-14,2025-12-07,228,0,ceara,False
+BRA,FD,Chapecoense-SC,,2014-04-19,2026-12-02,304,0,chapecoensesc,False
+BRA,FD,Corinthians,,2012-05-20,2026-12-02,570,0,corinthians,False
+BRA,FD,Coritiba,,2012-05-20,2026-12-02,380,0,coritiba,False
+BRA,FD,Criciuma,,2013-05-26,2024-12-08,114,0,criciuma,False
+BRA,FD,Cruzeiro,,2012-05-20,2026-12-02,456,0,cruzeiro,False
+BRA,FD,Cuiaba,,2021-05-29,2024-12-08,152,0,cuiaba,False
+BRA,FD,Figueirense,,2012-05-19,2016-12-11,152,0,figueirense,False
+BRA,FD,Flamengo RJ,,2012-05-19,2026-12-02,570,0,flamengorj,False
+BRA,FD,Fluminense,,2012-05-20,2026-12-02,570,0,fluminense,False
+BRA,FD,Fortaleza,,2019-04-28,2025-12-07,266,0,fortaleza,False
+BRA,FD,Goias,,2013-05-26,2023-12-06,266,0,goias,False
+BRA,FD,Gremio,,2012-05-20,2026-12-02,532,0,gremio,False
+BRA,FD,Internacional,,2012-05-20,2026-12-02,532,0,internacional,False
+BRA,FD,Joinville,,2015-05-09,2015-12-06,38,0,joinville,False
+BRA,FD,Juventude,,2021-05-29,2025-12-07,152,0,juventude,False
+BRA,FD,Mirassol,,2025-03-29,2026-12-02,76,0,mirassol,False
+BRA,FD,Nautico,,2012-05-19,2013-12-07,76,0,nautico,False
+BRA,FD,Palmeiras,,2012-05-19,2026-12-02,532,0,palmeiras,False
+BRA,FD,Parana,,2018-04-16,2018-12-02,38,0,parana,False
+BRA,FD,Ponte Preta,,2012-05-20,2017-12-03,190,0,pontepreta,False
+BRA,FD,Portuguesa,,2012-05-19,2013-12-08,76,0,portuguesa,False
+BRA,FD,Remo,,2026-01-28,2026-12-02,38,0,remo,False
+BRA,FD,Santa Cruz,,2016-05-15,2016-12-11,38,0,santacruz,False
+BRA,FD,Santos,,2012-05-20,2026-12-02,532,0,santos,False
+BRA,FD,Sao Paulo,,2012-05-20,2026-12-02,570,0,saopaulo,False
+BRA,FD,Sport Recife,,2012-05-19,2025-12-07,342,0,sportrecife,False
+BRA,FD,Vasco,,2012-05-20,2026-12-02,418,0,vasco,False
+BRA,FD,Vitoria,,2013-05-25,2026-12-02,304,0,vitoria,False
+BRA,HF,America MG,451.0,2016-05-14,2023-12-06,214,190,americamg,False
+BRA,HF,Athletico-PR,446.0,2010-05-09,2026-12-02,1125,491,athleticopr,False
+BRA,HF,Atletico GO,440.0,2012-05-19,2024-12-07,250,250,atleticogo,False
+BRA,HF,Atletico Goianiense,960.0,2010-05-08,2024-12-08,303,0,atleticogoianiense,False
+BRA,HF,Atletico Paranaense,2790.0,2010-05-09,2026-12-02,545,0,atleticoparanaense,False
+BRA,HF,Atletico-MG,436.0,2012-05-19,2026-03-20,596,575,atleticomg,False
+BRA,HF,Avai,952.0,2010-05-09,2022-11-12,280,53,avai,False
+BRA,HF,Bahia,437.0,2011-05-22,2026-12-02,621,129,bahia,False
+BRA,HF,Botafogo RJ,429.0,2010-05-08,2026-12-02,711,146,botafogorj,False
+BRA,HF,Bragantino,456.0,2020-08-09,2026-12-02,348,81,bragantino,False
+BRA,HF,CSA,965.0,2019-04-28,2019-12-08,50,12,csa,False
+BRA,HF,Ceara,955.0,2010-05-09,2025-12-07,390,87,ceara,False
+BRA,HF,Chapecoense-sc,947.0,2014-04-19,2026-12-02,387,84,chapecoensesc,False
+BRA,HF,Corinthians,431.0,2010-05-09,2026-12-02,795,157,corinthians,False
+BRA,HF,Coritiba,434.0,2011-05-22,2026-12-02,522,108,coritiba,False
+BRA,HF,Criciuma,956.0,2013-05-26,2024-12-08,143,32,criciuma,False
+BRA,HF,Cruzeiro,439.0,2010-05-09,2026-12-02,644,116,cruzeiro,False
+BRA,HF,Cuiaba,457.0,2021-05-29,2024-12-08,219,67,cuiaba,False
+BRA,HF,Figueirense,970.0,2011-05-22,2016-12-11,227,37,figueirense,False
+BRA,HF,Flamengo RJ,426.0,2010-05-09,2026-12-02,800,159,flamengorj,False
+BRA,HF,Fluminense,432.0,2010-05-09,2026-12-02,815,174,fluminense,False
+BRA,HF,Fortaleza,455.0,2019-04-27,2025-12-07,361,95,fortaleza,False
+BRA,HF,Goias,445.0,2010-05-09,2023-12-06,384,83,goias,False
+BRA,HF,Gremio,442.0,2010-05-08,2026-12-02,750,147,gremio,False
+BRA,HF,Grêmio Barueri,4631.0,2010-05-09,2010-11-28,37,0,gremiobarueri,False
+BRA,HF,Guarani Campinas,941.0,2010-05-09,2010-11-28,37,0,guaranicampinas,False
+BRA,HF,Internacional,433.0,2010-05-09,2026-12-02,737,136,internacional,True
+BRA,HF,Internacional,5147.0,2012-05-19,2026-03-21,502,502,internacional,True
+BRA,HF,Joinville,4369.0,2015-05-09,2015-12-06,46,8,joinville,False
+BRA,HF,Juventude,961.0,2021-05-29,2025-12-07,211,59,juventude,False
+BRA,HF,Mirassol,950.0,2025-03-29,2026-12-02,86,10,mirassol,False
+BRA,HF,Nautico,428.0,2012-05-19,2013-12-06,82,82,nautico,False
+BRA,HF,Nautico Recife,964.0,2012-05-19,2013-12-07,71,0,nauticorecife,False
+BRA,HF,Palmeiras,423.0,2011-05-22,2026-03-21,731,502,palmeiras,True
+BRA,HF,Palmeiras,2789.0,2010-05-08,2026-12-02,698,116,palmeiras,True
+BRA,HF,Parana,971.0,2018-04-16,2018-12-02,54,16,parana,False
+BRA,HF,Ponte Preta,942.0,2012-05-19,2017-12-03,236,50,pontepreta,False
+BRA,HF,Portuguesa,4368.0,2012-05-18,2013-12-08,97,23,portuguesa,False
+BRA,HF,Santa Cruz,4370.0,2016-05-15,2016-12-11,50,12,santacruz,False
+BRA,HF,Santos,438.0,2010-05-08,2026-12-02,757,153,santos,False
+BRA,HF,Sao Paulo,430.0,2010-05-09,2026-12-02,808,167,saopaulo,False
+BRA,HF,Sport Recife,954.0,2012-05-19,2025-12-07,454,112,sportrecife,False
+BRA,HF,Vasco,441.0,2010-05-09,2026-12-02,603,115,vasco,False
+BRA,HF,Vitoria,958.0,2010-05-08,2026-12-02,409,70,vitoria,False
+BRA,HF,remo,967.0,2026-01-28,2026-12-02,40,2,remo,False
+BRA,KG,America-MG,,2011-05-22,2023-12-06,228,0,americamg,False
+BRA,KG,America-RN,,2007-05-13,2007-12-02,38,0,americarn,False
+BRA,KG,Athletico-PR,,2003-03-29,2024-12-08,818,0,athleticopr,False
+BRA,KG,Atletico-GO,,2010-05-08,2024-12-08,304,0,atleticogo,False
+BRA,KG,Atletico-MG,,2003-03-30,2025-12-07,855,0,atleticomg,False
+BRA,KG,Avai,,2009-05-09,2022-11-12,266,0,avai,False
+BRA,KG,Bahia,,2003-03-30,2025-12-07,502,0,bahia,False
+BRA,KG,Barueri,,2009-05-09,2009-12-06,38,0,barueri,False
+BRA,KG,Botafogo-RJ,,2004-04-21,2025-12-07,772,0,botafogorj,False
+BRA,KG,Bragantino,,2020-08-09,2025-12-07,228,0,bragantino,False
+BRA,KG,Brasiliense,,2005-04-24,2005-12-04,42,0,brasiliense,False
+BRA,KG,CSA,,2019-04-28,2019-12-08,38,0,csa,False
+BRA,KG,Ceara,,2010-05-09,2025-12-07,304,0,ceara,False
+BRA,KG,Chapecoense,,2014-04-19,2021-12-09,265,0,chapecoense,False
+BRA,KG,Corinthians,,2003-03-30,2025-12-07,856,0,corinthians,False
+BRA,KG,Coritiba,,2003-03-30,2023-12-06,590,0,coritiba,False
+BRA,KG,Criciuma,,2003-03-30,2024-12-08,206,0,criciuma,False
+BRA,KG,Cruzeiro,,2003-03-30,2025-12-07,780,0,cruzeiro,False
+BRA,KG,Cuiaba,,2021-05-29,2024-12-08,152,0,cuiaba,False
+BRA,KG,Figueirense,,2003-03-30,2016-12-11,438,0,figueirense,False
+BRA,KG,Flamengo,,2003-03-30,2025-12-06,894,0,flamengo,False
+BRA,KG,Fluminense,,2003-03-30,2025-12-07,894,0,fluminense,False
+BRA,KG,Fortaleza,,2003-03-30,2025-12-07,392,0,fortaleza,False
+BRA,KG,Goias,,2003-03-30,2023-12-06,590,0,goias,False
+BRA,KG,Gremio,,2003-03-29,2025-12-07,814,0,gremio,False
+BRA,KG,Gremio Prudente,,2010-05-09,2010-12-02,38,0,gremioprudente,False
+BRA,KG,Guarani,,2003-03-29,2010-12-05,130,0,guarani,False
+BRA,KG,Internacional,,2003-03-30,2025-12-07,856,0,internacional,False
+BRA,KG,Ipatinga,,2008-05-11,2008-12-07,38,0,ipatinga,False
+BRA,KG,Joinville,,2015-05-09,2015-12-06,38,0,joinville,False
+BRA,KG,Juventude,,2003-03-30,2025-12-07,362,0,juventude,False
+BRA,KG,Mirassol,,2025-03-29,2025-12-06,38,0,mirassol,False
+BRA,KG,Nautico,,2007-05-13,2013-12-07,190,0,nautico,False
+BRA,KG,Palmeiras,,2004-04-21,2025-12-07,810,0,palmeiras,False
+BRA,KG,Parana,,2003-03-30,2018-12-02,248,0,parana,False
+BRA,KG,Paysandu,,2003-03-30,2005-12-04,134,0,paysandu,False
+BRA,KG,Ponte Preta,,2003-03-30,2017-12-03,362,0,pontepreta,False
+BRA,KG,Portuguesa,,2008-05-11,2013-12-08,114,0,portuguesa,False
+BRA,KG,Santa Cruz,,2006-04-16,2016-12-11,76,0,santacruz,False
+BRA,KG,Santo Andre,,2009-05-10,2009-12-06,38,0,santoandre,False
+BRA,KG,Santos,,2003-03-30,2025-12-07,856,0,santos,False
+BRA,KG,Sao Caetano,,2003-03-30,2006-12-02,172,0,saocaetano,False
+BRA,KG,Sao Paulo,,2003-03-30,2025-12-07,894,0,saopaulo,False
+BRA,KG,Sport,,2007-05-13,2025-12-07,456,0,sport,False
+BRA,KG,Vasco,,2003-03-29,2025-12-07,704,0,vasco,False
+BRA,KG,Vitoria,,2003-03-30,2025-12-07,472,0,vitoria,False
+BRA,OF,AC Goianiense,,2024-04-14,2024-12-08,38,0,acgoianiense,False
+BRA,OF,América MG,,2018-04-15,2022-11-13,114,0,americamg,False
+BRA,OF,América Mineiro,,2023-04-15,2023-12-06,38,0,americamineiro,False
+BRA,OF,Athletico Paranaense,,2018-04-15,2022-11-13,190,0,athleticoparanaense,False
+BRA,OF,Atlético Goianiense,,2020-08-12,2022-11-13,114,0,atleticogoianiense,False
+BRA,OF,Atlético Mineiro,,2018-04-15,2022-11-13,190,0,atleticomineiro,False
+BRA,OF,Avaí SC,,2019-04-27,2022-11-12,76,0,avaisc,False
+BRA,OF,Bahia BA,,2018-04-15,2021-12-09,152,0,bahiaba,False
+BRA,OF,Botafogo FR,,2023-04-15,2026-12-02,152,0,botafogofr,False
+BRA,OF,Botafogo RJ,,2018-04-16,2022-11-13,152,0,botafogorj,False
+BRA,OF,CA Mineiro,,2023-04-15,2026-12-02,152,0,camineiro,False
+BRA,OF,CA Paranaense,,2023-04-15,2026-12-02,114,0,caparanaense,False
+BRA,OF,CR Flamengo,,2023-04-16,2026-12-02,152,0,crflamengo,False
+BRA,OF,CR Vasco da Gama,,2023-04-15,2026-12-02,151,0,crvascodagama,False
+BRA,OF,CR Vasco da Gama         [postponed],,2026-07-29,2026-07-29,1,0,crvascodagamapostponed,False
+BRA,OF,CSA AL,,2019-04-28,2019-12-08,38,0,csaal,False
+BRA,OF,Ceará CE,,2018-04-14,2022-11-13,190,0,cearace,False
+BRA,OF,Ceará SC,,2025-03-31,2025-12-07,38,0,cearasc,False
+BRA,OF,Chapecoense,,2018-04-15,2021-12-09,114,0,chapecoense,False
+BRA,OF,Chapecoense AF,,2026-01-28,2026-12-02,38,0,chapecoenseaf,False
+BRA,OF,Clube do Remo,,2026-01-28,2026-12-02,38,0,clubedoremo,False
+BRA,OF,Corinthians SP,,2018-04-15,2022-11-13,190,0,corinthianssp,False
+BRA,OF,Coritiba FBC,,2023-04-16,2026-12-02,76,0,coritibafbc,False
+BRA,OF,Coritiba PR,,2020-08-08,2022-11-13,76,0,coritibapr,False
+BRA,OF,Criciúma EC,,2024-04-13,2024-12-08,38,0,criciumaec,False
+BRA,OF,Cruzeiro,,2018-04-14,2019-12-08,76,0,cruzeiro,False
+BRA,OF,Cruzeiro EC,,2023-04-16,2026-12-02,152,0,cruzeiroec,False
+BRA,OF,Cuiabá EC,,2023-04-15,2024-12-08,76,0,cuiabaec,False
+BRA,OF,Cuiabá MT,,2021-05-29,2022-11-13,76,0,cuiabamt,False
+BRA,OF,EC Bahia,,2023-04-15,2026-12-02,152,0,ecbahia,False
+BRA,OF,EC Juventude,,2024-04-13,2025-12-07,76,0,ecjuventude,False
+BRA,OF,EC Vitória,,2024-04-14,2026-12-02,114,0,ecvitoria,False
+BRA,OF,Flamengo RJ,,2018-04-14,2022-11-12,190,0,flamengorj,False
+BRA,OF,Fluminense FC,,2023-04-15,2026-12-02,152,0,fluminensefc,False
+BRA,OF,Fluminense RJ,,2018-04-15,2022-11-13,190,0,fluminenserj,False
+BRA,OF,Fortaleza CE,,2019-04-28,2022-11-13,152,0,fortalezace,False
+BRA,OF,Fortaleza EC,,2023-04-15,2025-12-07,114,0,fortalezaec,False
+BRA,OF,Goiás EC,,2023-04-15,2023-12-06,38,0,goiasec,False
+BRA,OF,Goiás GO,,2019-04-28,2022-11-13,114,0,goiasgo,False
+BRA,OF,Grêmio FBPA,,2023-04-16,2026-12-02,152,0,gremiofbpa,False
+BRA,OF,Grêmio Porto Alegre,,2018-04-14,2021-12-09,152,0,gremioportoalegre,False
+BRA,OF,Internacional,,2018-04-15,2022-11-13,190,0,internacional,False
+BRA,OF,Juventude RS,,2021-05-29,2022-11-13,76,0,juventuders,False
+BRA,OF,Mirassol FC,,2025-03-29,2026-12-02,76,0,mirassolfc,False
+BRA,OF,Palmeiras,,2018-04-16,2022-11-13,190,0,palmeiras,False
+BRA,OF,Paraná Clube,,2018-04-16,2018-12-02,38,0,paranaclube,False
+BRA,OF,RB Bragantino,,2023-04-15,2026-12-02,152,0,rbbragantino,False
+BRA,OF,Red Bull Bragantino,,2020-08-09,2022-11-13,114,0,redbullbragantino,False
+BRA,OF,SC Corinthians Paulista,,2023-04-16,2026-12-02,152,0,sccorinthianspaulista,False
+BRA,OF,SC Internacional,,2023-04-15,2026-12-02,152,0,scinternacional,False
+BRA,OF,SC Recife,,2025-03-29,2025-12-07,38,0,screcife,False
+BRA,OF,SE Palmeiras,,2023-04-15,2026-12-02,152,0,sepalmeiras,False
+BRA,OF,Santos FC,,2018-04-14,2026-12-02,304,0,santosfc,False
+BRA,OF,Sport Recife PE,,2018-04-15,2021-12-09,114,0,sportrecifepe,False
+BRA,OF,São Paulo FC,,2018-04-16,2026-12-02,342,0,saopaulofc,False
+BRA,OF,Vasco da Gama RJ,,2018-04-15,2021-02-25,114,0,vascodagamarj,False
+BRA,OF,Vitória BA,,2018-04-14,2018-12-02,38,0,vitoriaba,False
+BRB,HF,ABC,963.0,2012-05-18,2023-11-25,228,0,abc,False
+BRB,HF,ASA,4635.0,2012-05-19,2013-11-29,76,0,asa,False
+BRB,HF,Amazonas,953.0,2024-04-20,2025-11-23,76,0,amazonas,False
+BRB,HF,America MG,451.0,2016-05-14,2023-12-05,210,210,americamg,False
+BRB,HF,America-RN,4632.0,2012-05-19,2014-11-29,114,0,americarn,False
+BRB,HF,Athletic Club,4643.0,2025-04-07,2026-11-14,76,0,athleticclub,False
+BRB,HF,Athletico-PR,446.0,2013-05-25,2026-03-21,508,508,athleticopr,False
+BRB,HF,Atletico GO,440.0,2012-05-19,2024-12-07,250,250,atleticogo,False
+BRB,HF,Atletico Goianiense,960.0,2013-05-25,2026-11-14,342,0,atleticogoianiense,False
+BRB,HF,Atletico Paranaense,2790.0,2012-05-19,2025-11-23,76,0,atleticoparanaense,False
+BRB,HF,Atletico-MG,436.0,2012-05-19,2026-03-20,594,594,atleticomg,False
+BRB,HF,Avai,952.0,2012-05-19,2026-11-14,584,166,avai,False
+BRB,HF,BOA,4633.0,2012-05-19,2018-11-24,228,0,boa,False
+BRB,HF,Bahia,437.0,2012-05-19,2026-03-21,580,466,bahia,False
+BRB,HF,Botafogo RJ,429.0,2012-05-19,2026-03-20,583,507,botafogorj,False
+BRB,HF,Botafogo SP,943.0,2019-04-27,2026-11-14,228,0,botafogosp,False
+BRB,HF,Bragantino,456.0,2012-05-18,2026-03-20,488,260,bragantino,False
+BRB,HF,Brasil DE Pelotas,966.0,2016-05-14,2021-11-28,228,0,brasildepelotas,False
+BRB,HF,Brusque,949.0,2021-05-30,2024-11-24,114,0,brusque,False
+BRB,HF,CRB,945.0,2012-05-18,2026-11-14,494,0,crb,False
+BRB,HF,CSA,965.0,2018-04-14,2022-11-06,194,42,csa,False
+BRB,HF,Ceara,955.0,2012-05-18,2026-11-14,594,252,ceara,False
+BRB,HF,Chapecoense-sc,947.0,2013-05-24,2026-03-21,527,299,chapecoensesc,False
+BRB,HF,Confiança,968.0,2020-08-07,2021-11-28,76,0,confianca,False
+BRB,HF,Corinthians,431.0,2012-05-19,2026-03-21,592,592,corinthians,False
+BRB,HF,Coritiba,434.0,2012-05-19,2026-03-21,572,382,coritiba,False
+BRB,HF,Criciuma,956.0,2012-05-19,2026-11-14,504,124,criciuma,False
+BRB,HF,Cruzeiro,439.0,2012-05-19,2026-03-21,580,466,cruzeiro,False
+BRB,HF,Cuiaba,457.0,2019-04-27,2026-11-14,320,168,cuiaba,False
+BRB,HF,Ferroviária,4644.0,2025-04-06,2025-11-23,38,0,ferroviaria,False
+BRB,HF,Figueirense,970.0,2012-05-19,2021-01-29,358,168,figueirense,False
+BRB,HF,Flamengo RJ,426.0,2012-05-18,2026-03-21,592,592,flamengorj,False
+BRB,HF,Fluminense,432.0,2012-05-19,2026-03-20,593,593,fluminense,False
+BRB,HF,Fortaleza,455.0,2018-04-13,2026-11-14,370,294,fortaleza,False
+BRB,HF,Goias,445.0,2012-05-19,2026-11-14,596,292,goias,False
+BRB,HF,Gremio,442.0,2012-05-19,2026-03-21,588,550,gremio,False
+BRB,HF,Grêmio Barueri,4631.0,2012-05-19,2012-11-24,38,0,gremiobarueri,False
+BRB,HF,Guarani Campinas,941.0,2012-05-19,2024-11-24,342,0,guaranicampinas,False
+BRB,HF,Guaratinguetá,4630.0,2012-05-19,2013-11-30,76,0,guaratingueta,False
+BRB,HF,Icasa,4636.0,2013-05-25,2014-11-29,76,0,icasa,False
+BRB,HF,Internacional,433.0,2012-05-19,2026-03-18,564,526,internacional,True
+BRB,HF,Internacional,5147.0,2012-05-19,2026-03-21,502,502,internacional,True
+BRB,HF,Ipatinga,4629.0,2012-05-18,2012-11-23,38,0,ipatinga,False
+BRB,HF,Ituano,948.0,2022-04-09,2024-11-22,114,0,ituano,False
+BRB,HF,Joinville,4369.0,2012-05-19,2016-11-26,194,42,joinville,False
+BRB,HF,Juventude,961.0,2017-05-12,2026-11-14,358,168,juventude,False
+BRB,HF,Londrina,962.0,2016-05-14,2026-11-14,304,0,londrina,False
+BRB,HF,Luverdense,4637.0,2014-04-18,2017-11-25,152,0,luverdense,False
+BRB,HF,Macaé,4639.0,2015-05-09,2015-11-28,38,0,macae,False
+BRB,HF,Mirassol,950.0,2023-04-15,2026-03-21,126,50,mirassol,False
+BRB,HF,Mogi Mirim,4638.0,2015-05-08,2015-11-27,38,0,mogimirim,False
+BRB,HF,Nautico,428.0,2012-05-19,2013-12-06,82,82,nautico,False
+BRB,HF,Nautico Recife,964.0,2014-04-19,2026-11-14,304,0,nauticorecife,False
+BRB,HF,Novorizontino,944.0,2022-04-12,2026-11-14,190,0,novorizontino,False
+BRB,HF,Oeste,969.0,2013-05-24,2021-01-29,304,0,oeste,False
+BRB,HF,Operario-PR,951.0,2019-04-26,2026-11-14,266,0,operariopr,False
+BRB,HF,Palmeiras,423.0,2012-05-18,2026-11-14,907,527,palmeiras,True
+BRB,HF,Palmeiras,2789.0,2012-05-18,2026-03-17,539,501,palmeiras,True
+BRB,HF,Parana,971.0,2012-05-19,2021-01-29,346,42,parana,False
+BRB,HF,Paysandu,946.0,2013-05-24,2025-11-23,266,0,paysandu,False
+BRB,HF,Ponte Preta,942.0,2012-05-19,2026-11-14,548,206,pontepreta,False
+BRB,HF,Portuguesa,4368.0,2012-05-18,2014-11-28,120,82,portuguesa,False
+BRB,HF,Sampaio Correa,959.0,2014-04-18,2023-11-25,304,0,sampaiocorrea,False
+BRB,HF,Santa Cruz,4370.0,2014-04-19,2017-11-21,118,42,santacruz,True
+BRB,HF,Santa Cruz,4640.0,2015-05-09,2015-11-28,38,0,santacruz,True
+BRB,HF,Santos,438.0,2012-05-19,2026-03-21,589,551,santos,False
+BRB,HF,Sao Bento,4642.0,2018-04-14,2019-11-30,76,0,saobento,False
+BRB,HF,Sao Paulo,430.0,2012-05-19,2026-03-21,592,592,saopaulo,False
+BRB,HF,Sport Recife,954.0,2012-05-18,2026-11-14,604,376,sportrecife,False
+BRB,HF,São Bernardo,5892.0,2026-03-21,2026-11-14,38,0,saobernardo,False
+BRB,HF,São Caetano,4634.0,2012-05-19,2013-11-29,76,0,saocaetano,False
+BRB,HF,Tombense,957.0,2022-04-09,2023-11-25,76,0,tombense,False
+BRB,HF,Tupi,4641.0,2016-05-13,2016-11-25,38,0,tupi,False
+BRB,HF,Vasco,441.0,2012-05-19,2026-03-21,577,425,vasco,False
+BRB,HF,Vila Nova,940.0,2014-04-18,2026-11-14,418,0,vilanova,False
+BRB,HF,Vitoria,958.0,2012-05-19,2026-03-21,526,298,vitoria,False
+BRB,HF,Volta Redonda,4645.0,2025-04-06,2025-11-19,38,0,voltaredonda,False
+BRB,HF,remo,967.0,2021-05-29,2026-03-21,85,9,remo,False
+BRB,OF,ABC RN,,2023-04-16,2023-11-25,38,0,abcrn,False
+BRB,OF,Amazonas FC AM,,2024-04-20,2025-11-22,76,0,amazonasfcam,False
+BRB,OF,América MG,,2019-04-26,2025-11-22,152,0,americamg,False
+BRB,OF,Athletic MG,,2025-04-07,2025-11-22,38,0,athleticmg,False
+BRB,OF,Athletico Paranaense,,2025-04-04,2025-11-22,38,0,athleticoparanaense,False
+BRB,OF,Atlético Goianiense,,2018-04-13,2025-11-22,152,0,atleticogoianiense,False
+BRB,OF,Avaí SC,,2018-04-14,2025-11-22,228,0,avaisc,False
+BRB,OF,Bahia BA,,2022-04-08,2022-11-06,38,0,bahiaba,False
+BRB,OF,Boa Esporte MG,,2018-04-14,2018-11-24,38,0,boaesportemg,False
+BRB,OF,Botafogo RJ,,2021-05-28,2021-11-28,38,0,botafogorj,False
+BRB,OF,Botafogo SP,,2019-04-27,2025-11-22,190,0,botafogosp,False
+BRB,OF,Brasil de Pelotas RS,,2018-04-14,2021-11-28,152,0,brasildepelotasrs,False
+BRB,OF,Brusque SC,,2021-05-30,2024-11-24,114,0,brusquesc,False
+BRB,OF,CA Bragantino,,2019-04-26,2019-11-30,38,0,cabragantino,False
+BRB,OF,CR Brasil AL,,2018-04-13,2025-11-22,304,0,crbrasilal,False
+BRB,OF,CSA AL,,2018-04-14,2022-11-06,152,0,csaal,False
+BRB,OF,Ceará CE,,2023-04-14,2024-11-24,76,0,cearace,False
+BRB,OF,Chapecoense,,2020-08-09,2025-11-22,190,0,chapecoense,False
+BRB,OF,Confiança SE,,2020-08-07,2021-11-28,76,0,confiancase,False
+BRB,OF,Coritiba PR,,2018-04-14,2025-11-22,190,0,coritibapr,False
+BRB,OF,Criciúma SC,,2018-04-13,2025-11-22,190,0,criciumasc,False
+BRB,OF,Cruzeiro,,2020-08-08,2022-11-06,114,0,cruzeiro,False
+BRB,OF,Cuiabá MT,,2019-04-27,2025-11-22,114,0,cuiabamt,False
+BRB,OF,Ferroviária SP,,2025-04-06,2025-11-22,38,0,ferroviariasp,False
+BRB,OF,Figueirense SC,,2018-04-13,2021-01-29,114,0,figueirensesc,False
+BRB,OF,Fortaleza CE,,2018-04-13,2018-11-23,38,0,fortalezace,False
+BRB,OF,Goiás GO,,2018-04-14,2025-11-22,152,0,goiasgo,False
+BRB,OF,Grêmio Novorizontino SP,,2022-04-12,2025-11-22,152,0,gremionovorizontinosp,False
+BRB,OF,Grêmio Porto Alegre,,2022-04-09,2022-11-03,38,0,gremioportoalegre,False
+BRB,OF,Guarani SP,,2018-04-13,2024-11-24,266,0,guaranisp,False
+BRB,OF,Ituano SP,,2022-04-09,2024-11-22,114,0,ituanosp,False
+BRB,OF,Juventude RS,,2018-04-13,2023-11-25,114,0,juventuders,False
+BRB,OF,Londrina PR,,2018-04-14,2023-11-25,190,0,londrinapr,False
+BRB,OF,Mirassol SP,,2023-04-15,2024-11-24,76,0,mirassolsp,False
+BRB,OF,Náutico PE,,2020-08-08,2022-11-04,114,0,nauticope,False
+BRB,OF,Oeste SP,,2018-04-13,2021-01-29,114,0,oestesp,False
+BRB,OF,Operário Ferroviário PR,,2019-04-26,2025-11-22,228,0,operarioferroviariopr,False
+BRB,OF,Paraná Clube,,2019-04-27,2021-01-29,76,0,paranaclube,False
+BRB,OF,Paysandu PA,,2018-04-14,2025-11-22,114,0,paysandupa,False
+BRB,OF,Ponte Preta,,2018-04-14,2024-11-22,266,0,pontepreta,False
+BRB,OF,Remo PA,,2021-05-29,2025-11-22,76,0,remopa,False
+BRB,OF,Sampaio Corrêa MA,,2018-04-14,2023-11-25,190,0,sampaiocorreama,False
+BRB,OF,Santos FC,,2024-04-20,2024-11-24,38,0,santosfc,False
+BRB,OF,Sport Recife PE,,2019-04-26,2024-11-24,152,0,sportrecifepe,False
+BRB,OF,São Bento SP,,2018-04-14,2019-11-30,76,0,saobentosp,False
+BRB,OF,Tombense MG,,2022-04-09,2023-11-25,76,0,tombensemg,False
+BRB,OF,Vasco da Gama RJ,,2021-05-29,2022-11-06,76,0,vascodagamarj,False
+BRB,OF,Vila Nova GO,,2018-04-14,2025-11-22,266,0,vilanovago,False
+BRB,OF,Vitória BA,,2019-04-27,2023-11-25,152,0,vitoriaba,False
+BRB,OF,Volta Redonda RJ,,2025-04-06,2025-11-22,38,0,voltaredondarj,False
+CHL,HF,A. Italiano,1067.0,2018-02-04,2026-12-06,270,0,aitaliano,False
+CHL,HF,Antofagasta,1083.0,2018-02-03,2025-11-23,152,0,antofagasta,False
+CHL,HF,Beijing Guoan,796.0,2014-03-07,2026-03-20,349,349,beijingguoan,False
+CHL,HF,Beijing Renhe,4480.0,2014-03-07,2019-11-30,120,120,beijingrenhe,False
+CHL,HF,Cangzhou,823.0,2021-04-20,2024-11-01,116,116,cangzhou,False
+CHL,HF,Changchun Yatai,797.0,2014-03-07,2025-11-21,296,296,changchunyatai,False
+CHL,HF,Chengdu Rongcheng,825.0,2022-01-07,2026-03-20,129,129,chengdurongcheng,False
+CHL,HF,Chongqing Liangjiang Athletic,808.0,2015-03-07,2022-01-02,192,192,chongqingliangjiangathletic,False
+CHL,HF,Chongqing Tonglianglong,5940.0,2026-03-06,2026-03-20,3,3,chongqingtonglianglong,False
+CHL,HF,Cobreloa,1073.0,2024-02-18,2025-12-07,36,0,cobreloa,False
+CHL,HF,Cobresal,1079.0,2019-02-16,2026-12-06,241,0,cobresal,False
+CHL,HF,Colo Colo,1066.0,2018-02-03,2026-12-06,271,0,colocolo,False
+CHL,HF,Concepción,4616.0,2025-11-18,2026-12-06,36,0,concepcion,False
+CHL,HF,Coquimbo Unido,1070.0,2019-02-15,2026-12-06,208,0,coquimbounido,False
+CHL,HF,Curico Unido,1081.0,2018-02-05,2023-12-08,180,0,curicounido,False
+CHL,HF,D. La Serena,1084.0,2020-01-28,2026-12-06,156,0,dlaserena,False
+CHL,HF,D. Melipilla,1085.0,2021-03-27,2021-12-05,32,0,dmelipilla,False
+CHL,HF,Dalian Pro,818.0,2020-07-25,2023-11-03,108,108,dalianpro,False
+CHL,HF,Dalian Yifang F.C.,799.0,2014-03-07,2019-11-30,90,90,dalianyifangfc,False
+CHL,HF,Dalian Yingbo,834.0,2025-02-22,2026-03-19,33,33,dalianyingbo,False
+CHL,HF,Deportes Copiapo,1071.0,2023-01-22,2025-11-30,62,0,deportescopiapo,False
+CHL,HF,Deportes Iquique,1068.0,2018-02-04,2025-12-06,149,0,deportesiquique,False
+CHL,HF,Deportes Limache,4615.0,2025-02-16,2026-12-06,60,0,deporteslimache,False
+CHL,HF,Deportes Temuco,4614.0,2018-02-02,2018-12-02,30,0,deportestemuco,False
+CHL,HF,Everton de Vina,1077.0,2018-02-04,2026-12-06,270,0,evertondevina,False
+CHL,HF,Guangzhou City,822.0,2021-04-19,2022-12-30,56,56,guangzhoucity,False
+CHL,HF,Guangzhou Evergrande,794.0,2014-03-07,2020-11-11,200,200,guangzhouevergrande,False
+CHL,HF,Guangzhou FC,821.0,2021-04-19,2022-12-30,56,56,guangzhoufc,False
+CHL,HF,Guangzhou R&F,4475.0,2014-03-08,2020-11-09,200,200,guangzhourf,False
+CHL,HF,Guizhou Zhicheng,4478.0,2017-03-02,2018-11-10,60,60,guizhouzhicheng,False
+CHL,HF,Hangzhou Greentown,798.0,2014-03-07,2016-10-29,90,90,hangzhougreentown,False
+CHL,HF,Hebei,810.0,2016-03-03,2022-12-29,196,196,hebei,False
+CHL,HF,Henan Songshan Longmen,795.0,2014-03-07,2026-03-20,349,349,henansongshanlongmen,False
+CHL,HF,Huachipato,1074.0,2018-02-04,2026-12-06,270,0,huachipato,False
+CHL,HF,Jiangsu Suning,4476.0,2014-03-07,2020-11-11,200,200,jiangsusuning,False
+CHL,HF,Liaoning,802.0,2014-03-08,2017-11-03,120,120,liaoning,False
+CHL,HF,Liaoning Tieren,5939.0,2026-03-06,2026-03-20,3,3,liaoningtieren,False
+CHL,HF,Magallanes,1082.0,2023-01-20,2023-12-09,30,0,magallanes,False
+CHL,HF,Meizhou Hakka,828.0,2022-06-03,2025-11-21,124,124,meizhouhakka,False
+CHL,HF,Nantong Zhiyun,829.0,2023-04-14,2024-11-01,60,60,nantongzhiyun,False
+CHL,HF,Nublense,1069.0,2021-03-28,2026-12-06,182,0,nublense,False
+CHL,HF,O'Higgins,1072.0,2018-02-03,2026-12-06,270,0,ohiggins,False
+CHL,HF,Palestino,1075.0,2018-02-03,2026-12-06,270,0,palestino,False
+CHL,HF,Qingdao FC,817.0,2020-07-24,2022-01-11,44,44,qingdaofc,False
+CHL,HF,Qingdao Hainiu,830.0,2023-04-15,2026-03-19,93,93,qingdaohainiu,False
+CHL,HF,Qingdao West Coast,831.0,2024-02-29,2026-03-20,63,63,qingdaowestcoast,False
+CHL,HF,Rangers de Talca,4617.0,2025-11-18,2025-11-23,2,0,rangersdetalca,False
+CHL,HF,San Luis,4613.0,2018-02-05,2018-11-28,30,0,sanluis,False
+CHL,HF,San Marcos de Arica,4618.0,2025-11-18,2025-11-30,4,0,sanmarcosdearica,False
+CHL,HF,Santiago Wanderers,1086.0,2020-01-26,2025-11-23,68,0,santiagowanderers,False
+CHL,HF,Shandong Luneng,792.0,2014-03-06,2020-11-09,200,200,shandongluneng,False
+CHL,HF,Shandong Taishan,820.0,2021-04-19,2026-03-20,149,149,shandongtaishan,False
+CHL,HF,Shanghai Port,824.0,2021-04-21,2026-03-19,149,149,shanghaiport,False
+CHL,HF,Shanghai SIPG,803.0,2014-03-08,2020-11-10,200,200,shanghaisipg,False
+CHL,HF,Shanghai Shenhua,805.0,2014-03-08,2026-03-20,349,349,shanghaishenhua,False
+CHL,HF,Shanghai Shenxin,804.0,2014-03-08,2015-10-30,60,60,shanghaishenxin,False
+CHL,HF,Shenzhen,816.0,2019-03-01,2023-11-03,136,136,shenzhen,False
+CHL,HF,Shenzhen Xinpengcheng,832.0,2024-03-02,2026-03-20,63,63,shenzhenxinpengcheng,False
+CHL,HF,Shijiazhuang,809.0,2015-03-08,2020-11-10,80,80,shijiazhuang,False
+CHL,HF,Tianjin Jinmen Tiger,806.0,2014-03-08,2026-03-20,349,349,tianjinjinmentiger,False
+CHL,HF,Tianjin Quanjian,813.0,2017-03-03,2018-11-10,60,60,tianjinquanjian,False
+CHL,HF,Tianjin Tianhai,814.0,2019-02-28,2019-11-30,30,30,tianjintianhai,False
+CHL,HF,U. Catolica,1080.0,2018-02-02,2026-12-06,270,0,ucatolica,False
+CHL,HF,Union Espanola,1065.0,2018-02-04,2025-12-06,241,0,unionespanola,False
+CHL,HF,Union La Calera,1076.0,2018-02-03,2026-12-06,271,0,unionlacalera,False
+CHL,HF,Universidad de Chile,1078.0,2018-02-04,2026-12-06,270,0,universidaddechile,False
+CHL,HF,Universidad de Concepcion,1087.0,2018-02-03,2026-12-06,119,0,universidaddeconcepcion,False
+CHL,HF,Wuhan FC,815.0,2019-02-28,2022-12-30,108,108,wuhanfc,False
+CHL,HF,Wuhan Three Towns,827.0,2022-06-02,2026-03-20,127,127,wuhanthreetowns,False
+CHL,HF,Yanbian,811.0,2016-03-04,2017-11-03,60,60,yanbian,False
+CHL,HF,Yunnan Yukun,4485.0,2025-02-21,2026-03-20,33,33,yunnanyukun,False
+CHL,HF,Zhejiang Greentown,819.0,2020-11-17,2020-11-21,2,2,zhejianggreentown,False
+CHL,HF,Zhejiang Professional,826.0,2022-01-07,2026-03-19,129,129,zhejiangprofessional,False
+CHL,HF,Zhejiang Yiteng,793.0,2014-03-06,2014-11-01,30,30,zhejiangyiteng,False
+CHN,FD,Beijing Guoan,,2014-03-08,2026-11-08,376,0,beijingguoan,False
+CHN,FD,Beijing Renhe,,2014-03-08,2019-12-01,120,0,beijingrenhe,False
+CHN,FD,Cangzhou,,2021-04-21,2024-11-02,116,0,cangzhou,False
+CHN,FD,Changchun Yatai,,2014-03-08,2025-11-22,296,0,changchunyatai,False
+CHN,FD,Chengdu Rongcheng,,2022-01-08,2026-11-08,156,0,chengdurongcheng,False
+CHN,FD,Chongqing Liangjiang Athletic,,2015-03-08,2022-01-03,192,0,chongqingliangjiangathletic,False
+CHN,FD,Chongqing Tonglianglong,,2026-03-07,2026-11-08,30,0,chongqingtonglianglong,False
+CHN,FD,Dalian Pro,,2020-07-26,2023-11-04,108,0,dalianpro,False
+CHN,FD,Dalian Yifang F.C.,,2014-03-08,2019-12-01,90,0,dalianyifangfc,False
+CHN,FD,Dalian Yingbo,,2025-02-23,2026-11-08,60,0,dalianyingbo,False
+CHN,FD,Guangzhou City,,2021-04-20,2022-12-31,56,0,guangzhoucity,False
+CHN,FD,Guangzhou Evergrande,,2014-03-08,2020-11-12,200,0,guangzhouevergrande,False
+CHN,FD,Guangzhou FC,,2021-04-20,2022-12-31,56,0,guangzhoufc,False
+CHN,FD,Guangzhou R&F,,2014-03-09,2020-11-10,200,0,guangzhourf,False
+CHN,FD,Guizhou Zhicheng,,2017-03-03,2018-11-11,60,0,guizhouzhicheng,False
+CHN,FD,Hangzhou Greentown,,2014-03-08,2016-10-30,90,0,hangzhougreentown,False
+CHN,FD,Hebei,,2016-03-04,2022-12-30,196,0,hebei,False
+CHN,FD,Henan Songshan Longmen,,2014-03-08,2026-11-08,376,0,henansongshanlongmen,False
+CHN,FD,Jiangsu Suning,,2014-03-08,2020-11-12,200,0,jiangsusuning,False
+CHN,FD,Liaoning,,2014-03-09,2017-11-04,120,0,liaoning,False
+CHN,FD,Liaoning Tieren,,2026-03-07,2026-11-08,30,0,liaoningtieren,False
+CHN,FD,Meizhou Hakka,,2022-06-04,2025-11-22,124,0,meizhouhakka,False
+CHN,FD,Nantong Zhiyun,,2023-04-15,2024-11-02,60,0,nantongzhiyun,False
+CHN,FD,Qingdao FC,,2020-07-25,2022-01-12,44,0,qingdaofc,False
+CHN,FD,Qingdao Hainiu,,2023-04-16,2026-11-08,120,0,qingdaohainiu,False
+CHN,FD,Qingdao West Coast,,2024-03-01,2026-11-08,90,0,qingdaowestcoast,False
+CHN,FD,Shandong Luneng,,2014-03-07,2020-11-10,200,0,shandongluneng,False
+CHN,FD,Shandong Taishan,,2021-04-20,2026-11-08,176,0,shandongtaishan,False
+CHN,FD,Shanghai Port,,2021-04-22,2026-11-08,176,0,shanghaiport,False
+CHN,FD,Shanghai SIPG,,2014-03-09,2020-11-11,200,0,shanghaisipg,False
+CHN,FD,Shanghai Shenhua,,2014-03-09,2026-11-08,376,0,shanghaishenhua,False
+CHN,FD,Shanghai Shenxin,,2014-03-09,2015-10-31,60,0,shanghaishenxin,False
+CHN,FD,Shenzhen,,2019-03-02,2023-11-04,136,0,shenzhen,False
+CHN,FD,Shenzhen Xinpengcheng,,2024-03-03,2026-11-08,90,0,shenzhenxinpengcheng,False
+CHN,FD,Shijiazhuang,,2015-03-09,2020-11-11,80,0,shijiazhuang,False
+CHN,FD,Tianjin Jinmen Tiger,,2014-03-09,2026-11-08,376,0,tianjinjinmentiger,False
+CHN,FD,Tianjin Quanjian,,2017-03-04,2018-11-11,60,0,tianjinquanjian,False
+CHN,FD,Tianjin Tianhai,,2019-03-01,2019-12-01,30,0,tianjintianhai,False
+CHN,FD,Wuhan FC,,2019-03-01,2022-12-31,108,0,wuhanfc,False
+CHN,FD,Wuhan Three Towns,,2022-06-03,2026-11-08,154,0,wuhanthreetowns,False
+CHN,FD,Yanbian,,2016-03-05,2017-11-04,60,0,yanbian,False
+CHN,FD,Yunnan Yukun,,2025-02-22,2026-11-08,60,0,yunnanyukun,False
+CHN,FD,Zhejiang Greentown,,2020-11-18,2020-11-22,2,0,zhejianggreentown,False
+CHN,FD,Zhejiang Professional,,2022-01-08,2026-11-08,156,0,zhejiangprofessional,False
+CHN,FD,Zhejiang Yiteng,,2014-03-07,2014-11-02,30,0,zhejiangyiteng,False
+CHN,HF,Beijing Guoan,796.0,2014-03-08,2026-11-08,484,168,beijingguoan,False
+CHN,HF,Beijing Renhe,4480.0,2014-03-08,2019-12-01,150,90,beijingrenhe,False
+CHN,HF,Cangzhou,823.0,2016-03-06,2024-11-02,188,22,cangzhou,False
+CHN,HF,Changchun Yatai,797.0,2014-03-08,2025-11-22,370,134,changchunyatai,False
+CHN,HF,Chengdu Rongcheng,825.0,2022-01-08,2026-11-08,176,20,chengdurongcheng,False
+CHN,HF,Chongqing Liangjiang Athletic,808.0,2015-03-08,2022-01-03,192,192,chongqingliangjiangathletic,False
+CHN,HF,Chongqing Lifan,4471.0,2016-03-06,2022-01-03,162,0,chongqinglifan,False
+CHN,HF,Chongqing Tongliang Long,5907.0,2026-03-07,2026-11-08,30,0,chongqingtonglianglong,True
+CHN,HF,Chongqing Tonglianglong,5940.0,2026-03-07,2026-03-21,3,3,chongqingtonglianglong,True
+CHN,HF,Dalian Pro,818.0,2018-03-03,2023-11-04,190,22,dalianpro,False
+CHN,HF,Dalian Yifang F.C.,799.0,2014-03-08,2019-12-01,90,90,dalianyifangfc,False
+CHN,HF,Dalian Yingbo,834.0,2025-02-23,2026-03-20,33,33,dalianyingbo,False
+CHN,HF,Dalian Zhixing,4486.0,2025-02-23,2026-11-08,60,0,dalianzhixing,False
+CHN,HF,Guangzhou City,822.0,2021-04-20,2022-12-31,56,56,guangzhoucity,False
+CHN,HF,Guangzhou Evergrande,794.0,2014-03-08,2020-11-12,200,200,guangzhouevergrande,False
+CHN,HF,Guangzhou Evergrande FC,4474.0,2016-03-06,2022-12-31,196,0,guangzhouevergrandefc,False
+CHN,HF,Guangzhou FC,821.0,2021-04-20,2022-12-31,56,56,guangzhoufc,False
+CHN,HF,Guangzhou R&F,4475.0,2014-03-09,2022-12-31,326,130,guangzhourf,False
+CHN,HF,Guizhou Zhicheng,4478.0,2017-03-03,2018-11-11,90,30,guizhouzhicheng,False
+CHN,HF,Hangzhou Greentown,798.0,2014-03-08,2016-10-30,90,90,hangzhougreentown,False
+CHN,HF,Hebei,810.0,2016-03-04,2022-12-30,196,196,hebei,False
+CHN,HF,Hebei Zhongji,4477.0,2016-03-04,2022-12-30,196,0,hebeizhongji,False
+CHN,HF,Henan Songshan Longmen,795.0,2014-03-08,2026-11-08,474,159,henansongshanlongmen,False
+CHN,HF,Jiangsu Suning,4476.0,2014-03-08,2020-11-12,274,134,jiangsusuning,False
+CHN,HF,Liaoning,802.0,2014-03-09,2017-11-04,120,120,liaoning,False
+CHN,HF,Liaoning Tieren,5939.0,2026-03-07,2026-03-21,3,3,liaoningtieren,False
+CHN,HF,Meizhou Hakka,828.0,2022-06-04,2025-11-22,142,18,meizhouhakka,False
+CHN,HF,Nantong Zhiyun,829.0,2023-04-15,2024-11-02,64,4,nantongzhiyun,False
+CHN,HF,Qingdao FC,817.0,2020-07-25,2022-01-12,44,44,qingdaofc,False
+CHN,HF,Qingdao Hainiu,830.0,2023-04-16,2026-11-08,130,10,qingdaohainiu,False
+CHN,HF,Qingdao Huanghai,4482.0,2020-07-25,2022-01-12,44,0,qingdaohuanghai,False
+CHN,HF,Qingdao West Coast,831.0,2024-03-01,2026-03-21,63,63,qingdaowestcoast,False
+CHN,HF,Qingdao Youth Island,4483.0,2024-03-01,2026-11-08,90,0,qingdaoyouthisland,False
+CHN,HF,Shandong Luneng,792.0,2014-03-07,2020-11-10,200,200,shandongluneng,False
+CHN,HF,Shandong Taishan,820.0,2016-03-05,2026-11-08,345,29,shandongtaishan,False
+CHN,HF,Shanghai Port,824.0,2016-03-05,2026-11-08,344,28,shanghaiport,False
+CHN,HF,Shanghai SIPG,803.0,2014-03-09,2020-11-11,200,200,shanghaisipg,False
+CHN,HF,Shanghai Shenhua,805.0,2014-03-09,2026-11-08,477,161,shanghaishenhua,False
+CHN,HF,Shanghai Shenxin,804.0,2014-03-09,2015-10-31,60,60,shanghaishenxin,False
+CHN,HF,Shenyang Urban,5906.0,2026-03-07,2026-11-08,30,0,shenyangurban,False
+CHN,HF,Shenzhen,816.0,2019-03-02,2023-11-04,178,43,shenzhen,False
+CHN,HF,Shenzhen Xinpengcheng,832.0,2024-03-03,2026-03-21,63,63,shenzhenxinpengcheng,False
+CHN,HF,Shijiazhuang,809.0,2015-03-09,2020-11-11,80,80,shijiazhuang,False
+CHN,HF,Sichuan Jiuniu,4484.0,2024-03-03,2026-11-08,90,0,sichuanjiuniu,False
+CHN,HF,Tianjin Jinmen Tiger,806.0,2014-03-09,2026-11-08,481,166,tianjinjinmentiger,False
+CHN,HF,Tianjin Quanjian,813.0,2017-03-04,2018-11-11,60,60,tianjinquanjian,False
+CHN,HF,Tianjin Songjiang,4479.0,2017-03-04,2019-12-01,90,0,tianjinsongjiang,False
+CHN,HF,Tianjin Tianhai,814.0,2019-03-01,2019-12-01,30,30,tianjintianhai,False
+CHN,HF,Wuhan FC,815.0,2019-03-01,2022-12-31,108,108,wuhanfc,False
+CHN,HF,Wuhan Three Towns,827.0,2022-06-03,2026-11-08,173,19,wuhanthreetowns,False
+CHN,HF,Wuhan Zall,4481.0,2019-03-01,2022-12-31,108,0,wuhanzall,False
+CHN,HF,Yanbian,811.0,2016-03-05,2017-11-04,60,60,yanbian,False
+CHN,HF,Yanbian Tigers FC,4473.0,2016-03-05,2017-11-04,60,0,yanbiantigersfc,False
+CHN,HF,Yunnan Yukun,4485.0,2025-02-22,2026-11-08,66,6,yunnanyukun,False
+CHN,HF,Zhejiang Greentown,819.0,2020-11-18,2020-11-22,2,2,zhejianggreentown,False
+CHN,HF,Zhejiang Professional,826.0,2016-03-06,2026-11-08,209,22,zhejiangprofessional,False
+CHN,HF,Zhejiang Yiteng,793.0,2014-03-07,2014-11-02,30,30,zhejiangyiteng,False
+CHN,HF,liaoning hongyun FC,4472.0,2016-03-06,2017-11-04,60,0,liaoninghongyunfc,False
+COL,HF,Alianza Valledupar,995.0,2016-01-31,2026-11-08,432,0,alianzavalledupar,False
+COL,HF,America de Cali,988.0,2017-02-04,2026-11-08,446,0,americadecali,False
+COL,HF,Arka Gdynia,4427.0,2016-07-17,2026-03-21,174,174,arkagdynia,False
+COL,HF,Atletico Nacional,994.0,2016-01-31,2026-11-08,504,0,atleticonacional,False
+COL,HF,Bucaramanga,985.0,2016-01-31,2026-11-08,443,0,bucaramanga,False
+COL,HF,Chico,979.0,2016-01-30,2026-11-08,281,0,chico,False
+COL,HF,Cortulua,998.0,2016-01-30,2022-10-30,124,0,cortulua,False
+COL,HF,Cracovia,673.0,2013-07-20,2026-03-20,451,451,cracovia,False
+COL,HF,Cucuta,1000.0,2019-01-26,2026-11-08,104,0,cucuta,False
+COL,HF,Deportes Tolima,976.0,2016-01-30,2026-11-08,506,0,deportestolima,False
+COL,HF,Deportivo Cali,983.0,2016-01-30,2026-11-08,455,0,deportivocali,False
+COL,HF,Deportivo Pasto,980.0,2016-01-30,2026-11-08,445,0,deportivopasto,False
+COL,HF,Deportivo Pereira,982.0,2020-01-26,2026-11-08,279,0,deportivopereira,False
+COL,HF,Envigado,993.0,2016-01-31,2025-11-13,383,0,envigado,False
+COL,HF,Fortaleza FC,977.0,2016-01-29,2026-11-08,162,0,fortalezafc,False
+COL,HF,GKS Belchatow,667.0,2012-08-18,2015-06-04,67,67,gksbelchatow,False
+COL,HF,GKS Katowice,4433.0,2024-07-19,2026-03-20,60,60,gkskatowice,False
+COL,HF,Gornik Z.,659.0,2012-08-16,2023-03-16,341,341,gornikz,False
+COL,HF,Gornik Zabrze,686.0,2023-03-30,2026-03-21,103,103,gornikzabrze,False
+COL,HF,Huila,997.0,2016-01-30,2023-11-07,222,0,huila,False
+COL,HF,Independiente Medellin,987.0,2016-01-31,2026-11-08,477,0,independientemedellin,False
+COL,HF,Internacional de Bogota,992.0,2016-01-31,2026-11-08,438,0,internacionaldebogota,False
+COL,HF,Jagiellonia,660.0,2012-08-17,2026-03-20,481,481,jagiellonia,False
+COL,HF,Jaguares,991.0,2016-01-29,2026-11-08,378,0,jaguares,False
+COL,HF,Junior,984.0,2016-01-30,2026-11-08,510,0,junior,False
+COL,HF,Korona Kielce,669.0,2012-08-18,2026-03-21,417,417,koronakielce,False
+COL,HF,LKS Lodz,681.0,2019-07-18,2024-05-24,71,71,lkslodz,False
+COL,HF,Lech Poznan,664.0,2012-08-17,2026-03-21,481,481,lechpoznan,False
+COL,HF,Lechia Gdansk,2605.0,2012-08-19,2026-03-20,447,447,lechiagdansk,False
+COL,HF,Leczna,674.0,2014-07-17,2022-05-20,145,145,leczna,False
+COL,HF,Legia,668.0,2012-08-18,2026-03-21,481,481,legia,False
+COL,HF,Legnica,679.0,2018-07-19,2023-05-26,71,71,legnica,False
+COL,HF,Leones FC,4572.0,2018-02-03,2018-11-11,38,0,leonesfc,False
+COL,HF,Llaneros,4573.0,2025-01-25,2026-11-08,78,0,llaneros,False
+COL,HF,Millonarios,986.0,2016-01-31,2026-11-08,495,0,millonarios,False
+COL,HF,Motor Lublin,4434.0,2024-07-20,2026-03-19,60,60,motorlublin,False
+COL,HF,Once Caldas,978.0,2016-01-30,2026-11-08,440,0,oncecaldas,False
+COL,HF,Patriotas,990.0,2016-01-31,2024-11-14,301,0,patriotas,False
+COL,HF,Piast Gliwice,658.0,2012-08-16,2026-03-19,481,481,piastgliwice,False
+COL,HF,Podbeskidzie,4430.0,2012-08-17,2021-05-15,171,171,podbeskidzie,False
+COL,HF,Pogon Szczecin,656.0,2012-08-16,2026-03-20,481,481,pogonszczecin,False
+COL,HF,Polonia Warszawa,671.0,2012-08-19,2013-06-01,30,30,poloniawarszawa,False
+COL,HF,Puszcza,688.0,2023-07-22,2025-05-23,68,68,puszcza,False
+COL,HF,Quindio,999.0,2021-07-18,2021-11-21,20,0,quindio,False
+COL,HF,Radomiak Radom,685.0,2021-07-22,2026-03-19,162,162,radomiakradom,False
+COL,HF,Rakow,682.0,2019-07-19,2026-03-21,229,229,rakow,False
+COL,HF,Rionegro Aguilas,989.0,2016-01-30,2026-11-08,439,0,rionegroaguilas,False
+COL,HF,Ruch,665.0,2012-08-17,2017-06-01,178,178,ruch,False
+COL,HF,Ruch Chorzow,687.0,2023-07-22,2024-05-24,34,34,ruchchorzow,False
+COL,HF,Sandecja Nowy S.,678.0,2017-07-15,2018-05-18,37,37,sandecjanowys,False
+COL,HF,Santa Fe,981.0,2016-01-30,2026-11-08,480,0,santafe,False
+COL,HF,Slask Wroclaw,663.0,2012-08-17,2025-05-23,455,455,slaskwroclaw,False
+COL,HF,Stal Mielec,683.0,2020-08-22,2025-05-23,166,166,stalmielec,False
+COL,HF,Termalica B-B.,675.0,2015-07-19,2026-03-21,171,171,termalicabb,False
+COL,HF,Tigres FC,4571.0,2017-02-05,2017-11-18,40,0,tigresfc,False
+COL,HF,Union Magdalena,996.0,2019-01-26,2025-11-13,166,0,unionmagdalena,False
+COL,HF,Warta Poznan,684.0,2020-08-22,2024-05-24,132,132,wartapoznan,False
+COL,HF,Widzew Lodz,662.0,2012-08-17,2026-03-21,195,195,widzewlodz,False
+COL,HF,Wisla,666.0,2012-08-18,2022-05-20,353,353,wisla,False
+COL,HF,Wisla Plock,4428.0,2016-07-14,2026-03-20,272,272,wislaplock,False
+COL,HF,Zaglebie,657.0,2012-08-16,2026-03-19,444,444,zaglebie,False
+COL,HF,Zaglebie Sosnowiec,4429.0,2018-07-22,2019-05-17,37,37,zaglebiesosnowiec,False
+COL,HF,Zawisza,672.0,2013-07-19,2015-06-04,74,74,zawisza,False
+CRC,HF,AD Carmelita,4611.0,2016-07-17,2019-04-28,132,0,adcarmelita,False
+CRC,HF,AD Guanacasteca,1766.0,2021-07-27,2025-05-07,170,0,adguanacasteca,False
+CRC,HF,ADR Jicaral,1776.0,2019-07-21,2022-05-15,126,0,adrjicaral,False
+CRC,HF,CS Cartagines,1764.0,2016-07-17,2026-11-29,456,0,cscartagines,False
+CRC,HF,CS Herediano,1769.0,2016-07-16,2026-11-29,526,0,csherediano,False
+CRC,HF,Deportivo Saprissa,1773.0,2016-07-16,2026-11-29,530,0,deportivosaprissa,False
+CRC,HF,Guadalupe FC,1775.0,2016-07-17,2026-04-26,332,0,guadalupefc,False
+CRC,HF,Inter San Carlos,6281.0,2026-07-26,2026-11-29,18,0,intersancarlos,False
+CRC,HF,LD Alajuelense,1762.0,2016-07-17,2026-11-29,508,0,ldalajuelense,False
+CRC,HF,Limon FC,1777.0,2016-07-17,2021-05-25,221,0,limonfc,False
+CRC,HF,Municipal Grecia,1774.0,2017-07-30,2024-05-12,298,0,municipalgrecia,False
+CRC,HF,Municipal Liberia,1771.0,2016-07-17,2026-11-29,234,0,municipalliberia,False
+CRC,HF,Perez Zeledon,1768.0,2016-07-16,2026-11-29,448,0,perezzeledon,False
+CRC,HF,Puntarenas FC,1770.0,2022-07-20,2026-11-29,184,0,puntarenasfc,False
+CRC,HF,San Carlos,1767.0,2016-07-16,2026-11-29,406,0,sancarlos,False
+CRC,HF,Santa Ana,1765.0,2024-07-20,2025-05-07,44,0,santaana,False
+CRC,HF,Santos DE Guapiles,1763.0,2016-07-17,2025-05-06,411,0,santosdeguapiles,False
+CRC,HF,Sporting San Jose,1772.0,2020-08-21,2026-11-29,266,0,sportingsanjose,False
+CRC,HF,Univ. DE Costa Rica,4612.0,2016-07-17,2020-06-10,176,0,univdecostarica,False
+ECU,HF,9 de Octubre,1019.0,2021-02-19,2022-10-23,60,0,9deoctubre,False
+ECU,HF,America de Quito,4569.0,2019-02-11,2019-11-02,30,0,americadequito,False
+ECU,HF,Aucas,1011.0,2015-01-31,2026-09-13,322,0,aucas,False
+ECU,HF,Barcelona SC,1013.0,2012-02-05,2026-09-13,410,0,barcelonasc,False
+ECU,HF,CD Olmedo,1020.0,2012-02-05,2021-11-27,133,0,cdolmedo,False
+ECU,HF,Clan Juvenil,4568.0,2017-01-29,2017-07-08,22,0,clanjuvenil,False
+ECU,HF,Cumbayá,1006.0,2022-02-20,2024-11-30,90,0,cumbaya,False
+ECU,HF,Cuniburo,4570.0,2025-02-16,2025-11-29,36,0,cuniburo,False
+ECU,HF,Delfin SC,1015.0,2016-02-07,2026-09-13,322,0,delfinsc,False
+ECU,HF,Deportivo Cuenca,1007.0,2012-02-05,2026-09-13,404,0,deportivocuenca,False
+ECU,HF,Deportivo Quevedo,4566.0,2013-01-26,2013-06-30,22,0,deportivoquevedo,False
+ECU,HF,Deportivo Quito,4564.0,2012-02-03,2015-07-12,88,0,deportivoquito,False
+ECU,HF,El Nacional,1004.0,2012-02-05,2025-12-19,314,0,elnacional,False
+ECU,HF,Emelec,1008.0,2012-02-05,2026-09-13,407,0,emelec,False
+ECU,HF,Fuerza Amarilla,4567.0,2016-02-07,2019-11-02,74,0,fuerzaamarilla,False
+ECU,HF,Gualaceo SC,1017.0,2022-02-19,2023-12-02,60,0,gualaceosc,False
+ECU,HF,Guayaquil City FC,1018.0,2015-01-31,2026-09-13,268,0,guayaquilcityfc,False
+ECU,HF,Imbabura,1014.0,2024-03-03,2024-11-30,30,0,imbabura,False
+ECU,HF,Independiente del Valle,1016.0,2012-02-04,2026-09-13,411,0,independientedelvalle,False
+ECU,HF,LDU Loja,4565.0,2012-02-04,2015-07-12,87,0,lduloja,False
+ECU,HF,LDU Portoviejo,1022.0,2020-02-16,2020-12-20,30,0,lduportoviejo,False
+ECU,HF,LDU de Quito,1001.0,2012-02-05,2026-09-13,416,0,ldudequito,False
+ECU,HF,Leones del Norte,5891.0,2026-02-22,2026-09-13,30,0,leonesdelnorte,False
+ECU,HF,Libertad,1010.0,2023-02-26,2026-09-13,130,0,libertad,False
+ECU,HF,Macara,1002.0,2012-02-03,2026-09-13,312,0,macara,False
+ECU,HF,Manta FC,1021.0,2012-02-05,2026-09-13,162,0,mantafc,False
+ECU,HF,Mushuc Runa SC,1009.0,2014-01-26,2026-09-13,312,0,mushucrunasc,False
+ECU,HF,Orense SC,1012.0,2020-02-15,2026-09-13,220,0,orensesc,False
+ECU,HF,Tecnico Universitario,1005.0,2012-02-05,2026-09-13,290,0,tecnicouniversitario,False
+ECU,HF,Universidad Catolica,1003.0,2013-01-26,2026-09-13,384,0,universidadcatolica,False
+EGY,HF,AL Masry,1614.0,2011-10-14,2026-05-20,433,0,almasry,False
+EGY,HF,AL Mokawloon,4540.0,2011-10-14,2020-10-31,160,0,almokawloon,False
+EGY,HF,AL Nasr SC,4546.0,2014-09-15,2018-04-27,72,0,alnasrsc,False
+EGY,HF,Al Ahly,1627.0,2011-10-14,2026-05-20,452,0,alahly,False
+EGY,HF,Al Ittihad,1620.0,2011-10-14,2026-05-29,456,0,alittihad,False
+EGY,HF,Al Nasr Taaden,4550.0,2016-09-15,2017-07-13,34,0,alnasrtaaden,False
+EGY,HF,Alaab Damanhour,4547.0,2014-09-16,2015-07-11,38,0,alaabdamanhour,False
+EGY,HF,Aswan Sc,1632.0,2015-10-21,2023-07-14,170,0,aswansc,False
+EGY,HF,Baladiyyat Al Mehalla,1630.0,2023-09-20,2024-08-17,34,0,baladiyyatalmehalla,False
+EGY,HF,Ceramica Cleopatra,1628.0,2020-12-11,2026-05-20,187,0,ceramicacleopatra,False
+EGY,HF,El Dakhleya,1631.0,2011-10-15,2024-08-18,296,0,eldakhleya,False
+EGY,HF,El Entag EL Harby,1635.0,2011-10-14,2021-08-28,258,0,elentagelharby,False
+EGY,HF,El Geish,1613.0,2011-10-14,2026-05-28,457,0,elgeish,False
+EGY,HF,El Gouna FC,1615.0,2011-10-15,2026-05-28,320,0,elgounafc,False
+EGY,HF,El Minya,4543.0,2013-12-25,2014-06-14,20,0,elminya,False
+EGY,HF,El Mokawloon,1629.0,2016-09-17,2026-05-29,270,0,elmokawloon,False
+EGY,HF,El Raja Marsa Matruh,4545.0,2013-12-26,2018-04-27,93,0,elrajamarsamatruh,False
+EGY,HF,El Sharkia,4548.0,2016-09-16,2017-07-05,34,0,elsharkia,False
+EGY,HF,El Sharqia Dokhan,1633.0,2021-10-26,2022-08-30,34,0,elsharqiadokhan,False
+EGY,HF,El Shorta,4542.0,2011-10-14,2016-07-04,126,0,elshorta,False
+EGY,HF,Enppi,1618.0,2011-10-15,2026-05-05,449,0,enppi,False
+EGY,HF,Future FC,1617.0,2021-10-25,2026-05-29,160,0,futurefc,False
+EGY,HF,Ghazl El Mehalla,1626.0,2011-10-14,2026-05-29,248,0,ghazlelmehalla,False
+EGY,HF,Haras El Hodood,1611.0,2011-10-14,2026-05-29,286,0,haraselhodood,False
+EGY,HF,Ismaily SC,1625.0,2011-10-14,2026-05-28,456,0,ismailysc,False
+EGY,HF,Kahraba Ismailia,4552.0,2025-08-10,2026-05-29,33,0,kahrabaismailia,False
+EGY,HF,Masr,1616.0,2019-09-22,2026-05-29,126,0,masr,False
+EGY,HF,Misr EL Makasa,1634.0,2011-10-14,2022-08-29,330,0,misrelmakasa,False
+EGY,HF,National Bank of Egypt,1624.0,2020-12-12,2026-05-29,194,0,nationalbankofegypt,False
+EGY,HF,Nogoom El Mostakbal FC,4551.0,2018-08-01,2019-05-27,34,0,nogoomelmostakbalfc,False
+EGY,HF,Olympic El Qanah,4544.0,2013-12-25,2014-05-13,20,0,olympicelqanah,False
+EGY,HF,Petrojet,1622.0,2011-10-14,2026-05-28,289,0,petrojet,False
+EGY,HF,Pharco,1619.0,2021-10-25,2026-05-28,160,0,pharco,False
+EGY,HF,Pyramids FC,1621.0,2014-09-15,2026-05-20,327,0,pyramidsfc,False
+EGY,HF,Smouha SC,1612.0,2011-10-18,2026-05-20,452,0,smouhasc,False
+EGY,HF,Tanta SC,4549.0,2016-09-17,2020-10-30,102,0,tantasc,False
+EGY,HF,Telephonaat Beni Suef,4541.0,2011-10-14,2014-06-26,55,0,telephonaatbenisuef,False
+EGY,HF,Wadi Degla,1636.0,2011-10-19,2026-05-28,329,0,wadidegla,False
+EGY,HF,Zamalek SC,1623.0,2011-10-19,2026-05-20,452,0,zamaleksc,False
+IND,HF,ATK,4757.0,2018-09-29,2020-03-14,39,0,atk,False
+IND,HF,ATK Mohun Bagan,1596.0,2020-11-20,2026-05-21,134,0,atkmohunbagan,False
+IND,HF,Bengaluru,1600.0,2018-09-30,2026-05-16,168,0,bengaluru,False
+IND,HF,Chennaiyin,1599.0,2018-09-30,2026-05-16,159,0,chennaiyin,False
+IND,HF,Delhi Dynamos,4758.0,2018-10-03,2019-03-03,18,0,delhidynamos,False
+IND,HF,East Bengal,1601.0,2020-11-27,2025-03-08,106,0,eastbengal,False
+IND,HF,East Bengal II,5899.0,2026-02-16,2026-05-21,13,0,eastbengalii,False
+IND,HF,Goa,1606.0,2018-10-01,2026-05-18,167,0,goa,False
+IND,HF,Hyderabad,1608.0,2019-10-25,2025-03-12,129,0,hyderabad,False
+IND,HF,Inter Kashi,5897.0,2026-02-14,2026-05-21,13,0,interkashi,False
+IND,HF,Jamshedpur,1607.0,2018-10-02,2026-05-21,160,0,jamshedpur,False
+IND,HF,Kerala Blasters,1602.0,2018-09-29,2026-05-18,160,0,keralablasters,False
+IND,HF,Minerva Punjab,1603.0,2023-09-23,2026-05-21,59,0,minervapunjab,False
+IND,HF,Mohammedan,1604.0,2024-09-16,2026-05-19,37,0,mohammedan,False
+IND,HF,Mumbai City,1597.0,2018-10-02,2026-05-21,166,0,mumbaicity,False
+IND,HF,NorthEast United,1605.0,2018-10-01,2026-05-19,160,0,northeastunited,False
+IND,HF,Odisha,1598.0,2019-10-22,2026-05-21,141,0,odisha,False
+IND,HF,Pune City,4759.0,2018-10-03,2019-03-02,18,0,punecity,False
+IND,HF,SC Delhi,5898.0,2026-02-15,2026-05-21,13,0,scdelhi,False
+J2,HF,Albirex Niigata,505.0,2018-02-25,2026-05-23,228,0,albirexniigata,False
+J2,HF,Avispa Fukuoka,516.0,2012-03-04,2020-12-20,340,0,avispafukuoka,False
+J2,HF,Biwako Shiga,6153.0,2026-02-15,2026-05-24,18,0,biwakoshiga,False
+J2,HF,Blaublitz Akita,6129.0,2021-02-28,2026-05-24,220,0,blaublitzakita,False
+J2,HF,Cerezo Osaka,499.0,2015-03-08,2016-12-04,88,0,cerezoosaka,False
+J2,HF,Ehime FC,6137.0,2012-03-04,2026-05-23,515,0,ehimefc,False
+J2,HF,FC Gifu,6139.0,2012-03-04,2026-05-23,354,0,fcgifu,False
+J2,HF,FC Ryukyu,6140.0,2019-02-24,2026-05-23,186,0,fcryukyu,False
+J2,HF,Fagiano Okayama,4386.0,2012-03-04,2024-12-07,547,0,fagianookayama,False
+J2,HF,Fujieda MYFC,6138.0,2023-02-18,2026-05-23,136,0,fujiedamyfc,False
+J2,HF,Fukushima United,6130.0,2026-02-07,2026-05-24,18,0,fukushimaunited,False
+J2,HF,Gainare Tottori,6132.0,2012-03-04,2026-05-24,102,0,gainaretottori,False
+J2,HF,Gamba Osaka,492.0,2013-03-03,2013-11-24,42,0,gambaosaka,False
+J2,HF,Grulla Morioka,100004321.0,2022-02-19,2022-10-23,42,0,grullamorioka,False
+J2,HF,Hokkaido Consadole Sapporo,500.0,2013-03-03,2026-05-23,224,0,hokkaidoconsadolesapporo,False
+J2,HF,Imabari,6148.0,2025-02-16,2026-05-24,56,0,imabari,False
+J2,HF,Iwaki,6143.0,2023-02-18,2026-05-23,136,0,iwaki,False
+J2,HF,JEF United Chiba,4675.0,2012-03-04,2025-12-13,588,0,jefunitedchiba,False
+J2,HF,Jubilo Iwata,4374.0,2014-03-02,2026-05-23,268,0,jubiloiwata,False
+J2,HF,Kagoshima United,6141.0,2019-02-24,2026-05-24,98,0,kagoshimaunited,False
+J2,HF,Kamatamare Sanuki,6147.0,2014-03-02,2026-05-24,228,0,kamatamaresanuki,False
+J2,HF,Kanazawa,6149.0,2015-03-08,2026-05-24,396,0,kanazawa,False
+J2,HF,Kashiwa Reysol,508.0,2019-02-24,2019-11-24,42,0,kashiwareysol,False
+J2,HF,Kataller Toyama,6145.0,2012-03-04,2026-05-23,182,0,katallertoyama,False
+J2,HF,Kitakyushu,6131.0,2012-03-04,2026-05-24,312,0,kitakyushu,False
+J2,HF,Kochi United,6144.0,2026-02-08,2026-05-24,18,0,kochiunited,False
+J2,HF,Kyoto,520.0,2012-03-04,2021-12-05,424,0,kyoto,False
+J2,HF,Machida Zelvia,4385.0,2012-03-04,2023-11-12,378,0,machidazelvia,False
+J2,HF,Matsumoto Yamaga,4382.0,2012-03-04,2026-05-24,355,0,matsumotoyamaga,False
+J2,HF,Mito Hollyhock,4956.0,2012-03-04,2025-11-29,580,0,mitohollyhock,False
+J2,HF,Montedio Yamagata,4381.0,2012-03-04,2026-05-24,564,0,montedioyamagata,False
+J2,HF,Nagoya Grampus,496.0,2017-02-26,2017-12-03,44,0,nagoyagrampus,False
+J2,HF,Nara Club,6133.0,2026-02-07,2026-05-23,18,0,naraclub,False
+J2,HF,Oita Trinita,4379.0,2012-03-04,2026-05-24,391,0,oitatrinita,False
+J2,HF,Omiya Ardija,4377.0,2015-03-08,2026-05-23,353,0,omiyaardija,False
+J2,HF,Osaka,6146.0,2026-02-08,2026-05-24,18,0,osaka,False
+J2,HF,Parceiro Nagano,6128.0,2026-02-07,2026-05-23,18,0,parceironagano,False
+J2,HF,Renofa Yamaguchi,6136.0,2016-02-28,2026-05-23,430,0,renofayamaguchi,False
+J2,HF,Roasso Kumamoto,6135.0,2012-03-04,2026-05-23,474,0,roassokumamoto,False
+J2,HF,Sagamihara,6150.0,2021-02-28,2026-05-23,60,0,sagamihara,False
+J2,HF,Sagan Tosu,498.0,2025-02-15,2026-05-23,56,0,sagantosu,False
+J2,HF,Shimizu S-pulse,4376.0,2016-02-28,2024-11-10,124,0,shimizuspulse,False
+J2,HF,Shonan Bellmare,511.0,2012-03-04,2026-05-24,144,0,shonanbellmare,False
+J2,HF,Tegevajaro Miyazaki,6142.0,2026-02-08,2026-05-24,18,0,tegevajaromiyazaki,False
+J2,HF,Thespakusatsu Gunma,6151.0,2012-03-04,2026-05-23,476,0,thespakusatsugunma,False
+J2,HF,Tochigi City,6134.0,2026-02-07,2026-05-24,18,0,tochigicity,False
+J2,HF,Tochigi SC,6154.0,2012-03-04,2026-05-24,476,0,tochigisc,False
+J2,HF,Tokushima Vortis,4380.0,2012-03-04,2026-05-24,520,0,tokushimavortis,False
+J2,HF,Tokyo Verdy,4384.0,2012-03-04,2023-12-02,509,0,tokyoverdy,False
+J2,HF,V-varen Nagasaki,4383.0,2013-03-03,2025-11-29,499,0,vvarennagasaki,False
+J2,HF,Vanraure Hachinohe,6152.0,2026-02-14,2026-05-24,18,0,vanraurehachinohe,False
+J2,HF,Vegalta Sendai,4375.0,2022-02-20,2026-05-23,180,0,vegaltasendai,False
+J2,HF,Ventforet Kofu,4378.0,2012-03-04,2026-05-23,389,0,ventforetkofu,False
+J2,HF,Vissel Kobe,493.0,2013-03-03,2013-11-24,42,0,visselkobe,False
+J2,HF,Yokohama FC,519.0,2012-03-04,2026-05-23,436,0,yokohamafc,False
+JPN,FD,Albirex Niigata,,2012-03-10,2025-12-06,314,0,albirexniigata,False
+JPN,FD,Avispa Fukuoka,,2016-02-27,2026-12-06,234,0,avispafukuoka,False
+JPN,FD,Cerezo Osaka,,2012-03-10,2026-12-05,438,0,cerezoosaka,False
+JPN,FD,Chiba,,2026-08-08,2026-12-05,18,0,chiba,False
+JPN,FD,FC Tokyo,,2012-03-10,2026-12-04,506,0,fctokyo,False
+JPN,FD,Gamba Osaka,,2012-03-10,2026-12-06,474,0,gambaosaka,False
+JPN,FD,Hokkaido Consadole Sapporo,,2012-03-10,2024-12-08,314,0,hokkaidoconsadolesapporo,False
+JPN,FD,Iwata,,2012-03-10,2024-12-08,277,0,iwata,False
+JPN,FD,Kashima Antlers,,2012-03-10,2026-12-05,508,0,kashimaantlers,False
+JPN,FD,Kashiwa Reysol,,2012-03-11,2026-12-06,471,0,kashiwareysol,False
+JPN,FD,Kawasaki Frontale,,2012-03-10,2026-12-04,507,0,kawasakifrontale,False
+JPN,FD,Kofu,,2013-03-02,2019-12-01,171,0,kofu,False
+JPN,FD,Kumamoto,,2022-10-30,2022-11-13,3,0,kumamoto,False
+JPN,FD,Kyoto,,2022-02-19,2026-12-05,162,0,kyoto,False
+JPN,FD,Machida,,2024-02-24,2026-12-06,93,0,machida,False
+JPN,FD,Mito,,2026-08-08,2026-12-05,18,0,mito,False
+JPN,FD,Montedio Yamagata,,2015-03-07,2022-11-06,38,0,montedioyamagata,False
+JPN,FD,Nagoya Grampus,,2012-03-10,2026-12-05,472,0,nagoyagrampus,False
+JPN,FD,Oita Trinita,,2013-03-02,2022-10-30,141,0,oitatrinita,False
+JPN,FD,Okayama,,2022-10-30,2026-12-06,57,0,okayama,False
+JPN,FD,Omiya Ardija,,2012-03-10,2019-12-01,172,0,omiyaardija,False
+JPN,FD,Sagan Tosu,,2012-03-10,2024-12-08,450,0,sagantosu,False
+JPN,FD,Sanfrecce Hiroshima,,2012-03-10,2026-12-06,508,0,sanfreccehiroshima,False
+JPN,FD,Shimizu S-Pulse,,2012-03-10,2026-12-05,400,0,shimizuspulse,False
+JPN,FD,Shonan Bellmare,,2013-03-02,2025-12-06,387,0,shonanbellmare,False
+JPN,FD,Tokushima,,2014-03-01,2021-12-04,75,0,tokushima,False
+JPN,FD,Urawa Reds,,2012-03-10,2026-12-05,509,0,urawareds,False
+JPN,FD,V-Varen Nagasaki,,2018-02-24,2026-12-05,52,0,vvarennagasaki,False
+JPN,FD,Vegalta Sendai,,2012-03-10,2021-12-04,344,0,vegaltasendai,False
+JPN,FD,Verdy,,2018-11-25,2026-12-05,97,0,verdy,False
+JPN,FD,Vissel Kobe,,2012-03-10,2026-12-06,471,0,visselkobe,False
+JPN,FD,Yamaga,,2015-03-07,2019-12-07,68,0,yamaga,False
+JPN,FD,Yokohama F. Marinos,,2012-03-11,2026-12-06,506,0,yokohamafmarinos,False
+JPN,FD,Yokohama FC,,2018-12-02,2025-12-06,145,0,yokohamafc,False
+JPN,HF,Albirex Niigata,505.0,2012-03-10,2025-12-06,349,35,albirexniigata,False
+JPN,HF,Avispa Fukuoka,516.0,2016-02-27,2027-06-06,294,20,avispafukuoka,False
+JPN,HF,Cerezo Osaka,499.0,2012-03-10,2027-06-06,514,36,cerezoosaka,False
+JPN,HF,FC Tokyo,507.0,2012-03-10,2027-06-06,590,44,fctokyo,False
+JPN,HF,Fagiano Okayama,4386.0,2025-02-15,2027-06-06,96,0,fagianookayama,False
+JPN,HF,Gamba Osaka,492.0,2012-03-10,2027-06-06,555,40,gambaosaka,False
+JPN,HF,Hokkaido Consadole Sapporo,500.0,2012-03-10,2024-12-08,336,22,hokkaidoconsadolesapporo,False
+JPN,HF,Iwata,501.0,2012-03-10,2024-12-08,277,277,iwata,False
+JPN,HF,JEF United Chiba,4675.0,2026-02-07,2027-06-06,58,0,jefunitedchiba,False
+JPN,HF,Jubilo Iwata,4374.0,2012-03-10,2024-12-08,276,0,jubiloiwata,False
+JPN,HF,Kashima Antlers,503.0,2012-03-10,2027-06-06,593,44,kashimaantlers,False
+JPN,HF,Kashiwa Reysol,508.0,2012-03-11,2027-06-06,553,41,kashiwareysol,False
+JPN,HF,Kawasaki Frontale,504.0,2012-03-10,2027-06-06,591,44,kawasakifrontale,False
+JPN,HF,Kofu,510.0,2013-03-02,2019-12-01,171,171,kofu,False
+JPN,HF,Kumamoto,521.0,2022-10-30,2022-11-13,3,3,kumamoto,False
+JPN,HF,Kyoto,520.0,2022-02-19,2027-06-06,217,15,kyoto,False
+JPN,HF,Machida,523.0,2024-02-24,2025-12-06,76,76,machida,False
+JPN,HF,Machida Zelvia,4385.0,2024-02-24,2027-06-06,134,0,machidazelvia,False
+JPN,HF,Matsumoto Yamaga,4382.0,2015-03-07,2019-12-07,68,0,matsumotoyamaga,False
+JPN,HF,Mito Hollyhock,4956.0,2026-02-08,2027-06-06,58,0,mitohollyhock,False
+JPN,HF,Montedio Yamagata,4381.0,2015-03-07,2022-11-06,42,8,montedioyamagata,False
+JPN,HF,Nagoya Grampus,496.0,2012-03-10,2027-06-06,552,40,nagoyagrampus,False
+JPN,HF,Oita Trinita,4379.0,2013-03-02,2022-10-30,151,11,oitatrinita,False
+JPN,HF,Okayama,522.0,2022-10-30,2025-12-06,39,39,okayama,False
+JPN,HF,Omiya Ardija,4377.0,2012-03-10,2019-12-01,190,20,omiyaardija,False
+JPN,HF,Sagan Tosu,498.0,2012-03-10,2024-12-08,488,38,sagantosu,False
+JPN,HF,Sanfrecce Hiroshima,494.0,2012-03-10,2027-06-06,592,44,sanfreccehiroshima,False
+JPN,HF,Shimizu S-pulse,4376.0,2012-03-10,2027-06-06,474,34,shimizuspulse,False
+JPN,HF,Shonan Bellmare,511.0,2013-03-02,2025-12-06,422,35,shonanbellmare,False
+JPN,HF,Tokushima,513.0,2014-03-01,2021-12-04,75,75,tokushima,False
+JPN,HF,Tokushima Vortis,4380.0,2014-03-01,2021-12-04,73,0,tokushimavortis,False
+JPN,HF,Tokyo Verdy,4384.0,2024-02-25,2027-06-06,134,0,tokyoverdy,False
+JPN,HF,Urawa Reds,495.0,2012-03-10,2027-06-06,593,44,urawareds,False
+JPN,HF,V-varen Nagasaki,4383.0,2018-02-24,2027-06-06,94,2,vvarennagasaki,False
+JPN,HF,Vegalta Sendai,4375.0,2012-03-10,2021-12-04,374,30,vegaltasendai,False
+JPN,HF,Ventforet Kofu,4378.0,2013-03-02,2017-12-02,170,0,ventforetkofu,False
+JPN,HF,Verdy,518.0,2018-11-25,2025-12-06,79,79,verdy,False
+JPN,HF,Vissel Kobe,493.0,2012-03-10,2027-06-06,552,40,visselkobe,False
+JPN,HF,Yamaga,514.0,2015-03-07,2019-12-07,68,68,yamaga,False
+JPN,HF,Yokohama F. Marinos,509.0,2012-03-11,2027-06-06,590,44,yokohamafmarinos,False
+JPN,HF,Yokohama FC,519.0,2018-12-02,2025-12-06,153,9,yokohamafc,False
+K1,HF,Aalesund,556.0,2012-03-25,2026-03-21,273,273,aalesund,False
+K1,HF,Asan Mugunghwa,1517.0,2024-11-28,2024-12-01,2,0,asanmugunghwa,False
+K1,HF,Bodo/Glimt,569.0,2014-03-30,2025-11-30,330,330,bodoglimt,False
+K1,HF,Brann,562.0,2012-03-25,2026-03-22,365,365,brann,False
+K1,HF,Bryne,4400.0,2025-03-30,2025-11-30,30,30,bryne,False
+K1,HF,Bucheon FC 1995,4532.0,2025-12-05,2026-10-24,35,0,bucheonfc1995,False
+K1,HF,Busan I Park,1520.0,2019-12-05,2023-12-09,31,0,busanipark,False
+K1,HF,Daegu FC,1515.0,2017-10-14,2025-11-30,300,0,daegufc,False
+K1,HF,Daejeon Citizen,1508.0,2021-12-08,2026-10-24,151,0,daejeoncitizen,False
+K1,HF,FC Anyang,1523.0,2022-10-26,2026-10-24,73,0,fcanyang,False
+K1,HF,FC Seoul,1510.0,2016-03-12,2026-10-24,364,0,fcseoul,False
+K1,HF,Fredrikstad,4397.0,2012-03-25,2026-03-22,92,92,fredrikstad,False
+K1,HF,Gangwon FC,1513.0,2018-03-03,2026-10-24,330,0,gangwonfc,False
+K1,HF,Gimcheon Sangmu FC,1516.0,2016-03-13,2026-10-24,295,0,gimcheonsangmufc,False
+K1,HF,Gimpo Citizen,1521.0,2023-12-06,2023-12-09,2,0,gimpocitizen,False
+K1,HF,Gwangju FC,1509.0,2016-03-12,2026-10-24,255,0,gwangjufc,False
+K1,HF,Gyeongnam FC,4531.0,2018-03-04,2019-12-08,78,0,gyeongnamfc,False
+K1,HF,Ham-Kam,574.0,2022-04-02,2023-09-03,50,50,hamkam,True
+K1,HF,HamKam,576.0,2023-09-17,2026-03-14,71,71,hamkam,True
+K1,HF,Haugesund,560.0,2012-03-25,2025-11-30,422,422,haugesund,False
+K1,HF,Honefoss,551.0,2012-03-24,2013-11-10,60,60,honefoss,False
+K1,HF,Incheon United,1511.0,2016-03-13,2026-10-24,331,0,incheonunited,False
+K1,HF,Jeju United FC,1514.0,2016-03-13,2026-10-24,339,0,jejuunitedfc,False
+K1,HF,Jeonbuk Motors,1507.0,2016-03-12,2026-10-24,366,0,jeonbukmotors,False
+K1,HF,Jeonnam Dragons,4530.0,2016-03-13,2018-12-01,81,0,jeonnamdragons,False
+K1,HF,KFUM Oslo,4398.0,2024-04-02,2026-03-22,62,62,kfumoslo,False
+K1,HF,Kongsvinger,4396.0,2022-11-16,2022-11-19,2,2,kongsvinger,False
+K1,HF,Kristiansund,573.0,2017-04-01,2026-03-15,243,243,kristiansund,False
+K1,HF,Lillestrom,552.0,2012-03-24,2026-03-15,363,363,lillestrom,False
+K1,HF,Mjondalen,4394.0,2014-11-23,2021-12-12,122,122,mjondalen,False
+K1,HF,Molde,549.0,2012-03-23,2026-03-21,422,422,molde,False
+K1,HF,Moss,4399.0,2024-12-05,2024-12-08,2,2,moss,False
+K1,HF,Odd,553.0,2012-03-25,2024-12-01,390,390,odd,False
+K1,HF,Pohang Steelers,1506.0,2016-03-12,2026-10-24,369,0,pohangsteelers,False
+K1,HF,Ranheim,4393.0,2013-11-13,2019-12-01,64,64,ranheim,False
+K1,HF,Rosenborg,561.0,2012-03-25,2026-03-22,422,422,rosenborg,False
+K1,HF,Sandefjord,571.0,2015-04-06,2026-03-22,274,274,sandefjord,False
+K1,HF,Sandnes,563.0,2012-03-26,2014-11-09,92,92,sandnes,False
+K1,HF,Sarpsborg 08,566.0,2013-03-17,2026-03-22,393,393,sarpsborg08,False
+K1,HF,Seongnam FC,1522.0,2016-03-12,2022-10-22,179,0,seongnamfc,False
+K1,HF,Seoul E-Land FC,1518.0,2024-12-01,2024-12-08,2,0,seoulelandfc,False
+K1,HF,Sogndal,4392.0,2012-03-25,2017-12-02,152,152,sogndal,False
+K1,HF,Stabaek,555.0,2012-03-25,2023-12-03,303,303,stabaek,False
+K1,HF,Start,4391.0,2013-03-17,2026-03-21,186,186,start,False
+K1,HF,Stromsgodset,550.0,2012-03-23,2025-11-30,420,420,stromsgodset,False
+K1,HF,Suwon Bluewings,1519.0,2016-03-12,2025-12-07,259,0,suwonbluewings,False
+K1,HF,Suwon City FC,1512.0,2016-03-13,2025-12-08,232,0,suwoncityfc,False
+K1,HF,Tromso,557.0,2012-03-25,2026-03-22,362,362,tromso,False
+K1,HF,Ull/Kisa,565.0,2012-11-21,2012-11-24,2,2,ullkisa,False
+K1,HF,Ulsan Hyundai FC,1505.0,2016-03-13,2026-10-24,364,0,ulsanhyundaifc,False
+K1,HF,Valerenga,559.0,2012-03-25,2026-03-22,394,394,valerenga,False
+K1,HF,Viking,564.0,2012-03-26,2026-03-21,392,392,viking,False
+K1,HF,jerv,4395.0,2015-11-21,2022-11-13,35,35,jerv,False
+K2,HF,Ansan Greeners,6122.0,2017-03-04,2026-11-22,354,0,ansangreeners,False
+K2,HF,Asan Mugunghwa,1517.0,2016-03-26,2026-11-29,396,0,asanmugunghwa,False
+K2,HF,Bucheon FC 1995,4532.0,2016-04-03,2025-11-30,367,0,bucheonfc1995,False
+K2,HF,Busan I Park,1520.0,2016-03-26,2026-11-29,372,0,busanipark,False
+K2,HF,Cheonan City,6126.0,2023-03-01,2026-11-29,143,0,cheonancity,False
+K2,HF,Cheongju,6124.0,2023-03-01,2026-11-29,143,0,cheongju,False
+K2,HF,Chungju Hummel,100002755.0,2016-03-27,2016-10-23,40,0,chungjuhummel,False
+K2,HF,Daegu FC,1515.0,2016-03-26,2026-11-29,72,0,daegufc,False
+K2,HF,Daejeon Citizen,1508.0,2016-03-26,2022-10-15,256,0,daejeoncitizen,False
+K2,HF,FC Anyang,1523.0,2016-03-27,2024-11-09,327,0,fcanyang,False
+K2,HF,Gangwon FC,1513.0,2016-03-26,2016-11-05,42,0,gangwonfc,False
+K2,HF,Gimcheon Sangmu FC,1516.0,2021-02-27,2023-11-26,72,0,gimcheonsangmufc,False
+K2,HF,Gimhae City,6121.0,2026-02-28,2026-11-29,32,0,gimhaecity,False
+K2,HF,Gimpo Citizen,1521.0,2022-02-19,2026-11-29,184,0,gimpocitizen,False
+K2,HF,Goyang Hi FC,100002754.0,2016-03-27,2016-10-30,40,0,goyanghifc,False
+K2,HF,Gwangju FC,1509.0,2018-03-03,2022-10-15,113,0,gwangjufc,False
+K2,HF,Gyeongnam FC,4531.0,2016-03-26,2026-11-29,328,0,gyeongnamfc,False
+K2,HF,Hwaseong,6123.0,2025-02-23,2026-11-29,71,0,hwaseong,False
+K2,HF,Incheon United,1511.0,2025-02-22,2025-11-23,39,0,incheonunited,False
+K2,HF,Jeju United FC,1514.0,2020-05-09,2020-11-07,27,0,jejuunitedfc,False
+K2,HF,Jeonnam Dragons,4530.0,2019-03-02,2026-11-29,285,0,jeonnamdragons,False
+K2,HF,Paju Citizen,6127.0,2026-03-02,2026-11-29,32,0,pajucitizen,False
+K2,HF,Seongnam FC,1522.0,2017-03-04,2026-11-29,218,0,seongnamfc,False
+K2,HF,Seoul E-Land FC,1518.0,2016-03-27,2026-11-29,396,0,seoulelandfc,False
+K2,HF,Suwon Bluewings,1519.0,2024-03-03,2026-11-29,107,0,suwonbluewings,False
+K2,HF,Suwon City FC,1512.0,2017-03-05,2026-11-29,168,0,suwoncityfc,False
+K2,HF,Yongin City,6125.0,2026-03-01,2026-11-29,32,0,yongincity,False
+MAR,HF,Aalesund,556.0,2012-03-25,2026-03-21,273,273,aalesund,False
+MAR,HF,Bodo/Glimt,569.0,2014-03-30,2025-11-30,330,330,bodoglimt,False
+MAR,HF,Brann,562.0,2012-03-25,2026-03-22,365,365,brann,False
+MAR,HF,Bryne,4400.0,2025-03-30,2025-11-30,30,30,bryne,False
+MAR,HF,CODM Meknès,1367.0,2024-08-31,2026-07-05,60,0,codmmeknes,False
+MAR,HF,CR Khemis Zemamra,1368.0,2019-09-15,2026-07-05,150,0,crkhemiszemamra,False
+MAR,HF,Chabab Atl. Khenifra,4533.0,2016-08-27,2018-05-20,60,0,chababatlkhenifra,False
+MAR,HF,Chabab Mohammédia,1371.0,2020-12-04,2025-05-12,150,0,chababmohammedia,False
+MAR,HF,Chabab RIF Hoceima,4535.0,2016-08-27,2019-06-09,90,0,chababrifhoceima,False
+MAR,HF,Difaa EL Jadida,1369.0,2016-08-27,2026-07-05,270,0,difaaeljadida,False
+MAR,HF,FAR Rabat,1372.0,2016-08-26,2026-07-05,300,0,farrabat,False
+MAR,HF,FUS Rabat,1364.0,2016-10-22,2026-07-05,300,0,fusrabat,False
+MAR,HF,Fredrikstad,4397.0,2012-03-25,2026-03-22,92,92,fredrikstad,False
+MAR,HF,Ham-Kam,574.0,2022-04-02,2023-09-03,50,50,hamkam,True
+MAR,HF,HamKam,576.0,2023-09-17,2026-03-14,71,71,hamkam,True
+MAR,HF,Hassania Agadir,1365.0,2016-08-26,2026-07-05,302,0,hassaniaagadir,False
+MAR,HF,Haugesund,560.0,2012-03-25,2025-11-30,422,422,haugesund,False
+MAR,HF,Honefoss,551.0,2012-03-24,2013-11-10,60,60,honefoss,False
+MAR,HF,Ittihad Tanger,1366.0,2016-08-27,2026-07-05,300,0,ittihadtanger,False
+MAR,HF,KAC Kenitra,4536.0,2016-08-28,2017-05-26,30,0,kackenitra,False
+MAR,HF,KFUM Oslo,4398.0,2024-04-02,2026-03-22,62,62,kfumoslo,False
+MAR,HF,Kasba Tadla,4537.0,2016-08-27,2017-05-26,30,0,kasbatadla,False
+MAR,HF,Kawkab Marrakech,4534.0,2016-08-28,2026-07-05,120,0,kawkabmarrakech,False
+MAR,HF,Kongsvinger,4396.0,2022-11-16,2022-11-19,2,2,kongsvinger,False
+MAR,HF,Kristiansund,573.0,2017-04-01,2026-03-15,243,243,kristiansund,False
+MAR,HF,Lillestrom,552.0,2012-03-24,2026-03-15,363,363,lillestrom,False
+MAR,HF,Maghreb Fès,1359.0,2020-12-04,2026-07-05,180,0,maghrebfes,False
+MAR,HF,Mjondalen,4394.0,2014-11-23,2021-12-12,122,122,mjondalen,False
+MAR,HF,Moghreb Tetouan,1361.0,2016-08-28,2025-05-11,240,0,moghrebtetouan,False
+MAR,HF,Molde,549.0,2012-03-23,2026-03-21,422,422,molde,False
+MAR,HF,Moss,4399.0,2024-12-05,2024-12-08,2,2,moss,False
+MAR,HF,Mouloudia Oujda,1375.0,2018-08-25,2024-06-14,180,0,mouloudiaoujda,False
+MAR,HF,Odd,553.0,2012-03-25,2024-12-01,390,390,odd,False
+MAR,HF,Olympique Dcheïra,1373.0,2025-05-24,2026-07-05,32,0,olympiquedcheira,False
+MAR,HF,Olympique Khouribga,1609.0,2016-09-17,2023-06-23,180,0,olympiquekhouribga,False
+MAR,HF,Olympique Safi,1362.0,2016-08-27,2026-07-05,300,0,olympiquesafi,False
+MAR,HF,Racing de Casablanca,4538.0,2017-09-08,2018-05-20,30,0,racingdecasablanca,False
+MAR,HF,Raja Beni Mellal,1374.0,2019-09-22,2025-05-31,32,0,rajabenimellal,False
+MAR,HF,Raja Casablanca,1357.0,2016-08-28,2026-07-05,300,0,rajacasablanca,False
+MAR,HF,Ranheim,4393.0,2013-11-13,2019-12-01,64,64,ranheim,False
+MAR,HF,Rapide Oued ZEM,1610.0,2017-09-08,2022-07-03,150,0,rapideouedzem,False
+MAR,HF,Renaissance Berkane,1358.0,2016-09-18,2026-07-05,300,0,renaissanceberkane,False
+MAR,HF,Riadi Salmi,1370.0,2021-09-15,2025-05-30,122,0,riadisalmi,False
+MAR,HF,Rosenborg,561.0,2012-03-25,2026-03-22,422,422,rosenborg,False
+MAR,HF,Sandefjord,571.0,2015-04-06,2026-03-22,274,274,sandefjord,False
+MAR,HF,Sandnes,563.0,2012-03-26,2014-11-09,92,92,sandnes,False
+MAR,HF,Sarpsborg 08,566.0,2013-03-17,2026-03-22,393,393,sarpsborg08,False
+MAR,HF,Sogndal,4392.0,2012-03-25,2017-12-02,152,152,sogndal,False
+MAR,HF,Stabaek,555.0,2012-03-25,2023-12-03,303,303,stabaek,False
+MAR,HF,Start,4391.0,2013-03-17,2026-03-21,186,186,start,False
+MAR,HF,Stromsgodset,550.0,2012-03-23,2025-11-30,420,420,stromsgodset,False
+MAR,HF,Tromso,557.0,2012-03-25,2026-03-22,362,362,tromso,False
+MAR,HF,UTS Rabat,1363.0,2022-09-02,2026-07-05,120,0,utsrabat,False
+MAR,HF,Ull/Kisa,565.0,2012-11-21,2012-11-24,2,2,ullkisa,False
+MAR,HF,Valerenga,559.0,2012-03-25,2026-03-22,394,394,valerenga,False
+MAR,HF,Viking,564.0,2012-03-26,2026-03-21,392,392,viking,False
+MAR,HF,Wydad AC,1360.0,2016-10-01,2026-07-05,300,0,wydadac,False
+MAR,HF,Yacoub El Mansour,4539.0,2025-09-13,2026-07-05,30,0,yacoubelmansour,False
+MAR,HF,Youssoufia Berrechid,1376.0,2018-08-26,2024-06-14,150,0,youssoufiaberrechid,False
+MAR,HF,jerv,4395.0,2015-11-21,2022-11-13,35,35,jerv,False
+MEX,FD,Atl. San Luis,,2012-07-21,2026-11-20,299,0,atlsanluis,False
+MEX,FD,Atlante,,2012-07-22,2026-11-20,85,0,atlante,False
+MEX,FD,Atlas,,2012-07-21,2026-11-28,521,0,atlas,False
+MEX,FD,Chiapas,,2012-07-20,2017-05-06,174,0,chiapas,False
+MEX,FD,Club America,,2012-07-21,2026-11-28,600,0,clubamerica,False
+MEX,FD,Club Leon,,2012-07-21,2026-11-29,546,0,clubleon,False
+MEX,FD,Club Tijuana,,2012-07-20,2026-11-20,514,0,clubtijuana,False
+MEX,FD,Cruz Azul,,2012-07-21,2026-12-10,556,0,cruzazul,False
+MEX,FD,Dorados de Sinaloa,,2015-07-25,2016-05-07,34,0,doradosdesinaloa,False
+MEX,FD,Guadalajara Chivas,,2012-07-22,2026-12-10,538,0,guadalajarachivas,False
+MEX,FD,Juarez,,2019-07-19,2026-11-20,254,0,juarez,False
+MEX,FD,Leones Negros,,2014-07-19,2015-05-09,34,0,leonesnegros,False
+MEX,FD,Lobos BUAP,,2017-07-22,2019-05-05,68,0,lobosbuap,False
+MEX,FD,Mazatlan FC,,2020-07-27,2026-04-25,206,0,mazatlanfc,False
+MEX,FD,Monarcas,,2012-07-21,2020-03-13,286,0,monarcas,False
+MEX,FD,Monterrey,,2012-07-21,2026-12-06,566,0,monterrey,False
+MEX,FD,Necaxa,,2016-07-16,2026-11-22,368,0,necaxa,False
+MEX,FD,Pachuca,,2012-07-22,2026-11-29,544,0,pachuca,False
+MEX,FD,Puebla,,2012-07-20,2026-11-20,508,0,puebla,False
+MEX,FD,Queretaro,,2012-07-21,2026-11-22,501,0,queretaro,False
+MEX,FD,Santos Laguna,,2012-07-21,2026-11-21,537,0,santoslaguna,False
+MEX,FD,Tigres UANL,,2012-07-20,2026-11-21,581,0,tigresuanl,False
+MEX,FD,Toluca,,2012-07-22,2026-12-05,559,0,toluca,False
+MEX,FD,UNAM Pumas,,2012-07-21,2026-11-21,537,0,unampumas,False
+MEX,FD,Veracruz,,2013-07-20,2019-11-23,226,0,veracruz,False
+MEX,HF,Atl. San Luis,535.0,2012-07-21,2026-11-20,320,55,atlsanluis,False
+MEX,HF,Atlante,540.0,2012-07-22,2014-04-26,68,68,atlante,False
+MEX,HF,Atlante FC,100002312.0,2026-07-16,2026-11-20,17,0,atlantefc,False
+MEX,HF,Atlas,536.0,2012-07-21,2026-11-20,541,164,atlas,False
+MEX,HF,Chiapas,524.0,2012-07-20,2017-05-06,174,174,chiapas,False
+MEX,HF,Club America,533.0,2012-07-21,2026-11-21,608,180,clubamerica,False
+MEX,HF,Club Leon,531.0,2012-07-20,2026-11-21,565,179,clubleon,False
+MEX,HF,Club Tijuana,526.0,2012-07-20,2026-11-20,526,156,clubtijuana,False
+MEX,HF,Cruz Azul,528.0,2012-07-20,2026-11-22,569,166,cruzazul,False
+MEX,HF,Dorados de Sinaloa,544.0,2015-07-25,2016-05-07,34,34,doradosdesinaloa,False
+MEX,HF,Guadalajara Chivas,539.0,2012-07-21,2026-11-22,557,168,guadalajarachivas,False
+MEX,HF,Jaguares de Chiapas,4389.0,2016-07-16,2017-05-06,34,0,jaguaresdechiapas,False
+MEX,HF,Juarez,547.0,2019-07-19,2026-11-20,270,15,juarez,False
+MEX,HF,Leones Negros,543.0,2014-07-19,2015-05-09,34,34,leonesnegros,False
+MEX,HF,Lobos Buap,4390.0,2017-07-22,2019-05-05,72,4,lobosbuap,False
+MEX,HF,Mazatlan FC,548.0,2020-07-27,2026-04-25,216,10,mazatlanfc,False
+MEX,HF,Monarcas,4387.0,2012-07-20,2020-03-13,290,148,monarcas,False
+MEX,HF,Monterrey,532.0,2012-07-21,2026-11-21,576,166,monterrey,False
+MEX,HF,Necaxa,545.0,2016-07-16,2026-11-22,388,20,necaxa,False
+MEX,HF,Pachuca,541.0,2012-07-22,2026-11-21,570,181,pachuca,False
+MEX,HF,Puebla,527.0,2012-07-20,2026-11-20,538,168,puebla,False
+MEX,HF,Queretaro,530.0,2012-07-20,2026-11-22,530,173,queretaro,False
+MEX,HF,Santos Laguna,534.0,2012-07-21,2026-11-21,582,201,santoslaguna,False
+MEX,HF,Tigres UANL,525.0,2012-07-20,2026-11-21,597,172,tigresuanl,False
+MEX,HF,Toluca,538.0,2012-07-21,2026-11-21,567,170,toluca,False
+MEX,HF,UNAM Pumas,537.0,2012-07-21,2026-11-21,551,162,unampumas,False
+MEX,HF,Veracruz,4388.0,2013-07-20,2019-11-23,238,118,veracruz,False
+NZ,HF,Auckland City,3013.0,2022-10-01,2025-12-06,37,0,aucklandcity,False
+NZ,HF,Auckland FC 2,100026722.0,2025-09-27,2025-12-07,10,0,aucklandfc2,False
+NZ,HF,Auckland United,100020649.0,2022-10-02,2025-12-07,28,0,aucklandunited,False
+NZ,HF,Birkenhead United,100020650.0,2022-10-02,2025-12-07,28,0,birkenheadunited,False
+NZ,HF,Cashmere Technical,100020651.0,2022-10-01,2024-11-23,27,0,cashmeretechnical,False
+NZ,HF,Christchurch United,100020652.0,2022-10-02,2025-11-29,28,0,christchurchunited,False
+NZ,HF,Coastal Spirit,100020660.0,2024-09-28,2025-12-06,19,0,coastalspirit,False
+NZ,HF,Eastern Suburbs,100013977.0,2023-09-24,2024-11-24,18,0,easternsuburbs,False
+NZ,HF,Manurewa,100021123.0,2023-09-24,2023-11-18,9,0,manurewa,False
+NZ,HF,Melville United,100020653.0,2022-10-02,2022-11-26,9,0,melvilleunited,False
+NZ,HF,Miramar,1051.0,2025-09-27,2025-12-06,10,0,miramar,True
+NZ,HF,Miramar,100020672.0,2022-10-01,2022-11-27,9,0,miramar,True
+NZ,HF,Napier City Rovers,100020642.0,2022-10-01,2024-11-23,27,0,napiercityrovers,False
+NZ,HF,Petone,100020644.0,2023-09-24,2023-11-18,9,0,petone,False
+NZ,HF,Wellington Olympic,100020646.0,2022-10-01,2025-12-06,37,0,wellingtonolympic,False
+NZ,HF,Wellington Phoenix II,100002535.0,2022-10-01,2025-12-07,37,0,wellingtonphoenixii,False
+NZ,HF,Western Springs,100020659.0,2024-09-29,2025-12-07,19,0,westernsprings,False
+NZ,HF,Western Suburbs,100020648.0,2024-09-29,2025-12-07,19,0,westernsuburbs,False
+PAR,HF,12 de Octubre,1037.0,2020-01-19,2022-07-03,62,0,12deoctubre,False
+PAR,HF,2 de Mayo,1026.0,2024-01-20,2026-05-22,66,0,2demayo,False
+PAR,HF,3 de Febrero,4598.0,2018-02-04,2018-06-10,22,0,3defebrero,False
+PAR,HF,Atlético Tembetary,4600.0,2025-01-24,2025-05-31,22,0,atleticotembetary,False
+PAR,HF,Cerro Porteno,1023.0,2016-01-24,2026-05-24,238,0,cerroporteno,False
+PAR,HF,Club Guarani,1027.0,2016-01-23,2026-05-23,238,0,clubguarani,False
+PAR,HF,Club River Plate,1038.0,2016-01-24,2021-05-30,84,0,clubriverplate,False
+PAR,HF,Club Sp. San Lorenzo,1039.0,2019-01-22,2026-05-22,66,0,clubspsanlorenzo,False
+PAR,HF,Deportivo Capiata,4594.0,2016-01-22,2019-05-20,88,0,deportivocapiata,False
+PAR,HF,Deportivo Recoleta,4599.0,2025-01-25,2026-05-23,44,0,deportivorecoleta,False
+PAR,HF,Deportivo Santani,4597.0,2018-02-04,2019-05-17,44,0,deportivosantani,False
+PAR,HF,General Caballero,1031.0,2016-01-22,2025-05-30,110,0,generalcaballero,False
+PAR,HF,General Diaz,1040.0,2016-01-24,2020-10-03,110,0,generaldiaz,False
+PAR,HF,Guairena FC,1036.0,2020-01-18,2023-06-09,84,0,guairenafc,False
+PAR,HF,Independiente F.b.c.,4596.0,2017-02-04,2018-06-08,44,0,independientefbc,False
+PAR,HF,Libertad Asuncion,1028.0,2016-01-30,2026-05-24,238,0,libertadasuncion,False
+PAR,HF,Nacional Asuncion,1034.0,2016-01-23,2026-05-24,238,0,nacionalasuncion,False
+PAR,HF,Olimpia,1029.0,2016-01-23,2026-05-23,238,0,olimpia,False
+PAR,HF,Resistencia,1035.0,2022-02-05,2023-06-11,44,0,resistencia,False
+PAR,HF,Rubio NU,4595.0,2016-01-29,2026-05-24,66,0,rubionu,False
+PAR,HF,SOL DE America,1030.0,2016-01-23,2024-06-06,172,0,soldeamerica,False
+PAR,HF,Sportivo Ameliano,1033.0,2022-02-06,2026-05-24,110,0,sportivoameliano,False
+PAR,HF,Sportivo Luqueno,1025.0,2016-01-24,2026-05-23,216,0,sportivoluqueno,False
+PAR,HF,Sportivo Trinidense,1024.0,2017-02-06,2026-05-24,110,0,sportivotrinidense,False
+PAR,HF,Tacuary,1032.0,2022-02-05,2024-06-06,66,0,tacuary,False
+PER,HF,ADT,1118.0,2022-02-06,2026-11-14,177,0,adt,False
+PER,HF,Academia Cantolao,1130.0,2017-02-04,2023-10-28,247,0,academiacantolao,False
+PER,HF,Alianza Atletico,1126.0,2016-02-07,2026-11-14,290,0,alianzaatletico,False
+PER,HF,Alianza Lima,1123.0,2016-02-07,2026-11-14,410,0,alianzalima,False
+PER,HF,Alianza Universidad,1135.0,2019-02-18,2025-11-23,125,0,alianzauniversidad,False
+PER,HF,Atletico Grau,1125.0,2020-02-01,2026-11-14,205,0,atleticograu,False
+PER,HF,Ayacucho FC,1132.0,2016-02-07,2025-11-23,296,0,ayacuchofc,False
+PER,HF,Carlos A. Mannucci,1119.0,2019-02-16,2024-11-02,194,0,carlosamannucci,False
+PER,HF,Carlos Stein,1133.0,2020-02-02,2022-10-30,66,0,carlosstein,False
+PER,HF,Cesar Vallejo,1124.0,2016-02-06,2024-11-02,239,0,cesarvallejo,False
+PER,HF,Cienciano,1113.0,2020-02-02,2026-11-14,230,0,cienciano,False
+PER,HF,Comerciantes Unidos,1114.0,2016-02-06,2026-11-14,236,0,comerciantesunidos,False
+PER,HF,Cultural Santa Rosa,1115.0,2024-01-29,2026-11-14,105,0,culturalsantarosa,False
+PER,HF,Cusco,1122.0,2020-02-03,2026-11-14,196,0,cusco,False
+PER,HF,Defensor LA Bocana,4681.0,2016-02-06,2016-11-27,44,0,defensorlabocana,False
+PER,HF,Deportivo Binacional,1129.0,2018-02-03,2025-09-14,231,0,deportivobinacional,False
+PER,HF,Deportivo Garcilaso,1112.0,2023-02-04,2026-11-14,141,0,deportivogarcilaso,False
+PER,HF,Deportivo Llacuabamba,1136.0,2020-02-02,2020-11-28,28,0,deportivollacuabamba,False
+PER,HF,Deportivo Municipal,1131.0,2016-02-05,2023-10-28,295,0,deportivomunicipal,False
+PER,HF,FBC Melgar,1121.0,2016-02-05,2026-11-14,408,0,fbcmelgar,False
+PER,HF,FC Cajamarca,4687.0,2026-01-31,2026-11-14,34,0,fccajamarca,False
+PER,HF,Juan Aurich,4680.0,2016-02-06,2017-12-03,88,0,juanaurich,False
+PER,HF,Juan Pablo II College,4685.0,2025-02-09,2026-11-14,70,0,juanpabloiicollege,False
+PER,HF,Molinos El Pirata,4684.0,2019-02-18,2019-11-24,34,0,molinoselpirata,False
+PER,HF,Real Garcilaso,4682.0,2016-02-07,2019-11-24,166,0,realgarcilaso,False
+PER,HF,Sport Boys,1128.0,2018-02-03,2026-11-14,308,0,sportboys,False
+PER,HF,Sport Huancayo,1127.0,2016-02-06,2026-11-14,398,0,sporthuancayo,False
+PER,HF,Sport Rosario,4683.0,2017-02-04,2018-11-23,88,0,sportrosario,False
+PER,HF,Sporting Cristal,1117.0,2016-02-06,2026-11-14,421,0,sportingcristal,False
+PER,HF,U. San Martin,1134.0,2016-02-05,2022-10-30,257,0,usanmartin,False
+PER,HF,UCV Moquegua,4686.0,2026-02-02,2026-11-14,34,0,ucvmoquegua,False
+PER,HF,UTC Cajamarca,1111.0,2016-02-05,2026-11-14,397,0,utccajamarca,False
+PER,HF,Union Comercio,1116.0,2016-02-07,2024-10-31,236,0,unioncomercio,False
+PER,HF,Universitario,1120.0,2016-02-07,2026-11-14,402,0,universitario,False
+QAT,HF,Al Ahli Doha,1552.0,2011-09-17,2026-04-27,324,0,alahlidoha,False
+QAT,HF,Al Kharaitiyat,1558.0,2011-09-18,2026-05-08,216,0,alkharaitiyat,False
+QAT,HF,Al Mesaimeer,4557.0,2015-09-13,2016-04-15,26,0,almesaimeer,False
+QAT,HF,Al Sadd,1550.0,2011-09-18,2026-04-27,346,0,alsadd,False
+QAT,HF,Al Shahaniya,1554.0,2014-09-12,2026-05-08,142,0,alshahaniya,False
+QAT,HF,Al Shamal,1549.0,2014-08-22,2026-04-27,136,0,alshamal,False
+QAT,HF,Al Wakrah,1551.0,2011-09-16,2026-04-27,302,0,alwakrah,False
+QAT,HF,Al-Arabi SC,1553.0,2011-09-17,2026-04-27,346,0,alarabisc,False
+QAT,HF,Al-Duhail SC,1548.0,2011-09-16,2026-04-27,346,0,alduhailsc,False
+QAT,HF,Al-Gharafa,1546.0,2011-09-16,2026-04-27,346,0,algharafa,False
+QAT,HF,Al-Khor,1545.0,2011-09-18,2025-04-18,281,0,alkhor,False
+QAT,HF,Al-Markhiya,1556.0,2017-09-16,2024-04-28,66,0,almarkhiya,False
+QAT,HF,Al-Rayyan SC,1543.0,2011-09-17,2026-04-27,320,0,alrayyansc,False
+QAT,HF,Al-Sailiya,1557.0,2012-09-16,2026-04-27,281,0,alsailiya,False
+QAT,HF,El Jaish SC,4556.0,2011-09-18,2017-04-15,148,0,eljaishsc,False
+QAT,HF,Muaither SC,1555.0,2013-09-13,2024-04-28,74,0,muaithersc,False
+QAT,HF,Qatar SC,1547.0,2011-09-16,2026-04-27,320,0,qatarsc,False
+QAT,HF,UMM Salal,1544.0,2011-09-17,2026-04-27,346,0,ummsalal,False
+RSA,HF,Ajax Cape Town,1684.0,2016-08-23,2024-05-25,98,0,ajaxcapetown,False
+RSA,HF,Amazulu,1670.0,2017-08-19,2026-05-23,270,0,amazulu,False
+RSA,HF,Baroka FC,1686.0,2016-08-23,2024-06-19,184,0,barokafc,False
+RSA,HF,Bidvest Wits,4660.0,2016-08-23,2020-09-05,120,0,bidvestwits,False
+RSA,HF,Black Leopards,1690.0,2018-08-04,2021-06-05,94,0,blackleopards,False
+RSA,HF,Bloem Celtic,1689.0,2016-08-24,2021-06-05,150,0,bloemceltic,False
+RSA,HF,Cape Town ALL Stars,1688.0,2022-05-29,2022-06-11,4,0,capetownallstars,False
+RSA,HF,Cape Town City,1666.0,2016-08-23,2026-06-10,278,0,capetowncity,False
+RSA,HF,Casric Stars,1682.0,2023-05-28,2025-06-30,8,0,casricstars,False
+RSA,HF,Chippa United,1676.0,2016-08-23,2026-05-23,302,0,chippaunited,False
+RSA,HF,Durban City,4662.0,2025-08-10,2026-05-23,30,0,durbancity,False
+RSA,HF,Free State Stars,4659.0,2016-08-23,2019-05-11,90,0,freestatestars,False
+RSA,HF,Golden Arrows,1680.0,2016-08-24,2026-05-23,300,0,goldenarrows,False
+RSA,HF,Highlands Park FC,4658.0,2016-09-13,2020-09-05,90,0,highlandsparkfc,False
+RSA,HF,Kaizer Chiefs,1668.0,2016-08-23,2026-05-23,300,0,kaizerchiefs,False
+RSA,HF,Magesi,1678.0,2024-09-18,2026-06-13,64,0,magesi,False
+RSA,HF,Mamelodi Sundowns,1673.0,2016-09-14,2026-05-12,300,0,mamelodisundowns,False
+RSA,HF,Maritzburg Utd,1687.0,2016-08-24,2023-06-14,214,0,maritzburgutd,False
+RSA,HF,Marumo Gallants,1667.0,2020-09-06,2026-05-23,154,0,marumogallants,False
+RSA,HF,Milford FC,100022234.0,2026-05-26,2026-06-13,4,0,milfordfc,False
+RSA,HF,Moroka Swallows,1683.0,2020-10-25,2024-05-25,124,0,morokaswallows,False
+RSA,HF,Orbit College,1681.0,2025-06-11,2026-05-23,34,0,orbitcollege,False
+RSA,HF,Orlando Pirates,1675.0,2016-08-24,2026-05-23,300,0,orlandopirates,False
+RSA,HF,Platinum Stars,4661.0,2016-08-24,2018-05-12,60,0,platinumstars,False
+RSA,HF,Polokwane City,1669.0,2016-08-23,2026-05-16,210,0,polokwanecity,False
+RSA,HF,Richards Bay,1671.0,2021-06-19,2026-05-23,126,0,richardsbay,False
+RSA,HF,Royal AM,1665.0,2021-08-22,2025-05-24,120,0,royalam,False
+RSA,HF,Sekhukhune United,1677.0,2021-08-21,2026-05-23,150,0,sekhukhuneunited,False
+RSA,HF,Siwelele,4663.0,2025-08-09,2026-05-23,30,0,siwelele,False
+RSA,HF,Stellenbosch,1679.0,2019-08-03,2026-05-23,210,0,stellenbosch,False
+RSA,HF,Supersport United,1674.0,2016-08-24,2025-05-29,270,0,supersportunited,False
+RSA,HF,TS Galaxy,1672.0,2020-10-25,2026-05-23,180,0,tsgalaxy,False
+RSA,HF,University of Pretoria,1685.0,2022-05-29,2024-06-15,8,0,universityofpretoria,False
+SAU,HF,Abha,932.0,2019-08-23,2024-05-27,154,0,abha,False
+SAU,HF,Al Baten,1502.0,2016-08-13,2023-05-31,172,0,albaten,False
+SAU,HF,Al Khaleej Saihat,927.0,2016-08-12,2026-05-20,158,0,alkhaleejsaihat,False
+SAU,HF,Al Kholood,1356.0,2024-08-24,2026-05-21,68,0,alkholood,False
+SAU,HF,Al Najma,4529.0,2025-08-30,2026-05-20,34,0,alnajma,False
+SAU,HF,Al Okhdood,939.0,2023-08-14,2026-05-21,102,0,alokhdood,False
+SAU,HF,Al Orubah,1354.0,2024-08-23,2025-05-26,34,0,alorubah,False
+SAU,HF,Al Riyadh,930.0,2023-08-13,2026-05-21,102,0,alriyadh,False
+SAU,HF,Al Shabab,938.0,2016-08-11,2026-05-20,304,0,alshabab,False
+SAU,HF,Al Taawon,929.0,2016-08-12,2026-05-21,304,0,altaawon,False
+SAU,HF,Al Taee,924.0,2021-08-14,2024-05-27,94,0,altaee,False
+SAU,HF,Al Wehda Club,931.0,2016-08-12,2025-05-26,214,0,alwehdaclub,False
+SAU,HF,Al-Adalah,1501.0,2019-08-22,2023-05-31,60,0,aladalah,False
+SAU,HF,Al-Ahli Jeddah,922.0,2016-08-14,2026-05-20,274,0,alahlijeddah,False
+SAU,HF,Al-Ain,1504.0,2020-10-17,2021-05-30,30,0,alain,False
+SAU,HF,Al-Ettifaq,936.0,2016-08-14,2026-05-21,304,0,alettifaq,False
+SAU,HF,Al-Faisaly FC,1503.0,2016-08-12,2022-06-27,172,0,alfaisalyfc,False
+SAU,HF,Al-Fateh,928.0,2016-08-12,2026-05-21,304,0,alfateh,False
+SAU,HF,Al-Fayha,926.0,2017-08-10,2026-05-21,248,0,alfayha,False
+SAU,HF,Al-Hazm,923.0,2018-08-30,2026-05-21,158,0,alhazm,False
+SAU,HF,Al-Hilal Saudi FC,933.0,2016-08-13,2026-05-21,304,0,alhilalsaudifc,False
+SAU,HF,Al-Ittihad FC,935.0,2016-08-11,2026-05-21,304,0,alittihadfc,False
+SAU,HF,Al-Nassr,937.0,2016-08-12,2026-05-21,304,0,alnassr,False
+SAU,HF,Al-Qadisiyah FC,1355.0,2016-08-11,2026-05-21,180,0,alqadisiyahfc,False
+SAU,HF,Al-Raed,934.0,2016-08-11,2025-05-26,270,0,alraed,False
+SAU,HF,Damac,925.0,2019-08-22,2026-05-21,222,0,damac,False
+SAU,HF,NEOM,4528.0,2025-08-28,2026-05-21,34,0,neom,False
+SAU,HF,Ohod,4527.0,2017-08-12,2019-05-16,56,0,ohod,False
+THA,HF,Air Force Central FC,100002790.0,2014-02-23,2018-10-07,72,0,airforcecentralfc,False
+THA,HF,Army United,100002779.0,2012-03-18,2016-10-30,174,0,armyunited,False
+THA,HF,Ayutthaya FC,6034.0,2025-08-17,2026-05-10,30,0,ayutthayafc,False
+THA,HF,BG Pathum United,6024.0,2012-03-17,2026-05-10,422,0,bgpathumunited,False
+THA,HF,Bangkok United,6035.0,2013-03-02,2026-05-10,418,0,bangkokunited,False
+THA,HF,Bbcu,100002778.0,2012-03-18,2016-10-30,68,0,bbcu,False
+THA,HF,Buriram United,6028.0,2012-03-17,2026-05-10,452,0,buriramunited,False
+THA,HF,Chainat,100002781.0,2012-03-18,2019-10-26,238,0,chainat,False
+THA,HF,Chiangmai FC,100002793.0,2019-02-23,2019-10-26,30,0,chiangmaifc,False
+THA,HF,Chiangmai United,100002863.0,2021-09-04,2022-05-04,30,0,chiangmaiunited,False
+THA,HF,Chiangrai United,6032.0,2012-03-17,2026-05-10,452,0,chiangraiunited,False
+THA,HF,Chonburi FC,6026.0,2012-03-17,2026-05-10,422,0,chonburifc,False
+THA,HF,Kanchanaburi,6022.0,2025-08-15,2026-05-10,30,0,kanchanaburi,False
+THA,HF,Khon Kaen United,6039.0,2021-09-04,2025-04-27,120,0,khonkaenunited,False
+THA,HF,Lampang FC,100002801.0,2022-08-13,2023-05-12,30,0,lampangfc,False
+THA,HF,Lamphun Warrior,6027.0,2022-08-14,2026-05-10,120,0,lamphunwarrior,False
+THA,HF,Muangthong United,6029.0,2012-03-17,2026-05-10,452,0,muangthongunited,False
+THA,HF,Nakhon Pathom,6038.0,2023-08-11,2025-04-30,60,0,nakhonpathom,False
+THA,HF,Nakhon Ratchasima FC,6025.0,2015-02-15,2026-05-10,316,0,nakhonratchasimafc,False
+THA,HF,Navy FC,100002774.0,2015-02-14,2018-10-07,136,0,navyfc,False
+THA,HF,Nong Bua Pitchaya,6037.0,2021-09-03,2025-04-30,90,0,nongbuapitchaya,False
+THA,HF,PTT Rayong,100002792.0,2014-02-23,2019-10-26,68,0,pttrayong,False
+THA,HF,Pattaya United,100002782.0,2012-03-17,2022-05-04,260,0,pattayaunited,False
+THA,HF,Police Tero,6040.0,2012-03-17,2024-05-26,362,0,policetero,False
+THA,HF,Police United,100013274.0,2012-03-18,2014-11-02,106,0,policeunited,False
+THA,HF,Port FC,6033.0,2012-03-17,2026-05-10,384,0,portfc,False
+THA,HF,Prachuap,6023.0,2018-02-11,2026-05-10,244,0,prachuap,False
+THA,HF,Ratchaburi,6021.0,2013-03-02,2026-05-10,418,0,ratchaburi,False
+THA,HF,Rayong FC,6036.0,2020-02-16,2026-05-10,90,0,rayongfc,False
+THA,HF,Samut Songkhram,100006596.0,2012-03-17,2014-11-02,106,0,samutsongkhram,False
+THA,HF,Saraburi,100013271.0,2015-02-13,2015-12-13,34,0,saraburi,False
+THA,HF,Sisaket,100002777.0,2012-03-17,2017-11-18,208,0,sisaket,False
+THA,HF,Songkhla United,100013273.0,2012-03-18,2014-11-02,106,0,songkhlaunited,False
+THA,HF,Sukhothai FC,6030.0,2016-03-05,2026-05-10,282,0,sukhothaifc,False
+THA,HF,Super Power,100002784.0,2012-03-18,2017-11-18,208,0,superpower,False
+THA,HF,Suphanburi,100002785.0,2013-03-03,2022-05-04,298,0,suphanburi,False
+THA,HF,TOT,100013272.0,2012-03-18,2015-12-13,140,0,tot,False
+THA,HF,TTM Chiangmai,100013275.0,2012-03-18,2012-10-28,34,0,ttmchiangmai,False
+THA,HF,Thai Honda FC,100002787.0,2017-02-11,2017-11-18,34,0,thaihondafc,False
+THA,HF,Trat FC,6041.0,2019-02-22,2024-05-26,90,0,tratfc,False
+THA,HF,Ubon UMT,100002788.0,2017-02-11,2018-10-07,68,0,ubonumt,False
+THA,HF,Uthai Thani,6031.0,2023-08-12,2026-05-10,90,0,uthaithani,False
+TUN,HF,AS Gabes,1701.0,2011-11-05,2026-05-13,200,0,asgabes,False
+TUN,HF,AS Marsa,1707.0,2023-08-19,2026-05-12,57,0,asmarsa,False
+TUN,HF,AS Rejiche,1709.0,2020-12-06,2023-02-08,55,0,asrejiche,False
+TUN,HF,AS Soliman,1694.0,2019-08-24,2026-05-14,178,0,assoliman,False
+TUN,HF,Béni-Khalled,100013349.0,2011-11-04,2012-09-30,30,0,benikhalled,False
+TUN,HF,CA Bizertin,1703.0,2011-11-04,2026-05-13,391,0,cabizertin,False
+TUN,HF,CO Medenine,4705.0,2017-08-15,2018-05-10,26,0,comedenine,False
+TUN,HF,CS Chebba,1711.0,2019-08-28,2023-02-08,54,0,cschebba,False
+TUN,HF,CS Hammam-Lif,1712.0,2011-11-22,2022-04-18,228,0,cshammamlif,False
+TUN,HF,CS Sfaxien,1702.0,2011-11-20,2026-05-14,402,0,cssfaxien,False
+TUN,HF,Club Africain,1706.0,2011-11-04,2026-05-14,402,0,clubafricain,False
+TUN,HF,Djerba,4703.0,2014-08-13,2015-06-02,30,0,djerba,False
+TUN,HF,EGS Gafsa,1696.0,2011-11-16,2025-05-14,191,0,egsgafsa,False
+TUN,HF,EO Sidi Bouzid,1710.0,2015-09-12,2023-05-27,68,0,eosidibouzid,False
+TUN,HF,ES Hammam-Sousse,1708.0,2011-11-04,2023-05-27,88,0,eshammamsousse,False
+TUN,HF,ES Metlaoui,1693.0,2013-09-15,2026-05-14,348,0,esmetlaoui,False
+TUN,HF,ES Sahel,1699.0,2011-11-04,2026-05-14,402,0,essahel,False
+TUN,HF,ES Tunis,1691.0,2011-11-16,2026-05-14,402,0,estunis,False
+TUN,HF,ES Zarzis,1697.0,2011-11-05,2026-05-13,239,0,eszarzis,False
+TUN,HF,Grombalia Sports,4701.0,2013-09-15,2014-05-13,30,0,grombaliasports,False
+TUN,HF,JS Kairouanaise,1713.0,2011-11-05,2026-05-14,296,0,jskairouanaise,False
+TUN,HF,Jeunesse Sportive Omrane,1695.0,2024-09-01,2026-05-12,60,0,jeunessesportiveomrane,False
+TUN,HF,Kasserine,4704.0,2015-09-13,2016-06-12,30,0,kasserine,False
+TUN,HF,Kosovo U19,3032.0,2011-11-04,2017-05-21,162,0,kosovou19,False
+TUN,HF,LPS Tozeur,4702.0,2013-09-15,2014-05-13,30,0,lpstozeur,False
+TUN,HF,Olympique Béja,1700.0,2011-11-05,2026-05-14,248,0,olympiquebeja,False
+TUN,HF,Olympique du Kef,4699.0,2012-11-10,2013-04-14,14,0,olympiquedukef,False
+TUN,HF,Stade Gabesien,4700.0,2012-11-10,2019-06-15,184,0,stadegabesien,False
+TUN,HF,Stade Tunisien,1698.0,2011-11-04,2026-05-13,344,0,stadetunisien,False
+TUN,HF,US Ben Guerdane,1705.0,2015-09-13,2026-05-14,296,0,usbenguerdane,False
+TUN,HF,US Monastirienne,1704.0,2011-11-04,2026-05-14,342,0,usmonastirienne,False
+TUN,HF,US Tataouine,1692.0,2016-09-18,2025-05-14,205,0,ustataouine,False
+UAE,HF,Ajman,1533.0,2011-10-16,2026-05-15,323,0,ajman,False
+UAE,HF,Al Ain,1530.0,2011-10-16,2026-05-16,375,0,alain,False
+UAE,HF,Al Bataeh,1529.0,2022-09-02,2026-05-16,104,0,albataeh,False
+UAE,HF,Al Fujairah SC,1542.0,2014-09-15,2021-05-15,123,0,alfujairahsc,False
+UAE,HF,Al Nasr,1535.0,2011-10-16,2026-05-15,374,0,alnasr,True
+UAE,HF,Al Nasr,4555.0,2012-11-03,2012-11-03,1,0,alnasr,True
+UAE,HF,Al Shaab,4554.0,2012-09-24,2016-05-08,78,0,alshaab,False
+UAE,HF,Al Urooba,1534.0,2021-08-19,2025-05-24,52,0,alurooba,False
+UAE,HF,Al Wahda FC,1532.0,2011-10-15,2026-05-16,375,0,alwahdafc,False
+UAE,HF,Al-Dhafra,1540.0,2012-09-23,2026-05-16,301,0,aldhafra,False
+UAE,HF,Al-Ittihad Kalba,1524.0,2012-09-24,2026-05-15,279,0,alittihadkalba,False
+UAE,HF,Al-Jazira,1527.0,2011-10-15,2026-05-16,375,0,aljazira,False
+UAE,HF,Al-Wasl FC,1525.0,2011-10-16,2026-05-15,375,0,alwaslfc,False
+UAE,HF,Baniyas SC,1526.0,2011-10-16,2026-05-16,353,0,baniyassc,False
+UAE,HF,Dibba Al Hisn,1536.0,2024-08-24,2025-05-24,26,0,dibbaalhisn,False
+UAE,HF,Dibba Al-Fujairah,1541.0,2012-09-23,2026-05-16,178,0,dibbaalfujairah,False
+UAE,HF,Dubai,4553.0,2011-10-15,2014-05-10,74,0,dubai,False
+UAE,HF,Emirates Club,1539.0,2011-10-15,2024-06-05,226,0,emiratesclub,False
+UAE,HF,Hatta SC,1538.0,2016-09-16,2024-06-02,119,0,hattasc,False
+UAE,HF,Khorfakkan,1531.0,2019-09-19,2026-05-15,175,0,khorfakkan,False
+UAE,HF,Shabab Al Ahli Dubai,1528.0,2011-10-15,2026-05-16,503,0,shababalahlidubai,False
+UAE,HF,Sharjah FC,1537.0,2011-10-16,2026-05-15,349,0,sharjahfc,False
+URU,HF,Albion FC,1061.0,2022-02-06,2026-07-17,43,0,albionfc,False
+URU,HF,Atenas,4609.0,2014-08-16,2018-05-05,29,0,atenas,False
+URU,HF,Atletico Torque,1058.0,2018-02-03,2026-07-20,131,0,atleticotorque,False
+URU,HF,Bella Vista,4607.0,2012-08-26,2012-12-09,15,0,bellavista,False
+URU,HF,Boston River,1044.0,2016-08-31,2026-07-18,198,0,bostonriver,False
+URU,HF,CA River Plate,1046.0,2012-08-25,2025-06-30,237,0,cariverplate,False
+URU,HF,Central Espanol,4605.0,2012-08-26,2026-07-19,36,0,centralespanol,False
+URU,HF,Cerrito,1060.0,2021-05-16,2022-07-25,37,0,cerrito,False
+URU,HF,Cerro,1049.0,2012-08-26,2026-07-19,221,0,cerro,False
+URU,HF,Cerro Largo,1053.0,2012-08-26,2026-07-19,184,0,cerrolargo,False
+URU,HF,Club Nacional,1045.0,2012-08-25,2026-07-17,261,0,clubnacional,False
+URU,HF,Danubio,1042.0,2012-09-01,2026-07-20,243,0,danubio,False
+URU,HF,Defensor Sporting,1055.0,2012-08-25,2026-07-20,244,0,defensorsporting,False
+URU,HF,Deportivo Maldonado,1043.0,2020-02-15,2026-07-18,117,0,deportivomaldonado,False
+URU,HF,El Tanque Sisley,4606.0,2012-08-26,2017-05-14,75,0,eltanquesisley,False
+URU,HF,Fenix,1041.0,2012-08-26,2024-07-27,215,0,fenix,False
+URU,HF,Juventud,4604.0,2012-08-25,2026-07-17,148,0,juventud,False
+URU,HF,La Luz,1059.0,2023-02-05,2023-07-21,22,0,laluz,False
+URU,HF,Liverpool Montevideo,1048.0,2012-09-02,2026-07-20,244,0,liverpoolmontevideo,False
+URU,HF,Miramar,1051.0,2013-08-24,2025-06-28,59,0,miramar,False
+URU,HF,Penarol,1054.0,2012-08-26,2026-07-18,260,0,penarol,False
+URU,HF,Plaza Colonia,1057.0,2015-08-15,2025-06-28,156,0,plazacolonia,False
+URU,HF,Progreso,1052.0,2012-08-26,2026-07-18,139,0,progreso,False
+URU,HF,Racing Montevideo,1047.0,2012-08-26,2026-07-19,206,0,racingmontevideo,False
+URU,HF,Rampla Juniors,1056.0,2014-08-17,2024-07-28,96,0,ramplajuniors,False
+URU,HF,Rentistas,1062.0,2013-08-24,2022-07-26,98,0,rentistas,False
+URU,HF,SUD America,1064.0,2013-08-18,2021-08-22,90,0,sudamerica,False
+URU,HF,Tacuarembo,4608.0,2014-08-16,2014-12-06,15,0,tacuarembo,False
+URU,HF,Villa Espanola,1063.0,2016-08-28,2021-08-22,30,0,villaespanola,False
+URU,HF,Villa Teresa,4610.0,2015-08-15,2015-12-05,15,0,villateresa,False
+URU,HF,Wanderers,1050.0,2012-08-26,2026-07-17,258,0,wanderers,False
+USA,FD,Atlanta Utd,,2017-03-05,2026-11-07,347,0,atlantautd,False
+USA,FD,Austin FC,,2021-04-17,2026-11-07,209,0,austinfc,False
+USA,FD,CF Montreal,,2012-03-10,2026-11-07,513,0,cfmontreal,False
+USA,FD,Charlotte,,2022-02-26,2026-12-06,180,0,charlotte,False
+USA,FD,Chicago Fire,,2012-03-17,2026-11-28,506,0,chicagofire,False
+USA,FD,Chivas USA,,2012-03-11,2014-10-26,102,0,chivasusa,False
+USA,FD,Colorado Rapids,,2012-03-10,2026-11-07,503,0,coloradorapids,False
+USA,FD,Columbus Crew,,2012-03-10,2026-12-05,533,0,columbuscrew,False
+USA,FD,DC United,,2012-03-10,2026-11-07,511,0,dcunited,False
+USA,FD,FC Cincinnati,,2019-03-02,2026-12-06,279,0,fccincinnati,False
+USA,FD,FC Dallas,,2012-03-11,2026-12-06,521,0,fcdallas,False
+USA,FD,Houston Dynamo,,2012-03-11,2026-12-02,525,0,houstondynamo,False
+USA,FD,Inter Miami,,2020-03-01,2026-11-27,240,0,intermiami,False
+USA,FD,Los Angeles FC,,2018-03-04,2026-12-02,318,0,losangelesfc,False
+USA,FD,Los Angeles Galaxy,,2012-03-10,2026-11-07,524,0,losangelesgalaxy,False
+USA,FD,Minnesota United,,2017-03-03,2026-11-07,343,0,minnesotaunited,False
+USA,FD,Nashville SC,,2020-02-29,2026-11-28,240,0,nashvillesc,False
+USA,FD,New England Revolution,,2012-03-10,2026-12-05,520,0,newenglandrevolution,False
+USA,FD,New York City,,2015-03-08,2026-11-07,424,0,newyorkcity,False
+USA,FD,New York Red Bulls,,2012-03-11,2026-11-07,533,0,newyorkredbulls,False
+USA,FD,Orlando City,,2015-03-08,2026-11-19,415,0,orlandocity,False
+USA,FD,Philadelphia Union,,2012-03-12,2026-12-02,522,0,philadelphiaunion,False
+USA,FD,Portland Timbers,,2012-03-12,2026-11-28,534,0,portlandtimbers,False
+USA,FD,Real Salt Lake,,2012-03-10,2026-11-27,527,0,realsaltlake,False
+USA,FD,San Diego FC,,2025-02-23,2026-11-07,73,0,sandiegofc,False
+USA,FD,San Jose Earthquakes,,2012-03-10,2026-12-06,510,0,sanjoseearthquakes,False
+USA,FD,Seattle Sounders,,2012-03-17,2026-11-19,547,0,seattlesounders,False
+USA,FD,Sporting Kansas City,,2012-03-10,2026-11-07,522,0,sportingkansascity,False
+USA,FD,St. Louis City,,2023-02-25,2026-12-06,142,0,stlouiscity,False
+USA,FD,Toronto FC,,2012-03-17,2026-11-07,517,0,torontofc,False
+USA,FD,Vancouver Whitecaps,,2012-03-10,2026-12-06,522,0,vancouverwhitecaps,False
+USA,HF,Atlanta Utd,483.0,2017-03-05,2026-11-07,476,129,atlantautd,False
+USA,HF,Austin FC,488.0,2021-04-16,2026-11-07,232,23,austinfc,False
+USA,HF,CF Montreal,464.0,2012-03-09,2026-11-07,739,226,cfmontreal,False
+USA,HF,Charlotte,489.0,2022-02-26,2026-11-07,257,80,charlotte,False
+USA,HF,Chicago Fire,477.0,2012-03-17,2026-11-07,621,117,chicagofire,False
+USA,HF,Chivas USA,4372.0,2012-03-11,2014-10-26,120,18,chivasusa,False
+USA,HF,Colorado Rapids,461.0,2012-03-10,2026-11-07,564,60,coloradorapids,False
+USA,HF,Columbus Crew,462.0,2012-03-10,2026-11-07,784,253,columbuscrew,False
+USA,HF,DC United,465.0,2012-03-10,2026-11-07,731,220,dcunited,False
+USA,HF,FC Cincinnati,485.0,2019-03-02,2026-11-07,403,127,fccincinnati,False
+USA,HF,FC Dallas,471.0,2012-03-11,2026-11-07,587,70,fcdallas,False
+USA,HF,Houston Dynamo,474.0,2012-03-11,2026-11-07,586,63,houstondynamo,False
+USA,HF,Inter Miami,487.0,2020-03-01,2026-11-07,326,88,intermiami,False
+USA,HF,Los Angeles FC,484.0,2018-03-04,2026-11-07,351,36,losangelesfc,False
+USA,HF,Los Angeles Galaxy,467.0,2012-03-10,2026-11-07,592,67,losangelesgalaxy,False
+USA,HF,Minnesota United,482.0,2017-03-03,2026-11-07,370,26,minnesotaunited,False
+USA,HF,Nashville SC,486.0,2020-02-29,2026-11-07,292,53,nashvillesc,False
+USA,HF,New England Revolution,470.0,2012-03-10,2026-11-07,777,260,newenglandrevolution,False
+USA,HF,New York City,481.0,2015-03-08,2026-11-07,578,154,newyorkcity,False
+USA,HF,New York Red Bulls,472.0,2012-03-11,2026-11-07,756,221,newyorkredbulls,False
+USA,HF,Orlando City,480.0,2015-03-08,2026-11-07,597,182,orlandocity,False
+USA,HF,Philadelphia Union,476.0,2012-03-12,2026-11-07,750,230,philadelphiaunion,False
+USA,HF,Portland Timbers,475.0,2012-03-12,2026-11-07,593,61,portlandtimbers,False
+USA,HF,Real Salt Lake,468.0,2012-03-10,2026-11-07,578,53,realsaltlake,False
+USA,HF,San Diego,4373.0,2025-02-23,2026-11-07,73,0,sandiego,False
+USA,HF,San Diego FC,491.0,2025-02-23,2026-03-21,44,44,sandiegofc,False
+USA,HF,San Jose Earthquakes,469.0,2012-03-10,2026-11-07,568,62,sanjoseearthquakes,False
+USA,HF,Seattle Sounders,478.0,2012-03-17,2026-11-07,604,57,seattlesounders,False
+USA,HF,Sporting Kansas City,466.0,2012-03-10,2026-11-07,597,74,sportingkansascity,False
+USA,HF,St. Louis City,490.0,2023-02-25,2026-11-07,152,13,stlouiscity,False
+USA,HF,Toronto FC,479.0,2012-03-17,2026-11-07,722,205,torontofc,False
+USA,HF,Vancouver Whitecaps,463.0,2012-03-09,2026-11-07,556,176,vancouverwhitecaps,False
+USA,HF,Whitecaps,4371.0,2012-03-10,2015-11-08,140,0,whitecaps,False
+USL,HF,Atlanta United II,1742.0,2018-03-24,2022-10-15,150,0,atlantaunitedii,False
+USL,HF,Atlanta Utd,483.0,2017-03-05,2026-03-20,318,318,atlantautd,False
+USL,HF,Austin Aztex,4749.0,2015-03-28,2015-09-20,28,0,austinaztex,False
+USL,HF,Austin Bold,1748.0,2019-03-09,2021-10-30,84,0,austinbold,False
+USL,HF,Austin FC,488.0,2021-04-16,2026-03-21,180,180,austinfc,False
+USL,HF,Birmingham Legion,1727.0,2019-03-10,2026-10-24,251,0,birminghamlegion,False
+USL,HF,Brooklyn,5896.0,2026-03-08,2026-10-24,30,0,brooklyn,False
+USL,HF,CF Montreal,464.0,2012-03-09,2026-03-21,484,484,cfmontreal,False
+USL,HF,Charleston Battery,1715.0,2015-03-21,2026-10-24,385,0,charlestonbattery,False
+USL,HF,Charlotte,489.0,2022-02-25,2026-03-20,148,148,charlotte,False
+USL,HF,Charlotte Independence,1745.0,2015-03-27,2021-11-13,211,0,charlotteindependence,False
+USL,HF,Chicago Fire,477.0,2012-03-16,2026-03-20,475,475,chicagofire,False
+USL,HF,Chivas USA,4372.0,2012-03-10,2014-10-25,102,102,chivasusa,False
+USL,HF,Colorado Rapids,461.0,2012-03-09,2026-03-21,474,474,coloradorapids,False
+USL,HF,Colorado Springs,1717.0,2015-03-28,2026-10-24,381,0,coloradosprings,False
+USL,HF,Columbus Crew,462.0,2012-03-09,2026-03-20,501,501,columbuscrew,False
+USL,HF,DC United,465.0,2012-03-10,2026-03-20,482,482,dcunited,False
+USL,HF,Detroit City,1735.0,2022-03-12,2026-10-24,168,0,detroitcity,False
+USL,HF,El Paso Locomotive,1718.0,2019-03-09,2026-10-24,253,0,elpasolocomotive,False
+USL,HF,FC Cincinnati,485.0,2016-03-26,2026-03-21,346,246,fccincinnati,False
+USL,HF,FC Dallas,471.0,2012-03-10,2026-03-21,489,489,fcdallas,False
+USL,HF,FC Montréal,4743.0,2015-03-28,2016-09-24,58,0,fcmontreal,False
+USL,HF,FC Tulsa,1736.0,2015-03-28,2026-10-24,374,0,fctulsa,False
+USL,HF,Fresno FC,4755.0,2018-03-17,2019-10-26,69,0,fresnofc,False
+USL,HF,Hartford Athletic,1719.0,2019-03-09,2026-10-24,246,0,hartfordathletic,False
+USL,HF,Houston Dynamo,474.0,2012-03-10,2026-03-21,492,492,houstondynamo,False
+USL,HF,Indy Eleven,1729.0,2018-03-24,2026-10-24,284,0,indyeleven,False
+USL,HF,Inter Miami,487.0,2020-02-29,2026-03-21,209,209,intermiami,False
+USL,HF,Las Vegas Lights,1723.0,2018-03-17,2026-10-24,281,0,lasvegaslights,False
+USL,HF,Lexington,4756.0,2025-03-08,2026-10-24,60,0,lexington,False
+USL,HF,Los Angeles FC,484.0,2018-03-03,2026-03-21,286,286,losangelesfc,False
+USL,HF,Los Angeles Galaxy,467.0,2012-03-10,2026-03-21,495,495,losangelesgalaxy,False
+USL,HF,Loudoun United,1721.0,2019-03-09,2026-10-24,242,0,loudoununited,False
+USL,HF,Louisville City,1734.0,2015-03-28,2026-10-24,400,0,louisvillecity,False
+USL,HF,Memphis 901,1722.0,2019-03-09,2024-11-02,188,0,memphis901,False
+USL,HF,Miami FC,1716.0,2020-03-07,2026-10-17,212,0,miamifc,False
+USL,HF,Minnesota United,482.0,2017-03-03,2026-03-21,314,314,minnesotaunited,False
+USL,HF,Monterey Bay,1732.0,2022-03-12,2026-10-24,162,0,montereybay,False
+USL,HF,Nashville,4754.0,2018-03-17,2019-11-02,71,0,nashville,False
+USL,HF,Nashville SC,486.0,2020-02-29,2026-03-20,209,209,nashvillesc,False
+USL,HF,New England Revolution,470.0,2012-03-10,2026-03-21,486,486,newenglandrevolution,False
+USL,HF,New Mexico United,1724.0,2019-03-09,2026-10-24,253,0,newmexicounited,False
+USL,HF,New York City,481.0,2015-03-07,2026-03-21,395,395,newyorkcity,False
+USL,HF,New York RB II,1741.0,2015-03-28,2022-10-15,253,0,newyorkrbii,False
+USL,HF,New York Red Bulls,472.0,2012-03-10,2026-03-20,504,504,newyorkredbulls,False
+USL,HF,North Carolina,1714.0,2018-03-17,2025-11-08,151,0,northcarolina,False
+USL,HF,OKC Energy,1743.0,2015-03-28,2021-10-30,213,0,okcenergy,False
+USL,HF,Oakland Roots,1728.0,2021-05-08,2026-10-24,199,0,oaklandroots,False
+USL,HF,Orange County SC,1731.0,2015-03-28,2026-10-24,385,0,orangecountysc,False
+USL,HF,Orlando City,480.0,2015-03-07,2026-03-20,385,385,orlandocity,False
+USL,HF,Orlando City II,4752.0,2016-03-26,2017-10-12,63,0,orlandocityii,False
+USL,HF,Ottawa Fury,4753.0,2017-04-01,2019-10-23,100,0,ottawafury,False
+USL,HF,Penn,4748.0,2015-03-28,2018-10-13,124,0,penn,False
+USL,HF,Philadelphia Union,476.0,2012-03-12,2026-03-20,490,490,philadelphiaunion,False
+USL,HF,Philadelphia Union II,1750.0,2016-03-25,2020-10-03,149,0,philadelphiaunionii,False
+USL,HF,Phoenix Rising,1726.0,2015-03-28,2026-10-24,386,0,phoenixrising,False
+USL,HF,Pittsburgh Riverhounds,1725.0,2015-03-28,2026-10-24,380,0,pittsburghriverhounds,False
+USL,HF,Portland Timbers,475.0,2012-03-12,2026-03-21,503,503,portlandtimbers,False
+USL,HF,Portland Timbers II,1751.0,2015-03-29,2020-10-03,175,0,portlandtimbersii,False
+USL,HF,Real Monarchs,1746.0,2015-03-22,2021-10-30,212,0,realmonarchs,False
+USL,HF,Real Salt Lake,468.0,2012-03-10,2026-03-21,495,495,realsaltlake,False
+USL,HF,Reno 1868,1749.0,2017-03-25,2020-10-17,122,0,reno1868,False
+USL,HF,Rhode Island,1737.0,2024-03-16,2026-10-24,101,0,rhodeisland,False
+USL,HF,Richmond Kickers,4747.0,2015-03-28,2018-10-13,126,0,richmondkickers,False
+USL,HF,Rio Grande Valley,1739.0,2016-03-26,2023-10-14,248,0,riograndevalley,False
+USL,HF,Rochester Rhinos,4744.0,2015-03-28,2017-10-28,97,0,rochesterrhinos,False
+USL,HF,Sacramento Republic,1730.0,2015-03-21,2026-10-24,384,0,sacramentorepublic,False
+USL,HF,Saint Louis,1752.0,2016-03-26,2020-10-17,149,0,saintlouis,False
+USL,HF,Saint Louis FC,4745.0,2015-03-28,2015-09-19,28,0,saintlouisfc,False
+USL,HF,San Antonio,1720.0,2016-04-03,2026-10-24,352,0,sanantonio,False
+USL,HF,San Diego FC,491.0,2025-02-23,2026-03-21,44,44,sandiegofc,False
+USL,HF,San Diego Loyal,1738.0,2020-03-07,2023-10-22,119,0,sandiegoloyal,False
+USL,HF,San Jose Earthquakes,469.0,2012-03-10,2026-03-21,477,477,sanjoseearthquakes,False
+USL,HF,Seattle Sounders,478.0,2012-03-17,2026-03-21,517,517,seattlesounders,False
+USL,HF,Seattle Sounders II,4742.0,2015-03-21,2018-10-13,125,0,seattlesoundersii,False
+USL,HF,Sporting JAX,5895.0,2026-03-07,2026-10-24,30,0,sportingjax,False
+USL,HF,Sporting KC II,1744.0,2016-03-26,2021-10-30,188,0,sportingkcii,False
+USL,HF,Sporting Kansas City,466.0,2012-03-10,2026-03-21,493,493,sportingkansascity,False
+USL,HF,St. Louis City,490.0,2023-02-25,2026-03-21,109,109,stlouiscity,False
+USL,HF,Tacoma Defiance,1747.0,2019-03-08,2021-10-30,82,0,tacomadefiance,False
+USL,HF,Tampa Bay Rowdies,1733.0,2017-03-25,2026-10-24,326,0,tampabayrowdies,False
+USL,HF,Toronto FC,479.0,2012-03-17,2026-03-20,488,488,torontofc,False
+USL,HF,Toronto FC II,4741.0,2015-03-21,2015-09-24,28,0,torontofcii,False
+USL,HF,Toronto II,4751.0,2016-03-26,2018-10-13,96,0,torontoii,False
+USL,HF,Vancouver Whitecaps,463.0,2012-03-09,2026-03-21,490,490,vancouverwhitecaps,False
+USL,HF,Vancouver Whitecaps II,4750.0,2015-03-29,2017-10-13,93,0,vancouverwhitecapsii,False
+USL,HF,Ventura County,1740.0,2015-03-22,2022-10-15,247,0,venturacounty,False
+USL,HF,Wilmington Hammerheads,4746.0,2015-03-28,2016-09-24,58,0,wilmingtonhammerheads,False

@@ -1,0 +1,13 @@
+region,research_status,grade,competitions
+Africa,new,A,2
+Africa,new,B,3
+Asia,new,A,6
+Asia,new,B,4
+North and Central America,new,A,1
+North and Central America,new,B,3
+Oceania,new,B,1
+Oceania,new,C,1
+South America,new,A,3
+South America,new,B,3
+South America,new,C,2
+South America,previously_examined,B,1

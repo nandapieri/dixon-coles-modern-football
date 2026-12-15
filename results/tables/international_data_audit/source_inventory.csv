@@ -1,0 +1,5 @@
+source,original_url,license,limitations,staged
+FD,https://football-data.co.uk/all_new_data.php,No redistribution grant established. Local only,No stage or authoritative timezone,31109
+HF,https://huggingface.co/datasets/eatpizzanot/soccer-dataset,Publisher declares CC BY 4.0. Attribute upstream providers. Review upstream rights before sharing,July snapshot. Mixed league IDs. No stage,137882
+OF,https://github.com/openfootball/south-america,CC0 1.0,Fixtures include unscored schedules. Brazil league members only,6460
+KG,https://www.kaggle.com/datasets/adaoduque/campeonato-brasileiro-de-futebol,Kaggle lists GPL 2. Retain license and check upstream rights,Google-derived. Brazil A only,9165

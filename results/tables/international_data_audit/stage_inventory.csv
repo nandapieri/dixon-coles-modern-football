@@ -1,0 +1,871 @@
+code,source,competitive_cycle_id,tournament,competition_stage,quality_status,records
+ALG,HF,2011/12,Ligue 1,unknown,review,240
+ALG,HF,2012/13,Ligue 1,unknown,review,240
+ALG,HF,2013/14,Ligue 1,unknown,review,240
+ALG,HF,2014/15,Ligue 1,unknown,review,240
+ALG,HF,2015/16,Ligue 1,unknown,review,240
+ALG,HF,2016/17,Ligue 1,unknown,review,240
+ALG,HF,2017/18,Ligue 1,unknown,review,240
+ALG,HF,2018/19,Ligue 1,unknown,review,240
+ALG,HF,2019/20,Ligue 1,unknown,review,173
+ALG,HF,2020/21,Ligue 1,regular,screened,380
+ALG,HF,2021/22,Ligue 1,regular,screened,306
+ALG,HF,2022/23,Ligue 1,regular,screened,240
+ALG,HF,2023/24,Ligue 1,regular,screened,240
+ALG,HF,2024/25,Ligue 1,regular,screened,240
+ALG,HF,2025/26,Ligue 1,regular,quarantine,3
+ALG,HF,2025/26,Ligue 1,regular,screened,240
+ARG,FD,2012,Liga Profesional ,unknown,quarantine,381
+ARG,FD,2013,Liga Profesional ,unknown,quarantine,383
+ARG,FD,2014,Liga Profesional ,unknown,quarantine,190
+ARG,FD,2015,Liga Profesional ,unknown,quarantine,468
+ARG,FD,2016,Liga Profesional ,unknown,quarantine,692
+ARG,FD,2017,Liga Profesional,unknown,quarantine,378
+ARG,FD,2018,Liga Profesional,unknown,quarantine,324
+ARG,FD,2019,Liga Profesional,unknown,quarantine,276
+ARG,FD,2020,Copa De La Liga Profesional,unknown,quarantine,134
+ARG,FD,2021,Copa De La Liga Profesional,knockout_candidate,quarantine,7
+ARG,FD,2021,Copa De La Liga Profesional,regular_candidate,review,169
+ARG,FD,2021,Liga Profesional,regular,screened,325
+ARG,FD,2022,Copa De La Liga Profesional,knockout_candidate,quarantine,7
+ARG,FD,2022,Copa De La Liga Profesional,regular_candidate,review,196
+ARG,FD,2022,Liga Profesional,regular,screened,378
+ARG,FD,2023,Copa De La Liga Profesional,knockout_candidate,quarantine,7
+ARG,FD,2023,Copa De La Liga Profesional,regular_candidate,review,196
+ARG,FD,2023,Copa De La Liga Profesional,relegation,quarantine,1
+ARG,FD,2023,Liga Profesional,regular,screened,378
+ARG,FD,2024,Copa De La Liga Profesional,knockout_candidate,quarantine,7
+ARG,FD,2024,Copa De La Liga Profesional,regular_candidate,review,196
+ARG,FD,2024,Liga Profesional,regular,screened,378
+ARG,FD,2025,Apertura 2025,knockout_candidate,quarantine,15
+ARG,FD,2025,Apertura 2025,regular_candidate,review,240
+ARG,FD,2025,Clausura 2025,knockout_candidate,quarantine,15
+ARG,FD,2025,Clausura 2025,regular_candidate,review,240
+ARG,FD,2026,Apertura 2026,knockout_candidate,quarantine,15
+ARG,FD,2026,Apertura 2026,regular_candidate,review,239
+ARG,FD,2026,Clausura 2026,knockout_candidate,quarantine,14
+ARG,FD,2026,Clausura 2026,regular_candidate,review,240
+ARG,HF,2012,Liga Profesional,unknown,quarantine,206
+ARG,HF,2013,Liga Profesional,unknown,quarantine,403
+ARG,HF,2014,Liga Profesional,unknown,quarantine,401
+ARG,HF,2015,Liga Profesional,unknown,quarantine,172
+ARG,HF,2015,Liga Profesional,unknown,review,409
+ARG,HF,2016,Liga Profesional,unknown,quarantine,314
+ARG,HF,2016,Liga Profesional,unknown,review,196
+ARG,HF,2017,Liga Profesional,unknown,quarantine,131
+ARG,HF,2017,Liga Profesional,unknown,review,358
+ARG,HF,2018,Liga Profesional,unknown,quarantine,116
+ARG,HF,2018,Liga Profesional,unknown,review,361
+ARG,HF,2019,Liga Profesional,unknown,quarantine,80
+ARG,HF,2019,Liga Profesional,unknown,review,303
+ARG,HF,2020,Liga Profesional,unknown,quarantine,27
+ARG,HF,2020,Liga Profesional,unknown,review,212
+ARG,HF,2021,Liga Profesional,unknown,quarantine,136
+ARG,HF,2021,Liga Profesional,unknown,review,446
+ARG,HF,2022,Liga Profesional,unknown,quarantine,173
+ARG,HF,2022,Liga Profesional,unknown,review,507
+ARG,HF,2023,Liga Profesional,unknown,quarantine,341
+ARG,HF,2023,Liga Profesional,unknown,review,327
+ARG,HF,2024,Liga Profesional,unknown,quarantine,370
+ARG,HF,2024,Liga Profesional,unknown,review,338
+ARG,HF,2025,Apertura 2025,knockout_candidate,quarantine,22
+ARG,HF,2025,Apertura 2025,regular_candidate,quarantine,68
+ARG,HF,2025,Apertura 2025,regular_candidate,review,229
+ARG,HF,2025,Clausura 2025,knockout_candidate,quarantine,16
+ARG,HF,2025,Clausura 2025,regular_candidate,quarantine,84
+ARG,HF,2025,Clausura 2025,regular_candidate,review,220
+ARG,HF,2026,Apertura 2026,knockout_candidate,quarantine,15
+ARG,HF,2026,Apertura 2026,regular_candidate,quarantine,54
+ARG,HF,2026,Apertura 2026,regular_candidate,review,238
+ARG,HF,2026,Clausura 2026,regular_candidate,quarantine,240
+AUS,HF,2011/12,A-League,unknown,quarantine,2
+AUS,HF,2011/12,A-League,unknown,review,140
+AUS,HF,2012/13,A-League,unknown,quarantine,1
+AUS,HF,2012/13,A-League,unknown,review,138
+AUS,HF,2013/14,A-League,unknown,quarantine,1
+AUS,HF,2013/14,A-League,unknown,review,139
+AUS,HF,2014/15,A-League,unknown,review,140
+AUS,HF,2015/16,A-League,unknown,quarantine,1
+AUS,HF,2015/16,A-League,unknown,review,139
+AUS,HF,2016/17,A-League,unknown,quarantine,2
+AUS,HF,2016/17,A-League,unknown,review,138
+AUS,HF,2017/18,A-League,unknown,quarantine,1
+AUS,HF,2017/18,A-League,unknown,review,139
+AUS,HF,2018/19,A-League,unknown,quarantine,1
+AUS,HF,2018/19,A-League,unknown,review,136
+AUS,HF,2019/20,A-League,unknown,quarantine,1
+AUS,HF,2019/20,A-League,unknown,review,147
+AUS,HF,2020/21,A-League,unknown,review,161
+AUS,HF,2021/22,A-League,unknown,quarantine,1
+AUS,HF,2021/22,A-League,unknown,review,162
+AUS,HF,2022/23,A-League,unknown,review,163
+AUS,HF,2023/24,A-League,unknown,quarantine,3
+AUS,HF,2023/24,A-League,unknown,review,166
+AUS,HF,2024/25,A-League,unknown,review,176
+AUS,HF,2025/26,A-League,unknown,quarantine,2
+AUS,HF,2025/26,A-League,unknown,review,161
+BRA,FD,2012,Serie A,unknown,quarantine,380
+BRA,FD,2013,Serie A,unknown,quarantine,380
+BRA,FD,2014,Serie A,unknown,quarantine,380
+BRA,FD,2015,Serie A,unknown,quarantine,380
+BRA,FD,2016,Serie A,unknown,quarantine,380
+BRA,FD,2017,Serie A,unknown,quarantine,380
+BRA,FD,2018,Serie A,unknown,quarantine,380
+BRA,FD,2019,Serie A,unknown,quarantine,380
+BRA,FD,2020,Serie A,regular,screened,380
+BRA,FD,2021,Serie A,regular,screened,380
+BRA,FD,2022,Serie A,regular,screened,380
+BRA,FD,2023,Serie A,regular,screened,380
+BRA,FD,2024,Serie A,regular,screened,380
+BRA,FD,2025,Serie A,regular,screened,380
+BRA,FD,2026,Serie A,regular,screened,380
+BRA,HF,2010,Serie A,unknown,review,370
+BRA,HF,2011,Serie A,unknown,quarantine,12
+BRA,HF,2011,Serie A,unknown,review,368
+BRA,HF,2012,Serie A,unknown,quarantine,214
+BRA,HF,2012,Serie A,unknown,review,359
+BRA,HF,2013,Serie A,unknown,quarantine,173
+BRA,HF,2013,Serie A,unknown,review,336
+BRA,HF,2014,Serie A,unknown,quarantine,177
+BRA,HF,2014,Serie A,unknown,review,361
+BRA,HF,2015,Serie A,unknown,quarantine,163
+BRA,HF,2015,Serie A,unknown,review,368
+BRA,HF,2016,Serie A,unknown,quarantine,228
+BRA,HF,2016,Serie A,unknown,review,344
+BRA,HF,2017,Serie A,unknown,quarantine,195
+BRA,HF,2017,Serie A,unknown,review,353
+BRA,HF,2018,Serie A,unknown,quarantine,257
+BRA,HF,2018,Serie A,unknown,review,330
+BRA,HF,2019,Serie A,unknown,quarantine,206
+BRA,HF,2019,Serie A,unknown,review,346
+BRA,HF,2020,Serie A,regular,quarantine,256
+BRA,HF,2020,Serie A,regular,screened,347
+BRA,HF,2021,Serie A,regular,quarantine,311
+BRA,HF,2021,Serie A,regular,screened,322
+BRA,HF,2022,Serie A,regular,quarantine,310
+BRA,HF,2022,Serie A,regular,screened,325
+BRA,HF,2023,Serie A,regular,quarantine,533
+BRA,HF,2024,Serie A,regular,quarantine,271
+BRA,HF,2024,Serie A,regular,screened,331
+BRA,HF,2025,Serie A,regular,quarantine,209
+BRA,HF,2025,Serie A,regular,screened,327
+BRA,HF,2026,Serie A,regular,quarantine,239
+BRA,HF,2026,Serie A,regular,screened,172
+BRA,KG,2003,Série A,unknown,review,552
+BRA,KG,2004,Série A,unknown,review,552
+BRA,KG,2005,Série A,unknown,review,462
+BRA,KG,2006,Série A,unknown,review,380
+BRA,KG,2007,Série A,unknown,review,380
+BRA,KG,2008,Série A,unknown,review,380
+BRA,KG,2009,Série A,unknown,review,380
+BRA,KG,2010,Série A,unknown,review,380
+BRA,KG,2011,Série A,unknown,review,380
+BRA,KG,2012,Série A,unknown,review,380
+BRA,KG,2013,Série A,unknown,review,380
+BRA,KG,2014,Série A,unknown,review,380
+BRA,KG,2015,Série A,unknown,review,380
+BRA,KG,2016,Série A,unknown,review,379
+BRA,KG,2017,Série A,unknown,review,380
+BRA,KG,2018,Série A,unknown,review,380
+BRA,KG,2019,Série A,unknown,review,380
+BRA,KG,2020,Série A,regular,screened,380
+BRA,KG,2021,Série A,regular,screened,380
+BRA,KG,2022,Série A,regular,screened,380
+BRA,KG,2023,Série A,regular,screened,380
+BRA,KG,2024,Série A,regular,screened,380
+BRA,KG,2025,Série A,regular,screened,380
+BRA,OF,2018,Série A,unknown,review,380
+BRA,OF,2019,Série A,unknown,review,380
+BRA,OF,2020,Série A,regular,screened,380
+BRA,OF,2021,Série A,regular,screened,380
+BRA,OF,2022,Série A,regular,screened,380
+BRA,OF,2023,Série A,regular,screened,380
+BRA,OF,2024,Série A,regular,screened,380
+BRA,OF,2025,Série A,regular,screened,380
+BRA,OF,2026,Série A,regular,quarantine,103
+BRA,OF,2026,Série A,regular,screened,277
+BRB,HF,2012,Serie B,unknown,quarantine,456
+BRB,HF,2012,Serie B,unknown,review,380
+BRB,HF,2013,Serie B,unknown,quarantine,442
+BRB,HF,2013,Serie B,unknown,review,356
+BRB,HF,2014,Serie B,unknown,quarantine,456
+BRB,HF,2014,Serie B,unknown,review,380
+BRB,HF,2015,Serie B,unknown,quarantine,456
+BRB,HF,2015,Serie B,unknown,review,380
+BRB,HF,2016,Serie B,unknown,quarantine,456
+BRB,HF,2016,Serie B,unknown,review,380
+BRB,HF,2017,Serie B,unknown,quarantine,418
+BRB,HF,2017,Serie B,unknown,review,380
+BRB,HF,2018,Serie B,unknown,quarantine,456
+BRB,HF,2018,Serie B,unknown,review,380
+BRB,HF,2019,Serie B,unknown,quarantine,456
+BRB,HF,2019,Serie B,unknown,review,380
+BRB,HF,2020,Serie B,regular,quarantine,393
+BRB,HF,2020,Serie B,regular,screened,380
+BRB,HF,2021,Serie B,regular,quarantine,519
+BRB,HF,2021,Serie B,regular,screened,380
+BRB,HF,2022,Serie B,regular,quarantine,456
+BRB,HF,2022,Serie B,regular,screened,380
+BRB,HF,2023,Serie B,regular,quarantine,456
+BRB,HF,2023,Serie B,regular,screened,380
+BRB,HF,2024,Serie B,regular,quarantine,456
+BRB,HF,2024,Serie B,regular,screened,380
+BRB,HF,2025,Serie B,regular,quarantine,456
+BRB,HF,2025,Serie B,regular,screened,380
+BRB,HF,2026,Serie B,regular,quarantine,318
+BRB,HF,2026,Serie B,regular,screened,152
+BRB,OF,2018,Série B,unknown,review,380
+BRB,OF,2019,Série B,unknown,review,380
+BRB,OF,2020,Série B,regular,screened,380
+BRB,OF,2021,Série B,regular,screened,380
+BRB,OF,2022,Série B,regular,screened,380
+BRB,OF,2023,Série B,regular,screened,380
+BRB,OF,2024,Série B,regular,screened,380
+BRB,OF,2025,Série B,regular,quarantine,323
+BRB,OF,2025,Série B,regular,screened,57
+CHL,HF,2014,Primera Division,unknown,quarantine,240
+CHL,HF,2015,Primera Division,unknown,quarantine,240
+CHL,HF,2016,Primera Division,unknown,quarantine,240
+CHL,HF,2017,Primera Division,unknown,quarantine,240
+CHL,HF,2018,Primera Division,unknown,quarantine,240
+CHL,HF,2018,Primera Division,unknown,review,240
+CHL,HF,2019,Primera Division,unknown,quarantine,240
+CHL,HF,2019,Primera Division,unknown,review,194
+CHL,HF,2020,Primera Division,promotion,quarantine,1
+CHL,HF,2020,Primera Division,regular,quarantine,162
+CHL,HF,2020,Primera Division,regular,screened,306
+CHL,HF,2021,Primera Division,regular,quarantine,168
+CHL,HF,2021,Primera Division,regular,screened,272
+CHL,HF,2022,Primera Division,regular,quarantine,318
+CHL,HF,2022,Primera Division,regular,screened,240
+CHL,HF,2023,Primera Division,regular,quarantine,240
+CHL,HF,2023,Primera Division,regular,screened,240
+CHL,HF,2024,Primera Division,regular,quarantine,240
+CHL,HF,2024,Primera Division,regular,screened,240
+CHL,HF,2025,Primera Division,promotion,quarantine,12
+CHL,HF,2025,Primera Division,regular,quarantine,240
+CHL,HF,2025,Primera Division,regular,screened,240
+CHL,HF,2026,Primera Division,regular,quarantine,144
+CHL,HF,2026,Primera Division,regular,screened,120
+CHN,FD,2014,Super League,unknown,quarantine,240
+CHN,FD,2015,Super League,unknown,quarantine,240
+CHN,FD,2016,Super League,unknown,quarantine,240
+CHN,FD,2017,Super League,unknown,quarantine,240
+CHN,FD,2018,Super League,unknown,quarantine,240
+CHN,FD,2019,Super League,unknown,quarantine,240
+CHN,FD,2020,Super League,unknown,quarantine,162
+CHN,FD,2021,Super League,first_phase,screened,112
+CHN,FD,2021,Super League,promotion,quarantine,4
+CHN,FD,2021,Super League,second_phase,screened,64
+CHN,FD,2022,Super League,regular,quarantine,9
+CHN,FD,2022,Super League,regular,screened,297
+CHN,FD,2023,Super League,regular,screened,240
+CHN,FD,2024,Super League,regular,screened,240
+CHN,FD,2025,Super League,regular,screened,240
+CHN,FD,2026,Super League,regular,screened,240
+CHN,HF,2014,CSL,unknown,quarantine,240
+CHN,HF,2015,CSL,unknown,quarantine,240
+CHN,HF,2016,CSL,unknown,quarantine,198
+CHN,HF,2016,CSL,unknown,review,240
+CHN,HF,2017,CSL,unknown,quarantine,184
+CHN,HF,2017,CSL,unknown,review,240
+CHN,HF,2018,CSL,unknown,quarantine,168
+CHN,HF,2018,CSL,unknown,review,240
+CHN,HF,2019,CSL,unknown,quarantine,184
+CHN,HF,2019,CSL,unknown,review,240
+CHN,HF,2020,CSL,unknown,quarantine,127
+CHN,HF,2020,CSL,unknown,review,155
+CHN,HF,2021,CSL,first_phase,quarantine,70
+CHN,HF,2021,CSL,first_phase,screened,112
+CHN,HF,2021,CSL,promotion,quarantine,6
+CHN,HF,2021,CSL,second_phase,quarantine,40
+CHN,HF,2021,CSL,second_phase,screened,64
+CHN,HF,2022,CSL,regular,quarantine,133
+CHN,HF,2022,CSL,regular,screened,297
+CHN,HF,2023,CSL,regular,screened,240
+CHN,HF,2024,CSL,regular,quarantine,58
+CHN,HF,2024,CSL,regular,screened,240
+CHN,HF,2025,CSL,regular,quarantine,84
+CHN,HF,2025,CSL,regular,screened,240
+CHN,HF,2026,CSL,regular,quarantine,119
+CHN,HF,2026,CSL,regular,screened,134
+COL,HF,2012,Primera A,unknown,quarantine,120
+COL,HF,2013,Primera A,unknown,quarantine,288
+COL,HF,2014,Primera A,unknown,quarantine,280
+COL,HF,2015,Primera A,unknown,quarantine,312
+COL,HF,2016,Primera A,unknown,quarantine,294
+COL,HF,2016,Primera A,unknown,review,422
+COL,HF,2017,Primera A,unknown,quarantine,306
+COL,HF,2017,Primera A,unknown,review,426
+COL,HF,2018,Primera A,unknown,quarantine,293
+COL,HF,2018,Primera A,unknown,review,403
+COL,HF,2019,Primera A,unknown,quarantine,297
+COL,HF,2019,Primera A,unknown,review,451
+COL,HF,2020,Primera A,unknown,quarantine,251
+COL,HF,2020,Primera A,unknown,review,230
+COL,HF,2021,Primera A,unknown,quarantine,298
+COL,HF,2021,Primera A,unknown,review,411
+COL,HF,2022,Primera A,unknown,quarantine,289
+COL,HF,2022,Primera A,unknown,review,451
+COL,HF,2023,Primera A,unknown,quarantine,324
+COL,HF,2023,Primera A,unknown,review,450
+COL,HF,2024,Primera A,unknown,quarantine,301
+COL,HF,2024,Primera A,unknown,review,431
+COL,HF,2025,Primera A,unknown,quarantine,307
+COL,HF,2025,Primera A,unknown,review,450
+COL,HF,2026,Primera A,unknown,quarantine,265
+COL,HF,2026,Primera A,unknown,review,203
+CRC,HF,2016/17,Apertura 2016,unknown,review,144
+CRC,HF,2016/17,Clausura 2017,unknown,review,146
+CRC,HF,2017/18,Apertura 2017,unknown,review,146
+CRC,HF,2017/18,Clausura 2018,unknown,quarantine,1
+CRC,HF,2017/18,Clausura 2018,unknown,review,145
+CRC,HF,2018/19,Apertura 2018,unknown,quarantine,4
+CRC,HF,2018/19,Apertura 2018,unknown,review,136
+CRC,HF,2018/19,Clausura 2019,unknown,review,138
+CRC,HF,2019/20,Apertura 2019,unknown,quarantine,2
+CRC,HF,2019/20,Apertura 2019,unknown,review,138
+CRC,HF,2019/20,Apertura 2020,unknown,review,23
+CRC,HF,2019/20,Clausura 2020,unknown,review,114
+CRC,HF,2020/21,Apertura 2020,unknown,review,104
+CRC,HF,2020/21,Clausura 2021,unknown,review,140
+CRC,HF,2021/22,Apertura 2021,unknown,review,140
+CRC,HF,2021/22,Apertura 2022,unknown,quarantine,1
+CRC,HF,2021/22,Apertura 2022,unknown,review,5
+CRC,HF,2021/22,Clausura 2022,unknown,review,132
+CRC,HF,2022/23,Apertura 2022,unknown,quarantine,1
+CRC,HF,2022/23,Apertura 2022,unknown,review,105
+CRC,HF,2022/23,Clausura 2023,unknown,review,140
+CRC,HF,2023/24,Apertura 2023,unknown,review,138
+CRC,HF,2023/24,Clausura 2024,unknown,quarantine,1
+CRC,HF,2023/24,Clausura 2024,unknown,review,137
+CRC,HF,2024/25,Apertura 2024,unknown,review,140
+CRC,HF,2024/25,Clausura 2025,unknown,quarantine,1
+CRC,HF,2024/25,Clausura 2025,unknown,review,139
+CRC,HF,2025/26,Apertura 2025,unknown,review,96
+CRC,HF,2025/26,Clausura 2026,unknown,review,96
+CRC,HF,2026/27,Apertura 2026,unknown,quarantine,90
+ECU,HF,2012,Liga Pro Serie A,unknown,review,130
+ECU,HF,2013,Liga Pro Serie A,unknown,review,132
+ECU,HF,2014,Liga Pro Serie A,unknown,review,132
+ECU,HF,2015,Liga Pro Serie A,unknown,review,132
+ECU,HF,2016,Liga Pro Serie A,unknown,review,132
+ECU,HF,2017,Liga Pro Serie A,unknown,review,132
+ECU,HF,2018,Liga Pro Serie A,unknown,review,132
+ECU,HF,2019,Liga Pro Serie A,unknown,quarantine,1
+ECU,HF,2019,Liga Pro Serie A,unknown,review,253
+ECU,HF,2020,Liga Pro Serie A,unknown,quarantine,1
+ECU,HF,2020,Liga Pro Serie A,unknown,review,241
+ECU,HF,2021,Liga Pro Serie A,unknown,review,242
+ECU,HF,2022,Liga Pro Serie A,unknown,review,242
+ECU,HF,2023,Liga Pro Serie A,unknown,quarantine,1
+ECU,HF,2023,Liga Pro Serie A,unknown,review,241
+ECU,HF,2024,Liga Pro Serie A,unknown,review,242
+ECU,HF,2025,Liga Pro Serie A,unknown,quarantine,1
+ECU,HF,2025,Liga Pro Serie A,unknown,review,311
+ECU,HF,2026,Liga Pro Serie A,unknown,quarantine,111
+ECU,HF,2026,Liga Pro Serie A,unknown,review,129
+EGY,HF,2011/12,Premier League,unknown,quarantine,28
+EGY,HF,2011/12,Premier League,unknown,review,143
+EGY,HF,2012/13,Premier League,unknown,quarantine,7
+EGY,HF,2012/13,Premier League,unknown,review,136
+EGY,HF,2013/14,Premier League,unknown,review,223
+EGY,HF,2014/15,Premier League,unknown,review,357
+EGY,HF,2015/16,Premier League,unknown,review,322
+EGY,HF,2016/17,Premier League,unknown,review,304
+EGY,HF,2017/18,Premier League,unknown,review,319
+EGY,HF,2018/19,Premier League,unknown,review,306
+EGY,HF,2019/20,Premier League,unknown,quarantine,1
+EGY,HF,2019/20,Premier League,unknown,review,306
+EGY,HF,2020/21,Premier League,unknown,review,306
+EGY,HF,2021/22,Premier League,unknown,quarantine,2
+EGY,HF,2021/22,Premier League,unknown,review,304
+EGY,HF,2022/23,Premier League,unknown,review,306
+EGY,HF,2023/24,Premier League,unknown,quarantine,1
+EGY,HF,2023/24,Premier League,unknown,review,305
+EGY,HF,2024/25,Premier League,unknown,review,225
+EGY,HF,2025/26,Premier League,unknown,review,322
+IND,HF,2018/19,Super League,unknown,quarantine,1
+IND,HF,2018/19,Super League,unknown,review,94
+IND,HF,2019/20,Super League,unknown,review,95
+IND,HF,2020/21,Super League,unknown,quarantine,1
+IND,HF,2020/21,Super League,unknown,review,114
+IND,HF,2021/22,Super League,unknown,quarantine,1
+IND,HF,2021/22,Super League,unknown,review,114
+IND,HF,2022/23,Super League,unknown,quarantine,4
+IND,HF,2022/23,Super League,unknown,review,113
+IND,HF,2023/24,Super League,unknown,quarantine,1
+IND,HF,2023/24,Super League,unknown,review,138
+IND,HF,2024/25,Super League,unknown,quarantine,1
+IND,HF,2024/25,Super League,unknown,review,162
+IND,HF,2025/26,Super League,unknown,review,91
+J2,HF,2012,J2 League,unknown,review,465
+J2,HF,2013,J2 League,unknown,review,465
+J2,HF,2014,J2 League,unknown,review,464
+J2,HF,2015,J2 League,unknown,review,465
+J2,HF,2016,J2 League,unknown,review,465
+J2,HF,2017,J2 League,unknown,review,465
+J2,HF,2018,J2 League,unknown,review,464
+J2,HF,2019,J2 League,unknown,review,465
+J2,HF,2020,J2 League,regular,screened,462
+J2,HF,2021,J2 League,regular,screened,462
+J2,HF,2022,J2 League,postseason,quarantine,3
+J2,HF,2022,J2 League,regular,screened,462
+J2,HF,2023,J2 League,postseason,quarantine,3
+J2,HF,2023,J2 League,regular,screened,462
+J2,HF,2024,J2 League,postseason,quarantine,3
+J2,HF,2024,J2 League,regular,screened,380
+J2,HF,2025,J2 League,postseason,quarantine,3
+J2,HF,2025,J2 League,regular,screened,380
+J2,HF,2026 bridge,J2/J3 100 Year Vision League,transition,quarantine,360
+JPN,FD,2012, J1 League,unknown,quarantine,306
+JPN,FD,2013, J1 League,unknown,quarantine,306
+JPN,FD,2014, J1 League,unknown,quarantine,306
+JPN,FD,2015, J1 League,unknown,quarantine,309
+JPN,FD,2016, J1 League,unknown,quarantine,309
+JPN,FD,2017, J1 League,unknown,quarantine,306
+JPN,FD,2018, J1 League,unknown,quarantine,309
+JPN,FD,2019, J1 League,unknown,quarantine,207
+JPN,FD,2019,J1 League,unknown,quarantine,103
+JPN,FD,2020,J1 League,regular,screened,306
+JPN,FD,2021,J1 League,regular,screened,380
+JPN,FD,2022,J1 League,promotion,quarantine,4
+JPN,FD,2022,J1 League,regular,screened,306
+JPN,FD,2023,J1 League,regular,screened,306
+JPN,FD,2024,J1 League,regular,screened,380
+JPN,FD,2025,J1 League,regular,screened,380
+JPN,FD,2026/27,J1 League,ongoing,quarantine,177
+JPN,HF,2012,J1 League,unknown,quarantine,34
+JPN,HF,2012,J1 League,unknown,review,306
+JPN,HF,2013,J1 League,unknown,quarantine,66
+JPN,HF,2013,J1 League,unknown,review,306
+JPN,HF,2014,J1 League,unknown,quarantine,67
+JPN,HF,2014,J1 League,unknown,review,306
+JPN,HF,2015,J1 League,unknown,quarantine,67
+JPN,HF,2015,J1 League,unknown,review,308
+JPN,HF,2016,J1 League,unknown,quarantine,66
+JPN,HF,2016,J1 League,unknown,review,309
+JPN,HF,2017,J1 League,unknown,quarantine,66
+JPN,HF,2017,J1 League,unknown,review,306
+JPN,HF,2018,J1 League,unknown,quarantine,37
+JPN,HF,2018,J1 League,unknown,review,306
+JPN,HF,2019,J1 League,unknown,quarantine,70
+JPN,HF,2019,J1 League,unknown,review,307
+JPN,HF,2020,J1 League,regular,screened,306
+JPN,HF,2021,J1 League,regular,quarantine,38
+JPN,HF,2021,J1 League,regular,screened,380
+JPN,HF,2022,J1 League,promotion,quarantine,4
+JPN,HF,2022,J1 League,regular,quarantine,34
+JPN,HF,2022,J1 League,regular,screened,306
+JPN,HF,2023,J1 League,regular,screened,306
+JPN,HF,2024,J1 League,regular,quarantine,108
+JPN,HF,2024,J1 League,regular,screened,380
+JPN,HF,2025,J1 League,regular,quarantine,108
+JPN,HF,2025,J1 League,regular,screened,380
+JPN,HF,2026 bridge,J1 100 Year Vision League,transition,quarantine,200
+JPN,HF,2026/27,J1 League,ongoing,quarantine,200
+JPN,HF,2027/28,J1 League,regular,quarantine,180
+K1,HF,2012,K League 1,unknown,quarantine,242
+K1,HF,2013,K League 1,unknown,quarantine,242
+K1,HF,2014,K League 1,unknown,quarantine,242
+K1,HF,2015,K League 1,unknown,quarantine,242
+K1,HF,2016,K League 1,unknown,quarantine,242
+K1,HF,2016,K League 1,unknown,review,228
+K1,HF,2017,K League 1,unknown,quarantine,242
+K1,HF,2017,K League 1,unknown,review,15
+K1,HF,2018,K League 1,unknown,quarantine,241
+K1,HF,2018,K League 1,unknown,review,228
+K1,HF,2019,K League 1,unknown,quarantine,242
+K1,HF,2019,K League 1,unknown,review,230
+K1,HF,2020,K League 1,postseason,quarantine,57
+K1,HF,2020,K League 1,regular,quarantine,183
+K1,HF,2020,K League 1,regular,screened,162
+K1,HF,2021,K League 1,postseason,quarantine,11
+K1,HF,2021,K League 1,regular,quarantine,232
+K1,HF,2021,K League 1,regular,screened,228
+K1,HF,2022,K League 1,postseason,quarantine,30
+K1,HF,2022,K League 1,regular,quarantine,216
+K1,HF,2022,K League 1,regular,screened,228
+K1,HF,2023,K League 1,postseason,quarantine,6
+K1,HF,2023,K League 1,regular,quarantine,240
+K1,HF,2023,K League 1,regular,screened,228
+K1,HF,2024,K League 1,postseason,quarantine,14
+K1,HF,2024,K League 1,regular,quarantine,232
+K1,HF,2024,K League 1,regular,screened,228
+K1,HF,2025,K League 1,postseason,quarantine,4
+K1,HF,2025,K League 1,regular,quarantine,240
+K1,HF,2025,K League 1,regular,screened,228
+K1,HF,2026,K League 1,unknown,quarantine,118
+K1,HF,2026,K League 1,unknown,review,93
+K2,HF,2016,K League 2,unknown,review,222
+K2,HF,2017,K League 2,unknown,review,182
+K2,HF,2018,K League 2,unknown,review,182
+K2,HF,2019,K League 2,unknown,review,182
+K2,HF,2020,K League 2,postseason,quarantine,2
+K2,HF,2020,K League 2,regular,screened,135
+K2,HF,2021,K League 2,postseason,quarantine,2
+K2,HF,2021,K League 2,regular,screened,180
+K2,HF,2022,K League 2,postseason,quarantine,2
+K2,HF,2022,K League 2,regular,screened,220
+K2,HF,2023,K League 2,postseason,quarantine,2
+K2,HF,2023,K League 2,regular,screened,234
+K2,HF,2024,K League 2,postseason,quarantine,2
+K2,HF,2024,K League 2,regular,screened,234
+K2,HF,2025,K League 2,postseason,quarantine,2
+K2,HF,2025,K League 2,regular,screened,273
+K2,HF,2026,K League 2,unknown,quarantine,148
+K2,HF,2026,K League 2,unknown,review,124
+MAR,HF,2011/12,Botola Pro,unknown,quarantine,102
+MAR,HF,2012/13,Botola Pro,unknown,quarantine,252
+MAR,HF,2013/14,Botola Pro,unknown,quarantine,234
+MAR,HF,2014/15,Botola Pro,unknown,quarantine,250
+MAR,HF,2015/16,Botola Pro,unknown,quarantine,234
+MAR,HF,2016/17,Botola Pro,unknown,quarantine,250
+MAR,HF,2016/17,Botola Pro,unknown,review,240
+MAR,HF,2017/18,Botola Pro,unknown,quarantine,243
+MAR,HF,2017/18,Botola Pro,unknown,review,240
+MAR,HF,2018/19,Botola Pro,unknown,quarantine,229
+MAR,HF,2018/19,Botola Pro,unknown,review,240
+MAR,HF,2019/20,Botola Pro,regular,quarantine,348
+MAR,HF,2019/20,Botola Pro,regular,screened,240
+MAR,HF,2020/21,Botola Pro,regular,quarantine,169
+MAR,HF,2020/21,Botola Pro,regular,screened,240
+MAR,HF,2021/22,Botola Pro,regular,quarantine,265
+MAR,HF,2021/22,Botola Pro,regular,screened,240
+MAR,HF,2022/23,Botola Pro,regular,quarantine,171
+MAR,HF,2022/23,Botola Pro,regular,screened,240
+MAR,HF,2023/24,Botola Pro,regular,quarantine,252
+MAR,HF,2023/24,Botola Pro,regular,screened,240
+MAR,HF,2024/25,Botola Pro,regular,quarantine,216
+MAR,HF,2024/25,Botola Pro,regular,screened,240
+MAR,HF,2024/25,Botola Pro,review,quarantine,25
+MAR,HF,2025/26,Botola Pro,regular,quarantine,167
+MAR,HF,2025/26,Botola Pro,regular,screened,232
+MEX,FD,2012/13,Apertura 2012,unknown,quarantine,167
+MEX,FD,2012/13,Clausura 2013,unknown,quarantine,167
+MEX,FD,2013/14,Apertura 2013,unknown,quarantine,167
+MEX,FD,2013/14,Clausura 2014,unknown,quarantine,167
+MEX,FD,2014/15,Apertura 2014,unknown,quarantine,167
+MEX,FD,2014/15,Clausura 2015,unknown,quarantine,167
+MEX,FD,2015/16,Apertura 2015,unknown,quarantine,167
+MEX,FD,2015/16,Clausura 2016,unknown,quarantine,167
+MEX,FD,2016/17,Apertura 2016,unknown,quarantine,167
+MEX,FD,2016/17,Clausura 2017,unknown,quarantine,167
+MEX,FD,2017/18,Apertura 2017,unknown,quarantine,167
+MEX,FD,2017/18,Clausura 2018,unknown,quarantine,167
+MEX,FD,2018/19,Apertura 2018,unknown,quarantine,167
+MEX,FD,2018/19,Clausura 2019,unknown,quarantine,167
+MEX,FD,2019/20,Apertura 2019,unknown,quarantine,185
+MEX,FD,2019/20,Clausura 2020,unknown,quarantine,90
+MEX,FD,2020/21,Guardianes 2020,postseason,quarantine,18
+MEX,FD,2020/21,Guardianes 2020,regular,screened,153
+MEX,FD,2020/21,Guardianes 2021,postseason,quarantine,18
+MEX,FD,2020/21,Guardianes 2021,regular,screened,153
+MEX,FD,2021/22,Apertura 2021,postseason,quarantine,18
+MEX,FD,2021/22,Apertura 2021,regular,screened,153
+MEX,FD,2021/22,Clausura 2022,postseason,quarantine,18
+MEX,FD,2021/22,Clausura 2022,regular,quarantine,1
+MEX,FD,2021/22,Clausura 2022,regular,screened,152
+MEX,FD,2022/23,Apertura 2022,postseason,quarantine,18
+MEX,FD,2022/23,Apertura 2022,regular,screened,153
+MEX,FD,2022/23,Clausura 2023,postseason,quarantine,18
+MEX,FD,2022/23,Clausura 2023,regular,screened,153
+MEX,FD,2023/24,Apertura 2023,postseason,quarantine,17
+MEX,FD,2023/24,Apertura 2023,regular,screened,153
+MEX,FD,2023/24,Clausura 2024,postseason,quarantine,17
+MEX,FD,2023/24,Clausura 2024,regular,screened,153
+MEX,FD,2024/25,Apertura 2024,postseason,quarantine,17
+MEX,FD,2024/25,Apertura 2024,regular,screened,153
+MEX,FD,2024/25,Clausura 2025,postseason,quarantine,17
+MEX,FD,2024/25,Clausura 2025,regular,screened,153
+MEX,FD,2025/26,Apertura 2025,postseason,quarantine,16
+MEX,FD,2025/26,Apertura 2025,regular,screened,153
+MEX,FD,2025/26,Clausura 2026,postseason,quarantine,14
+MEX,FD,2025/26,Clausura 2026,regular,screened,153
+MEX,FD,2026/27,Apertura 2026,unknown,quarantine,166
+MEX,HF,2012/13,Apertura 2012,unknown,quarantine,167
+MEX,HF,2012/13,Clausura 2013,unknown,quarantine,167
+MEX,HF,2013/14,Apertura 2013,unknown,quarantine,167
+MEX,HF,2013/14,Clausura 2014,unknown,quarantine,167
+MEX,HF,2014/15,Apertura 2014,unknown,quarantine,167
+MEX,HF,2014/15,Clausura 2015,unknown,quarantine,167
+MEX,HF,2015/16,Apertura 2015,unknown,quarantine,167
+MEX,HF,2015/16,Clausura 2016,unknown,quarantine,167
+MEX,HF,2016/17,Apertura 2016,unknown,quarantine,44
+MEX,HF,2016/17,Apertura 2016,unknown,review,153
+MEX,HF,2016/17,Clausura 2017,unknown,quarantine,33
+MEX,HF,2016/17,Clausura 2017,unknown,review,159
+MEX,HF,2017/18,Apertura 2017,unknown,quarantine,18
+MEX,HF,2017/18,Apertura 2017,unknown,review,158
+MEX,HF,2017/18,Clausura 2018,unknown,quarantine,16
+MEX,HF,2017/18,Clausura 2018,unknown,review,159
+MEX,HF,2018/19,Apertura 2018,unknown,quarantine,22
+MEX,HF,2018/19,Apertura 2018,unknown,review,156
+MEX,HF,2018/19,Clausura 2019,unknown,quarantine,14
+MEX,HF,2018/19,Clausura 2019,unknown,review,160
+MEX,HF,2019/20,Apertura 2019,unknown,quarantine,11
+MEX,HF,2019/20,Apertura 2019,unknown,review,179
+MEX,HF,2019/20,Clausura 2020,unknown,review,90
+MEX,HF,2020/21,Guardianes 2020,postseason,quarantine,19
+MEX,HF,2020/21,Guardianes 2020,regular,quarantine,16
+MEX,HF,2020/21,Guardianes 2020,regular,screened,152
+MEX,HF,2020/21,Guardianes 2021,postseason,quarantine,20
+MEX,HF,2020/21,Guardianes 2021,regular,quarantine,8
+MEX,HF,2020/21,Guardianes 2021,regular,screened,152
+MEX,HF,2021/22,Apertura 2021,postseason,quarantine,18
+MEX,HF,2021/22,Apertura 2021,regular,quarantine,5
+MEX,HF,2021/22,Apertura 2021,regular,screened,151
+MEX,HF,2021/22,Clausura 2022,postseason,quarantine,20
+MEX,HF,2021/22,Clausura 2022,regular,quarantine,3
+MEX,HF,2021/22,Clausura 2022,regular,screened,152
+MEX,HF,2022/23,Apertura 2022,postseason,quarantine,18
+MEX,HF,2022/23,Apertura 2022,regular,quarantine,6
+MEX,HF,2022/23,Apertura 2022,regular,screened,150
+MEX,HF,2022/23,Clausura 2023,postseason,quarantine,19
+MEX,HF,2022/23,Clausura 2023,regular,quarantine,18
+MEX,HF,2022/23,Clausura 2023,regular,screened,145
+MEX,HF,2023/24,Apertura 2023,postseason,quarantine,17
+MEX,HF,2023/24,Apertura 2023,regular,quarantine,28
+MEX,HF,2023/24,Apertura 2023,regular,screened,140
+MEX,HF,2023/24,Clausura 2024,postseason,quarantine,17
+MEX,HF,2023/24,Clausura 2024,regular,quarantine,11
+MEX,HF,2023/24,Clausura 2024,regular,screened,148
+MEX,HF,2024/25,Apertura 2024,postseason,quarantine,17
+MEX,HF,2024/25,Apertura 2024,regular,quarantine,34
+MEX,HF,2024/25,Apertura 2024,regular,screened,136
+MEX,HF,2024/25,Clausura 2025,postseason,quarantine,17
+MEX,HF,2024/25,Clausura 2025,regular,quarantine,16
+MEX,HF,2024/25,Clausura 2025,regular,screened,145
+MEX,HF,2025/26,Apertura 2025,postseason,quarantine,17
+MEX,HF,2025/26,Apertura 2025,regular,quarantine,40
+MEX,HF,2025/26,Apertura 2025,regular,screened,133
+MEX,HF,2025/26,Clausura 2026,postseason,quarantine,14
+MEX,HF,2025/26,Clausura 2026,regular,screened,153
+MEX,HF,2026/27,Apertura 2026,unknown,quarantine,153
+NZ,HF,2022,National League - National,national_phase,review,45
+NZ,HF,2023,National League - National,national_phase,review,45
+NZ,HF,2024,National League - National,national_phase,review,45
+NZ,HF,2025,National League - National,national_phase,review,55
+PAR,HF,2016,Division Profesional,unknown,review,132
+PAR,HF,2017,Division Profesional,unknown,review,132
+PAR,HF,2018,Division Profesional,unknown,review,132
+PAR,HF,2019,Division Profesional,unknown,review,132
+PAR,HF,2020,Division Profesional,unknown,review,132
+PAR,HF,2021,Division Profesional,unknown,review,90
+PAR,HF,2022,Division Profesional,unknown,review,132
+PAR,HF,2023,Division Profesional,unknown,review,132
+PAR,HF,2024,Division Profesional,unknown,review,132
+PAR,HF,2025,Division Profesional,unknown,review,132
+PAR,HF,2026,Division Profesional,unknown,quarantine,1
+PAR,HF,2026,Division Profesional,unknown,review,131
+PER,HF,2016,Primera Division,unknown,quarantine,1
+PER,HF,2016,Primera Division,unknown,review,358
+PER,HF,2017,Primera Division,unknown,quarantine,1
+PER,HF,2017,Primera Division,unknown,review,353
+PER,HF,2018,Primera Division,unknown,quarantine,1
+PER,HF,2018,Primera Division,unknown,review,357
+PER,HF,2019,Primera Division,unknown,review,310
+PER,HF,2020,Primera Division,unknown,quarantine,5
+PER,HF,2020,Primera Division,unknown,review,282
+PER,HF,2021,Primera Division,unknown,quarantine,1
+PER,HF,2021,Primera Division,unknown,review,235
+PER,HF,2022,Primera Division,unknown,review,346
+PER,HF,2023,Primera Division,unknown,review,344
+PER,HF,2024,Primera Division,unknown,review,306
+PER,HF,2025,Primera Division,unknown,quarantine,11
+PER,HF,2025,Primera Division,unknown,review,331
+PER,HF,2026,Primera Division,unknown,quarantine,153
+PER,HF,2026,Primera Division,unknown,review,153
+QAT,HF,2011/12,Stars League,unknown,review,132
+QAT,HF,2012/13,Stars League,unknown,review,132
+QAT,HF,2013/14,Stars League,unknown,review,182
+QAT,HF,2014/15,Stars League,unknown,review,182
+QAT,HF,2015/16,Stars League,unknown,review,182
+QAT,HF,2016/17,Stars League,unknown,review,182
+QAT,HF,2017/18,Stars League,unknown,review,132
+QAT,HF,2018/19,Stars League,unknown,review,132
+QAT,HF,2019/20,Stars League,unknown,review,132
+QAT,HF,2020/21,Stars League,promotion,quarantine,1
+QAT,HF,2020/21,Stars League,regular,screened,132
+QAT,HF,2021/22,Stars League,promotion,quarantine,1
+QAT,HF,2021/22,Stars League,regular,screened,132
+QAT,HF,2022/23,Stars League,regular,screened,132
+QAT,HF,2023/24,Stars League,regular,screened,132
+QAT,HF,2024/25,Stars League,regular,screened,132
+QAT,HF,2025/26,Stars League,promotion,quarantine,1
+QAT,HF,2025/26,Stars League,regular,screened,132
+RSA,HF,2016/17,PSL,unknown,review,240
+RSA,HF,2017/18,PSL,unknown,review,240
+RSA,HF,2018/19,PSL,unknown,review,240
+RSA,HF,2019/20,PSL,unknown,review,246
+RSA,HF,2020/21,PSL,unknown,review,242
+RSA,HF,2021/22,PSL,unknown,review,246
+RSA,HF,2022/23,PSL,unknown,review,246
+RSA,HF,2023/24,PSL,unknown,review,246
+RSA,HF,2024/25,PSL,unknown,quarantine,19
+RSA,HF,2024/25,PSL,unknown,review,227
+RSA,HF,2025/26,PSL,unknown,review,246
+SAU,HF,2016/17,Saudi Pro League,unknown,review,182
+SAU,HF,2017/18,Saudi Pro League,unknown,review,182
+SAU,HF,2018/19,Saudi Pro League,unknown,review,240
+SAU,HF,2019/20,Saudi Pro League,unknown,review,240
+SAU,HF,2020/21,Saudi Pro League,regular,screened,240
+SAU,HF,2021/22,Saudi Pro League,regular,screened,240
+SAU,HF,2022/23,Saudi Pro League,regular,screened,240
+SAU,HF,2023/24,Saudi Pro League,regular,screened,306
+SAU,HF,2024/25,Saudi Pro League,regular,screened,306
+SAU,HF,2025/26,Saudi Pro League,regular,screened,306
+THA,HF,2012/13,Thai League 1,unknown,quarantine,1
+THA,HF,2012/13,Thai League 1,unknown,review,306
+THA,HF,2013/14,Thai League 1,unknown,quarantine,30
+THA,HF,2013/14,Thai League 1,unknown,review,275
+THA,HF,2014/15,Thai League 1,unknown,review,380
+THA,HF,2015/16,Thai League 1,unknown,review,306
+THA,HF,2016/17,Thai League 1,unknown,quarantine,29
+THA,HF,2016/17,Thai League 1,unknown,review,277
+THA,HF,2017/18,Thai League 1,unknown,review,306
+THA,HF,2018/19,Thai League 1,unknown,review,306
+THA,HF,2019/20,Thai League 1,unknown,review,240
+THA,HF,2020/21,Thai League 1,regular,screened,240
+THA,HF,2021/22,Thai League 1,regular,screened,240
+THA,HF,2022/23,Thai League 1,regular,screened,240
+THA,HF,2023/24,Thai League 1,regular,screened,240
+THA,HF,2024/25,Thai League 1,regular,screened,240
+THA,HF,2025/26,Thai League 1,regular,screened,240
+TUN,HF,2011/12,Ligue 1,unknown,review,189
+TUN,HF,2012/13,Ligue 1,unknown,quarantine,1
+TUN,HF,2012/13,Ligue 1,unknown,review,175
+TUN,HF,2013/14,Ligue 1,unknown,review,240
+TUN,HF,2014/15,Ligue 1,unknown,review,240
+TUN,HF,2015/16,Ligue 1,unknown,review,240
+TUN,HF,2016/17,Ligue 1,unknown,review,198
+TUN,HF,2017/18,Ligue 1,unknown,review,182
+TUN,HF,2018/19,Ligue 1,unknown,review,182
+TUN,HF,2019/20,Ligue 1,unknown,review,182
+TUN,HF,2020/21,Ligue 1,unknown,review,182
+TUN,HF,2021/22,Ligue 1,unknown,review,156
+TUN,HF,2022/23,Ligue 1,unknown,review,198
+TUN,HF,2023/24,Ligue 1,unknown,review,171
+TUN,HF,2024/25,Ligue 1,unknown,review,240
+TUN,HF,2025/26,Ligue 1,unknown,quarantine,3
+TUN,HF,2025/26,Ligue 1,unknown,review,237
+UAE,HF,2011/12,Pro League,unknown,quarantine,4
+UAE,HF,2011/12,Pro League,unknown,review,126
+UAE,HF,2012/13,Pro League,unknown,quarantine,8
+UAE,HF,2012/13,Pro League,unknown,review,172
+UAE,HF,2013/14,Pro League,unknown,review,180
+UAE,HF,2014/15,Pro League,unknown,quarantine,10
+UAE,HF,2014/15,Pro League,unknown,review,170
+UAE,HF,2015/16,Pro League,unknown,quarantine,2
+UAE,HF,2015/16,Pro League,unknown,review,178
+UAE,HF,2016/17,Pro League,unknown,quarantine,4
+UAE,HF,2016/17,Pro League,unknown,review,176
+UAE,HF,2017/18,Pro League,unknown,review,132
+UAE,HF,2018/19,Pro League,unknown,review,182
+UAE,HF,2019/20,Pro League,unknown,review,133
+UAE,HF,2020/21,Pro League,regular,screened,182
+UAE,HF,2021/22,Pro League,regular,screened,182
+UAE,HF,2022/23,Pro League,regular,screened,182
+UAE,HF,2023/24,Pro League,regular,screened,182
+UAE,HF,2024/25,Pro League,regular,screened,182
+UAE,HF,2025/26,Pro League,regular,screened,182
+URU,HF,2012,Primera Division,unknown,review,120
+URU,HF,2013,Primera Division,unknown,review,120
+URU,HF,2014,Primera Division,unknown,review,120
+URU,HF,2015,Primera Division,unknown,review,120
+URU,HF,2016,Primera Division,unknown,review,120
+URU,HF,2017,Primera Division,unknown,review,120
+URU,HF,2018,Primera Division,unknown,review,105
+URU,HF,2019,Primera Division,unknown,review,120
+URU,HF,2020,Primera Division,unknown,review,121
+URU,HF,2021,Primera Division,unknown,review,120
+URU,HF,2022,Primera Division,unknown,review,176
+URU,HF,2023,Primera Division,unknown,review,177
+URU,HF,2024,Primera Division,unknown,review,177
+URU,HF,2025,Primera Division,unknown,quarantine,1
+URU,HF,2025,Primera Division,unknown,review,176
+URU,HF,2026,Primera Division,unknown,quarantine,17
+URU,HF,2026,Primera Division,unknown,review,151
+USA,FD,2012,MLS,unknown,quarantine,338
+USA,FD,2013,MLS,unknown,quarantine,338
+USA,FD,2014,MLS,unknown,quarantine,338
+USA,FD,2015,MLS,unknown,quarantine,357
+USA,FD,2016,MLS,unknown,quarantine,357
+USA,FD,2017,MLS,unknown,quarantine,391
+USA,FD,2018,MLS,unknown,quarantine,408
+USA,FD,2019,MLS,unknown,quarantine,421
+USA,FD,2020,MLS,unknown,quarantine,324
+USA,FD,2021,MLS,postseason,quarantine,13
+USA,FD,2021,MLS,regular,screened,459
+USA,FD,2022,MLS,postseason,quarantine,13
+USA,FD,2022,MLS,regular,screened,476
+USA,FD,2023,MLS,postseason,quarantine,28
+USA,FD,2023,MLS,regular,screened,493
+USA,FD,2024,MLS,postseason,quarantine,29
+USA,FD,2024,MLS,regular,screened,493
+USA,FD,2025,MLS,postseason,quarantine,30
+USA,FD,2025,MLS,regular,screened,510
+USA,FD,2026,MLS,postseason,quarantine,25
+USA,FD,2026,MLS,regular,screened,510
+USA,HF,2012,MLS,unknown,quarantine,199
+USA,HF,2012,MLS,unknown,review,256
+USA,HF,2013,MLS,unknown,quarantine,165
+USA,HF,2013,MLS,unknown,review,271
+USA,HF,2014,MLS,unknown,quarantine,170
+USA,HF,2014,MLS,unknown,review,270
+USA,HF,2015,MLS,unknown,quarantine,227
+USA,HF,2015,MLS,unknown,review,260
+USA,HF,2016,MLS,unknown,quarantine,211
+USA,HF,2016,MLS,unknown,review,250
+USA,HF,2017,MLS,unknown,quarantine,222
+USA,HF,2017,MLS,unknown,review,279
+USA,HF,2018,MLS,unknown,quarantine,178
+USA,HF,2018,MLS,unknown,review,318
+USA,HF,2019,MLS,unknown,quarantine,206
+USA,HF,2019,MLS,unknown,review,317
+USA,HF,2020,MLS,unknown,quarantine,151
+USA,HF,2020,MLS,unknown,review,249
+USA,HF,2021,MLS,postseason,quarantine,13
+USA,HF,2021,MLS,regular,quarantine,210
+USA,HF,2021,MLS,regular,screened,356
+USA,HF,2022,MLS,postseason,quarantine,14
+USA,HF,2022,MLS,regular,quarantine,229
+USA,HF,2022,MLS,regular,screened,363
+USA,HF,2023,MLS,postseason,quarantine,40
+USA,HF,2023,MLS,regular,quarantine,364
+USA,HF,2023,MLS,regular,screened,308
+USA,HF,2024,MLS,postseason,quarantine,41
+USA,HF,2024,MLS,regular,quarantine,359
+USA,HF,2024,MLS,regular,screened,310
+USA,HF,2025,MLS,postseason,quarantine,35
+USA,HF,2025,MLS,regular,quarantine,350
+USA,HF,2025,MLS,regular,screened,352
+USA,HF,2026,MLS,regular,quarantine,297
+USA,HF,2026,MLS,regular,screened,218
+USL,HF,2012,USL Championship,unknown,quarantine,338
+USL,HF,2013,USL Championship,unknown,quarantine,338
+USL,HF,2014,USL Championship,unknown,quarantine,338
+USL,HF,2015,USL Championship,unknown,quarantine,362
+USL,HF,2015,USL Championship,unknown,review,342
+USL,HF,2016,USL Championship,unknown,quarantine,362
+USL,HF,2016,USL Championship,unknown,review,445
+USL,HF,2017,USL Championship,unknown,quarantine,398
+USL,HF,2017,USL Championship,unknown,review,487
+USL,HF,2018,USL Championship,unknown,quarantine,410
+USL,HF,2018,USL Championship,unknown,review,574
+USL,HF,2019,USL Championship,unknown,quarantine,426
+USL,HF,2019,USL Championship,unknown,review,626
+USL,HF,2020,USL Championship,unknown,quarantine,330
+USL,HF,2020,USL Championship,unknown,review,283
+USL,HF,2021,USL Championship,unknown,quarantine,476
+USL,HF,2021,USL Championship,unknown,review,506
+USL,HF,2022,USL Championship,unknown,quarantine,493
+USL,HF,2022,USL Championship,unknown,review,468
+USL,HF,2023,USL Championship,unknown,quarantine,525
+USL,HF,2023,USL Championship,unknown,review,419
+USL,HF,2024,USL Championship,unknown,quarantine,525
+USL,HF,2024,USL Championship,unknown,review,420
+USL,HF,2025,USL Championship,unknown,quarantine,547
+USL,HF,2025,USL Championship,unknown,review,368
+USL,HF,2026,USL Championship,unknown,quarantine,284
+USL,HF,2026,USL Championship,unknown,review,165

@@ -1,0 +1,31 @@
+code,competition,country,region,research_status,grade,structural_cycles,overlapping_cycles,test_status,rationale,development,development_n,validation,validation_n,test,test_n,size_screen
+ARG,Primera División,Argentina,South America,previously_examined,B,0,0,hold,Two 2026 gaps and mixed cups. Confirm both results and stage roster with LPF.,2021 2022 2023 2024,2216,2025,480,2026,479,True
+BRA,Série A,Brazil,South America,new,A,6,0,provisional,Double round robin. Check CBF rescheduling and disciplinary rulings.,2021 2022 2023 2024,1520,2025,380,2026,380,True
+CHN,Super League,China,Asia,new,B,4,0,hold,2021 groups and 2022 awards. Obtain CFA neutral sites and rulings.,2021 2022 2023 2024,953,2025,240,2026,240,True
+JPN,J1 League,Japan,Asia,new,A,6,0,provisional,Remove promotion playoffs. Keep 2026 bridge separate.,2020 2021 2022 2023,1298,2024,380,2025,380,True
+MEX,Liga MX,Mexico,North and Central America,new,A,6,0,provisional,Paired regular rounds. Verify FMF round IDs and awarded match.,2020/21 2021/22 2022/23 2023/24,1223,2024/25,306,2025/26,306,True
+USA,MLS,USA and Canada,North and Central America,new,B,5,0,hold,Reconcile Decision Day and both conference finals. Refresh after MLS Cup.,2021 2022 2023 2024,1921,2025,510,2026,510,True
+BRB,Série B,Brazil,South America,new,A,6,0,provisional,2020 spills into January. Obtain 2026 regular rounds and isolate new promotion playoffs.,2020 2021 2022 2023,1520,2024,380,2025,380,True
+CHL,Primera División,Chile,South America,new,A,6,0,provisional,Separate February 2021 carryover and 2025 lower-tier playoffs. Verify ANFP rosters.,2020 2021 2022 2023,1058,2024,240,2025,240,True
+COL,Primera A,Colombia,South America,new,B,0,0,hold,Pair I and II with quadrangulars and finals. Reconcile 2020 disruption and awards with DIMAYOR.,2020 2021 2022 2023,1542,2024,431,2025,450,True
+URU,Primera División,Uruguay,South America,new,C,0,0,hold,Apertura and Intermedio insufficient. Acquire Clausura and championship playoffs from AUF.,2020 2021 2022 2023,594,2024,177,2025,176,False
+ECU,Serie A,Ecuador,South America,new,B,0,0,hold,Two phases plus final through 2024. Resolve 2025 split groups and postponed row.,2020 2021 2022 2023,966,2024,242,2025,311,True
+PAR,Primera División,Paraguay,South America,new,C,0,0,hold,Only Apertura represented recently. Acquire all Clausura rounds from APF.,2020 2021 2022 2023,486,2024,132,2025,132,False
+PER,Liga 1,Peru,South America,new,B,0,0,hold,Apertura and Clausura plus playoffs. Resolve withdrawals and 2025 postponed fixtures.,2020 2021 2022 2023,1207,2024,306,2025,331,True
+USL,USL Championship,USA,North and Central America,new,B,0,0,hold,2020 regional restart and cancelled final. Separate postseason and verify 2025 schedule reduction.,2020 2021 2022 2023,1676,2024,420,2025,368,True
+CRC,Primera División,Costa Rica,North and Central America,new,B,0,0,hold,Pair Apertura and following Clausura. Check grand finals and contraction to ten clubs.,2020/21 2021/22 2022/23 2023/24,1041,2024/25,279,2025/26,192,True
+J2,J2 League,Japan,Asia,new,A,6,0,provisional,22 to 20 teams. Exclude promotion playoffs and mixed J2/J3 bridge.,2020 2021 2022 2023,1848,2024,380,2025,380,True
+K1,K League 1,South Korea,Asia,new,B,0,0,hold,2020 shortened. Keep Final A/B separate from interdivision playoffs.,2020 2021 2022 2023,846,2024,228,2025,228,True
+K2,K League 2,South Korea,Asia,new,B,6,0,hold,Expansion and changing repetitions. Check 2020 shortening and promotion fixtures.,2020 2021 2022 2023,769,2024,234,2025,273,False
+SAU,Saudi Pro League,Saudi Arabia,Asia,new,A,6,0,provisional,October 2020 restart boundary and expansion to 18. Verify SPL round dates.,2020/21 2021/22 2022/23 2023/24,1026,2024/25,306,2025/26,306,True
+QAT,Stars League,Qatar,Asia,new,A,6,0,provisional,Separate relegation playoffs and confirm shared venue assignments.,2020/21 2021/22 2022/23 2023/24,528,2024/25,132,2025/26,132,False
+UAE,Pro League,UAE,Asia,new,A,6,0,provisional,14 clubs. Reconcile postponed dates and match reports.,2020/21 2021/22 2022/23 2023/24,728,2024/25,182,2025/26,182,False
+THA,Thai League 1,Thailand,Asia,new,A,6,0,provisional,February 2020 opening before pandemic interruption. Check extended first cycle.,2020/21 2021/22 2022/23 2023/24,960,2024/25,240,2025/26,240,True
+IND,Indian Super League,India,Asia,new,B,0,0,hold,2025/26 shortened to 91 matches. Verify neutral hubs and playoffs. Consider earlier window.,2020/21 2021/22 2022/23 2023/24,479,2024/25,162,2025/26,91,False
+RSA,Premiership,South Africa,Africa,new,B,0,0,hold,Check Royal AM expulsion and void results in 2024/25. Separate promotion group.,2020/21 2021/22 2022/23 2023/24,980,2024/25,227,2025/26,246,True
+EGY,Premier League,Egypt,Africa,new,B,0,0,hold,Late summer finishes. Check 2023/24 deficit and changing split groups.,2020/21 2021/22 2022/23 2023/24,1221,2024/25,225,2025/26,322,True
+MAR,Botola Pro,Morocco,Africa,new,A,6,0,provisional,Recover last round after July snapshot or use 2019/20–2024/25. Check relegation ties.,2019/20 2020/21 2021/22 2022/23,960,2023/24,240,2024/25,240,True
+TUN,Ligue Professionnelle 1,Tunisia,Africa,new,B,0,0,hold,Groups then unified league. Confirm three 2025/26 administrative results.,2020/21 2021/22 2022/23 2023/24,707,2024/25,240,2025/26,237,False
+ALG,Ligue Professionnelle 1,Algeria,Africa,new,A,6,0,provisional,20 then 18 then 16 clubs. Verify three postponement entries against played replacements.,2020/21 2021/22 2022/23 2023/24,1166,2024/25,240,2025/26,240,True
+AUS,A-League Men,Australia and New Zealand,Oceania,new,B,0,0,hold,Expansion and club exit. Obtain regular and finals labels plus regulation scores.,2020/21 2021/22 2022/23 2023/24,652,2024/25,176,2025/26,161,False
+NZ,National League,New Zealand,Oceania,new,C,0,0,hold,National phase only from 2022. Obtain regional qualifiers and finals including 2021 disruption.,2022 2023,90,2024,45,2025,55,False

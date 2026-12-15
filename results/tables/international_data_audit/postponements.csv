@@ -1,0 +1,16 @@
+code,cycle,locator,scheduled,possible_replacement,replacement_ids,status
+ALG,2025/26,fixtures.parquet:376629,2025-08-23,2025-12-08,fixtures.parquet:312908,review
+ALG,2025/26,fixtures.parquet:376628,2025-08-23,2025-12-08,fixtures.parquet:312909,review
+ALG,2025/26,fixtures.parquet:376630,2025-09-06,2025-12-23,fixtures.parquet:312910,review
+BRA,2026,fixtures.parquet:372744,2026-02-25,,,unresolved
+COL,2025,fixtures.parquet:376549,2025-07-20,2025-09-10,fixtures.parquet:308961,review
+ECU,2025,fixtures.parquet:376405,2025-12-19,,,unresolved
+PER,2025,fixtures.parquet:378256,2025-09-16,2025-11-05,fixtures.parquet:332579,review
+PER,2025,fixtures.parquet:378257,2025-09-20,,,unresolved
+PER,2025,fixtures.parquet:378258,2025-09-25,,,unresolved
+PER,2025,fixtures.parquet:378259,2025-09-29,,,unresolved
+PER,2025,fixtures.parquet:378260,2025-10-03,2025-11-23,fixtures.parquet:332592,review
+PER,2025,fixtures.parquet:378261,2025-10-16,,,unresolved
+PER,2025,fixtures.parquet:378262,2025-10-20,,,unresolved
+PER,2025,fixtures.parquet:378263,2025-11-16,,,unresolved
+USL,2026,fixtures.parquet:379496,2026-06-17,,,unresolved

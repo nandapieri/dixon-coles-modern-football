@@ -1,0 +1,110 @@
+code,year,primary,comparator,primary_reports,comparator_reports,date_score_overlap,exact_pair_date,same_score,different_score,independence
+ARG,2015,FD,HF,468,468,468,438,438,0,shared upstream possible
+ARG,2016,FD,HF,692,210,210,196,196,0,shared upstream possible
+ARG,2017,FD,HF,378,406,166,166,166,0,shared upstream possible
+ARG,2018,FD,HF,324,400,187,172,172,0,shared upstream possible
+ARG,2019,FD,HF,276,328,188,188,188,0,shared upstream possible
+ARG,2020,FD,HF,134,218,132,132,132,0,shared upstream possible
+ARG,2021,FD,HF,501,496,492,492,492,0,shared upstream possible
+ARG,2022,FD,HF,581,578,578,578,578,0,shared upstream possible
+ARG,2023,FD,HF,582,378,372,371,371,0,shared upstream possible
+ARG,2024,FD,HF,581,378,378,325,325,0,shared upstream possible
+ARG,2025,FD,HF,510,503,503,437,437,0,shared upstream possible
+ARG,2026,FD,HF,508,250,249,187,187,0,shared upstream possible
+BRA,2012,FD,HF,380,380,380,272,272,0,shared upstream possible
+BRA,2012,FD,KG,380,380,380,306,306,0,not established
+BRA,2013,FD,HF,380,340,339,249,249,0,shared upstream possible
+BRA,2013,FD,KG,380,380,380,342,342,0,not established
+BRA,2014,FD,HF,380,380,380,306,306,0,shared upstream possible
+BRA,2014,FD,KG,380,380,380,272,272,0,not established
+BRA,2015,FD,HF,380,380,380,306,306,0,shared upstream possible
+BRA,2015,FD,KG,380,380,380,272,272,0,not established
+BRA,2016,FD,HF,380,379,379,272,272,0,shared upstream possible
+BRA,2016,FD,KG,380,379,379,272,272,0,not established
+BRA,2017,FD,HF,380,380,380,272,272,0,shared upstream possible
+BRA,2017,FD,KG,380,380,380,272,272,0,not established
+BRA,2018,FD,HF,380,380,380,272,272,0,shared upstream possible
+BRA,2018,FD,KG,380,380,380,272,272,0,not established
+BRA,2018,FD,OF,380,380,380,30,30,0,not established
+BRA,2019,FD,HF,380,380,375,302,302,0,shared upstream possible
+BRA,2019,FD,KG,380,380,375,301,301,0,not established
+BRA,2019,FD,OF,380,380,375,19,19,0,not established
+BRA,2020,FD,HF,380,380,380,272,272,0,shared upstream possible
+BRA,2020,FD,KG,380,380,380,306,306,0,not established
+BRA,2020,FD,OF,380,380,380,12,12,0,not established
+BRA,2021,FD,HF,380,380,380,240,240,0,shared upstream possible
+BRA,2021,FD,KG,380,380,380,272,272,0,not established
+BRA,2021,FD,OF,380,380,380,12,12,0,not established
+BRA,2022,FD,HF,380,380,371,233,233,0,shared upstream possible
+BRA,2022,FD,KG,380,380,380,342,342,0,not established
+BRA,2022,FD,OF,380,380,380,20,20,0,not established
+BRA,2023,FD,HF,380,380,376,330,328,2,shared upstream possible
+BRA,2023,FD,KG,380,380,380,342,342,0,not established
+BRA,2023,FD,OF,380,380,379,0,0,0,not established
+BRA,2024,FD,HF,380,380,378,271,271,0,shared upstream possible
+BRA,2024,FD,KG,380,380,380,342,342,0,not established
+BRA,2024,FD,OF,380,380,380,0,0,0,not established
+BRA,2025,FD,HF,380,380,380,342,342,0,shared upstream possible
+BRA,2025,FD,KG,380,380,380,306,306,0,not established
+BRA,2025,FD,OF,380,380,380,0,0,0,not established
+BRA,2026,FD,HF,380,177,177,142,142,0,shared upstream possible
+BRA,2026,FD,OF,380,277,277,0,0,0,not established
+BRB,2018,HF,OF,380,380,380,2,2,0,not established
+BRB,2019,HF,OF,380,380,379,6,6,0,not established
+BRB,2020,HF,OF,380,380,380,6,6,0,not established
+BRB,2021,HF,OF,380,380,378,6,6,0,not established
+BRB,2022,HF,OF,380,380,380,2,2,0,not established
+BRB,2023,HF,OF,380,380,378,6,6,0,not established
+BRB,2024,HF,OF,380,380,341,2,2,0,not established
+BRB,2025,HF,OF,380,57,57,1,1,0,not established
+CHN,2016,FD,HF,240,240,240,42,42,0,shared upstream possible
+CHN,2017,FD,HF,240,240,240,56,56,0,shared upstream possible
+CHN,2018,FD,HF,240,240,240,72,72,0,shared upstream possible
+CHN,2019,FD,HF,240,240,240,56,56,0,shared upstream possible
+CHN,2020,FD,HF,162,155,154,41,40,1,shared upstream possible
+CHN,2021,FD,HF,180,180,180,68,68,0,shared upstream possible
+CHN,2022,FD,HF,306,304,304,180,180,0,shared upstream possible
+CHN,2023,FD,HF,240,240,240,240,240,0,shared upstream possible
+CHN,2024,FD,HF,240,240,240,182,182,0,shared upstream possible
+CHN,2025,FD,HF,240,240,240,156,156,0,shared upstream possible
+CHN,2026,FD,HF,240,134,134,72,72,0,shared upstream possible
+JPN,2012,FD,HF,306,306,306,272,272,0,shared upstream possible
+JPN,2013,FD,HF,306,306,306,240,240,0,shared upstream possible
+JPN,2014,FD,HF,306,306,305,239,239,0,shared upstream possible
+JPN,2015,FD,HF,309,308,308,242,242,0,shared upstream possible
+JPN,2016,FD,HF,309,309,309,243,243,0,shared upstream possible
+JPN,2017,FD,HF,306,306,306,240,240,0,shared upstream possible
+JPN,2018,FD,HF,309,306,306,272,272,0,shared upstream possible
+JPN,2019,FD,HF,310,307,307,240,240,0,shared upstream possible
+JPN,2020,FD,HF,306,306,306,306,306,0,shared upstream possible
+JPN,2021,FD,HF,380,380,380,342,342,0,shared upstream possible
+JPN,2022,FD,HF,310,306,306,272,272,0,shared upstream possible
+JPN,2023,FD,HF,306,306,306,306,306,0,shared upstream possible
+JPN,2024,FD,HF,380,380,380,272,272,0,shared upstream possible
+JPN,2025,FD,HF,380,380,380,272,272,0,shared upstream possible
+JPN,2026,FD,HF,177,148,0,0,0,0,shared upstream possible
+MEX,2016,FD,HF,334,333,333,299,299,0,shared upstream possible
+MEX,2017,FD,HF,334,334,334,334,334,0,shared upstream possible
+MEX,2018,FD,HF,334,334,334,334,334,0,shared upstream possible
+MEX,2019,FD,HF,275,274,268,265,265,0,shared upstream possible
+MEX,2020,FD,HF,342,340,329,329,329,0,shared upstream possible
+MEX,2021,FD,HF,342,337,332,333,332,1,shared upstream possible
+MEX,2022,FD,HF,342,339,336,336,336,0,shared upstream possible
+MEX,2023,FD,HF,340,337,333,333,333,0,shared upstream possible
+MEX,2024,FD,HF,340,338,338,338,338,0,shared upstream possible
+MEX,2025,FD,HF,336,336,335,335,335,0,shared upstream possible
+USA,2012,FD,HF,338,338,338,303,303,0,shared upstream possible
+USA,2013,FD,HF,338,334,332,299,298,1,shared upstream possible
+USA,2014,FD,HF,338,337,337,302,302,0,shared upstream possible
+USA,2015,FD,HF,357,354,354,318,318,0,shared upstream possible
+USA,2016,FD,HF,357,354,354,354,354,0,shared upstream possible
+USA,2017,FD,HF,391,388,388,388,388,0,shared upstream possible
+USA,2018,FD,HF,408,406,406,406,406,0,shared upstream possible
+USA,2019,FD,HF,421,418,414,413,413,0,shared upstream possible
+USA,2020,FD,HF,324,316,315,316,315,1,shared upstream possible
+USA,2021,FD,HF,472,467,458,457,457,0,shared upstream possible
+USA,2022,FD,HF,489,486,478,478,478,0,shared upstream possible
+USA,2023,FD,HF,521,516,508,509,508,1,shared upstream possible
+USA,2024,FD,HF,522,512,504,504,504,0,shared upstream possible
+USA,2025,FD,HF,540,533,533,495,495,0,shared upstream possible
+USA,2026,FD,HF,535,218,218,203,203,0,shared upstream possible
