@@ -9,7 +9,7 @@ description = "Research on classical football score models in contemporary Europ
 readme = "README.md"
 requires-python = ">=3.12,<3.13"
 dependencies = [
-    "numpy==2.5.4", "pandas==3.1.1", "scipy==1.18.1", "openpyxl==3.1.5",
+    "pyarrow==21.0.0", "numpy==2.5.4", "pandas==3.1.1", "scipy==1.18.1", "openpyxl==3.1.5",
     "penaltyblog==1.13.1", "scikit-learn==1.9.1", "matplotlib==3.11.2", "seaborn==0.13.2",
     "jupyterlab==4.6.6", "ipykernel==7.4.0", "pytest==9.2.0",
 ]
