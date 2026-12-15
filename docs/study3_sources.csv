@@ -1,0 +1,7 @@
+code,retrieved,url,first_label,rows,sha256
+ARG,2026-12-15,https://www.football-data.co.uk/new/ARG.csv,2012/2013,6489,51e650a7b4f31d76897663ead0b11d832e0ac02ed6f30b53fcbaf4c739eff747
+BRA,2026-12-15,https://www.football-data.co.uk/new/BRA.csv,2012,5700,78594918a4f8baa0746444f3b921fd11d2c42401cb9fb24cae7c3f0b955dd296
+CHN,2026-12-15,https://www.football-data.co.uk/new/CHN.csv,2014,3048,cb3cdac480ea3e29a7fd0940fb33c73882034076fac01d7eea2880f8e6c68953
+JPN,2026-12-15,https://www.football-data.co.uk/new/JPN.csv,2012,4700,7bf3ab12a3f198d2052a27fc937f76906f532c19de46f6ab10190b31ae470b5f
+MEX,2026-12-15,https://www.football-data.co.uk/new/MEX.csv,2012/2013,4821,083e3af9dce13cb0d2773584179ca0a1020e5b9e809bb51401d0d0a6a4d67c0d
+USA,2026-12-15,https://www.football-data.co.uk/new/USA.csv,2012,6351,0248202015dec0e07d524cd6912e35b1176eadc9974ed5baf3f1af2e24d9b7d3
