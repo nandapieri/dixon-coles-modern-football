@@ -36,3 +36,10 @@ results/tables/premier_league_test_predictions.csv
 results/tables/multi_league_test_predictions.csv
 
 results/tables/extended_evaluation/test_predictions_extended.csv
+
+# Study 3 fixture histories and forecasts stay local, including supplementary runs.
+results/tables/international_model_evaluation/**/validation_predictions.csv
+results/tables/international_model_evaluation/**/test_predictions_international.csv
+results/tables/international_model_evaluation/**/fixture_level_losses.csv
+results/tables/international_model_evaluation/**/prediction_failures.csv
+results/tables/international_model_evaluation/**/fixture_context.csv
