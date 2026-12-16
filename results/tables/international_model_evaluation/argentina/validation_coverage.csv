@@ -1,0 +1,9 @@
+league,period,configuration,eligible,available,coverage_pct,common_n,fit_dates,failed_dates,unseen_team,fit_failed,invalid_grid,invalid_probabilities,numerical_failure
+ARG,validation,dixon_coles,480,479,99.79166666666667,479,137,0,1,0,0,0,0
+ARG,validation,dixon_coles_weighted_xi_0,480,479,99.79166666666667,479,137,0,1,0,0,0,0
+ARG,validation,dixon_coles_weighted_xi_0.0009,480,479,99.79166666666667,479,137,0,1,0,0,0,0
+ARG,validation,dixon_coles_weighted_xi_0.0018,480,479,99.79166666666667,479,137,0,1,0,0,0,0
+ARG,validation,dixon_coles_weighted_xi_0.0036,480,479,99.79166666666667,479,137,0,1,0,0,0,0
+ARG,validation,dixon_coles_weighted_xi_0.005,480,479,99.79166666666667,479,137,0,1,0,0,0,0
+ARG,validation,dixon_coles_weighted_xi_0.007,480,479,99.79166666666667,479,137,0,1,0,0,0,0
+ARG,validation,poisson,480,479,99.79166666666667,479,137,0,1,0,0,0,0

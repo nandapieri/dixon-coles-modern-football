@@ -1,0 +1,4 @@
+league,model,scope,n,log_loss,rps
+ARG,dixon_coles,common_three,419,1.0402272961346988,0.20733360124359632
+ARG,dixon_coles_weighted,common_three,419,1.0381700660745696,0.2065786079395625
+ARG,poisson,common_three,419,1.0419488593718236,0.207529488976319

@@ -1,0 +1,4 @@
+league,period,date,match_id,home_team,away_team,home_prior,away_prior,error
+ARG,validation,2025-01-24,119916770358cf4e5f6f29617ff6c497,San Martin S.J.,Atl. Tucuman,0,161,San Martin S.J.
+ARG,test,2026-01-22,eede9a0ec8342c4bdec48221caeacd02,Central Cordoba,Gimnasia Mendoza,193,0,Gimnasia Mendoza
+ARG,test,2026-01-25,43a6d78eb811238248f86d90ad098d6a,Tigre,Estudiantes Rio Cuarto,155,0,Estudiantes Rio Cuarto

@@ -1,0 +1,46 @@
+league,period,date,match_id,home_team,away_team,home_prior,away_prior,error
+ALG,validation,2024-09-20,e8ae7c83eab33e120ce00bf4cfe2b82b,Olympique Akbou,NC Magra,0,132,Olympique Akbou
+ALG,validation,2024-09-28,5951efbc8f4658749d601a5b89383446,Mostaganem,MC Oran,0,133,Mostaganem
+AUS,validation,2024-10-19,7594fa2f89804ff35a97bc0b2bf57c5e,Auckland,Brisbane Roar,0,105,Auckland
+BRA,validation,2025-03-29,f95ca1cfca05b6b0cd2eec1961153ddb,Cruzeiro,Mirassol,76,0,Mirassol
+BRB,validation,2024-04-20,4eb8263f6ab929c3fa28c81971fe2500,Santos,Paysandu,0,0,Santos | Paysandu
+BRB,validation,2024-04-20,b2d7b35924455e7483b60f9a1b1e7460,Amazonas,Sport Recife,0,76,Amazonas
+CHL,validation,2024-02-18,47339b12e7951f8ddaaebc2179f71823,Cobreloa,Huachipato,0,126,Cobreloa
+CHN,validation,2025-02-22,dc96b7203dda1a231dffefd75fee4e14,Yunnan Yukun,Beijing Guoan,0,114,Yunnan Yukun
+CHN,validation,2025-02-23,5306db51e76c6aec4a8e92c0cbd9fd9f,Zhejiang Professional,Dalian Yingbo,93,0,Dalian Yingbo
+ECU,validation,2024-03-03,dfe91238ce1144f0358c51b22901ff01,Barcelona SC,Imbabura,119,0,Imbabura
+IND,validation,2024-09-16,2f4c0fbd609889f6414c5317889db87a,Mohammedan,NorthEast United,0,82,Mohammedan
+J2,validation,2024-02-25,943eaec16731ed9b30555260ad7d6472,Thespakusatsu Gunma,Kagoshima United,168,0,Kagoshima United
+JPN,validation,2024-02-24,825ebd5816362fe84153c8a11422abf5,Machida,Gamba Osaka,0,140,Machida
+JPN,validation,2024-02-25,36e4a6703c018ad060746e262ec64327,Verdy,Yokohama F. Marinos,0,140,Verdy
+K2,validation,2024-03-03,7e7970072135fb860c9c0f88ac8e79e4,Suwon Bluewings,Chungnam Asan,0,139,Suwon Bluewings
+QAT,validation,2024-08-11,176fcd1e2900bbbef0d5c3043ba4aea1,Al Shahaniya,Al-Arabi SC,0,88,Al Shahaniya
+SAU,validation,2024-08-23,caccc4014dbaefe4752b9ef389574750,Al-Ahli Jeddah,Al Orubah,94,0,Al Orubah
+SAU,validation,2024-08-24,c81c58a3f86dc51ecd58df038a7f4cd0,Al Kholood,Al-Ittihad FC,0,124,Al Kholood
+UAE,validation,2024-08-24,75f8e1abef0b07b8413356a72f2035d2,Dibba Al Hisn,Sharjah FC,0,104,Dibba Al Hisn
+ALG,test,2025-08-21,6555be46853d333154efa1b86825f416,JS Saoura,MB Rouisset,161,0,MB Rouisset
+BRA,test,2026-01-28,0bcff4b649ce359e7e9f866dbbdbf4eb,Vitoria,Remo,76,0,Remo
+BRB,test,2025-04-04,193344321bd0edd213769b05fc7a1198,Paysandu,Athletico-PR,38,0,Athletico-PR
+BRB,test,2025-04-06,295d03a78132e638d3e1ba0d4a38f639,Ferroviária,Remo,0,38,Ferroviária
+BRB,test,2025-04-06,417f86405dceddb53b946198afc419e1,Volta Redonda,Cuiaba,0,38,Volta Redonda
+BRB,test,2025-04-07,0c473586383d1e59580222a4f4111120,Atletico GO,Athletic Club,38,0,Athletic Club
+CHL,test,2025-02-16,a992960d50b3dd9f970b17726f914b63,Deportes Limache,Everton de Vina,0,156,Deportes Limache
+CHN,test,2026-03-07,38e4809148c0f095bd4de7ca822e4a43,Shandong Taishan,Liaoning Tieren,144,0,Liaoning Tieren
+CHN,test,2026-03-07,d22c52e007676c8dc77fc8dff2dabc05,Tianjin Jinmen Tiger,Chongqing Tonglianglong,143,0,Chongqing Tonglianglong
+ECU,test,2025-02-16,ad29a7e7118fb6637ca5b4a1f686c0c8,LDU de Quito,Vinotinto Ecuador,150,0,Vinotinto Ecuador
+IND,test,2026-02-14,3160d3031814b2ac688741b3a8ab7688,Goa,Inter Kashi,106,0,Inter Kashi
+IND,test,2026-02-15,76142daa266010ba8358d491aea67b73,Bengaluru,SC Delhi,106,0,SC Delhi
+J2,test,2025-02-15,fa39b787c4d0094095907c948cbfecb2,Sagan Tosu,Vegalta Sendai,0,122,Sagan Tosu
+J2,test,2025-02-16,2c57d7ab2c5e145b522363e39d317d35,Ehime FC,Kataller Toyama,122,0,Kataller Toyama
+J2,test,2025-02-16,3c443a37088b366881b7ae95c3c9b6cf,Oita Trinita,Hokkaido Consadole Sapporo,122,0,Hokkaido Consadole Sapporo
+J2,test,2025-02-16,754ef7ba992fb86d733c32413db3505a,Imabari,Blaublitz Akita,0,164,Imabari
+JPN,test,2025-02-15,19acecf464576f71f9b89d1ea79f8f20,Okayama,Kyoto,0,106,Okayama
+K1,test,2025-02-16,b54552ec8eebbe36c0053021436218f9,Ulsan HD,FC Anyang,179,0,FC Anyang
+K2,test,2025-02-22,8d89e6889d8bafd04e9d3a2d61e22323,Incheon United,Gyeongnam FC,0,175,Incheon United
+K2,test,2025-02-23,daf934b6253608363ceacea04d7afa18,Seongnam FC,Hwaseong,72,0,Hwaseong
+MAR,test,2024-08-31,3300a3bd11ec2cbf098793426a27581d,CODM Meknès,CR Khemis Zemamra,0,90,CODM Meknès
+SAU,test,2025-08-28,8923d210e630229a151295f8bc213499,Al-Ahli Jeddah,NEOM,128,0,NEOM
+SAU,test,2025-08-30,37d93714d149039b3947471bb098e860,Al-Qadisiyah FC,Al Najma,64,0,Al Najma
+THA,test,2025-08-15,2ac6a37060b869d7651dcad898eba486,Ratchaburi,Kanchanaburi,150,0,Kanchanaburi
+THA,test,2025-08-17,1d9b99caa93fcfe80702fc3a7044d9a1,Port FC,Ayutthaya FC,149,0,Ayutthaya FC
+USA,test,2025-02-23,28dd497b67e4a9647cfaf32195395bca,Los Angeles Galaxy,San Diego FC,158,0,San Diego FC

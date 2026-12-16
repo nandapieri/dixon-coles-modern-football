@@ -1,0 +1,7 @@
+league,period,competitive_cycle_id,eligible,first,last,dates
+ARG,development,2021,494,2021-02-12,2021-12-13,139
+ARG,development,2022,574,2022-02-10,2022-10-25,161
+ARG,development,2023,574,2023-01-27,2023-11-28,171
+ARG,development,2024,574,2024-01-25,2024-12-16,171
+ARG,test,2026,480,2026-01-22,2026-11-08,137
+ARG,validation,2025,480,2025-01-23,2025-11-17,137
