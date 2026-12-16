@@ -43,3 +43,6 @@ results/tables/international_model_evaluation/**/test_predictions_international.
 results/tables/international_model_evaluation/**/fixture_level_losses.csv
 results/tables/international_model_evaluation/**/prediction_failures.csv
 results/tables/international_model_evaluation/**/fixture_context.csv
+
+# Local derivative of archived match-level paired losses
+results/tables/international_cross_league_analysis/task19_fixture_index.csv
