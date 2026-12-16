@@ -1,0 +1,21 @@
+code,competition,jurisdiction,region,division,role,research_status,development,validation,test,development_n,validation_n,test_n,stage,quality
+ARG,Primera División,Argentina,South America,1,supplementary,previously_examined,2021 2022 2023 2024,2025,2026,2216,480,480,group + regular,structural
+BRA,Série A,Brazil,South America,1,primary,new,2021 2022 2023 2024,2025,2026,1520,380,380,regular,structural
+CHN,Super League,China,Asia,1,primary,new,2021 2022 2023 2024,2025,2026,953,240,240,championship + group + regular + relegation_group,structural
+JPN,J1 League,Japan,Asia,1,primary,new,2020 2021 2022 2023,2024,2025,1297,380,380,regular,structural
+MEX,Liga MX,Mexico,North and Central America,1,primary,new,2020/21 2021/22 2022/23 2023/24,2024/25,2025/26,1222,306,306,regular,structural
+USA,MLS,USA and Canada,North and Central America,1,primary,new,2020 2021 2022 2023,2024,2025,1720,493,510,regular,structural
+BRB,Série B,Brazil,South America,2,primary,new,2020 2021 2022 2023,2024,2025,1520,380,380,regular,structural
+CHL,Primera División,Chile,South America,1,primary,new,2020 2021 2022 2023,2024,2025,1056,240,240,regular,structural
+ECU,Serie A,Ecuador,South America,1,primary,new,2020 2021 2022 2023,2024,2025,955,240,311,championship + qualification_group + regular + relegation_group,structural
+J2,J2 League,Japan,Asia,2,primary,new,2020 2021 2022 2023,2024,2025,1848,380,380,regular,structural
+K1,K League 1,South Korea,Asia,1,primary,new,2020 2021 2022 2023,2024,2025,845,228,228,championship + regular + relegation_group,structural
+K2,K League 2,South Korea,Asia,2,primary,new,2020 2021 2022 2023,2024,2025,769,234,273,regular,structural
+SAU,Saudi Pro League,Saudi Arabia,Asia,1,primary,new,2020/21 2021/22 2022/23 2023/24,2024/25,2025/26,1026,305,306,regular,structural
+QAT,Stars League,Qatar,Asia,1,primary,new,2020/21 2021/22 2022/23 2023/24,2024/25,2025/26,528,132,132,regular,structural
+UAE,Pro League,UAE,Asia,1,primary,new,2020/21 2021/22 2022/23 2023/24,2024/25,2025/26,724,182,182,regular,structural
+THA,Thai League 1,Thailand,Asia,1,primary,new,2020/21 2021/22 2022/23 2023/24,2024/25,2025/26,959,240,240,regular,structural
+IND,Indian Super League,India,Asia,1,primary,new,2020/21 2021/22 2022/23 2023/24,2024/25,2025/26,461,156,91,regular,structural
+MAR,Botola Pro,Morocco,Africa,1,primary,new,2019/20 2020/21 2021/22 2022/23,2023/24,2024/25,960,240,240,regular,structural
+ALG,Ligue Professionnelle 1,Algeria,Africa,1,primary,new,2020/21 2021/22 2022/23 2023/24,2024/25,2025/26,1162,240,240,regular,structural
+AUS,A-League Men,Australia and New Zealand,Oceania,1,primary,new,2020/21 2021/22 2022/23 2023/24,2024/25,2025/26,628,169,156,regular,structural

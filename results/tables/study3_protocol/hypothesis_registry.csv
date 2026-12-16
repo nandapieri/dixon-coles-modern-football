@@ -1,0 +1,7 @@
+id,feature,outcome,europe_pearson,expectation,sides,family
+H1,dc_low_score_pct,A_log_loss_delta,-0.184,nondirectional,2,primary
+H2,validation_dc_rho_median,A_log_loss_delta,-0.744,negative,2,secondary_replication
+H3,validation_dc_rho_median_abs,A_log_loss_delta,0.677,positive,2,secondary_replication
+H4,validation_poisson_abs_contrast,A_log_loss_delta,0.515,positive,2,secondary_replication
+H5,avg_total_goals,B_log_loss_delta,-0.769,negative,2,secondary_replication
+H6,dc_low_score_pct,B_log_loss_delta,0.793,positive,2,secondary_replication

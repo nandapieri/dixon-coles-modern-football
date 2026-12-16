@@ -1,0 +1,10 @@
+family,metric,statistic,tests,correction,alpha,sides
+log_loss_match_weighted_A B,log_loss,match_weighted,A B,Holm,0.05,2
+log_loss_equal_competition_A B,log_loss,equal_competition,A B,Holm,0.05,2
+log_loss_Pearson_H1,log_loss,Pearson,H1,none,0.05,2
+log_loss_Pearson_H2 H3 H4 H5 H6,log_loss,Pearson,H2 H3 H4 H5 H6,Holm,0.05,2
+log_loss_Spearman_H1 H2 H3 H4 H5 H6,log_loss,Spearman,H1 H2 H3 H4 H5 H6,Holm,0.05,2
+rps_match_weighted_A B,rps,match_weighted,A B,Holm,0.05,2
+rps_equal_competition_A B,rps,equal_competition,A B,Holm,0.05,2
+rps_Pearson_H1 H2 H3 H4 H5 H6,rps,Pearson,H1 H2 H3 H4 H5 H6,Holm,0.05,2
+rps_Spearman_H1 H2 H3 H4 H5 H6,rps,Spearman,H1 H2 H3 H4 H5 H6,Holm,0.05,2

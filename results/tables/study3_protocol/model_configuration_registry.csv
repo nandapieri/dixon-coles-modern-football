@@ -1,0 +1,4 @@
+model,library,version,implementation,bounds,identification,optimizer,gradient,maxiter,ftol,max_goals,normalize,weights
+poisson,penaltyblog,1.13.1,PoissonGoalsModel,"attack/defence [-3,3], home [0,3]",sum attack = team count,SLSQP,True,1000,1e-08,20,True,uniform
+dixon_coles,penaltyblog,1.13.1,DixonColesGoalModel,"attack/defence [-2.5,2.5], home [0,2], rho [-2.5,2.5]",sum attack = team count,SLSQP,True,1000,1e-08,20,True,uniform
+dixon_coles_weighted,penaltyblog,1.13.1,DixonColesGoalModel,"attack/defence [-2.5,2.5], home [0,2], rho [-2.5,2.5]",sum attack = team count,SLSQP,True,1000,1e-08,20,True,exp(-xi * age_days)

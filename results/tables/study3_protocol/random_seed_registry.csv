@@ -1,0 +1,6 @@
+procedure,seed,generator
+calendar,20261210,NumPy default_rng PCG64
+synchronized,20261210,NumPy default_rng PCG64
+pairs,20261210,NumPy default_rng PCG64
+cluster,20261210,NumPy default_rng PCG64
+permutation,20261211,NumPy default_rng PCG64
