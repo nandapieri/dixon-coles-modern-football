@@ -1,0 +1,5 @@
+file,source,date,url,sha256,result_lines,use
+data/raw/task15/rsssfbrasil/2021.htm,RSSSF Brasil,2026-12-15,https://www.rsssfbrasil.com/tablesae/br2021l2.htm,f15861def89a64bf8384d05183ffbd47de94337f1d9fb9d164dae39a1e2ae687,180,partial reference only
+data/raw/task15/rsssfbrasil/2023.htm,RSSSF Brasil,2026-12-15,https://www.rsssfbrasil.com/tablesae/br2023l2.htm,a3b594c8602673b3b3aa8d43be059ee4b5927d5ae5232b4c88d7925fa8f1640b,36,partial reference only
+data/raw/task15/rsssfbrasil/2024.htm,RSSSF Brasil,2026-12-15,https://www.rsssfbrasil.com/tablesae/br2024l2.htm,957a8852fb5a65fdb5bc43baac0805a6f62697021429a1acdacdb201682e86df,168,partial reference only
+data/raw/task15/rsssfbrasil/2025.htm,RSSSF Brasil,2026-12-15,https://www.rsssfbrasil.com/tablesae/br2025l2.htm,daa97f9cb92e471cd87618aed5b1b676c96f9d173c0d76560af5126d88bb42f9,380,all pair dates and results

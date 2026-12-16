@@ -1,0 +1,2063 @@
+code,cycle,period,team,appearances,history_at_start,cumulative,entry,first_seen_in_cycle
+ARG,2021,development,Aldosivi,38,0,38,baseline,True
+ARG,2021,development,Argentinos Jrs,38,0,38,baseline,True
+ARG,2021,development,Arsenal Sarandi,38,0,38,baseline,True
+ARG,2021,development,Atl. Tucuman,38,0,38,baseline,True
+ARG,2021,development,Banfield,38,0,38,baseline,True
+ARG,2021,development,Boca Juniors,38,0,38,baseline,True
+ARG,2021,development,Central Cordoba,38,0,38,baseline,True
+ARG,2021,development,Colon Santa Fe,38,0,38,baseline,True
+ARG,2021,development,Defensa y Justicia,38,0,38,baseline,True
+ARG,2021,development,Estudiantes L.P.,38,0,38,baseline,True
+ARG,2021,development,Gimnasia L.P.,38,0,38,baseline,True
+ARG,2021,development,Godoy Cruz,38,0,38,baseline,True
+ARG,2021,development,Huracan,38,0,38,baseline,True
+ARG,2021,development,Independiente,38,0,38,baseline,True
+ARG,2021,development,Lanus,38,0,38,baseline,True
+ARG,2021,development,Newells Old Boys,38,0,38,baseline,True
+ARG,2021,development,Patronato,38,0,38,baseline,True
+ARG,2021,development,Platense,38,0,38,baseline,True
+ARG,2021,development,Racing Club,38,0,38,baseline,True
+ARG,2021,development,River Plate,38,0,38,baseline,True
+ARG,2021,development,Rosario Central,38,0,38,baseline,True
+ARG,2021,development,San Lorenzo,38,0,38,baseline,True
+ARG,2021,development,Sarmiento Junin,38,0,38,baseline,True
+ARG,2021,development,Talleres Cordoba,38,0,38,baseline,True
+ARG,2021,development,Union de Santa Fe,38,0,38,baseline,True
+ARG,2021,development,Velez Sarsfield,38,0,38,baseline,True
+ARG,2022,development,Aldosivi,41,38,79,continuing,False
+ARG,2022,development,Argentinos Jrs,41,38,79,continuing,False
+ARG,2022,development,Arsenal Sarandi,41,38,79,continuing,False
+ARG,2022,development,Atl. Tucuman,41,38,79,continuing,False
+ARG,2022,development,Banfield,41,38,79,continuing,False
+ARG,2022,development,Barracas Central,41,0,41,new_to_cycle,True
+ARG,2022,development,Boca Juniors,41,38,79,continuing,False
+ARG,2022,development,Central Cordoba,41,38,79,continuing,False
+ARG,2022,development,Colon Santa Fe,41,38,79,continuing,False
+ARG,2022,development,Defensa y Justicia,41,38,79,continuing,False
+ARG,2022,development,Estudiantes L.P.,41,38,79,continuing,False
+ARG,2022,development,Gimnasia L.P.,41,38,79,continuing,False
+ARG,2022,development,Godoy Cruz,41,38,79,continuing,False
+ARG,2022,development,Huracan,41,38,79,continuing,False
+ARG,2022,development,Independiente,41,38,79,continuing,False
+ARG,2022,development,Lanus,41,38,79,continuing,False
+ARG,2022,development,Newells Old Boys,41,38,79,continuing,False
+ARG,2022,development,Patronato,41,38,79,continuing,False
+ARG,2022,development,Platense,41,38,79,continuing,False
+ARG,2022,development,Racing Club,41,38,79,continuing,False
+ARG,2022,development,River Plate,41,38,79,continuing,False
+ARG,2022,development,Rosario Central,41,38,79,continuing,False
+ARG,2022,development,San Lorenzo,41,38,79,continuing,False
+ARG,2022,development,Sarmiento Junin,41,38,79,continuing,False
+ARG,2022,development,Talleres Cordoba,41,38,79,continuing,False
+ARG,2022,development,Tigre,41,0,41,new_to_cycle,True
+ARG,2022,development,Union de Santa Fe,41,38,79,continuing,False
+ARG,2022,development,Velez Sarsfield,41,38,79,continuing,False
+ARG,2023,development,Argentinos Jrs,41,79,120,continuing,False
+ARG,2023,development,Arsenal Sarandi,41,79,120,continuing,False
+ARG,2023,development,Atl. Tucuman,41,79,120,continuing,False
+ARG,2023,development,Banfield,41,79,120,continuing,False
+ARG,2023,development,Barracas Central,41,41,82,continuing,False
+ARG,2023,development,Belgrano,41,0,41,new_to_cycle,True
+ARG,2023,development,Boca Juniors,41,79,120,continuing,False
+ARG,2023,development,Central Cordoba,41,79,120,continuing,False
+ARG,2023,development,Colon Santa Fe,41,79,120,continuing,False
+ARG,2023,development,Defensa y Justicia,41,79,120,continuing,False
+ARG,2023,development,Estudiantes L.P.,41,79,120,continuing,False
+ARG,2023,development,Gimnasia L.P.,41,79,120,continuing,False
+ARG,2023,development,Godoy Cruz,41,79,120,continuing,False
+ARG,2023,development,Huracan,41,79,120,continuing,False
+ARG,2023,development,Independiente,41,79,120,continuing,False
+ARG,2023,development,Instituto,41,0,41,new_to_cycle,True
+ARG,2023,development,Lanus,41,79,120,continuing,False
+ARG,2023,development,Newells Old Boys,41,79,120,continuing,False
+ARG,2023,development,Platense,41,79,120,continuing,False
+ARG,2023,development,Racing Club,41,79,120,continuing,False
+ARG,2023,development,River Plate,41,79,120,continuing,False
+ARG,2023,development,Rosario Central,41,79,120,continuing,False
+ARG,2023,development,San Lorenzo,41,79,120,continuing,False
+ARG,2023,development,Sarmiento Junin,41,79,120,continuing,False
+ARG,2023,development,Talleres Cordoba,41,79,120,continuing,False
+ARG,2023,development,Tigre,41,41,82,continuing,False
+ARG,2023,development,Union de Santa Fe,41,79,120,continuing,False
+ARG,2023,development,Velez Sarsfield,41,79,120,continuing,False
+ARG,2024,development,Argentinos Jrs,41,120,161,continuing,False
+ARG,2024,development,Atl. Tucuman,41,120,161,continuing,False
+ARG,2024,development,Banfield,41,120,161,continuing,False
+ARG,2024,development,Barracas Central,41,82,123,continuing,False
+ARG,2024,development,Belgrano,41,41,82,continuing,False
+ARG,2024,development,Boca Juniors,41,120,161,continuing,False
+ARG,2024,development,Central Cordoba,41,120,161,continuing,False
+ARG,2024,development,Defensa y Justicia,41,120,161,continuing,False
+ARG,2024,development,Dep. Riestra,41,0,41,new_to_cycle,True
+ARG,2024,development,Estudiantes L.P.,41,120,161,continuing,False
+ARG,2024,development,Gimnasia L.P.,41,120,161,continuing,False
+ARG,2024,development,Godoy Cruz,41,120,161,continuing,False
+ARG,2024,development,Huracan,41,120,161,continuing,False
+ARG,2024,development,Ind. Rivadavia,41,0,41,new_to_cycle,True
+ARG,2024,development,Independiente,41,120,161,continuing,False
+ARG,2024,development,Instituto,41,41,82,continuing,False
+ARG,2024,development,Lanus,41,120,161,continuing,False
+ARG,2024,development,Newells Old Boys,41,120,161,continuing,False
+ARG,2024,development,Platense,41,120,161,continuing,False
+ARG,2024,development,Racing Club,41,120,161,continuing,False
+ARG,2024,development,River Plate,41,120,161,continuing,False
+ARG,2024,development,Rosario Central,41,120,161,continuing,False
+ARG,2024,development,San Lorenzo,41,120,161,continuing,False
+ARG,2024,development,Sarmiento Junin,41,120,161,continuing,False
+ARG,2024,development,Talleres Cordoba,41,120,161,continuing,False
+ARG,2024,development,Tigre,41,82,123,continuing,False
+ARG,2024,development,Union de Santa Fe,41,120,161,continuing,False
+ARG,2024,development,Velez Sarsfield,41,120,161,continuing,False
+ARG,2025,validation,Aldosivi,32,79,111,new_to_cycle,False
+ARG,2025,validation,Argentinos Jrs,32,161,193,continuing,False
+ARG,2025,validation,Atl. Tucuman,32,161,193,continuing,False
+ARG,2025,validation,Banfield,32,161,193,continuing,False
+ARG,2025,validation,Barracas Central,32,123,155,continuing,False
+ARG,2025,validation,Belgrano,32,82,114,continuing,False
+ARG,2025,validation,Boca Juniors,32,161,193,continuing,False
+ARG,2025,validation,Central Cordoba,32,161,193,continuing,False
+ARG,2025,validation,Defensa y Justicia,32,161,193,continuing,False
+ARG,2025,validation,Dep. Riestra,32,41,73,continuing,False
+ARG,2025,validation,Estudiantes L.P.,32,161,193,continuing,False
+ARG,2025,validation,Gimnasia L.P.,32,161,193,continuing,False
+ARG,2025,validation,Godoy Cruz,32,161,193,continuing,False
+ARG,2025,validation,Huracan,32,161,193,continuing,False
+ARG,2025,validation,Ind. Rivadavia,32,41,73,continuing,False
+ARG,2025,validation,Independiente,32,161,193,continuing,False
+ARG,2025,validation,Instituto,32,82,114,continuing,False
+ARG,2025,validation,Lanus,32,161,193,continuing,False
+ARG,2025,validation,Newells Old Boys,32,161,193,continuing,False
+ARG,2025,validation,Platense,32,161,193,continuing,False
+ARG,2025,validation,Racing Club,32,161,193,continuing,False
+ARG,2025,validation,River Plate,32,161,193,continuing,False
+ARG,2025,validation,Rosario Central,32,161,193,continuing,False
+ARG,2025,validation,San Lorenzo,32,161,193,continuing,False
+ARG,2025,validation,San Martin S.J.,32,0,32,new_to_cycle,True
+ARG,2025,validation,Sarmiento Junin,32,161,193,continuing,False
+ARG,2025,validation,Talleres Cordoba,32,161,193,continuing,False
+ARG,2025,validation,Tigre,32,123,155,continuing,False
+ARG,2025,validation,Union de Santa Fe,32,161,193,continuing,False
+ARG,2025,validation,Velez Sarsfield,32,161,193,continuing,False
+ARG,2026,test,Aldosivi,32,111,143,continuing,False
+ARG,2026,test,Argentinos Jrs,32,193,225,continuing,False
+ARG,2026,test,Atl. Tucuman,32,193,225,continuing,False
+ARG,2026,test,Banfield,32,193,225,continuing,False
+ARG,2026,test,Barracas Central,32,155,187,continuing,False
+ARG,2026,test,Belgrano,32,114,146,continuing,False
+ARG,2026,test,Boca Juniors,32,193,225,continuing,False
+ARG,2026,test,Central Cordoba,32,193,225,continuing,False
+ARG,2026,test,Defensa y Justicia,32,193,225,continuing,False
+ARG,2026,test,Dep. Riestra,32,73,105,continuing,False
+ARG,2026,test,Estudiantes L.P.,32,193,225,continuing,False
+ARG,2026,test,Estudiantes Rio Cuarto,32,0,32,new_to_cycle,True
+ARG,2026,test,Gimnasia L.P.,32,193,225,continuing,False
+ARG,2026,test,Gimnasia Mendoza,32,0,32,new_to_cycle,True
+ARG,2026,test,Huracan,32,193,225,continuing,False
+ARG,2026,test,Ind. Rivadavia,32,73,105,continuing,False
+ARG,2026,test,Independiente,32,193,225,continuing,False
+ARG,2026,test,Instituto,32,114,146,continuing,False
+ARG,2026,test,Lanus,32,193,225,continuing,False
+ARG,2026,test,Newells Old Boys,32,193,225,continuing,False
+ARG,2026,test,Platense,32,193,225,continuing,False
+ARG,2026,test,Racing Club,32,193,225,continuing,False
+ARG,2026,test,River Plate,32,193,225,continuing,False
+ARG,2026,test,Rosario Central,32,193,225,continuing,False
+ARG,2026,test,San Lorenzo,32,193,225,continuing,False
+ARG,2026,test,Sarmiento Junin,32,193,225,continuing,False
+ARG,2026,test,Talleres Cordoba,32,193,225,continuing,False
+ARG,2026,test,Tigre,32,155,187,continuing,False
+ARG,2026,test,Union de Santa Fe,32,193,225,continuing,False
+ARG,2026,test,Velez Sarsfield,32,193,225,continuing,False
+BRA,2021,development,America MG,38,0,38,baseline,True
+BRA,2021,development,Athletico-PR,38,0,38,baseline,True
+BRA,2021,development,Atletico GO,38,0,38,baseline,True
+BRA,2021,development,Atletico-MG,38,0,38,baseline,True
+BRA,2021,development,Bahia,38,0,38,baseline,True
+BRA,2021,development,Bragantino,38,0,38,baseline,True
+BRA,2021,development,Ceara,38,0,38,baseline,True
+BRA,2021,development,Chapecoense-SC,38,0,38,baseline,True
+BRA,2021,development,Corinthians,38,0,38,baseline,True
+BRA,2021,development,Cuiaba,38,0,38,baseline,True
+BRA,2021,development,Flamengo RJ,38,0,38,baseline,True
+BRA,2021,development,Fluminense,38,0,38,baseline,True
+BRA,2021,development,Fortaleza,38,0,38,baseline,True
+BRA,2021,development,Gremio,38,0,38,baseline,True
+BRA,2021,development,Internacional,38,0,38,baseline,True
+BRA,2021,development,Juventude,38,0,38,baseline,True
+BRA,2021,development,Palmeiras,38,0,38,baseline,True
+BRA,2021,development,Santos,38,0,38,baseline,True
+BRA,2021,development,Sao Paulo,38,0,38,baseline,True
+BRA,2021,development,Sport Recife,38,0,38,baseline,True
+BRA,2022,development,America MG,38,38,76,continuing,False
+BRA,2022,development,Athletico-PR,38,38,76,continuing,False
+BRA,2022,development,Atletico GO,38,38,76,continuing,False
+BRA,2022,development,Atletico-MG,38,38,76,continuing,False
+BRA,2022,development,Avai,38,0,38,promotion_from_observed_lower_division,True
+BRA,2022,development,Botafogo RJ,38,0,38,promotion_from_observed_lower_division,True
+BRA,2022,development,Bragantino,38,38,76,continuing,False
+BRA,2022,development,Ceara,38,38,76,continuing,False
+BRA,2022,development,Corinthians,38,38,76,continuing,False
+BRA,2022,development,Coritiba,38,0,38,promotion_from_observed_lower_division,True
+BRA,2022,development,Cuiaba,38,38,76,continuing,False
+BRA,2022,development,Flamengo RJ,38,38,76,continuing,False
+BRA,2022,development,Fluminense,38,38,76,continuing,False
+BRA,2022,development,Fortaleza,38,38,76,continuing,False
+BRA,2022,development,Goias,38,0,38,promotion_from_observed_lower_division,True
+BRA,2022,development,Internacional,38,38,76,continuing,False
+BRA,2022,development,Juventude,38,38,76,continuing,False
+BRA,2022,development,Palmeiras,38,38,76,continuing,False
+BRA,2022,development,Santos,38,38,76,continuing,False
+BRA,2022,development,Sao Paulo,38,38,76,continuing,False
+BRA,2023,development,America MG,38,76,114,continuing,False
+BRA,2023,development,Athletico-PR,38,76,114,continuing,False
+BRA,2023,development,Atletico-MG,38,76,114,continuing,False
+BRA,2023,development,Bahia,38,38,76,promotion_from_observed_lower_division,False
+BRA,2023,development,Botafogo RJ,38,38,76,continuing,False
+BRA,2023,development,Bragantino,38,76,114,continuing,False
+BRA,2023,development,Corinthians,38,76,114,continuing,False
+BRA,2023,development,Coritiba,38,38,76,continuing,False
+BRA,2023,development,Cruzeiro,38,0,38,promotion_from_observed_lower_division,True
+BRA,2023,development,Cuiaba,38,76,114,continuing,False
+BRA,2023,development,Flamengo RJ,38,76,114,continuing,False
+BRA,2023,development,Fluminense,38,76,114,continuing,False
+BRA,2023,development,Fortaleza,38,76,114,continuing,False
+BRA,2023,development,Goias,38,38,76,continuing,False
+BRA,2023,development,Gremio,38,38,76,promotion_from_observed_lower_division,False
+BRA,2023,development,Internacional,38,76,114,continuing,False
+BRA,2023,development,Palmeiras,38,76,114,continuing,False
+BRA,2023,development,Santos,38,76,114,continuing,False
+BRA,2023,development,Sao Paulo,38,76,114,continuing,False
+BRA,2023,development,Vasco,38,0,38,promotion_from_observed_lower_division,True
+BRA,2024,development,Athletico-PR,38,114,152,continuing,False
+BRA,2024,development,Atletico GO,38,76,114,promotion_from_observed_lower_division,False
+BRA,2024,development,Atletico-MG,38,114,152,continuing,False
+BRA,2024,development,Bahia,38,76,114,continuing,False
+BRA,2024,development,Botafogo RJ,38,76,114,continuing,False
+BRA,2024,development,Bragantino,38,114,152,continuing,False
+BRA,2024,development,Corinthians,38,114,152,continuing,False
+BRA,2024,development,Criciuma,38,0,38,promotion_from_observed_lower_division,True
+BRA,2024,development,Cruzeiro,38,38,76,continuing,False
+BRA,2024,development,Cuiaba,38,114,152,continuing,False
+BRA,2024,development,Flamengo RJ,38,114,152,continuing,False
+BRA,2024,development,Fluminense,38,114,152,continuing,False
+BRA,2024,development,Fortaleza,38,114,152,continuing,False
+BRA,2024,development,Gremio,38,76,114,continuing,False
+BRA,2024,development,Internacional,38,114,152,continuing,False
+BRA,2024,development,Juventude,38,76,114,promotion_from_observed_lower_division,False
+BRA,2024,development,Palmeiras,38,114,152,continuing,False
+BRA,2024,development,Sao Paulo,38,114,152,continuing,False
+BRA,2024,development,Vasco,38,38,76,continuing,False
+BRA,2024,development,Vitoria,38,0,38,promotion_from_observed_lower_division,True
+BRA,2025,validation,Atletico-MG,38,152,190,continuing,False
+BRA,2025,validation,Bahia,38,114,152,continuing,False
+BRA,2025,validation,Botafogo RJ,38,114,152,continuing,False
+BRA,2025,validation,Bragantino,38,152,190,continuing,False
+BRA,2025,validation,Ceara,38,76,114,promotion_from_observed_lower_division,False
+BRA,2025,validation,Corinthians,38,152,190,continuing,False
+BRA,2025,validation,Cruzeiro,38,76,114,continuing,False
+BRA,2025,validation,Flamengo RJ,38,152,190,continuing,False
+BRA,2025,validation,Fluminense,38,152,190,continuing,False
+BRA,2025,validation,Fortaleza,38,152,190,continuing,False
+BRA,2025,validation,Gremio,38,114,152,continuing,False
+BRA,2025,validation,Internacional,38,152,190,continuing,False
+BRA,2025,validation,Juventude,38,114,152,continuing,False
+BRA,2025,validation,Mirassol,38,0,38,promotion_from_observed_lower_division,True
+BRA,2025,validation,Palmeiras,38,152,190,continuing,False
+BRA,2025,validation,Santos,38,114,152,promotion_from_observed_lower_division,False
+BRA,2025,validation,Sao Paulo,38,152,190,continuing,False
+BRA,2025,validation,Sport Recife,38,38,76,promotion_from_observed_lower_division,False
+BRA,2025,validation,Vasco,38,76,114,continuing,False
+BRA,2025,validation,Vitoria,38,38,76,continuing,False
+BRA,2026,test,Athletico-PR,38,152,190,promotion_from_observed_lower_division,False
+BRA,2026,test,Atletico-MG,38,190,228,continuing,False
+BRA,2026,test,Bahia,38,152,190,continuing,False
+BRA,2026,test,Botafogo RJ,38,152,190,continuing,False
+BRA,2026,test,Bragantino,38,190,228,continuing,False
+BRA,2026,test,Chapecoense-SC,38,38,76,promotion_from_observed_lower_division,False
+BRA,2026,test,Corinthians,38,190,228,continuing,False
+BRA,2026,test,Coritiba,38,76,114,promotion_from_observed_lower_division,False
+BRA,2026,test,Cruzeiro,38,114,152,continuing,False
+BRA,2026,test,Flamengo RJ,38,190,228,continuing,False
+BRA,2026,test,Fluminense,38,190,228,continuing,False
+BRA,2026,test,Gremio,38,152,190,continuing,False
+BRA,2026,test,Internacional,38,190,228,continuing,False
+BRA,2026,test,Mirassol,38,38,76,continuing,False
+BRA,2026,test,Palmeiras,38,190,228,continuing,False
+BRA,2026,test,Remo,38,0,38,promotion_from_observed_lower_division,True
+BRA,2026,test,Santos,38,152,190,continuing,False
+BRA,2026,test,Sao Paulo,38,190,228,continuing,False
+BRA,2026,test,Vasco,38,114,152,continuing,False
+BRA,2026,test,Vitoria,38,76,114,continuing,False
+CHN,2021,development,Beijing Guoan,22,0,22,baseline,True
+CHN,2021,development,Cangzhou,22,0,22,baseline,True
+CHN,2021,development,Changchun Yatai,22,0,22,baseline,True
+CHN,2021,development,Chongqing Liangjiang Athletic,22,0,22,baseline,True
+CHN,2021,development,Dalian Pro,22,0,22,baseline,True
+CHN,2021,development,Guangzhou City,22,0,22,baseline,True
+CHN,2021,development,Guangzhou FC,22,0,22,baseline,True
+CHN,2021,development,Hebei,22,0,22,baseline,True
+CHN,2021,development,Henan Songshan Longmen,22,0,22,baseline,True
+CHN,2021,development,Qingdao FC,22,0,22,baseline,True
+CHN,2021,development,Shandong Taishan,22,0,22,baseline,True
+CHN,2021,development,Shanghai Port,22,0,22,baseline,True
+CHN,2021,development,Shanghai Shenhua,22,0,22,baseline,True
+CHN,2021,development,Shenzhen,22,0,22,baseline,True
+CHN,2021,development,Tianjin Jinmen Tiger,22,0,22,baseline,True
+CHN,2021,development,Wuhan FC,22,0,22,baseline,True
+CHN,2022,development,Beijing Guoan,32,22,54,continuing,False
+CHN,2022,development,Cangzhou,33,22,55,continuing,False
+CHN,2022,development,Changchun Yatai,34,22,56,continuing,False
+CHN,2022,development,Chengdu Rongcheng,34,0,34,probable_promotion_verify_route,True
+CHN,2022,development,Dalian Pro,32,22,54,continuing,False
+CHN,2022,development,Guangzhou City,33,22,55,continuing,False
+CHN,2022,development,Guangzhou FC,34,22,56,continuing,False
+CHN,2022,development,Hebei,33,22,55,continuing,False
+CHN,2022,development,Henan Songshan Longmen,33,22,55,continuing,False
+CHN,2022,development,Meizhou Hakka,33,0,33,probable_promotion_verify_route,True
+CHN,2022,development,Shandong Taishan,32,22,54,continuing,False
+CHN,2022,development,Shanghai Port,33,22,55,continuing,False
+CHN,2022,development,Shanghai Shenhua,34,22,56,continuing,False
+CHN,2022,development,Shenzhen,33,22,55,continuing,False
+CHN,2022,development,Tianjin Jinmen Tiger,31,22,53,continuing,False
+CHN,2022,development,Wuhan FC,34,22,56,continuing,False
+CHN,2022,development,Wuhan Three Towns,33,0,33,probable_promotion_verify_route,True
+CHN,2022,development,Zhejiang Professional,33,0,33,probable_promotion_verify_route,True
+CHN,2023,development,Beijing Guoan,30,54,84,continuing,False
+CHN,2023,development,Cangzhou,30,55,85,continuing,False
+CHN,2023,development,Changchun Yatai,30,56,86,continuing,False
+CHN,2023,development,Chengdu Rongcheng,30,34,64,continuing,False
+CHN,2023,development,Dalian Pro,30,54,84,continuing,False
+CHN,2023,development,Henan Songshan Longmen,30,55,85,continuing,False
+CHN,2023,development,Meizhou Hakka,30,33,63,continuing,False
+CHN,2023,development,Nantong Zhiyun,30,0,30,probable_promotion_verify_route,True
+CHN,2023,development,Qingdao Hainiu,30,0,30,probable_promotion_verify_route,True
+CHN,2023,development,Shandong Taishan,30,54,84,continuing,False
+CHN,2023,development,Shanghai Port,30,55,85,continuing,False
+CHN,2023,development,Shanghai Shenhua,30,56,86,continuing,False
+CHN,2023,development,Shenzhen,30,55,85,continuing,False
+CHN,2023,development,Tianjin Jinmen Tiger,30,53,83,continuing,False
+CHN,2023,development,Wuhan Three Towns,30,33,63,continuing,False
+CHN,2023,development,Zhejiang Professional,30,33,63,continuing,False
+CHN,2024,development,Beijing Guoan,30,84,114,continuing,False
+CHN,2024,development,Cangzhou,30,85,115,continuing,False
+CHN,2024,development,Changchun Yatai,30,86,116,continuing,False
+CHN,2024,development,Chengdu Rongcheng,30,64,94,continuing,False
+CHN,2024,development,Henan Songshan Longmen,30,85,115,continuing,False
+CHN,2024,development,Meizhou Hakka,30,63,93,continuing,False
+CHN,2024,development,Nantong Zhiyun,30,30,60,continuing,False
+CHN,2024,development,Qingdao Hainiu,30,30,60,continuing,False
+CHN,2024,development,Qingdao West Coast,30,0,30,probable_promotion_verify_route,True
+CHN,2024,development,Shandong Taishan,30,84,114,continuing,False
+CHN,2024,development,Shanghai Port,30,85,115,continuing,False
+CHN,2024,development,Shanghai Shenhua,30,86,116,continuing,False
+CHN,2024,development,Shenzhen Xinpengcheng,30,0,30,probable_promotion_verify_route,True
+CHN,2024,development,Tianjin Jinmen Tiger,30,83,113,continuing,False
+CHN,2024,development,Wuhan Three Towns,30,63,93,continuing,False
+CHN,2024,development,Zhejiang Professional,30,63,93,continuing,False
+CHN,2025,validation,Beijing Guoan,30,114,144,continuing,False
+CHN,2025,validation,Changchun Yatai,30,116,146,continuing,False
+CHN,2025,validation,Chengdu Rongcheng,30,94,124,continuing,False
+CHN,2025,validation,Dalian Yingbo,30,0,30,probable_promotion_verify_route,True
+CHN,2025,validation,Henan Songshan Longmen,30,115,145,continuing,False
+CHN,2025,validation,Meizhou Hakka,30,93,123,continuing,False
+CHN,2025,validation,Qingdao Hainiu,30,60,90,continuing,False
+CHN,2025,validation,Qingdao West Coast,30,30,60,continuing,False
+CHN,2025,validation,Shandong Taishan,30,114,144,continuing,False
+CHN,2025,validation,Shanghai Port,30,115,145,continuing,False
+CHN,2025,validation,Shanghai Shenhua,30,116,146,continuing,False
+CHN,2025,validation,Shenzhen Xinpengcheng,30,30,60,continuing,False
+CHN,2025,validation,Tianjin Jinmen Tiger,30,113,143,continuing,False
+CHN,2025,validation,Wuhan Three Towns,30,93,123,continuing,False
+CHN,2025,validation,Yunnan Yukun,30,0,30,probable_promotion_verify_route,True
+CHN,2025,validation,Zhejiang Professional,30,93,123,continuing,False
+CHN,2026,test,Beijing Guoan,30,144,174,continuing,False
+CHN,2026,test,Chengdu Rongcheng,30,124,154,continuing,False
+CHN,2026,test,Chongqing Tonglianglong,30,0,30,probable_promotion_verify_route,True
+CHN,2026,test,Dalian Yingbo,30,30,60,continuing,False
+CHN,2026,test,Henan Songshan Longmen,30,145,175,continuing,False
+CHN,2026,test,Liaoning Tieren,30,0,30,probable_promotion_verify_route,True
+CHN,2026,test,Qingdao Hainiu,30,90,120,continuing,False
+CHN,2026,test,Qingdao West Coast,30,60,90,continuing,False
+CHN,2026,test,Shandong Taishan,30,144,174,continuing,False
+CHN,2026,test,Shanghai Port,30,145,175,continuing,False
+CHN,2026,test,Shanghai Shenhua,30,146,176,continuing,False
+CHN,2026,test,Shenzhen Xinpengcheng,30,60,90,continuing,False
+CHN,2026,test,Tianjin Jinmen Tiger,30,143,173,continuing,False
+CHN,2026,test,Wuhan Three Towns,30,123,153,continuing,False
+CHN,2026,test,Yunnan Yukun,30,30,60,continuing,False
+CHN,2026,test,Zhejiang Professional,30,123,153,continuing,False
+JPN,2020,development,Cerezo Osaka,34,0,34,baseline,True
+JPN,2020,development,FC Tokyo,34,0,34,baseline,True
+JPN,2020,development,Gamba Osaka,34,0,34,baseline,True
+JPN,2020,development,Hokkaido Consadole Sapporo,34,0,34,baseline,True
+JPN,2020,development,Kashima Antlers,34,0,34,baseline,True
+JPN,2020,development,Kashiwa Reysol,34,0,34,baseline,True
+JPN,2020,development,Kawasaki Frontale,34,0,34,baseline,True
+JPN,2020,development,Nagoya Grampus,34,0,34,baseline,True
+JPN,2020,development,Oita Trinita,34,0,34,baseline,True
+JPN,2020,development,Sagan Tosu,34,0,34,baseline,True
+JPN,2020,development,Sanfrecce Hiroshima,34,0,34,baseline,True
+JPN,2020,development,Shimizu S-Pulse,34,0,34,baseline,True
+JPN,2020,development,Shonan Bellmare,34,0,34,baseline,True
+JPN,2020,development,Urawa Reds,34,0,34,baseline,True
+JPN,2020,development,Vegalta Sendai,34,0,34,baseline,True
+JPN,2020,development,Vissel Kobe,34,0,34,baseline,True
+JPN,2020,development,Yokohama F. Marinos,34,0,34,baseline,True
+JPN,2020,development,Yokohama FC,34,0,34,baseline,True
+JPN,2021,development,Avispa Fukuoka,38,0,38,promotion_from_observed_lower_division,True
+JPN,2021,development,Cerezo Osaka,38,34,72,continuing,False
+JPN,2021,development,FC Tokyo,38,34,72,continuing,False
+JPN,2021,development,Gamba Osaka,38,34,72,continuing,False
+JPN,2021,development,Hokkaido Consadole Sapporo,38,34,72,continuing,False
+JPN,2021,development,Kashima Antlers,38,34,72,continuing,False
+JPN,2021,development,Kashiwa Reysol,38,34,72,continuing,False
+JPN,2021,development,Kawasaki Frontale,38,34,72,continuing,False
+JPN,2021,development,Nagoya Grampus,38,34,72,continuing,False
+JPN,2021,development,Oita Trinita,38,34,72,continuing,False
+JPN,2021,development,Sagan Tosu,38,34,72,continuing,False
+JPN,2021,development,Sanfrecce Hiroshima,38,34,72,continuing,False
+JPN,2021,development,Shimizu S-Pulse,38,34,72,continuing,False
+JPN,2021,development,Shonan Bellmare,37,34,71,continuing,False
+JPN,2021,development,Tokushima,38,0,38,promotion_from_observed_lower_division,True
+JPN,2021,development,Urawa Reds,37,34,71,continuing,False
+JPN,2021,development,Vegalta Sendai,38,34,72,continuing,False
+JPN,2021,development,Vissel Kobe,38,34,72,continuing,False
+JPN,2021,development,Yokohama F. Marinos,38,34,72,continuing,False
+JPN,2021,development,Yokohama FC,38,34,72,continuing,False
+JPN,2022,development,Avispa Fukuoka,34,38,72,continuing,False
+JPN,2022,development,Cerezo Osaka,34,72,106,continuing,False
+JPN,2022,development,FC Tokyo,34,72,106,continuing,False
+JPN,2022,development,Gamba Osaka,34,72,106,continuing,False
+JPN,2022,development,Hokkaido Consadole Sapporo,34,72,106,continuing,False
+JPN,2022,development,Iwata,34,0,34,promotion_from_observed_lower_division,True
+JPN,2022,development,Kashima Antlers,34,72,106,continuing,False
+JPN,2022,development,Kashiwa Reysol,34,72,106,continuing,False
+JPN,2022,development,Kawasaki Frontale,34,72,106,continuing,False
+JPN,2022,development,Kyoto,34,0,34,promotion_from_observed_lower_division,True
+JPN,2022,development,Nagoya Grampus,34,72,106,continuing,False
+JPN,2022,development,Sagan Tosu,34,72,106,continuing,False
+JPN,2022,development,Sanfrecce Hiroshima,34,72,106,continuing,False
+JPN,2022,development,Shimizu S-Pulse,34,72,106,continuing,False
+JPN,2022,development,Shonan Bellmare,34,71,105,continuing,False
+JPN,2022,development,Urawa Reds,34,71,105,continuing,False
+JPN,2022,development,Vissel Kobe,34,72,106,continuing,False
+JPN,2022,development,Yokohama F. Marinos,34,72,106,continuing,False
+JPN,2023,development,Albirex Niigata,34,0,34,promotion_from_observed_lower_division,True
+JPN,2023,development,Avispa Fukuoka,34,72,106,continuing,False
+JPN,2023,development,Cerezo Osaka,34,106,140,continuing,False
+JPN,2023,development,FC Tokyo,34,106,140,continuing,False
+JPN,2023,development,Gamba Osaka,34,106,140,continuing,False
+JPN,2023,development,Hokkaido Consadole Sapporo,34,106,140,continuing,False
+JPN,2023,development,Kashima Antlers,34,106,140,continuing,False
+JPN,2023,development,Kashiwa Reysol,34,106,140,continuing,False
+JPN,2023,development,Kawasaki Frontale,34,106,140,continuing,False
+JPN,2023,development,Kyoto,34,34,68,continuing,False
+JPN,2023,development,Nagoya Grampus,34,106,140,continuing,False
+JPN,2023,development,Sagan Tosu,34,106,140,continuing,False
+JPN,2023,development,Sanfrecce Hiroshima,34,106,140,continuing,False
+JPN,2023,development,Shonan Bellmare,34,105,139,continuing,False
+JPN,2023,development,Urawa Reds,34,105,139,continuing,False
+JPN,2023,development,Vissel Kobe,34,106,140,continuing,False
+JPN,2023,development,Yokohama F. Marinos,34,106,140,continuing,False
+JPN,2023,development,Yokohama FC,34,72,106,promotion_from_observed_lower_division,False
+JPN,2024,validation,Albirex Niigata,38,34,72,continuing,False
+JPN,2024,validation,Avispa Fukuoka,38,106,144,continuing,False
+JPN,2024,validation,Cerezo Osaka,38,140,178,continuing,False
+JPN,2024,validation,FC Tokyo,38,140,178,continuing,False
+JPN,2024,validation,Gamba Osaka,38,140,178,continuing,False
+JPN,2024,validation,Hokkaido Consadole Sapporo,38,140,178,continuing,False
+JPN,2024,validation,Iwata,38,34,72,promotion_from_observed_lower_division,False
+JPN,2024,validation,Kashima Antlers,38,140,178,continuing,False
+JPN,2024,validation,Kashiwa Reysol,38,140,178,continuing,False
+JPN,2024,validation,Kawasaki Frontale,38,140,178,continuing,False
+JPN,2024,validation,Kyoto,38,68,106,continuing,False
+JPN,2024,validation,Machida,38,0,38,promotion_from_observed_lower_division,True
+JPN,2024,validation,Nagoya Grampus,38,140,178,continuing,False
+JPN,2024,validation,Sagan Tosu,38,140,178,continuing,False
+JPN,2024,validation,Sanfrecce Hiroshima,38,140,178,continuing,False
+JPN,2024,validation,Shonan Bellmare,38,139,177,continuing,False
+JPN,2024,validation,Urawa Reds,38,139,177,continuing,False
+JPN,2024,validation,Verdy,38,0,38,promotion_from_observed_lower_division,True
+JPN,2024,validation,Vissel Kobe,38,140,178,continuing,False
+JPN,2024,validation,Yokohama F. Marinos,38,140,178,continuing,False
+JPN,2025,test,Albirex Niigata,38,72,110,continuing,False
+JPN,2025,test,Avispa Fukuoka,38,144,182,continuing,False
+JPN,2025,test,Cerezo Osaka,38,178,216,continuing,False
+JPN,2025,test,FC Tokyo,38,178,216,continuing,False
+JPN,2025,test,Gamba Osaka,38,178,216,continuing,False
+JPN,2025,test,Kashima Antlers,38,178,216,continuing,False
+JPN,2025,test,Kashiwa Reysol,38,178,216,continuing,False
+JPN,2025,test,Kawasaki Frontale,38,178,216,continuing,False
+JPN,2025,test,Kyoto,38,106,144,continuing,False
+JPN,2025,test,Machida,38,38,76,continuing,False
+JPN,2025,test,Nagoya Grampus,38,178,216,continuing,False
+JPN,2025,test,Okayama,38,0,38,promotion_from_observed_lower_division,True
+JPN,2025,test,Sanfrecce Hiroshima,38,178,216,continuing,False
+JPN,2025,test,Shimizu S-Pulse,38,106,144,promotion_from_observed_lower_division,False
+JPN,2025,test,Shonan Bellmare,38,177,215,continuing,False
+JPN,2025,test,Urawa Reds,38,177,215,continuing,False
+JPN,2025,test,Verdy,38,38,76,continuing,False
+JPN,2025,test,Vissel Kobe,38,178,216,continuing,False
+JPN,2025,test,Yokohama F. Marinos,38,178,216,continuing,False
+JPN,2025,test,Yokohama FC,38,106,144,promotion_from_observed_lower_division,False
+MEX,2020/21,development,Atl. San Luis,34,0,34,baseline,True
+MEX,2020/21,development,Atlas,33,0,33,baseline,True
+MEX,2020/21,development,Club America,33,0,33,baseline,True
+MEX,2020/21,development,Club Leon,34,0,34,baseline,True
+MEX,2020/21,development,Club Tijuana,34,0,34,baseline,True
+MEX,2020/21,development,Cruz Azul,34,0,34,baseline,True
+MEX,2020/21,development,Guadalajara Chivas,34,0,34,baseline,True
+MEX,2020/21,development,Juarez,34,0,34,baseline,True
+MEX,2020/21,development,Mazatlan FC,34,0,34,baseline,True
+MEX,2020/21,development,Monterrey,34,0,34,baseline,True
+MEX,2020/21,development,Necaxa,34,0,34,baseline,True
+MEX,2020/21,development,Pachuca,34,0,34,baseline,True
+MEX,2020/21,development,Puebla,34,0,34,baseline,True
+MEX,2020/21,development,Queretaro,34,0,34,baseline,True
+MEX,2020/21,development,Santos Laguna,34,0,34,baseline,True
+MEX,2020/21,development,Tigres UANL,34,0,34,baseline,True
+MEX,2020/21,development,Toluca,34,0,34,baseline,True
+MEX,2020/21,development,UNAM Pumas,34,0,34,baseline,True
+MEX,2021/22,development,Atl. San Luis,34,34,68,continuing,False
+MEX,2021/22,development,Atlas,33,33,66,continuing,False
+MEX,2021/22,development,Club America,34,33,67,continuing,False
+MEX,2021/22,development,Club Leon,34,34,68,continuing,False
+MEX,2021/22,development,Club Tijuana,34,34,68,continuing,False
+MEX,2021/22,development,Cruz Azul,34,34,68,continuing,False
+MEX,2021/22,development,Guadalajara Chivas,34,34,68,continuing,False
+MEX,2021/22,development,Juarez,34,34,68,continuing,False
+MEX,2021/22,development,Mazatlan FC,34,34,68,continuing,False
+MEX,2021/22,development,Monterrey,34,34,68,continuing,False
+MEX,2021/22,development,Necaxa,34,34,68,continuing,False
+MEX,2021/22,development,Pachuca,34,34,68,continuing,False
+MEX,2021/22,development,Puebla,34,34,68,continuing,False
+MEX,2021/22,development,Queretaro,33,34,67,continuing,False
+MEX,2021/22,development,Santos Laguna,34,34,68,continuing,False
+MEX,2021/22,development,Tigres UANL,34,34,68,continuing,False
+MEX,2021/22,development,Toluca,34,34,68,continuing,False
+MEX,2021/22,development,UNAM Pumas,34,34,68,continuing,False
+MEX,2022/23,development,Atl. San Luis,34,68,102,continuing,False
+MEX,2022/23,development,Atlas,34,66,100,continuing,False
+MEX,2022/23,development,Club America,34,67,101,continuing,False
+MEX,2022/23,development,Club Leon,34,68,102,continuing,False
+MEX,2022/23,development,Club Tijuana,34,68,102,continuing,False
+MEX,2022/23,development,Cruz Azul,34,68,102,continuing,False
+MEX,2022/23,development,Guadalajara Chivas,34,68,102,continuing,False
+MEX,2022/23,development,Juarez,34,68,102,continuing,False
+MEX,2022/23,development,Mazatlan FC,34,68,102,continuing,False
+MEX,2022/23,development,Monterrey,34,68,102,continuing,False
+MEX,2022/23,development,Necaxa,34,68,102,continuing,False
+MEX,2022/23,development,Pachuca,34,68,102,continuing,False
+MEX,2022/23,development,Puebla,34,68,102,continuing,False
+MEX,2022/23,development,Queretaro,34,67,101,continuing,False
+MEX,2022/23,development,Santos Laguna,34,68,102,continuing,False
+MEX,2022/23,development,Tigres UANL,34,68,102,continuing,False
+MEX,2022/23,development,Toluca,34,68,102,continuing,False
+MEX,2022/23,development,UNAM Pumas,34,68,102,continuing,False
+MEX,2023/24,development,Atl. San Luis,34,102,136,continuing,False
+MEX,2023/24,development,Atlas,34,100,134,continuing,False
+MEX,2023/24,development,Club America,34,101,135,continuing,False
+MEX,2023/24,development,Club Leon,34,102,136,continuing,False
+MEX,2023/24,development,Club Tijuana,34,102,136,continuing,False
+MEX,2023/24,development,Cruz Azul,34,102,136,continuing,False
+MEX,2023/24,development,Guadalajara Chivas,34,102,136,continuing,False
+MEX,2023/24,development,Juarez,34,102,136,continuing,False
+MEX,2023/24,development,Mazatlan FC,34,102,136,continuing,False
+MEX,2023/24,development,Monterrey,34,102,136,continuing,False
+MEX,2023/24,development,Necaxa,34,102,136,continuing,False
+MEX,2023/24,development,Pachuca,34,102,136,continuing,False
+MEX,2023/24,development,Puebla,34,102,136,continuing,False
+MEX,2023/24,development,Queretaro,34,101,135,continuing,False
+MEX,2023/24,development,Santos Laguna,34,102,136,continuing,False
+MEX,2023/24,development,Tigres UANL,34,102,136,continuing,False
+MEX,2023/24,development,Toluca,34,102,136,continuing,False
+MEX,2023/24,development,UNAM Pumas,34,102,136,continuing,False
+MEX,2024/25,validation,Atl. San Luis,34,136,170,continuing,False
+MEX,2024/25,validation,Atlas,34,134,168,continuing,False
+MEX,2024/25,validation,Club America,34,135,169,continuing,False
+MEX,2024/25,validation,Club Leon,34,136,170,continuing,False
+MEX,2024/25,validation,Club Tijuana,34,136,170,continuing,False
+MEX,2024/25,validation,Cruz Azul,34,136,170,continuing,False
+MEX,2024/25,validation,Guadalajara Chivas,34,136,170,continuing,False
+MEX,2024/25,validation,Juarez,34,136,170,continuing,False
+MEX,2024/25,validation,Mazatlan FC,34,136,170,continuing,False
+MEX,2024/25,validation,Monterrey,34,136,170,continuing,False
+MEX,2024/25,validation,Necaxa,34,136,170,continuing,False
+MEX,2024/25,validation,Pachuca,34,136,170,continuing,False
+MEX,2024/25,validation,Puebla,34,136,170,continuing,False
+MEX,2024/25,validation,Queretaro,34,135,169,continuing,False
+MEX,2024/25,validation,Santos Laguna,34,136,170,continuing,False
+MEX,2024/25,validation,Tigres UANL,34,136,170,continuing,False
+MEX,2024/25,validation,Toluca,34,136,170,continuing,False
+MEX,2024/25,validation,UNAM Pumas,34,136,170,continuing,False
+MEX,2025/26,test,Atl. San Luis,34,170,204,continuing,False
+MEX,2025/26,test,Atlas,34,168,202,continuing,False
+MEX,2025/26,test,Club America,34,169,203,continuing,False
+MEX,2025/26,test,Club Leon,34,170,204,continuing,False
+MEX,2025/26,test,Club Tijuana,34,170,204,continuing,False
+MEX,2025/26,test,Cruz Azul,34,170,204,continuing,False
+MEX,2025/26,test,Guadalajara Chivas,34,170,204,continuing,False
+MEX,2025/26,test,Juarez,34,170,204,continuing,False
+MEX,2025/26,test,Mazatlan FC,34,170,204,continuing,False
+MEX,2025/26,test,Monterrey,34,170,204,continuing,False
+MEX,2025/26,test,Necaxa,34,170,204,continuing,False
+MEX,2025/26,test,Pachuca,34,170,204,continuing,False
+MEX,2025/26,test,Puebla,34,170,204,continuing,False
+MEX,2025/26,test,Queretaro,34,169,203,continuing,False
+MEX,2025/26,test,Santos Laguna,34,170,204,continuing,False
+MEX,2025/26,test,Tigres UANL,34,170,204,continuing,False
+MEX,2025/26,test,Toluca,34,170,204,continuing,False
+MEX,2025/26,test,UNAM Pumas,34,170,204,continuing,False
+USA,2020,development,Atlanta Utd,23,0,23,baseline,True
+USA,2020,development,CF Montreal,23,0,23,baseline,True
+USA,2020,development,Chicago Fire,23,0,23,baseline,True
+USA,2020,development,Colorado Rapids,18,0,18,baseline,True
+USA,2020,development,Columbus Crew,23,0,23,baseline,True
+USA,2020,development,DC United,23,0,23,baseline,True
+USA,2020,development,FC Cincinnati,23,0,23,baseline,True
+USA,2020,development,FC Dallas,22,0,22,baseline,True
+USA,2020,development,Houston Dynamo,23,0,23,baseline,True
+USA,2020,development,Inter Miami,23,0,23,baseline,True
+USA,2020,development,Los Angeles FC,22,0,22,baseline,True
+USA,2020,development,Los Angeles Galaxy,22,0,22,baseline,True
+USA,2020,development,Minnesota United,21,0,21,baseline,True
+USA,2020,development,Nashville SC,23,0,23,baseline,True
+USA,2020,development,New England Revolution,23,0,23,baseline,True
+USA,2020,development,New York City,23,0,23,baseline,True
+USA,2020,development,New York Red Bulls,23,0,23,baseline,True
+USA,2020,development,Orlando City,23,0,23,baseline,True
+USA,2020,development,Philadelphia Union,23,0,23,baseline,True
+USA,2020,development,Portland Timbers,23,0,23,baseline,True
+USA,2020,development,Real Salt Lake,22,0,22,baseline,True
+USA,2020,development,San Jose Earthquakes,23,0,23,baseline,True
+USA,2020,development,Seattle Sounders,22,0,22,baseline,True
+USA,2020,development,Sporting Kansas City,21,0,21,baseline,True
+USA,2020,development,Toronto FC,23,0,23,baseline,True
+USA,2020,development,Vancouver Whitecaps,23,0,23,baseline,True
+USA,2021,development,Atlanta Utd,34,23,57,continuing,False
+USA,2021,development,Austin FC,34,0,34,entry_or_reorganisation,True
+USA,2021,development,CF Montreal,34,23,57,continuing,False
+USA,2021,development,Chicago Fire,34,23,57,continuing,False
+USA,2021,development,Colorado Rapids,34,18,52,continuing,False
+USA,2021,development,Columbus Crew,34,23,57,continuing,False
+USA,2021,development,DC United,34,23,57,continuing,False
+USA,2021,development,FC Cincinnati,34,23,57,continuing,False
+USA,2021,development,FC Dallas,34,22,56,continuing,False
+USA,2021,development,Houston Dynamo,34,23,57,continuing,False
+USA,2021,development,Inter Miami,34,23,57,continuing,False
+USA,2021,development,Los Angeles FC,34,22,56,continuing,False
+USA,2021,development,Los Angeles Galaxy,34,22,56,continuing,False
+USA,2021,development,Minnesota United,34,21,55,continuing,False
+USA,2021,development,Nashville SC,34,23,57,continuing,False
+USA,2021,development,New England Revolution,34,23,57,continuing,False
+USA,2021,development,New York City,34,23,57,continuing,False
+USA,2021,development,New York Red Bulls,34,23,57,continuing,False
+USA,2021,development,Orlando City,34,23,57,continuing,False
+USA,2021,development,Philadelphia Union,34,23,57,continuing,False
+USA,2021,development,Portland Timbers,34,23,57,continuing,False
+USA,2021,development,Real Salt Lake,34,22,56,continuing,False
+USA,2021,development,San Jose Earthquakes,34,23,57,continuing,False
+USA,2021,development,Seattle Sounders,34,22,56,continuing,False
+USA,2021,development,Sporting Kansas City,34,21,55,continuing,False
+USA,2021,development,Toronto FC,34,23,57,continuing,False
+USA,2021,development,Vancouver Whitecaps,34,23,57,continuing,False
+USA,2022,development,Atlanta Utd,34,57,91,continuing,False
+USA,2022,development,Austin FC,34,34,68,continuing,False
+USA,2022,development,CF Montreal,34,57,91,continuing,False
+USA,2022,development,Charlotte,34,0,34,entry_or_reorganisation,True
+USA,2022,development,Chicago Fire,34,57,91,continuing,False
+USA,2022,development,Colorado Rapids,34,52,86,continuing,False
+USA,2022,development,Columbus Crew,34,57,91,continuing,False
+USA,2022,development,DC United,34,57,91,continuing,False
+USA,2022,development,FC Cincinnati,34,57,91,continuing,False
+USA,2022,development,FC Dallas,34,56,90,continuing,False
+USA,2022,development,Houston Dynamo,34,57,91,continuing,False
+USA,2022,development,Inter Miami,34,57,91,continuing,False
+USA,2022,development,Los Angeles FC,34,56,90,continuing,False
+USA,2022,development,Los Angeles Galaxy,34,56,90,continuing,False
+USA,2022,development,Minnesota United,34,55,89,continuing,False
+USA,2022,development,Nashville SC,34,57,91,continuing,False
+USA,2022,development,New England Revolution,34,57,91,continuing,False
+USA,2022,development,New York City,34,57,91,continuing,False
+USA,2022,development,New York Red Bulls,34,57,91,continuing,False
+USA,2022,development,Orlando City,34,57,91,continuing,False
+USA,2022,development,Philadelphia Union,34,57,91,continuing,False
+USA,2022,development,Portland Timbers,34,57,91,continuing,False
+USA,2022,development,Real Salt Lake,34,56,90,continuing,False
+USA,2022,development,San Jose Earthquakes,34,57,91,continuing,False
+USA,2022,development,Seattle Sounders,34,56,90,continuing,False
+USA,2022,development,Sporting Kansas City,34,55,89,continuing,False
+USA,2022,development,Toronto FC,34,57,91,continuing,False
+USA,2022,development,Vancouver Whitecaps,34,57,91,continuing,False
+USA,2023,development,Atlanta Utd,34,91,125,continuing,False
+USA,2023,development,Austin FC,34,68,102,continuing,False
+USA,2023,development,CF Montreal,34,91,125,continuing,False
+USA,2023,development,Charlotte,34,34,68,continuing,False
+USA,2023,development,Chicago Fire,34,91,125,continuing,False
+USA,2023,development,Colorado Rapids,34,86,120,continuing,False
+USA,2023,development,Columbus Crew,34,91,125,continuing,False
+USA,2023,development,DC United,34,91,125,continuing,False
+USA,2023,development,FC Cincinnati,34,91,125,continuing,False
+USA,2023,development,FC Dallas,34,90,124,continuing,False
+USA,2023,development,Houston Dynamo,34,91,125,continuing,False
+USA,2023,development,Inter Miami,34,91,125,continuing,False
+USA,2023,development,Los Angeles FC,34,90,124,continuing,False
+USA,2023,development,Los Angeles Galaxy,34,90,124,continuing,False
+USA,2023,development,Minnesota United,34,89,123,continuing,False
+USA,2023,development,Nashville SC,34,91,125,continuing,False
+USA,2023,development,New England Revolution,34,91,125,continuing,False
+USA,2023,development,New York City,34,91,125,continuing,False
+USA,2023,development,New York Red Bulls,34,91,125,continuing,False
+USA,2023,development,Orlando City,34,91,125,continuing,False
+USA,2023,development,Philadelphia Union,34,91,125,continuing,False
+USA,2023,development,Portland Timbers,34,91,125,continuing,False
+USA,2023,development,Real Salt Lake,34,90,124,continuing,False
+USA,2023,development,San Jose Earthquakes,34,91,125,continuing,False
+USA,2023,development,Seattle Sounders,34,90,124,continuing,False
+USA,2023,development,Sporting Kansas City,34,89,123,continuing,False
+USA,2023,development,St. Louis City,34,0,34,entry_or_reorganisation,True
+USA,2023,development,Toronto FC,34,91,125,continuing,False
+USA,2023,development,Vancouver Whitecaps,34,91,125,continuing,False
+USA,2024,validation,Atlanta Utd,34,125,159,continuing,False
+USA,2024,validation,Austin FC,34,102,136,continuing,False
+USA,2024,validation,CF Montreal,34,125,159,continuing,False
+USA,2024,validation,Charlotte,34,68,102,continuing,False
+USA,2024,validation,Chicago Fire,34,125,159,continuing,False
+USA,2024,validation,Colorado Rapids,34,120,154,continuing,False
+USA,2024,validation,Columbus Crew,34,125,159,continuing,False
+USA,2024,validation,DC United,34,125,159,continuing,False
+USA,2024,validation,FC Cincinnati,34,125,159,continuing,False
+USA,2024,validation,FC Dallas,34,124,158,continuing,False
+USA,2024,validation,Houston Dynamo,34,125,159,continuing,False
+USA,2024,validation,Inter Miami,34,125,159,continuing,False
+USA,2024,validation,Los Angeles FC,34,124,158,continuing,False
+USA,2024,validation,Los Angeles Galaxy,34,124,158,continuing,False
+USA,2024,validation,Minnesota United,34,123,157,continuing,False
+USA,2024,validation,Nashville SC,34,125,159,continuing,False
+USA,2024,validation,New England Revolution,34,125,159,continuing,False
+USA,2024,validation,New York City,34,125,159,continuing,False
+USA,2024,validation,New York Red Bulls,34,125,159,continuing,False
+USA,2024,validation,Orlando City,34,125,159,continuing,False
+USA,2024,validation,Philadelphia Union,34,125,159,continuing,False
+USA,2024,validation,Portland Timbers,34,125,159,continuing,False
+USA,2024,validation,Real Salt Lake,34,124,158,continuing,False
+USA,2024,validation,San Jose Earthquakes,34,125,159,continuing,False
+USA,2024,validation,Seattle Sounders,34,124,158,continuing,False
+USA,2024,validation,Sporting Kansas City,34,123,157,continuing,False
+USA,2024,validation,St. Louis City,34,34,68,continuing,False
+USA,2024,validation,Toronto FC,34,125,159,continuing,False
+USA,2024,validation,Vancouver Whitecaps,34,125,159,continuing,False
+USA,2025,test,Atlanta Utd,34,159,193,continuing,False
+USA,2025,test,Austin FC,34,136,170,continuing,False
+USA,2025,test,CF Montreal,34,159,193,continuing,False
+USA,2025,test,Charlotte,34,102,136,continuing,False
+USA,2025,test,Chicago Fire,34,159,193,continuing,False
+USA,2025,test,Colorado Rapids,34,154,188,continuing,False
+USA,2025,test,Columbus Crew,34,159,193,continuing,False
+USA,2025,test,DC United,34,159,193,continuing,False
+USA,2025,test,FC Cincinnati,34,159,193,continuing,False
+USA,2025,test,FC Dallas,34,158,192,continuing,False
+USA,2025,test,Houston Dynamo,34,159,193,continuing,False
+USA,2025,test,Inter Miami,34,159,193,continuing,False
+USA,2025,test,Los Angeles FC,34,158,192,continuing,False
+USA,2025,test,Los Angeles Galaxy,34,158,192,continuing,False
+USA,2025,test,Minnesota United,34,157,191,continuing,False
+USA,2025,test,Nashville SC,34,159,193,continuing,False
+USA,2025,test,New England Revolution,34,159,193,continuing,False
+USA,2025,test,New York City,34,159,193,continuing,False
+USA,2025,test,New York Red Bulls,34,159,193,continuing,False
+USA,2025,test,Orlando City,34,159,193,continuing,False
+USA,2025,test,Philadelphia Union,34,159,193,continuing,False
+USA,2025,test,Portland Timbers,34,159,193,continuing,False
+USA,2025,test,Real Salt Lake,34,158,192,continuing,False
+USA,2025,test,San Diego FC,34,0,34,entry_or_reorganisation,True
+USA,2025,test,San Jose Earthquakes,34,159,193,continuing,False
+USA,2025,test,Seattle Sounders,34,158,192,continuing,False
+USA,2025,test,Sporting Kansas City,34,157,191,continuing,False
+USA,2025,test,St. Louis City,34,68,102,continuing,False
+USA,2025,test,Toronto FC,34,159,193,continuing,False
+USA,2025,test,Vancouver Whitecaps,34,159,193,continuing,False
+BRB,2020,development,América MG,38,0,38,baseline,True
+BRB,2020,development,Avai,38,0,38,baseline,True
+BRB,2020,development,Botafogo SP,38,0,38,baseline,True
+BRB,2020,development,Brasil DE Pelotas,38,0,38,baseline,True
+BRB,2020,development,CRB,38,0,38,baseline,True
+BRB,2020,development,CSA,38,0,38,baseline,True
+BRB,2020,development,Chapecoense-SC,38,0,38,baseline,True
+BRB,2020,development,Confiança,38,0,38,baseline,True
+BRB,2020,development,Cruzeiro,38,0,38,baseline,True
+BRB,2020,development,Cuiaba,38,0,38,baseline,True
+BRB,2020,development,Figueirense,38,0,38,baseline,True
+BRB,2020,development,Guarani Campinas,38,0,38,baseline,True
+BRB,2020,development,Juventude,38,0,38,baseline,True
+BRB,2020,development,Nautico Recife,38,0,38,baseline,True
+BRB,2020,development,Oeste,38,0,38,baseline,True
+BRB,2020,development,Operario-PR,38,0,38,baseline,True
+BRB,2020,development,Parana,38,0,38,baseline,True
+BRB,2020,development,Ponte Preta,38,0,38,baseline,True
+BRB,2020,development,Sampaio Correa,38,0,38,baseline,True
+BRB,2020,development,Vitoria,38,0,38,baseline,True
+BRB,2021,development,Avai,38,38,76,continuing,False
+BRB,2021,development,Botafogo RJ,38,0,38,new_to_cycle,True
+BRB,2021,development,Brasil DE Pelotas,38,38,76,continuing,False
+BRB,2021,development,Brusque,38,0,38,new_to_cycle,True
+BRB,2021,development,CRB,38,38,76,continuing,False
+BRB,2021,development,CSA,38,38,76,continuing,False
+BRB,2021,development,Confiança,38,38,76,continuing,False
+BRB,2021,development,Coritiba,38,0,38,new_to_cycle,True
+BRB,2021,development,Cruzeiro,38,38,76,continuing,False
+BRB,2021,development,Goias,38,0,38,new_to_cycle,True
+BRB,2021,development,Guarani Campinas,38,38,76,continuing,False
+BRB,2021,development,Londrina,38,0,38,new_to_cycle,True
+BRB,2021,development,Nautico Recife,38,38,76,continuing,False
+BRB,2021,development,Operario-PR,38,38,76,continuing,False
+BRB,2021,development,Ponte Preta,38,38,76,continuing,False
+BRB,2021,development,Remo,38,0,38,new_to_cycle,True
+BRB,2021,development,Sampaio Correa,38,38,76,continuing,False
+BRB,2021,development,Vasco,38,0,38,new_to_cycle,True
+BRB,2021,development,Vila Nova,38,0,38,new_to_cycle,True
+BRB,2021,development,Vitoria,38,38,76,continuing,False
+BRB,2022,development,Bahia,38,0,38,new_to_cycle,True
+BRB,2022,development,Brusque,38,38,76,continuing,False
+BRB,2022,development,CRB,38,76,114,continuing,False
+BRB,2022,development,CSA,38,76,114,continuing,False
+BRB,2022,development,Chapecoense-SC,38,38,76,new_to_cycle,False
+BRB,2022,development,Criciuma,38,0,38,new_to_cycle,True
+BRB,2022,development,Cruzeiro,38,76,114,continuing,False
+BRB,2022,development,Gremio,38,0,38,new_to_cycle,True
+BRB,2022,development,Guarani Campinas,38,76,114,continuing,False
+BRB,2022,development,Ituano,38,0,38,new_to_cycle,True
+BRB,2022,development,Londrina,38,38,76,continuing,False
+BRB,2022,development,Nautico Recife,38,76,114,continuing,False
+BRB,2022,development,Novorizontino,38,0,38,new_to_cycle,True
+BRB,2022,development,Operario-PR,38,76,114,continuing,False
+BRB,2022,development,Ponte Preta,38,76,114,continuing,False
+BRB,2022,development,Sampaio Correa,38,76,114,continuing,False
+BRB,2022,development,Sport Recife,38,0,38,new_to_cycle,True
+BRB,2022,development,Tombense,38,0,38,new_to_cycle,True
+BRB,2022,development,Vasco,38,38,76,continuing,False
+BRB,2022,development,Vila Nova,38,38,76,continuing,False
+BRB,2023,development,ABC,38,0,38,new_to_cycle,True
+BRB,2023,development,Atletico GO,38,0,38,new_to_cycle,True
+BRB,2023,development,Avai,38,76,114,new_to_cycle,False
+BRB,2023,development,Botafogo SP,38,38,76,new_to_cycle,False
+BRB,2023,development,CRB,38,114,152,continuing,False
+BRB,2023,development,Ceara,38,0,38,new_to_cycle,True
+BRB,2023,development,Chapecoense-SC,38,76,114,continuing,False
+BRB,2023,development,Criciuma,38,38,76,continuing,False
+BRB,2023,development,Guarani Campinas,38,114,152,continuing,False
+BRB,2023,development,Ituano,38,38,76,continuing,False
+BRB,2023,development,Juventude,38,38,76,new_to_cycle,False
+BRB,2023,development,Londrina,38,76,114,continuing,False
+BRB,2023,development,Mirassol,38,0,38,new_to_cycle,True
+BRB,2023,development,Novorizontino,38,38,76,continuing,False
+BRB,2023,development,Ponte Preta,38,114,152,continuing,False
+BRB,2023,development,Sampaio Correa,38,114,152,continuing,False
+BRB,2023,development,Sport Recife,38,38,76,continuing,False
+BRB,2023,development,Tombense,38,38,76,continuing,False
+BRB,2023,development,Vila Nova,38,76,114,continuing,False
+BRB,2023,development,Vitoria,38,76,114,new_to_cycle,False
+BRB,2024,validation,Amazonas,38,0,38,new_to_cycle,True
+BRB,2024,validation,América MG,38,38,76,new_to_cycle,False
+BRB,2024,validation,Avai,38,114,152,continuing,False
+BRB,2024,validation,Botafogo SP,38,76,114,continuing,False
+BRB,2024,validation,Brusque,38,76,114,new_to_cycle,False
+BRB,2024,validation,CRB,38,152,190,continuing,False
+BRB,2024,validation,Ceara,38,38,76,continuing,False
+BRB,2024,validation,Chapecoense-SC,38,114,152,continuing,False
+BRB,2024,validation,Coritiba,38,38,76,new_to_cycle,False
+BRB,2024,validation,Goias,38,38,76,new_to_cycle,False
+BRB,2024,validation,Guarani Campinas,38,152,190,continuing,False
+BRB,2024,validation,Ituano,38,76,114,continuing,False
+BRB,2024,validation,Mirassol,38,38,76,continuing,False
+BRB,2024,validation,Novorizontino,38,76,114,continuing,False
+BRB,2024,validation,Operario-PR,38,114,152,new_to_cycle,False
+BRB,2024,validation,Paysandu,38,0,38,new_to_cycle,True
+BRB,2024,validation,Ponte Preta,38,152,190,continuing,False
+BRB,2024,validation,Santos,38,0,38,new_to_cycle,True
+BRB,2024,validation,Sport Recife,38,76,114,continuing,False
+BRB,2024,validation,Vila Nova,38,114,152,continuing,False
+BRB,2025,test,Amazonas,38,38,76,continuing,False
+BRB,2025,test,América MG,38,76,114,continuing,False
+BRB,2025,test,Athletic Club,38,0,38,new_to_cycle,True
+BRB,2025,test,Athletico-PR,38,0,38,new_to_cycle,True
+BRB,2025,test,Atletico GO,38,38,76,new_to_cycle,False
+BRB,2025,test,Avai,38,152,190,continuing,False
+BRB,2025,test,Botafogo SP,38,114,152,continuing,False
+BRB,2025,test,CRB,38,190,228,continuing,False
+BRB,2025,test,Chapecoense-SC,38,152,190,continuing,False
+BRB,2025,test,Coritiba,38,76,114,continuing,False
+BRB,2025,test,Criciuma,38,76,114,new_to_cycle,False
+BRB,2025,test,Cuiaba,38,38,76,new_to_cycle,False
+BRB,2025,test,Ferroviária,38,0,38,new_to_cycle,True
+BRB,2025,test,Goias,38,76,114,continuing,False
+BRB,2025,test,Novorizontino,38,114,152,continuing,False
+BRB,2025,test,Operario-PR,38,152,190,continuing,False
+BRB,2025,test,Paysandu,38,38,76,continuing,False
+BRB,2025,test,Remo,38,38,76,new_to_cycle,False
+BRB,2025,test,Vila Nova,38,152,190,continuing,False
+BRB,2025,test,Volta Redonda,38,0,38,new_to_cycle,True
+CHL,2020,development,A. Italiano,34,0,34,baseline,True
+CHL,2020,development,Antofagasta,34,0,34,baseline,True
+CHL,2020,development,Cobresal,34,0,34,baseline,True
+CHL,2020,development,Colo Colo,34,0,34,baseline,True
+CHL,2020,development,Coquimbo Unido,34,0,34,baseline,True
+CHL,2020,development,Curico Unido,34,0,34,baseline,True
+CHL,2020,development,D. La Serena,34,0,34,baseline,True
+CHL,2020,development,Deportes Iquique,34,0,34,baseline,True
+CHL,2020,development,Everton de Vina,34,0,34,baseline,True
+CHL,2020,development,Huachipato,34,0,34,baseline,True
+CHL,2020,development,O'Higgins,34,0,34,baseline,True
+CHL,2020,development,Palestino,34,0,34,baseline,True
+CHL,2020,development,Santiago Wanderers,34,0,34,baseline,True
+CHL,2020,development,U. Catolica,34,0,34,baseline,True
+CHL,2020,development,Union Espanola,34,0,34,baseline,True
+CHL,2020,development,Union La Calera,34,0,34,baseline,True
+CHL,2020,development,Universidad de Chile,34,0,34,baseline,True
+CHL,2020,development,Universidad de Concepcion,34,0,34,baseline,True
+CHL,2021,development,A. Italiano,32,34,66,continuing,False
+CHL,2021,development,Antofagasta,32,34,66,continuing,False
+CHL,2021,development,Cobresal,32,34,66,continuing,False
+CHL,2021,development,Colo Colo,32,34,66,continuing,False
+CHL,2021,development,Curico Unido,32,34,66,continuing,False
+CHL,2021,development,D. La Serena,32,34,66,continuing,False
+CHL,2021,development,D. Melipilla,32,0,32,probable_promotion_verify_route,True
+CHL,2021,development,Everton de Vina,32,34,66,continuing,False
+CHL,2021,development,Huachipato,32,34,66,continuing,False
+CHL,2021,development,Nublense,32,0,32,probable_promotion_verify_route,True
+CHL,2021,development,O'Higgins,32,34,66,continuing,False
+CHL,2021,development,Palestino,32,34,66,continuing,False
+CHL,2021,development,Santiago Wanderers,32,34,66,continuing,False
+CHL,2021,development,U. Catolica,32,34,66,continuing,False
+CHL,2021,development,Union Espanola,32,34,66,continuing,False
+CHL,2021,development,Union La Calera,32,34,66,continuing,False
+CHL,2021,development,Universidad de Chile,32,34,66,continuing,False
+CHL,2022,development,A. Italiano,30,66,96,continuing,False
+CHL,2022,development,Antofagasta,29,66,95,continuing,False
+CHL,2022,development,Cobresal,30,66,96,continuing,False
+CHL,2022,development,Colo Colo,30,66,96,continuing,False
+CHL,2022,development,Coquimbo Unido,30,34,64,probable_promotion_verify_route,False
+CHL,2022,development,Curico Unido,30,66,96,continuing,False
+CHL,2022,development,D. La Serena,30,66,96,continuing,False
+CHL,2022,development,Everton de Vina,30,66,96,continuing,False
+CHL,2022,development,Huachipato,30,66,96,continuing,False
+CHL,2022,development,Nublense,30,32,62,continuing,False
+CHL,2022,development,O'Higgins,30,66,96,continuing,False
+CHL,2022,development,Palestino,29,66,95,continuing,False
+CHL,2022,development,U. Catolica,30,66,96,continuing,False
+CHL,2022,development,Union Espanola,30,66,96,continuing,False
+CHL,2022,development,Union La Calera,30,66,96,continuing,False
+CHL,2022,development,Universidad de Chile,30,66,96,continuing,False
+CHL,2023,development,A. Italiano,30,96,126,continuing,False
+CHL,2023,development,Cobresal,29,96,125,continuing,False
+CHL,2023,development,Colo Colo,30,96,126,continuing,False
+CHL,2023,development,Coquimbo Unido,29,64,93,continuing,False
+CHL,2023,development,Curico Unido,30,96,126,continuing,False
+CHL,2023,development,Deportes Copiapo,30,0,30,probable_promotion_verify_route,True
+CHL,2023,development,Everton de Vina,30,96,126,continuing,False
+CHL,2023,development,Huachipato,30,96,126,continuing,False
+CHL,2023,development,Magallanes,30,0,30,probable_promotion_verify_route,True
+CHL,2023,development,Nublense,30,62,92,continuing,False
+CHL,2023,development,O'Higgins,30,96,126,continuing,False
+CHL,2023,development,Palestino,30,95,125,continuing,False
+CHL,2023,development,U. Catolica,30,96,126,continuing,False
+CHL,2023,development,Union Espanola,30,96,126,continuing,False
+CHL,2023,development,Union La Calera,30,96,126,continuing,False
+CHL,2023,development,Universidad de Chile,30,96,126,continuing,False
+CHL,2024,validation,A. Italiano,30,126,156,continuing,False
+CHL,2024,validation,Cobreloa,30,0,30,probable_promotion_verify_route,True
+CHL,2024,validation,Cobresal,30,125,155,continuing,False
+CHL,2024,validation,Colo Colo,30,126,156,continuing,False
+CHL,2024,validation,Coquimbo Unido,30,93,123,continuing,False
+CHL,2024,validation,Deportes Copiapo,30,30,60,continuing,False
+CHL,2024,validation,Deportes Iquique,30,34,64,probable_promotion_verify_route,False
+CHL,2024,validation,Everton de Vina,30,126,156,continuing,False
+CHL,2024,validation,Huachipato,30,126,156,continuing,False
+CHL,2024,validation,Nublense,30,92,122,continuing,False
+CHL,2024,validation,O'Higgins,30,126,156,continuing,False
+CHL,2024,validation,Palestino,30,125,155,continuing,False
+CHL,2024,validation,U. Catolica,30,126,156,continuing,False
+CHL,2024,validation,Union Espanola,30,126,156,continuing,False
+CHL,2024,validation,Union La Calera,30,126,156,continuing,False
+CHL,2024,validation,Universidad de Chile,30,126,156,continuing,False
+CHL,2025,test,A. Italiano,30,156,186,continuing,False
+CHL,2025,test,Cobresal,30,155,185,continuing,False
+CHL,2025,test,Colo Colo,30,156,186,continuing,False
+CHL,2025,test,Coquimbo Unido,30,123,153,continuing,False
+CHL,2025,test,D. La Serena,30,96,126,probable_promotion_verify_route,False
+CHL,2025,test,Deportes Iquique,30,64,94,continuing,False
+CHL,2025,test,Deportes Limache,30,0,30,probable_promotion_verify_route,True
+CHL,2025,test,Everton de Vina,30,156,186,continuing,False
+CHL,2025,test,Huachipato,30,156,186,continuing,False
+CHL,2025,test,Nublense,30,122,152,continuing,False
+CHL,2025,test,O'Higgins,30,156,186,continuing,False
+CHL,2025,test,Palestino,30,155,185,continuing,False
+CHL,2025,test,U. Catolica,30,156,186,continuing,False
+CHL,2025,test,Union Espanola,30,156,186,continuing,False
+CHL,2025,test,Union La Calera,30,156,186,continuing,False
+CHL,2025,test,Universidad de Chile,30,156,186,continuing,False
+ECU,2020,development,Aucas,30,0,30,baseline,True
+ECU,2020,development,Barcelona SC,30,0,30,baseline,True
+ECU,2020,development,CD Olmedo,29,0,29,baseline,True
+ECU,2020,development,Delfin SC,30,0,30,baseline,True
+ECU,2020,development,Deportivo Cuenca,29,0,29,baseline,True
+ECU,2020,development,El Nacional,29,0,29,baseline,True
+ECU,2020,development,Emelec,30,0,30,baseline,True
+ECU,2020,development,Guayaquil City FC,29,0,29,baseline,True
+ECU,2020,development,Independiente del Valle,30,0,30,baseline,True
+ECU,2020,development,LDU Portoviejo,30,0,30,baseline,True
+ECU,2020,development,LDU de Quito,30,0,30,baseline,True
+ECU,2020,development,Macara,30,0,30,baseline,True
+ECU,2020,development,Mushuc Runa SC,30,0,30,baseline,True
+ECU,2020,development,Orense SC,30,0,30,baseline,True
+ECU,2020,development,Tecnico Universitario,30,0,30,baseline,True
+ECU,2020,development,Universidad Catolica,30,0,30,baseline,True
+ECU,2021,development,9 de Octubre,30,0,30,probable_promotion_verify_route,True
+ECU,2021,development,Aucas,29,30,59,continuing,False
+ECU,2021,development,Barcelona SC,29,30,59,continuing,False
+ECU,2021,development,CD Olmedo,29,29,58,continuing,False
+ECU,2021,development,Delfin SC,30,30,60,continuing,False
+ECU,2021,development,Deportivo Cuenca,30,29,59,continuing,False
+ECU,2021,development,Emelec,30,30,60,continuing,False
+ECU,2021,development,Guayaquil City FC,30,29,59,continuing,False
+ECU,2021,development,Independiente del Valle,30,30,60,continuing,False
+ECU,2021,development,LDU de Quito,30,30,60,continuing,False
+ECU,2021,development,Macara,30,30,60,continuing,False
+ECU,2021,development,Manta FC,30,0,30,probable_promotion_verify_route,True
+ECU,2021,development,Mushuc Runa SC,30,30,60,continuing,False
+ECU,2021,development,Orense SC,30,30,60,continuing,False
+ECU,2021,development,Tecnico Universitario,30,30,60,continuing,False
+ECU,2021,development,Universidad Catolica,29,30,59,continuing,False
+ECU,2022,development,9 de Octubre,30,30,60,continuing,False
+ECU,2022,development,Aucas,30,59,89,continuing,False
+ECU,2022,development,Barcelona SC,30,59,89,continuing,False
+ECU,2022,development,Cumbayá,30,0,30,probable_promotion_verify_route,True
+ECU,2022,development,Delfin SC,30,60,90,continuing,False
+ECU,2022,development,Deportivo Cuenca,29,59,88,continuing,False
+ECU,2022,development,Emelec,30,60,90,continuing,False
+ECU,2022,development,Gualaceo SC,30,0,30,probable_promotion_verify_route,True
+ECU,2022,development,Guayaquil City FC,29,59,88,continuing,False
+ECU,2022,development,Independiente del Valle,30,60,90,continuing,False
+ECU,2022,development,LDU de Quito,30,60,90,continuing,False
+ECU,2022,development,Macara,30,60,90,continuing,False
+ECU,2022,development,Mushuc Runa SC,30,60,90,continuing,False
+ECU,2022,development,Orense SC,30,60,90,continuing,False
+ECU,2022,development,Tecnico Universitario,30,60,90,continuing,False
+ECU,2022,development,Universidad Catolica,30,59,89,continuing,False
+ECU,2023,development,Aucas,30,89,119,continuing,False
+ECU,2023,development,Barcelona SC,30,89,119,continuing,False
+ECU,2023,development,Cumbayá,30,30,60,continuing,False
+ECU,2023,development,Delfin SC,30,90,120,continuing,False
+ECU,2023,development,Deportivo Cuenca,30,88,118,continuing,False
+ECU,2023,development,El Nacional,30,29,59,probable_promotion_verify_route,False
+ECU,2023,development,Emelec,30,90,120,continuing,False
+ECU,2023,development,Gualaceo SC,30,30,60,continuing,False
+ECU,2023,development,Guayaquil City FC,30,88,118,continuing,False
+ECU,2023,development,Independiente del Valle,30,90,120,continuing,False
+ECU,2023,development,LDU de Quito,30,90,120,continuing,False
+ECU,2023,development,Libertad,30,0,30,probable_promotion_verify_route,True
+ECU,2023,development,Mushuc Runa SC,30,90,120,continuing,False
+ECU,2023,development,Orense SC,30,90,120,continuing,False
+ECU,2023,development,Tecnico Universitario,30,90,120,continuing,False
+ECU,2023,development,Universidad Catolica,30,89,119,continuing,False
+ECU,2024,validation,Aucas,30,119,149,continuing,False
+ECU,2024,validation,Barcelona SC,30,119,149,continuing,False
+ECU,2024,validation,Cumbayá,30,60,90,continuing,False
+ECU,2024,validation,Delfin SC,30,120,150,continuing,False
+ECU,2024,validation,Deportivo Cuenca,30,118,148,continuing,False
+ECU,2024,validation,El Nacional,30,59,89,continuing,False
+ECU,2024,validation,Emelec,30,120,150,continuing,False
+ECU,2024,validation,Imbabura,30,0,30,probable_promotion_verify_route,True
+ECU,2024,validation,Independiente del Valle,30,120,150,continuing,False
+ECU,2024,validation,LDU de Quito,30,120,150,continuing,False
+ECU,2024,validation,Libertad,30,30,60,continuing,False
+ECU,2024,validation,Macara,30,90,120,probable_promotion_verify_route,False
+ECU,2024,validation,Mushuc Runa SC,30,120,150,continuing,False
+ECU,2024,validation,Orense SC,30,120,150,continuing,False
+ECU,2024,validation,Tecnico Universitario,30,120,150,continuing,False
+ECU,2024,validation,Universidad Catolica,30,119,149,continuing,False
+ECU,2025,test,Aucas,40,149,189,continuing,False
+ECU,2025,test,Barcelona SC,40,149,189,continuing,False
+ECU,2025,test,Delfin SC,39,150,189,continuing,False
+ECU,2025,test,Deportivo Cuenca,40,148,188,continuing,False
+ECU,2025,test,El Nacional,39,89,128,continuing,False
+ECU,2025,test,Emelec,40,150,190,continuing,False
+ECU,2025,test,Independiente del Valle,40,150,190,continuing,False
+ECU,2025,test,LDU de Quito,40,150,190,continuing,False
+ECU,2025,test,Libertad,40,60,100,continuing,False
+ECU,2025,test,Macara,40,120,160,continuing,False
+ECU,2025,test,Manta FC,36,30,66,probable_promotion_verify_route,False
+ECU,2025,test,Mushuc Runa SC,36,150,186,continuing,False
+ECU,2025,test,Orense SC,40,150,190,continuing,False
+ECU,2025,test,Tecnico Universitario,36,150,186,continuing,False
+ECU,2025,test,Universidad Catolica,40,149,189,continuing,False
+ECU,2025,test,Vinotinto Ecuador,36,0,36,probable_promotion_verify_route,True
+J2,2020,development,Albirex Niigata,42,0,42,baseline,True
+J2,2020,development,Avispa Fukuoka,42,0,42,baseline,True
+J2,2020,development,Ehime FC,42,0,42,baseline,True
+J2,2020,development,FC Ryukyu,42,0,42,baseline,True
+J2,2020,development,Iwata,42,0,42,baseline,True
+J2,2020,development,JEF United Chiba,42,0,42,baseline,True
+J2,2020,development,Kanazawa,42,0,42,baseline,True
+J2,2020,development,Kitakyushu,42,0,42,baseline,True
+J2,2020,development,Kyoto,42,0,42,baseline,True
+J2,2020,development,Machida,42,0,42,baseline,True
+J2,2020,development,Matsumoto Yamaga,42,0,42,baseline,True
+J2,2020,development,Mito Hollyhock,42,0,42,baseline,True
+J2,2020,development,Montedio Yamagata,42,0,42,baseline,True
+J2,2020,development,Okayama,42,0,42,baseline,True
+J2,2020,development,Omiya Ardija,42,0,42,baseline,True
+J2,2020,development,Renofa Yamaguchi,42,0,42,baseline,True
+J2,2020,development,Thespakusatsu Gunma,42,0,42,baseline,True
+J2,2020,development,Tochigi SC,42,0,42,baseline,True
+J2,2020,development,Tokushima,42,0,42,baseline,True
+J2,2020,development,V-varen Nagasaki,42,0,42,baseline,True
+J2,2020,development,Ventforet Kofu,42,0,42,baseline,True
+J2,2020,development,Verdy,42,0,42,baseline,True
+J2,2021,development,Albirex Niigata,42,42,84,continuing,False
+J2,2021,development,Blaublitz Akita,42,0,42,new_to_cycle,True
+J2,2021,development,Ehime FC,42,42,84,continuing,False
+J2,2021,development,FC Ryukyu,42,42,84,continuing,False
+J2,2021,development,Iwata,42,42,84,continuing,False
+J2,2021,development,JEF United Chiba,42,42,84,continuing,False
+J2,2021,development,Kanazawa,42,42,84,continuing,False
+J2,2021,development,Kitakyushu,42,42,84,continuing,False
+J2,2021,development,Kyoto,42,42,84,continuing,False
+J2,2021,development,Machida,42,42,84,continuing,False
+J2,2021,development,Matsumoto Yamaga,42,42,84,continuing,False
+J2,2021,development,Mito Hollyhock,42,42,84,continuing,False
+J2,2021,development,Montedio Yamagata,42,42,84,continuing,False
+J2,2021,development,Okayama,42,42,84,continuing,False
+J2,2021,development,Omiya Ardija,42,42,84,continuing,False
+J2,2021,development,Renofa Yamaguchi,42,42,84,continuing,False
+J2,2021,development,Sagamihara,42,0,42,new_to_cycle,True
+J2,2021,development,Thespakusatsu Gunma,42,42,84,continuing,False
+J2,2021,development,Tochigi SC,42,42,84,continuing,False
+J2,2021,development,V-varen Nagasaki,42,42,84,continuing,False
+J2,2021,development,Ventforet Kofu,42,42,84,continuing,False
+J2,2021,development,Verdy,42,42,84,continuing,False
+J2,2022,development,Albirex Niigata,42,84,126,continuing,False
+J2,2022,development,Blaublitz Akita,42,42,84,continuing,False
+J2,2022,development,FC Ryukyu,42,84,126,continuing,False
+J2,2022,development,Grulla Morioka,42,0,42,new_to_cycle,True
+J2,2022,development,JEF United Chiba,42,84,126,continuing,False
+J2,2022,development,Kanazawa,42,84,126,continuing,False
+J2,2022,development,Machida,42,84,126,continuing,False
+J2,2022,development,Mito Hollyhock,42,84,126,continuing,False
+J2,2022,development,Montedio Yamagata,42,84,126,continuing,False
+J2,2022,development,Oita Trinita,42,0,42,new_to_cycle,True
+J2,2022,development,Okayama,42,84,126,continuing,False
+J2,2022,development,Omiya Ardija,42,84,126,continuing,False
+J2,2022,development,Renofa Yamaguchi,42,84,126,continuing,False
+J2,2022,development,Roasso Kumamoto,42,0,42,new_to_cycle,True
+J2,2022,development,Thespakusatsu Gunma,42,84,126,continuing,False
+J2,2022,development,Tochigi SC,42,84,126,continuing,False
+J2,2022,development,Tokushima,42,42,84,new_to_cycle,False
+J2,2022,development,V-varen Nagasaki,42,84,126,continuing,False
+J2,2022,development,Vegalta Sendai,42,0,42,new_to_cycle,True
+J2,2022,development,Ventforet Kofu,42,84,126,continuing,False
+J2,2022,development,Verdy,42,84,126,continuing,False
+J2,2022,development,Yokohama FC,42,0,42,new_to_cycle,True
+J2,2023,development,Blaublitz Akita,42,84,126,continuing,False
+J2,2023,development,Fujieda MYFC,42,0,42,new_to_cycle,True
+J2,2023,development,Iwaki,42,0,42,new_to_cycle,True
+J2,2023,development,Iwata,42,84,126,new_to_cycle,False
+J2,2023,development,JEF United Chiba,42,126,168,continuing,False
+J2,2023,development,Kanazawa,42,126,168,continuing,False
+J2,2023,development,Machida,42,126,168,continuing,False
+J2,2023,development,Mito Hollyhock,42,126,168,continuing,False
+J2,2023,development,Montedio Yamagata,42,126,168,continuing,False
+J2,2023,development,Oita Trinita,42,42,84,continuing,False
+J2,2023,development,Okayama,42,126,168,continuing,False
+J2,2023,development,Omiya Ardija,42,126,168,continuing,False
+J2,2023,development,Renofa Yamaguchi,42,126,168,continuing,False
+J2,2023,development,Roasso Kumamoto,42,42,84,continuing,False
+J2,2023,development,Shimizu S-Pulse,42,0,42,new_to_cycle,True
+J2,2023,development,Thespakusatsu Gunma,42,126,168,continuing,False
+J2,2023,development,Tochigi SC,42,126,168,continuing,False
+J2,2023,development,Tokushima,42,84,126,continuing,False
+J2,2023,development,V-varen Nagasaki,42,126,168,continuing,False
+J2,2023,development,Vegalta Sendai,42,42,84,continuing,False
+J2,2023,development,Ventforet Kofu,42,126,168,continuing,False
+J2,2023,development,Verdy,42,126,168,continuing,False
+J2,2024,validation,Blaublitz Akita,38,126,164,continuing,False
+J2,2024,validation,Ehime FC,38,84,122,new_to_cycle,False
+J2,2024,validation,Fujieda MYFC,38,42,80,continuing,False
+J2,2024,validation,Iwaki,38,42,80,continuing,False
+J2,2024,validation,JEF United Chiba,38,168,206,continuing,False
+J2,2024,validation,Kagoshima United,38,0,38,new_to_cycle,True
+J2,2024,validation,Mito Hollyhock,38,168,206,continuing,False
+J2,2024,validation,Montedio Yamagata,38,168,206,continuing,False
+J2,2024,validation,Oita Trinita,38,84,122,continuing,False
+J2,2024,validation,Okayama,38,168,206,continuing,False
+J2,2024,validation,Renofa Yamaguchi,38,168,206,continuing,False
+J2,2024,validation,Roasso Kumamoto,38,84,122,continuing,False
+J2,2024,validation,Shimizu S-Pulse,38,42,80,continuing,False
+J2,2024,validation,Thespakusatsu Gunma,38,168,206,continuing,False
+J2,2024,validation,Tochigi SC,38,168,206,continuing,False
+J2,2024,validation,Tokushima,38,126,164,continuing,False
+J2,2024,validation,V-varen Nagasaki,38,168,206,continuing,False
+J2,2024,validation,Vegalta Sendai,38,84,122,continuing,False
+J2,2024,validation,Ventforet Kofu,38,168,206,continuing,False
+J2,2024,validation,Yokohama FC,38,42,80,new_to_cycle,False
+J2,2025,test,Blaublitz Akita,38,164,202,continuing,False
+J2,2025,test,Ehime FC,38,122,160,continuing,False
+J2,2025,test,Fujieda MYFC,38,80,118,continuing,False
+J2,2025,test,Hokkaido Consadole Sapporo,38,0,38,new_to_cycle,True
+J2,2025,test,Imabari,38,0,38,new_to_cycle,True
+J2,2025,test,Iwaki,38,80,118,continuing,False
+J2,2025,test,Iwata,38,126,164,new_to_cycle,False
+J2,2025,test,JEF United Chiba,38,206,244,continuing,False
+J2,2025,test,Kataller Toyama,38,0,38,new_to_cycle,True
+J2,2025,test,Mito Hollyhock,38,206,244,continuing,False
+J2,2025,test,Montedio Yamagata,38,206,244,continuing,False
+J2,2025,test,Oita Trinita,38,122,160,continuing,False
+J2,2025,test,Omiya Ardija,38,168,206,new_to_cycle,False
+J2,2025,test,Renofa Yamaguchi,38,206,244,continuing,False
+J2,2025,test,Roasso Kumamoto,38,122,160,continuing,False
+J2,2025,test,Sagan Tosu,38,0,38,new_to_cycle,True
+J2,2025,test,Tokushima,38,164,202,continuing,False
+J2,2025,test,V-varen Nagasaki,38,206,244,continuing,False
+J2,2025,test,Vegalta Sendai,38,122,160,continuing,False
+J2,2025,test,Ventforet Kofu,38,206,244,continuing,False
+K1,2020,development,Busan I Park,27,0,27,baseline,True
+K1,2020,development,Daegu FC,27,0,27,baseline,True
+K1,2020,development,FC Seoul,27,0,27,baseline,True
+K1,2020,development,Gangwon FC,27,0,27,baseline,True
+K1,2020,development,Gwangju FC,27,0,27,baseline,True
+K1,2020,development,Incheon United,27,0,27,baseline,True
+K1,2020,development,Jeonbuk Motors,27,0,27,baseline,True
+K1,2020,development,Pohang Steelers,27,0,27,baseline,True
+K1,2020,development,Sangju Sangmu,27,0,27,baseline,True
+K1,2020,development,Seongnam FC,27,0,27,baseline,True
+K1,2020,development,Suwon Bluewings,27,0,27,baseline,True
+K1,2020,development,Ulsan HD,27,0,27,baseline,True
+K1,2021,development,Daegu FC,38,27,65,continuing,False
+K1,2021,development,FC Seoul,38,27,65,continuing,False
+K1,2021,development,Gangwon FC,38,27,65,continuing,False
+K1,2021,development,Gwangju FC,37,27,64,continuing,False
+K1,2021,development,Incheon United,38,27,65,continuing,False
+K1,2021,development,Jeju SK,37,0,37,promotion_from_observed_lower_division,True
+K1,2021,development,Jeonbuk Motors,38,27,65,continuing,False
+K1,2021,development,Pohang Steelers,38,27,65,continuing,False
+K1,2021,development,Seongnam FC,38,27,65,continuing,False
+K1,2021,development,Suwon Bluewings,38,27,65,continuing,False
+K1,2021,development,Suwon City FC,38,0,38,promotion_from_observed_lower_division,True
+K1,2021,development,Ulsan HD,38,27,65,continuing,False
+K1,2022,development,Daegu FC,38,65,103,continuing,False
+K1,2022,development,FC Seoul,38,65,103,continuing,False
+K1,2022,development,Gangwon FC,38,65,103,continuing,False
+K1,2022,development,Gimcheon Sangmu FC,38,0,38,promotion_from_observed_lower_division,True
+K1,2022,development,Incheon United,38,65,103,continuing,False
+K1,2022,development,Jeju SK,38,37,75,continuing,False
+K1,2022,development,Jeonbuk Motors,38,65,103,continuing,False
+K1,2022,development,Pohang Steelers,38,65,103,continuing,False
+K1,2022,development,Seongnam FC,38,65,103,continuing,False
+K1,2022,development,Suwon Bluewings,38,65,103,continuing,False
+K1,2022,development,Suwon City FC,38,38,76,continuing,False
+K1,2022,development,Ulsan HD,38,65,103,continuing,False
+K1,2023,development,Daegu FC,38,103,141,continuing,False
+K1,2023,development,Daejeon Citizen,38,0,38,promotion_from_observed_lower_division,True
+K1,2023,development,FC Seoul,38,103,141,continuing,False
+K1,2023,development,Gangwon FC,38,103,141,continuing,False
+K1,2023,development,Gwangju FC,38,64,102,promotion_from_observed_lower_division,False
+K1,2023,development,Incheon United,38,103,141,continuing,False
+K1,2023,development,Jeju SK,38,75,113,continuing,False
+K1,2023,development,Jeonbuk Motors,38,103,141,continuing,False
+K1,2023,development,Pohang Steelers,38,103,141,continuing,False
+K1,2023,development,Suwon Bluewings,38,103,141,continuing,False
+K1,2023,development,Suwon City FC,38,76,114,continuing,False
+K1,2023,development,Ulsan HD,38,103,141,continuing,False
+K1,2024,validation,Daegu FC,38,141,179,continuing,False
+K1,2024,validation,Daejeon Citizen,38,38,76,continuing,False
+K1,2024,validation,FC Seoul,38,141,179,continuing,False
+K1,2024,validation,Gangwon FC,38,141,179,continuing,False
+K1,2024,validation,Gimcheon Sangmu FC,38,38,76,promotion_from_observed_lower_division,False
+K1,2024,validation,Gwangju FC,38,102,140,continuing,False
+K1,2024,validation,Incheon United,38,141,179,continuing,False
+K1,2024,validation,Jeju SK,38,113,151,continuing,False
+K1,2024,validation,Jeonbuk Motors,38,141,179,continuing,False
+K1,2024,validation,Pohang Steelers,38,141,179,continuing,False
+K1,2024,validation,Suwon City FC,38,114,152,continuing,False
+K1,2024,validation,Ulsan HD,38,141,179,continuing,False
+K1,2025,test,Daegu FC,38,179,217,continuing,False
+K1,2025,test,Daejeon Citizen,38,76,114,continuing,False
+K1,2025,test,FC Anyang,38,0,38,promotion_from_observed_lower_division,True
+K1,2025,test,FC Seoul,38,179,217,continuing,False
+K1,2025,test,Gangwon FC,38,179,217,continuing,False
+K1,2025,test,Gimcheon Sangmu FC,38,76,114,continuing,False
+K1,2025,test,Gwangju FC,38,140,178,continuing,False
+K1,2025,test,Jeju SK,38,151,189,continuing,False
+K1,2025,test,Jeonbuk Motors,38,179,217,continuing,False
+K1,2025,test,Pohang Steelers,38,179,217,continuing,False
+K1,2025,test,Suwon City FC,38,152,190,continuing,False
+K1,2025,test,Ulsan HD,38,179,217,continuing,False
+K2,2020,development,Ansan Greeners,27,0,27,baseline,True
+K2,2020,development,Bucheon FC 1995,27,0,27,baseline,True
+K2,2020,development,Chungnam Asan,27,0,27,baseline,True
+K2,2020,development,Daejeon Citizen,27,0,27,baseline,True
+K2,2020,development,FC Anyang,27,0,27,baseline,True
+K2,2020,development,Gyeongnam FC,27,0,27,baseline,True
+K2,2020,development,Jeju SK,27,0,27,baseline,True
+K2,2020,development,Jeonnam Dragons,27,0,27,baseline,True
+K2,2020,development,Seoul E-Land FC,27,0,27,baseline,True
+K2,2020,development,Suwon City FC,27,0,27,baseline,True
+K2,2021,development,Ansan Greeners,36,27,63,continuing,False
+K2,2021,development,Bucheon FC 1995,36,27,63,continuing,False
+K2,2021,development,Busan I Park,36,0,36,new_to_cycle,True
+K2,2021,development,Chungnam Asan,36,27,63,continuing,False
+K2,2021,development,Daejeon Citizen,36,27,63,continuing,False
+K2,2021,development,FC Anyang,36,27,63,continuing,False
+K2,2021,development,Gimcheon Sangmu FC,36,0,36,new_to_cycle,True
+K2,2021,development,Gyeongnam FC,36,27,63,continuing,False
+K2,2021,development,Jeonnam Dragons,36,27,63,continuing,False
+K2,2021,development,Seoul E-Land FC,36,27,63,continuing,False
+K2,2022,development,Ansan Greeners,40,63,103,continuing,False
+K2,2022,development,Bucheon FC 1995,40,63,103,continuing,False
+K2,2022,development,Busan I Park,40,36,76,continuing,False
+K2,2022,development,Chungnam Asan,40,63,103,continuing,False
+K2,2022,development,Daejeon Citizen,40,63,103,continuing,False
+K2,2022,development,FC Anyang,40,63,103,continuing,False
+K2,2022,development,Gimpo Citizen,40,0,40,new_to_cycle,True
+K2,2022,development,Gwangju FC,40,0,40,new_to_cycle,True
+K2,2022,development,Gyeongnam FC,40,63,103,continuing,False
+K2,2022,development,Jeonnam Dragons,40,63,103,continuing,False
+K2,2022,development,Seoul E-Land FC,40,63,103,continuing,False
+K2,2023,development,Ansan Greeners,36,103,139,continuing,False
+K2,2023,development,Bucheon FC 1995,36,103,139,continuing,False
+K2,2023,development,Busan I Park,36,76,112,continuing,False
+K2,2023,development,Cheonan City,36,0,36,new_to_cycle,True
+K2,2023,development,Cheongju,36,0,36,new_to_cycle,True
+K2,2023,development,Chungnam Asan,36,103,139,continuing,False
+K2,2023,development,FC Anyang,36,103,139,continuing,False
+K2,2023,development,Gimcheon Sangmu FC,36,36,72,new_to_cycle,False
+K2,2023,development,Gimpo Citizen,36,40,76,continuing,False
+K2,2023,development,Gyeongnam FC,36,103,139,continuing,False
+K2,2023,development,Jeonnam Dragons,36,103,139,continuing,False
+K2,2023,development,Seongnam FC,36,0,36,new_to_cycle,True
+K2,2023,development,Seoul E-Land FC,36,103,139,continuing,False
+K2,2024,validation,Ansan Greeners,36,139,175,continuing,False
+K2,2024,validation,Bucheon FC 1995,36,139,175,continuing,False
+K2,2024,validation,Busan I Park,36,112,148,continuing,False
+K2,2024,validation,Cheonan City,36,36,72,continuing,False
+K2,2024,validation,Cheongju,36,36,72,continuing,False
+K2,2024,validation,Chungnam Asan,36,139,175,continuing,False
+K2,2024,validation,FC Anyang,36,139,175,continuing,False
+K2,2024,validation,Gimpo Citizen,36,76,112,continuing,False
+K2,2024,validation,Gyeongnam FC,36,139,175,continuing,False
+K2,2024,validation,Jeonnam Dragons,36,139,175,continuing,False
+K2,2024,validation,Seongnam FC,36,36,72,continuing,False
+K2,2024,validation,Seoul E-Land FC,36,139,175,continuing,False
+K2,2024,validation,Suwon Bluewings,36,0,36,new_to_cycle,True
+K2,2025,test,Ansan Greeners,39,175,214,continuing,False
+K2,2025,test,Bucheon FC 1995,39,175,214,continuing,False
+K2,2025,test,Busan I Park,39,148,187,continuing,False
+K2,2025,test,Cheonan City,39,72,111,continuing,False
+K2,2025,test,Cheongju,39,72,111,continuing,False
+K2,2025,test,Chungnam Asan,39,175,214,continuing,False
+K2,2025,test,Gimpo Citizen,39,112,151,continuing,False
+K2,2025,test,Gyeongnam FC,39,175,214,continuing,False
+K2,2025,test,Hwaseong,39,0,39,new_to_cycle,True
+K2,2025,test,Incheon United,39,0,39,new_to_cycle,True
+K2,2025,test,Jeonnam Dragons,39,175,214,continuing,False
+K2,2025,test,Seongnam FC,39,72,111,continuing,False
+K2,2025,test,Seoul E-Land FC,39,175,214,continuing,False
+K2,2025,test,Suwon Bluewings,39,36,75,continuing,False
+SAU,2020/21,development,Abha,30,0,30,baseline,True
+SAU,2020/21,development,Al Baten,30,0,30,baseline,True
+SAU,2020/21,development,Al Shabab,30,0,30,baseline,True
+SAU,2020/21,development,Al Taawon,30,0,30,baseline,True
+SAU,2020/21,development,Al Wehda Club,30,0,30,baseline,True
+SAU,2020/21,development,Al-Ahli Jeddah,30,0,30,baseline,True
+SAU,2020/21,development,Al-Ain,30,0,30,baseline,True
+SAU,2020/21,development,Al-Ettifaq,30,0,30,baseline,True
+SAU,2020/21,development,Al-Faisaly FC,30,0,30,baseline,True
+SAU,2020/21,development,Al-Fateh,30,0,30,baseline,True
+SAU,2020/21,development,Al-Hilal Saudi FC,30,0,30,baseline,True
+SAU,2020/21,development,Al-Ittihad FC,30,0,30,baseline,True
+SAU,2020/21,development,Al-Nassr,30,0,30,baseline,True
+SAU,2020/21,development,Al-Qadisiyah FC,30,0,30,baseline,True
+SAU,2020/21,development,Al-Raed,30,0,30,baseline,True
+SAU,2020/21,development,Damac,30,0,30,baseline,True
+SAU,2021/22,development,Abha,30,30,60,continuing,False
+SAU,2021/22,development,Al Baten,30,30,60,continuing,False
+SAU,2021/22,development,Al Shabab,30,30,60,continuing,False
+SAU,2021/22,development,Al Taawon,30,30,60,continuing,False
+SAU,2021/22,development,Al Taee,30,0,30,probable_promotion_verify_route,True
+SAU,2021/22,development,Al-Ahli Jeddah,30,30,60,continuing,False
+SAU,2021/22,development,Al-Ettifaq,30,30,60,continuing,False
+SAU,2021/22,development,Al-Faisaly FC,30,30,60,continuing,False
+SAU,2021/22,development,Al-Fateh,30,30,60,continuing,False
+SAU,2021/22,development,Al-Fayha,30,0,30,probable_promotion_verify_route,True
+SAU,2021/22,development,Al-Hazm,30,0,30,probable_promotion_verify_route,True
+SAU,2021/22,development,Al-Hilal Saudi FC,30,30,60,continuing,False
+SAU,2021/22,development,Al-Ittihad FC,30,30,60,continuing,False
+SAU,2021/22,development,Al-Nassr,30,30,60,continuing,False
+SAU,2021/22,development,Al-Raed,30,30,60,continuing,False
+SAU,2021/22,development,Damac,30,30,60,continuing,False
+SAU,2022/23,development,Abha,30,60,90,continuing,False
+SAU,2022/23,development,Al Baten,30,60,90,continuing,False
+SAU,2022/23,development,Al Khaleej Saihat,30,0,30,probable_promotion_verify_route,True
+SAU,2022/23,development,Al Shabab,30,60,90,continuing,False
+SAU,2022/23,development,Al Taawon,30,60,90,continuing,False
+SAU,2022/23,development,Al Taee,30,30,60,continuing,False
+SAU,2022/23,development,Al Wehda Club,30,30,60,probable_promotion_verify_route,False
+SAU,2022/23,development,Al-Adalah,30,0,30,probable_promotion_verify_route,True
+SAU,2022/23,development,Al-Ettifaq,30,60,90,continuing,False
+SAU,2022/23,development,Al-Fateh,30,60,90,continuing,False
+SAU,2022/23,development,Al-Fayha,30,30,60,continuing,False
+SAU,2022/23,development,Al-Hilal Saudi FC,30,60,90,continuing,False
+SAU,2022/23,development,Al-Ittihad FC,30,60,90,continuing,False
+SAU,2022/23,development,Al-Nassr,30,60,90,continuing,False
+SAU,2022/23,development,Al-Raed,30,60,90,continuing,False
+SAU,2022/23,development,Damac,30,60,90,continuing,False
+SAU,2023/24,development,Abha,34,90,124,continuing,False
+SAU,2023/24,development,Al Khaleej Saihat,34,30,64,continuing,False
+SAU,2023/24,development,Al Okhdood,34,0,34,probable_promotion_verify_route,True
+SAU,2023/24,development,Al Riyadh,34,0,34,probable_promotion_verify_route,True
+SAU,2023/24,development,Al Shabab,34,90,124,continuing,False
+SAU,2023/24,development,Al Taawon,34,90,124,continuing,False
+SAU,2023/24,development,Al Taee,34,60,94,continuing,False
+SAU,2023/24,development,Al Wehda Club,34,60,94,continuing,False
+SAU,2023/24,development,Al-Ahli Jeddah,34,60,94,probable_promotion_verify_route,False
+SAU,2023/24,development,Al-Ettifaq,34,90,124,continuing,False
+SAU,2023/24,development,Al-Fateh,34,90,124,continuing,False
+SAU,2023/24,development,Al-Fayha,34,60,94,continuing,False
+SAU,2023/24,development,Al-Hazm,34,30,64,probable_promotion_verify_route,False
+SAU,2023/24,development,Al-Hilal Saudi FC,34,90,124,continuing,False
+SAU,2023/24,development,Al-Ittihad FC,34,90,124,continuing,False
+SAU,2023/24,development,Al-Nassr,34,90,124,continuing,False
+SAU,2023/24,development,Al-Raed,34,90,124,continuing,False
+SAU,2023/24,development,Damac,34,90,124,continuing,False
+SAU,2024/25,validation,Al Khaleej Saihat,34,64,98,continuing,False
+SAU,2024/25,validation,Al Kholood,34,0,34,probable_promotion_verify_route,True
+SAU,2024/25,validation,Al Okhdood,34,34,68,continuing,False
+SAU,2024/25,validation,Al Orubah,33,0,33,probable_promotion_verify_route,True
+SAU,2024/25,validation,Al Riyadh,34,34,68,continuing,False
+SAU,2024/25,validation,Al Shabab,34,124,158,continuing,False
+SAU,2024/25,validation,Al Taawon,34,124,158,continuing,False
+SAU,2024/25,validation,Al Wehda Club,34,94,128,continuing,False
+SAU,2024/25,validation,Al-Ahli Jeddah,34,94,128,continuing,False
+SAU,2024/25,validation,Al-Ettifaq,34,124,158,continuing,False
+SAU,2024/25,validation,Al-Fateh,34,124,158,continuing,False
+SAU,2024/25,validation,Al-Fayha,34,94,128,continuing,False
+SAU,2024/25,validation,Al-Hilal Saudi FC,34,124,158,continuing,False
+SAU,2024/25,validation,Al-Ittihad FC,34,124,158,continuing,False
+SAU,2024/25,validation,Al-Nassr,33,124,157,continuing,False
+SAU,2024/25,validation,Al-Qadisiyah FC,34,30,64,probable_promotion_verify_route,False
+SAU,2024/25,validation,Al-Raed,34,124,158,continuing,False
+SAU,2024/25,validation,Damac,34,124,158,continuing,False
+SAU,2025/26,test,Al Khaleej Saihat,34,98,132,continuing,False
+SAU,2025/26,test,Al Kholood,34,34,68,continuing,False
+SAU,2025/26,test,Al Najma,34,0,34,probable_promotion_verify_route,True
+SAU,2025/26,test,Al Okhdood,34,68,102,continuing,False
+SAU,2025/26,test,Al Riyadh,34,68,102,continuing,False
+SAU,2025/26,test,Al Shabab,34,158,192,continuing,False
+SAU,2025/26,test,Al Taawon,34,158,192,continuing,False
+SAU,2025/26,test,Al-Ahli Jeddah,34,128,162,continuing,False
+SAU,2025/26,test,Al-Ettifaq,34,158,192,continuing,False
+SAU,2025/26,test,Al-Fateh,34,158,192,continuing,False
+SAU,2025/26,test,Al-Fayha,34,128,162,continuing,False
+SAU,2025/26,test,Al-Hazm,34,64,98,probable_promotion_verify_route,False
+SAU,2025/26,test,Al-Hilal Saudi FC,34,158,192,continuing,False
+SAU,2025/26,test,Al-Ittihad FC,34,158,192,continuing,False
+SAU,2025/26,test,Al-Nassr,34,157,191,continuing,False
+SAU,2025/26,test,Al-Qadisiyah FC,34,64,98,continuing,False
+SAU,2025/26,test,Damac,34,158,192,continuing,False
+SAU,2025/26,test,NEOM,34,0,34,probable_promotion_verify_route,True
+QAT,2020/21,development,Al Ahli Doha,22,0,22,baseline,True
+QAT,2020/21,development,Al Kharaitiyat,22,0,22,baseline,True
+QAT,2020/21,development,Al Sadd,22,0,22,baseline,True
+QAT,2020/21,development,Al Wakrah,22,0,22,baseline,True
+QAT,2020/21,development,Al-Arabi SC,22,0,22,baseline,True
+QAT,2020/21,development,Al-Duhail SC,22,0,22,baseline,True
+QAT,2020/21,development,Al-Gharafa,22,0,22,baseline,True
+QAT,2020/21,development,Al-Khor,22,0,22,baseline,True
+QAT,2020/21,development,Al-Rayyan SC,22,0,22,baseline,True
+QAT,2020/21,development,Al-Sailiya,22,0,22,baseline,True
+QAT,2020/21,development,Qatar SC,22,0,22,baseline,True
+QAT,2020/21,development,UMM Salal,22,0,22,baseline,True
+QAT,2021/22,development,Al Ahli Doha,22,22,44,continuing,False
+QAT,2021/22,development,Al Sadd,22,22,44,continuing,False
+QAT,2021/22,development,Al Shamal,22,0,22,probable_promotion_verify_route,True
+QAT,2021/22,development,Al Wakrah,22,22,44,continuing,False
+QAT,2021/22,development,Al-Arabi SC,22,22,44,continuing,False
+QAT,2021/22,development,Al-Duhail SC,22,22,44,continuing,False
+QAT,2021/22,development,Al-Gharafa,22,22,44,continuing,False
+QAT,2021/22,development,Al-Khor,22,22,44,continuing,False
+QAT,2021/22,development,Al-Rayyan SC,22,22,44,continuing,False
+QAT,2021/22,development,Al-Sailiya,22,22,44,continuing,False
+QAT,2021/22,development,Qatar SC,22,22,44,continuing,False
+QAT,2021/22,development,UMM Salal,22,22,44,continuing,False
+QAT,2022/23,development,Al Ahli Doha,22,44,66,continuing,False
+QAT,2022/23,development,Al Sadd,22,44,66,continuing,False
+QAT,2022/23,development,Al Shamal,22,22,44,continuing,False
+QAT,2022/23,development,Al Wakrah,22,44,66,continuing,False
+QAT,2022/23,development,Al-Arabi SC,22,44,66,continuing,False
+QAT,2022/23,development,Al-Duhail SC,22,44,66,continuing,False
+QAT,2022/23,development,Al-Gharafa,22,44,66,continuing,False
+QAT,2022/23,development,Al-Markhiya,22,0,22,probable_promotion_verify_route,True
+QAT,2022/23,development,Al-Rayyan SC,22,44,66,continuing,False
+QAT,2022/23,development,Al-Sailiya,22,44,66,continuing,False
+QAT,2022/23,development,Qatar SC,22,44,66,continuing,False
+QAT,2022/23,development,UMM Salal,22,44,66,continuing,False
+QAT,2023/24,development,Al Ahli Doha,22,66,88,continuing,False
+QAT,2023/24,development,Al Sadd,22,66,88,continuing,False
+QAT,2023/24,development,Al Shamal,22,44,66,continuing,False
+QAT,2023/24,development,Al Wakrah,22,66,88,continuing,False
+QAT,2023/24,development,Al-Arabi SC,22,66,88,continuing,False
+QAT,2023/24,development,Al-Duhail SC,22,66,88,continuing,False
+QAT,2023/24,development,Al-Gharafa,22,66,88,continuing,False
+QAT,2023/24,development,Al-Markhiya,22,22,44,continuing,False
+QAT,2023/24,development,Al-Rayyan SC,22,66,88,continuing,False
+QAT,2023/24,development,Muaither SC,22,0,22,probable_promotion_verify_route,True
+QAT,2023/24,development,Qatar SC,22,66,88,continuing,False
+QAT,2023/24,development,UMM Salal,22,66,88,continuing,False
+QAT,2024/25,validation,Al Ahli Doha,22,88,110,continuing,False
+QAT,2024/25,validation,Al Sadd,22,88,110,continuing,False
+QAT,2024/25,validation,Al Shahaniya,22,0,22,probable_promotion_verify_route,True
+QAT,2024/25,validation,Al Shamal,22,66,88,continuing,False
+QAT,2024/25,validation,Al Wakrah,22,88,110,continuing,False
+QAT,2024/25,validation,Al-Arabi SC,22,88,110,continuing,False
+QAT,2024/25,validation,Al-Duhail SC,22,88,110,continuing,False
+QAT,2024/25,validation,Al-Gharafa,22,88,110,continuing,False
+QAT,2024/25,validation,Al-Khor,22,44,66,probable_promotion_verify_route,False
+QAT,2024/25,validation,Al-Rayyan SC,22,88,110,continuing,False
+QAT,2024/25,validation,Qatar SC,22,88,110,continuing,False
+QAT,2024/25,validation,UMM Salal,22,88,110,continuing,False
+QAT,2025/26,test,Al Ahli Doha,22,110,132,continuing,False
+QAT,2025/26,test,Al Sadd,22,110,132,continuing,False
+QAT,2025/26,test,Al Shahaniya,22,22,44,continuing,False
+QAT,2025/26,test,Al Shamal,22,88,110,continuing,False
+QAT,2025/26,test,Al Wakrah,22,110,132,continuing,False
+QAT,2025/26,test,Al-Arabi SC,22,110,132,continuing,False
+QAT,2025/26,test,Al-Duhail SC,22,110,132,continuing,False
+QAT,2025/26,test,Al-Gharafa,22,110,132,continuing,False
+QAT,2025/26,test,Al-Rayyan SC,22,110,132,continuing,False
+QAT,2025/26,test,Al-Sailiya,22,66,88,probable_promotion_verify_route,False
+QAT,2025/26,test,Qatar SC,22,110,132,continuing,False
+QAT,2025/26,test,UMM Salal,22,110,132,continuing,False
+UAE,2020/21,development,Ajman,26,0,26,baseline,True
+UAE,2020/21,development,Al Ain,26,0,26,baseline,True
+UAE,2020/21,development,Al Fujairah SC,26,0,26,baseline,True
+UAE,2020/21,development,Al Nasr,26,0,26,baseline,True
+UAE,2020/21,development,Al Wahda FC,26,0,26,baseline,True
+UAE,2020/21,development,Al-Dhafra,26,0,26,baseline,True
+UAE,2020/21,development,Al-Ittihad Kalba,26,0,26,baseline,True
+UAE,2020/21,development,Al-Jazira,25,0,25,baseline,True
+UAE,2020/21,development,Al-Wasl FC,26,0,26,baseline,True
+UAE,2020/21,development,Baniyas SC,26,0,26,baseline,True
+UAE,2020/21,development,Hatta SC,25,0,25,baseline,True
+UAE,2020/21,development,Khorfakkan,26,0,26,baseline,True
+UAE,2020/21,development,Shabab Al Ahli Dubai,26,0,26,baseline,True
+UAE,2020/21,development,Sharjah FC,26,0,26,baseline,True
+UAE,2021/22,development,Ajman,26,26,52,continuing,False
+UAE,2021/22,development,Al Ain,26,26,52,continuing,False
+UAE,2021/22,development,Al Nasr,26,26,52,continuing,False
+UAE,2021/22,development,Al Urooba,26,0,26,probable_promotion_verify_route,True
+UAE,2021/22,development,Al Wahda FC,26,26,52,continuing,False
+UAE,2021/22,development,Al-Dhafra,25,26,51,continuing,False
+UAE,2021/22,development,Al-Ittihad Kalba,26,26,52,continuing,False
+UAE,2021/22,development,Al-Jazira,26,25,51,continuing,False
+UAE,2021/22,development,Al-Wasl FC,26,26,52,continuing,False
+UAE,2021/22,development,Baniyas SC,26,26,52,continuing,False
+UAE,2021/22,development,Emirates Club,25,0,25,probable_promotion_verify_route,True
+UAE,2021/22,development,Khorfakkan,26,26,52,continuing,False
+UAE,2021/22,development,Shabab Al Ahli Dubai,26,26,52,continuing,False
+UAE,2021/22,development,Sharjah FC,26,26,52,continuing,False
+UAE,2022/23,development,Ajman,26,52,78,continuing,False
+UAE,2022/23,development,Al Ain,26,52,78,continuing,False
+UAE,2022/23,development,Al Bataeh,26,0,26,probable_promotion_verify_route,True
+UAE,2022/23,development,Al Nasr,25,52,77,continuing,False
+UAE,2022/23,development,Al Wahda FC,26,52,78,continuing,False
+UAE,2022/23,development,Al-Dhafra,26,51,77,continuing,False
+UAE,2022/23,development,Al-Ittihad Kalba,26,52,78,continuing,False
+UAE,2022/23,development,Al-Jazira,26,51,77,continuing,False
+UAE,2022/23,development,Al-Wasl FC,25,52,77,continuing,False
+UAE,2022/23,development,Baniyas SC,26,52,78,continuing,False
+UAE,2022/23,development,Dibba Al-Fujairah,26,0,26,probable_promotion_verify_route,True
+UAE,2022/23,development,Khorfakkan,26,52,78,continuing,False
+UAE,2022/23,development,Shabab Al Ahli Dubai,26,52,78,continuing,False
+UAE,2022/23,development,Sharjah FC,26,52,78,continuing,False
+UAE,2023/24,development,Ajman,25,78,103,continuing,False
+UAE,2023/24,development,Al Ain,26,78,104,continuing,False
+UAE,2023/24,development,Al Bataeh,26,26,52,continuing,False
+UAE,2023/24,development,Al Nasr,26,77,103,continuing,False
+UAE,2023/24,development,Al Wahda FC,26,78,104,continuing,False
+UAE,2023/24,development,Al-Ittihad Kalba,26,78,104,continuing,False
+UAE,2023/24,development,Al-Jazira,26,77,103,continuing,False
+UAE,2023/24,development,Al-Wasl FC,26,77,103,continuing,False
+UAE,2023/24,development,Baniyas SC,26,78,104,continuing,False
+UAE,2023/24,development,Emirates Club,26,25,51,probable_promotion_verify_route,False
+UAE,2023/24,development,Hatta SC,26,25,51,probable_promotion_verify_route,False
+UAE,2023/24,development,Khorfakkan,25,78,103,continuing,False
+UAE,2023/24,development,Shabab Al Ahli Dubai,26,78,104,continuing,False
+UAE,2023/24,development,Sharjah FC,26,78,104,continuing,False
+UAE,2024/25,validation,Ajman,26,103,129,continuing,False
+UAE,2024/25,validation,Al Ain,26,104,130,continuing,False
+UAE,2024/25,validation,Al Bataeh,26,52,78,continuing,False
+UAE,2024/25,validation,Al Nasr,26,103,129,continuing,False
+UAE,2024/25,validation,Al Urooba,26,26,52,probable_promotion_verify_route,False
+UAE,2024/25,validation,Al Wahda FC,26,104,130,continuing,False
+UAE,2024/25,validation,Al-Ittihad Kalba,26,104,130,continuing,False
+UAE,2024/25,validation,Al-Jazira,26,103,129,continuing,False
+UAE,2024/25,validation,Al-Wasl FC,26,103,129,continuing,False
+UAE,2024/25,validation,Baniyas SC,26,104,130,continuing,False
+UAE,2024/25,validation,Dibba Al Hisn,26,0,26,probable_promotion_verify_route,True
+UAE,2024/25,validation,Khorfakkan,26,103,129,continuing,False
+UAE,2024/25,validation,Shabab Al Ahli Dubai,26,104,130,continuing,False
+UAE,2024/25,validation,Sharjah FC,26,104,130,continuing,False
+UAE,2025/26,test,Ajman,26,129,155,continuing,False
+UAE,2025/26,test,Al Ain,26,130,156,continuing,False
+UAE,2025/26,test,Al Bataeh,26,78,104,continuing,False
+UAE,2025/26,test,Al Nasr,26,129,155,continuing,False
+UAE,2025/26,test,Al Wahda FC,26,130,156,continuing,False
+UAE,2025/26,test,Al-Dhafra,26,77,103,probable_promotion_verify_route,False
+UAE,2025/26,test,Al-Ittihad Kalba,26,130,156,continuing,False
+UAE,2025/26,test,Al-Jazira,26,129,155,continuing,False
+UAE,2025/26,test,Al-Wasl FC,26,129,155,continuing,False
+UAE,2025/26,test,Baniyas SC,26,130,156,continuing,False
+UAE,2025/26,test,Dibba Al-Fujairah,26,26,52,probable_promotion_verify_route,False
+UAE,2025/26,test,Khorfakkan,26,129,155,continuing,False
+UAE,2025/26,test,Shabab Al Ahli Dubai,26,130,156,continuing,False
+UAE,2025/26,test,Sharjah FC,26,130,156,continuing,False
+THA,2020/21,development,BG Pathum United,30,0,30,baseline,True
+THA,2020/21,development,Bangkok United,30,0,30,baseline,True
+THA,2020/21,development,Buriram United,30,0,30,baseline,True
+THA,2020/21,development,Chiangrai United,30,0,30,baseline,True
+THA,2020/21,development,Chonburi FC,30,0,30,baseline,True
+THA,2020/21,development,Muangthong United,30,0,30,baseline,True
+THA,2020/21,development,Nakhon Ratchasima FC,30,0,30,baseline,True
+THA,2020/21,development,Police Tero,29,0,29,baseline,True
+THA,2020/21,development,Port FC,29,0,29,baseline,True
+THA,2020/21,development,Prachuap,30,0,30,baseline,True
+THA,2020/21,development,Ratchaburi,30,0,30,baseline,True
+THA,2020/21,development,Rayong FC,30,0,30,baseline,True
+THA,2020/21,development,Samut Prakan City,30,0,30,baseline,True
+THA,2020/21,development,Sukhothai FC,30,0,30,baseline,True
+THA,2020/21,development,Suphanburi,30,0,30,baseline,True
+THA,2020/21,development,Trat FC,30,0,30,baseline,True
+THA,2021/22,development,BG Pathum United,30,30,60,continuing,False
+THA,2021/22,development,Bangkok United,30,30,60,continuing,False
+THA,2021/22,development,Buriram United,30,30,60,continuing,False
+THA,2021/22,development,Chiangmai United,30,0,30,probable_promotion_verify_route,True
+THA,2021/22,development,Chiangrai United,30,30,60,continuing,False
+THA,2021/22,development,Chonburi FC,30,30,60,continuing,False
+THA,2021/22,development,Khon Kaen United,30,0,30,probable_promotion_verify_route,True
+THA,2021/22,development,Muangthong United,30,30,60,continuing,False
+THA,2021/22,development,Nakhon Ratchasima FC,30,30,60,continuing,False
+THA,2021/22,development,Nong Bua Pitchaya,30,0,30,probable_promotion_verify_route,True
+THA,2021/22,development,Police Tero,30,29,59,continuing,False
+THA,2021/22,development,Port FC,30,29,59,continuing,False
+THA,2021/22,development,Prachuap,30,30,60,continuing,False
+THA,2021/22,development,Ratchaburi,30,30,60,continuing,False
+THA,2021/22,development,Samut Prakan City,30,30,60,continuing,False
+THA,2021/22,development,Suphanburi,30,30,60,continuing,False
+THA,2022/23,development,BG Pathum United,30,60,90,continuing,False
+THA,2022/23,development,Bangkok United,30,60,90,continuing,False
+THA,2022/23,development,Buriram United,30,60,90,continuing,False
+THA,2022/23,development,Chiangrai United,30,60,90,continuing,False
+THA,2022/23,development,Chonburi FC,30,60,90,continuing,False
+THA,2022/23,development,Khon Kaen United,30,30,60,continuing,False
+THA,2022/23,development,Lampang FC,30,0,30,probable_promotion_verify_route,True
+THA,2022/23,development,Lamphun Warrior,30,0,30,probable_promotion_verify_route,True
+THA,2022/23,development,Muangthong United,30,60,90,continuing,False
+THA,2022/23,development,Nakhon Ratchasima FC,30,60,90,continuing,False
+THA,2022/23,development,Nong Bua Pitchaya,30,30,60,continuing,False
+THA,2022/23,development,Police Tero,30,59,89,continuing,False
+THA,2022/23,development,Port FC,30,59,89,continuing,False
+THA,2022/23,development,Prachuap,30,60,90,continuing,False
+THA,2022/23,development,Ratchaburi,30,60,90,continuing,False
+THA,2022/23,development,Sukhothai FC,30,30,60,probable_promotion_verify_route,False
+THA,2023/24,development,BG Pathum United,30,90,120,continuing,False
+THA,2023/24,development,Bangkok United,30,90,120,continuing,False
+THA,2023/24,development,Buriram United,30,90,120,continuing,False
+THA,2023/24,development,Chiangrai United,30,90,120,continuing,False
+THA,2023/24,development,Chonburi FC,30,90,120,continuing,False
+THA,2023/24,development,Khon Kaen United,30,60,90,continuing,False
+THA,2023/24,development,Lamphun Warrior,30,30,60,continuing,False
+THA,2023/24,development,Muangthong United,30,90,120,continuing,False
+THA,2023/24,development,Nakhon Pathom,30,0,30,probable_promotion_verify_route,True
+THA,2023/24,development,Police Tero,30,89,119,continuing,False
+THA,2023/24,development,Port FC,30,89,119,continuing,False
+THA,2023/24,development,Prachuap,30,90,120,continuing,False
+THA,2023/24,development,Ratchaburi,30,90,120,continuing,False
+THA,2023/24,development,Sukhothai FC,30,60,90,continuing,False
+THA,2023/24,development,Trat FC,30,30,60,probable_promotion_verify_route,False
+THA,2023/24,development,Uthai Thani,30,0,30,probable_promotion_verify_route,True
+THA,2024/25,validation,BG Pathum United,30,120,150,continuing,False
+THA,2024/25,validation,Bangkok United,30,120,150,continuing,False
+THA,2024/25,validation,Buriram United,30,120,150,continuing,False
+THA,2024/25,validation,Chiangrai United,30,120,150,continuing,False
+THA,2024/25,validation,Khon Kaen United,30,90,120,continuing,False
+THA,2024/25,validation,Lamphun Warrior,30,60,90,continuing,False
+THA,2024/25,validation,Muangthong United,30,120,150,continuing,False
+THA,2024/25,validation,Nakhon Pathom,30,30,60,continuing,False
+THA,2024/25,validation,Nakhon Ratchasima FC,30,90,120,probable_promotion_verify_route,False
+THA,2024/25,validation,Nong Bua Pitchaya,30,60,90,probable_promotion_verify_route,False
+THA,2024/25,validation,Port FC,30,119,149,continuing,False
+THA,2024/25,validation,Prachuap,30,120,150,continuing,False
+THA,2024/25,validation,Ratchaburi,30,120,150,continuing,False
+THA,2024/25,validation,Rayong FC,30,30,60,probable_promotion_verify_route,False
+THA,2024/25,validation,Sukhothai FC,30,90,120,continuing,False
+THA,2024/25,validation,Uthai Thani,30,30,60,continuing,False
+THA,2025/26,test,Ayutthaya FC,30,0,30,probable_promotion_verify_route,True
+THA,2025/26,test,BG Pathum United,30,150,180,continuing,False
+THA,2025/26,test,Bangkok United,30,150,180,continuing,False
+THA,2025/26,test,Buriram United,30,150,180,continuing,False
+THA,2025/26,test,Chiangrai United,30,150,180,continuing,False
+THA,2025/26,test,Chonburi FC,30,120,150,probable_promotion_verify_route,False
+THA,2025/26,test,Kanchanaburi,30,0,30,probable_promotion_verify_route,True
+THA,2025/26,test,Lamphun Warrior,30,90,120,continuing,False
+THA,2025/26,test,Muangthong United,30,150,180,continuing,False
+THA,2025/26,test,Nakhon Ratchasima FC,30,120,150,continuing,False
+THA,2025/26,test,Port FC,30,149,179,continuing,False
+THA,2025/26,test,Prachuap,30,150,180,continuing,False
+THA,2025/26,test,Ratchaburi,30,150,180,continuing,False
+THA,2025/26,test,Rayong FC,30,60,90,continuing,False
+THA,2025/26,test,Sukhothai FC,30,120,150,continuing,False
+THA,2025/26,test,Uthai Thani,30,60,90,continuing,False
+IND,2020/21,development,Bengaluru,20,0,20,baseline,True
+IND,2020/21,development,Chennaiyin,20,0,20,baseline,True
+IND,2020/21,development,East Bengal,20,0,20,baseline,True
+IND,2020/21,development,Goa,20,0,20,baseline,True
+IND,2020/21,development,Hyderabad,20,0,20,baseline,True
+IND,2020/21,development,Jamshedpur,20,0,20,baseline,True
+IND,2020/21,development,Kerala Blasters,20,0,20,baseline,True
+IND,2020/21,development,Mohun Bagan,20,0,20,baseline,True
+IND,2020/21,development,Mumbai City,20,0,20,baseline,True
+IND,2020/21,development,NorthEast United,20,0,20,baseline,True
+IND,2020/21,development,Odisha,20,0,20,baseline,True
+IND,2021/22,development,Bengaluru,20,20,40,continuing,False
+IND,2021/22,development,Chennaiyin,20,20,40,continuing,False
+IND,2021/22,development,East Bengal,20,20,40,continuing,False
+IND,2021/22,development,Goa,20,20,40,continuing,False
+IND,2021/22,development,Hyderabad,20,20,40,continuing,False
+IND,2021/22,development,Jamshedpur,20,20,40,continuing,False
+IND,2021/22,development,Kerala Blasters,20,20,40,continuing,False
+IND,2021/22,development,Mohun Bagan,20,20,40,continuing,False
+IND,2021/22,development,Mumbai City,20,20,40,continuing,False
+IND,2021/22,development,NorthEast United,20,20,40,continuing,False
+IND,2021/22,development,Odisha,20,20,40,continuing,False
+IND,2022/23,development,Bengaluru,20,40,60,continuing,False
+IND,2022/23,development,Chennaiyin,20,40,60,continuing,False
+IND,2022/23,development,East Bengal,20,40,60,continuing,False
+IND,2022/23,development,Goa,20,40,60,continuing,False
+IND,2022/23,development,Hyderabad,20,40,60,continuing,False
+IND,2022/23,development,Jamshedpur,20,40,60,continuing,False
+IND,2022/23,development,Kerala Blasters,20,40,60,continuing,False
+IND,2022/23,development,Mohun Bagan,20,40,60,continuing,False
+IND,2022/23,development,Mumbai City,20,40,60,continuing,False
+IND,2022/23,development,NorthEast United,20,40,60,continuing,False
+IND,2022/23,development,Odisha,20,40,60,continuing,False
+IND,2023/24,development,Bengaluru,22,60,82,continuing,False
+IND,2023/24,development,Chennaiyin,22,60,82,continuing,False
+IND,2023/24,development,East Bengal,22,60,82,continuing,False
+IND,2023/24,development,Goa,22,60,82,continuing,False
+IND,2023/24,development,Hyderabad,22,60,82,continuing,False
+IND,2023/24,development,Jamshedpur,21,60,81,continuing,False
+IND,2023/24,development,Kerala Blasters,22,60,82,continuing,False
+IND,2023/24,development,Mohun Bagan,22,60,82,continuing,False
+IND,2023/24,development,Mumbai City,21,60,81,continuing,False
+IND,2023/24,development,NorthEast United,22,60,82,continuing,False
+IND,2023/24,development,Odisha,22,60,82,continuing,False
+IND,2023/24,development,Punjab FC,22,0,22,entry_or_reorganisation,True
+IND,2024/25,validation,Bengaluru,24,82,106,continuing,False
+IND,2024/25,validation,Chennaiyin,24,82,106,continuing,False
+IND,2024/25,validation,East Bengal,24,82,106,continuing,False
+IND,2024/25,validation,Goa,24,82,106,continuing,False
+IND,2024/25,validation,Hyderabad,24,82,106,continuing,False
+IND,2024/25,validation,Jamshedpur,24,81,105,continuing,False
+IND,2024/25,validation,Kerala Blasters,24,82,106,continuing,False
+IND,2024/25,validation,Mohammedan,24,0,24,entry_or_reorganisation,True
+IND,2024/25,validation,Mohun Bagan,24,82,106,continuing,False
+IND,2024/25,validation,Mumbai City,24,81,105,continuing,False
+IND,2024/25,validation,NorthEast United,24,82,106,continuing,False
+IND,2024/25,validation,Odisha,24,82,106,continuing,False
+IND,2024/25,validation,Punjab FC,24,22,46,continuing,False
+IND,2025/26,test,Bengaluru,13,106,119,continuing,False
+IND,2025/26,test,Chennaiyin,13,106,119,continuing,False
+IND,2025/26,test,East Bengal,13,106,119,continuing,False
+IND,2025/26,test,Goa,13,106,119,continuing,False
+IND,2025/26,test,Inter Kashi,13,0,13,entry_or_reorganisation,True
+IND,2025/26,test,Jamshedpur,13,105,118,continuing,False
+IND,2025/26,test,Kerala Blasters,13,106,119,continuing,False
+IND,2025/26,test,Mohammedan,13,24,37,continuing,False
+IND,2025/26,test,Mohun Bagan,13,106,119,continuing,False
+IND,2025/26,test,Mumbai City,13,105,118,continuing,False
+IND,2025/26,test,NorthEast United,13,106,119,continuing,False
+IND,2025/26,test,Odisha,13,106,119,continuing,False
+IND,2025/26,test,Punjab FC,13,46,59,continuing,False
+IND,2025/26,test,SC Delhi,13,0,13,entry_or_reorganisation,True
+MAR,2019/20,development,CR Khemis Zemamra,30,0,30,baseline,True
+MAR,2019/20,development,Difaa EL Jadida,30,0,30,baseline,True
+MAR,2019/20,development,FAR Rabat,30,0,30,baseline,True
+MAR,2019/20,development,FUS Rabat,30,0,30,baseline,True
+MAR,2019/20,development,Hassania Agadir,30,0,30,baseline,True
+MAR,2019/20,development,Ittihad Tanger,30,0,30,baseline,True
+MAR,2019/20,development,Moghreb Tetouan,30,0,30,baseline,True
+MAR,2019/20,development,Mouloudia Oujda,30,0,30,baseline,True
+MAR,2019/20,development,Olympique Khouribga,30,0,30,baseline,True
+MAR,2019/20,development,Olympique Safi,30,0,30,baseline,True
+MAR,2019/20,development,Raja Beni Mellal,30,0,30,baseline,True
+MAR,2019/20,development,Raja Casablanca,30,0,30,baseline,True
+MAR,2019/20,development,Rapide Oued ZEM,30,0,30,baseline,True
+MAR,2019/20,development,Renaissance Berkane,30,0,30,baseline,True
+MAR,2019/20,development,Wydad AC,30,0,30,baseline,True
+MAR,2019/20,development,Youssoufia Berrechid,30,0,30,baseline,True
+MAR,2020/21,development,CR Khemis Zemamra,30,30,60,continuing,False
+MAR,2020/21,development,Chabab Mohammédia,30,0,30,probable_promotion_verify_route,True
+MAR,2020/21,development,Difaa EL Jadida,30,30,60,continuing,False
+MAR,2020/21,development,FAR Rabat,30,30,60,continuing,False
+MAR,2020/21,development,FUS Rabat,30,30,60,continuing,False
+MAR,2020/21,development,Hassania Agadir,30,30,60,continuing,False
+MAR,2020/21,development,Ittihad Tanger,30,30,60,continuing,False
+MAR,2020/21,development,Maghreb Fès,30,0,30,probable_promotion_verify_route,True
+MAR,2020/21,development,Moghreb Tetouan,30,30,60,continuing,False
+MAR,2020/21,development,Mouloudia Oujda,30,30,60,continuing,False
+MAR,2020/21,development,Olympique Safi,30,30,60,continuing,False
+MAR,2020/21,development,Raja Casablanca,30,30,60,continuing,False
+MAR,2020/21,development,Rapide Oued ZEM,30,30,60,continuing,False
+MAR,2020/21,development,Renaissance Berkane,30,30,60,continuing,False
+MAR,2020/21,development,Wydad AC,30,30,60,continuing,False
+MAR,2020/21,development,Youssoufia Berrechid,30,30,60,continuing,False
+MAR,2021/22,development,Chabab Mohammédia,30,30,60,continuing,False
+MAR,2021/22,development,Difaa EL Jadida,30,60,90,continuing,False
+MAR,2021/22,development,FAR Rabat,30,60,90,continuing,False
+MAR,2021/22,development,FUS Rabat,30,60,90,continuing,False
+MAR,2021/22,development,Hassania Agadir,30,60,90,continuing,False
+MAR,2021/22,development,Ittihad Tanger,30,60,90,continuing,False
+MAR,2021/22,development,Maghreb Fès,30,30,60,continuing,False
+MAR,2021/22,development,Mouloudia Oujda,30,60,90,continuing,False
+MAR,2021/22,development,Olympique Khouribga,30,30,60,probable_promotion_verify_route,False
+MAR,2021/22,development,Olympique Safi,30,60,90,continuing,False
+MAR,2021/22,development,Raja Casablanca,30,60,90,continuing,False
+MAR,2021/22,development,Rapide Oued ZEM,30,60,90,continuing,False
+MAR,2021/22,development,Renaissance Berkane,30,60,90,continuing,False
+MAR,2021/22,development,Riadi Salmi,30,0,30,probable_promotion_verify_route,True
+MAR,2021/22,development,Wydad AC,30,60,90,continuing,False
+MAR,2021/22,development,Youssoufia Berrechid,30,60,90,continuing,False
+MAR,2022/23,development,Chabab Mohammédia,30,60,90,continuing,False
+MAR,2022/23,development,Difaa EL Jadida,30,90,120,continuing,False
+MAR,2022/23,development,FAR Rabat,30,90,120,continuing,False
+MAR,2022/23,development,FUS Rabat,30,90,120,continuing,False
+MAR,2022/23,development,Hassania Agadir,30,90,120,continuing,False
+MAR,2022/23,development,Ittihad Tanger,30,90,120,continuing,False
+MAR,2022/23,development,Maghreb Fès,30,60,90,continuing,False
+MAR,2022/23,development,Moghreb Tetouan,30,60,90,probable_promotion_verify_route,False
+MAR,2022/23,development,Mouloudia Oujda,30,90,120,continuing,False
+MAR,2022/23,development,Olympique Khouribga,30,60,90,continuing,False
+MAR,2022/23,development,Olympique Safi,30,90,120,continuing,False
+MAR,2022/23,development,Raja Casablanca,30,90,120,continuing,False
+MAR,2022/23,development,Renaissance Berkane,30,90,120,continuing,False
+MAR,2022/23,development,Riadi Salmi,30,30,60,continuing,False
+MAR,2022/23,development,UTS Rabat,30,0,30,probable_promotion_verify_route,True
+MAR,2022/23,development,Wydad AC,30,90,120,continuing,False
+MAR,2023/24,validation,CR Khemis Zemamra,30,60,90,probable_promotion_verify_route,False
+MAR,2023/24,validation,Chabab Mohammédia,30,90,120,continuing,False
+MAR,2023/24,validation,FAR Rabat,30,120,150,continuing,False
+MAR,2023/24,validation,FUS Rabat,30,120,150,continuing,False
+MAR,2023/24,validation,Hassania Agadir,30,120,150,continuing,False
+MAR,2023/24,validation,Ittihad Tanger,30,120,150,continuing,False
+MAR,2023/24,validation,Maghreb Fès,30,90,120,continuing,False
+MAR,2023/24,validation,Moghreb Tetouan,30,90,120,continuing,False
+MAR,2023/24,validation,Mouloudia Oujda,30,120,150,continuing,False
+MAR,2023/24,validation,Olympique Safi,30,120,150,continuing,False
+MAR,2023/24,validation,Raja Casablanca,30,120,150,continuing,False
+MAR,2023/24,validation,Renaissance Berkane,30,120,150,continuing,False
+MAR,2023/24,validation,Riadi Salmi,30,60,90,continuing,False
+MAR,2023/24,validation,UTS Rabat,30,30,60,continuing,False
+MAR,2023/24,validation,Wydad AC,30,120,150,continuing,False
+MAR,2023/24,validation,Youssoufia Berrechid,30,90,120,probable_promotion_verify_route,False
+MAR,2024/25,test,CODM Meknès,30,0,30,probable_promotion_verify_route,True
+MAR,2024/25,test,CR Khemis Zemamra,30,90,120,continuing,False
+MAR,2024/25,test,Chabab Mohammédia,30,120,150,continuing,False
+MAR,2024/25,test,Difaa EL Jadida,30,120,150,probable_promotion_verify_route,False
+MAR,2024/25,test,FAR Rabat,30,150,180,continuing,False
+MAR,2024/25,test,FUS Rabat,30,150,180,continuing,False
+MAR,2024/25,test,Hassania Agadir,30,150,180,continuing,False
+MAR,2024/25,test,Ittihad Tanger,30,150,180,continuing,False
+MAR,2024/25,test,Maghreb Fès,30,120,150,continuing,False
+MAR,2024/25,test,Moghreb Tetouan,30,120,150,continuing,False
+MAR,2024/25,test,Olympique Safi,30,150,180,continuing,False
+MAR,2024/25,test,Raja Casablanca,30,150,180,continuing,False
+MAR,2024/25,test,Renaissance Berkane,30,150,180,continuing,False
+MAR,2024/25,test,Riadi Salmi,30,90,120,continuing,False
+MAR,2024/25,test,UTS Rabat,30,60,90,continuing,False
+MAR,2024/25,test,Wydad AC,30,150,180,continuing,False
+ALG,2020/21,development,AS AIN Mlila,37,0,37,baseline,True
+ALG,2020/21,development,ASO Chlef,38,0,38,baseline,True
+ALG,2020/21,development,Bordj BOU Arreridj,38,0,38,baseline,True
+ALG,2020/21,development,CR Belouizdad,38,0,38,baseline,True
+ALG,2020/21,development,CS Constantine,38,0,38,baseline,True
+ALG,2020/21,development,ES Setif,37,0,37,baseline,True
+ALG,2020/21,development,Hussein Dey,38,0,38,baseline,True
+ALG,2020/21,development,JS Kabylie,37,0,37,baseline,True
+ALG,2020/21,development,JS Saoura,37,0,37,baseline,True
+ALG,2020/21,development,JSM Skikda,38,0,38,baseline,True
+ALG,2020/21,development,MC Alger,38,0,38,baseline,True
+ALG,2020/21,development,MC Oran,38,0,38,baseline,True
+ALG,2020/21,development,NC Magra,38,0,38,baseline,True
+ALG,2020/21,development,Olympique Medea,38,0,38,baseline,True
+ALG,2020/21,development,Paradou AC,37,0,37,baseline,True
+ALG,2020/21,development,RC Relizane,37,0,37,baseline,True
+ALG,2020/21,development,US Biskra,38,0,38,baseline,True
+ALG,2020/21,development,USM Alger,38,0,38,baseline,True
+ALG,2020/21,development,USM Bel Abbes,38,0,38,baseline,True
+ALG,2020/21,development,WA Tlemcen,38,0,38,baseline,True
+ALG,2021/22,development,ASO Chlef,34,38,72,continuing,False
+ALG,2021/22,development,CR Belouizdad,34,38,72,continuing,False
+ALG,2021/22,development,CS Constantine,34,38,72,continuing,False
+ALG,2021/22,development,ES Setif,34,37,71,continuing,False
+ALG,2021/22,development,HB Chelghoum Laïd,34,0,34,probable_promotion_verify_route,True
+ALG,2021/22,development,Hussein Dey,34,38,72,continuing,False
+ALG,2021/22,development,JS Kabylie,34,37,71,continuing,False
+ALG,2021/22,development,JS Saoura,34,37,71,continuing,False
+ALG,2021/22,development,MC Alger,34,38,72,continuing,False
+ALG,2021/22,development,MC Oran,34,38,72,continuing,False
+ALG,2021/22,development,NC Magra,34,38,72,continuing,False
+ALG,2021/22,development,Olympique Medea,34,38,72,continuing,False
+ALG,2021/22,development,Paradou AC,34,37,71,continuing,False
+ALG,2021/22,development,RC Arba,34,0,34,probable_promotion_verify_route,True
+ALG,2021/22,development,RC Relizane,34,37,71,continuing,False
+ALG,2021/22,development,US Biskra,34,38,72,continuing,False
+ALG,2021/22,development,USM Alger,34,38,72,continuing,False
+ALG,2021/22,development,WA Tlemcen,34,38,72,continuing,False
+ALG,2022/23,development,ASO Chlef,30,72,102,continuing,False
+ALG,2022/23,development,CR Belouizdad,30,72,102,continuing,False
+ALG,2022/23,development,CS Constantine,30,72,102,continuing,False
+ALG,2022/23,development,ES Setif,30,71,101,continuing,False
+ALG,2022/23,development,El Bayadh,30,0,30,probable_promotion_verify_route,True
+ALG,2022/23,development,HB Chelghoum Laïd,30,34,64,continuing,False
+ALG,2022/23,development,JS Kabylie,30,71,101,continuing,False
+ALG,2022/23,development,JS Saoura,30,71,101,continuing,False
+ALG,2022/23,development,Khenchela,30,0,30,probable_promotion_verify_route,True
+ALG,2022/23,development,MC Alger,30,72,102,continuing,False
+ALG,2022/23,development,MC Oran,30,72,102,continuing,False
+ALG,2022/23,development,NC Magra,30,72,102,continuing,False
+ALG,2022/23,development,Paradou AC,30,71,101,continuing,False
+ALG,2022/23,development,RC Arba,30,34,64,continuing,False
+ALG,2022/23,development,US Biskra,30,72,102,continuing,False
+ALG,2022/23,development,USM Alger,30,72,102,continuing,False
+ALG,2023/24,development,ASO Chlef,30,102,132,continuing,False
+ALG,2023/24,development,Ben Aknoun,29,0,29,probable_promotion_verify_route,True
+ALG,2023/24,development,CR Belouizdad,30,102,132,continuing,False
+ALG,2023/24,development,CS Constantine,30,102,132,continuing,False
+ALG,2023/24,development,ES Setif,30,101,131,continuing,False
+ALG,2023/24,development,El Bayadh,30,30,60,continuing,False
+ALG,2023/24,development,JS Kabylie,30,101,131,continuing,False
+ALG,2023/24,development,JS Saoura,30,101,131,continuing,False
+ALG,2023/24,development,Khenchela,30,30,60,continuing,False
+ALG,2023/24,development,MC Alger,30,102,132,continuing,False
+ALG,2023/24,development,MC Oran,30,102,132,continuing,False
+ALG,2023/24,development,NC Magra,30,102,132,continuing,False
+ALG,2023/24,development,Paradou AC,30,101,131,continuing,False
+ALG,2023/24,development,US Biskra,30,102,132,continuing,False
+ALG,2023/24,development,US Souf,29,0,29,probable_promotion_verify_route,True
+ALG,2023/24,development,USM Alger,30,102,132,continuing,False
+ALG,2024/25,validation,ASO Chlef,30,132,162,continuing,False
+ALG,2024/25,validation,CR Belouizdad,30,132,162,continuing,False
+ALG,2024/25,validation,CS Constantine,30,132,162,continuing,False
+ALG,2024/25,validation,ES Setif,30,131,161,continuing,False
+ALG,2024/25,validation,El Bayadh,30,60,90,continuing,False
+ALG,2024/25,validation,JS Kabylie,30,131,161,continuing,False
+ALG,2024/25,validation,JS Saoura,30,131,161,continuing,False
+ALG,2024/25,validation,Khenchela,30,60,90,continuing,False
+ALG,2024/25,validation,MC Alger,30,132,162,continuing,False
+ALG,2024/25,validation,MC Oran,30,132,162,continuing,False
+ALG,2024/25,validation,Mostaganem,30,0,30,probable_promotion_verify_route,True
+ALG,2024/25,validation,NC Magra,30,132,162,continuing,False
+ALG,2024/25,validation,Olympique Akbou,30,0,30,probable_promotion_verify_route,True
+ALG,2024/25,validation,Paradou AC,30,131,161,continuing,False
+ALG,2024/25,validation,US Biskra,30,132,162,continuing,False
+ALG,2024/25,validation,USM Alger,30,132,162,continuing,False
+ALG,2025/26,test,ASO Chlef,30,162,192,continuing,False
+ALG,2025/26,test,Ben Aknoun,30,29,59,probable_promotion_verify_route,False
+ALG,2025/26,test,CR Belouizdad,30,162,192,continuing,False
+ALG,2025/26,test,CS Constantine,30,162,192,continuing,False
+ALG,2025/26,test,ES Setif,30,161,191,continuing,False
+ALG,2025/26,test,El Bayadh,30,90,120,continuing,False
+ALG,2025/26,test,JS Kabylie,30,161,191,continuing,False
+ALG,2025/26,test,JS Saoura,30,161,191,continuing,False
+ALG,2025/26,test,Khenchela,30,90,120,continuing,False
+ALG,2025/26,test,MB Rouisset,30,0,30,probable_promotion_verify_route,True
+ALG,2025/26,test,MC Alger,30,162,192,continuing,False
+ALG,2025/26,test,MC Oran,30,162,192,continuing,False
+ALG,2025/26,test,Mostaganem,30,30,60,continuing,False
+ALG,2025/26,test,Olympique Akbou,30,30,60,continuing,False
+ALG,2025/26,test,Paradou AC,30,161,191,continuing,False
+ALG,2025/26,test,USM Alger,30,162,192,continuing,False
+AUS,2020/21,development,Adelaide United,26,0,26,baseline,True
+AUS,2020/21,development,Brisbane Roar,26,0,26,baseline,True
+AUS,2020/21,development,Central Coast Mariners,26,0,26,baseline,True
+AUS,2020/21,development,Macarthur,26,0,26,baseline,True
+AUS,2020/21,development,Melbourne City,26,0,26,baseline,True
+AUS,2020/21,development,Melbourne Victory,26,0,26,baseline,True
+AUS,2020/21,development,Newcastle Jets,26,0,26,baseline,True
+AUS,2020/21,development,Perth Glory,26,0,26,baseline,True
+AUS,2020/21,development,Sydney,26,0,26,baseline,True
+AUS,2020/21,development,Wellington Phoenix,26,0,26,baseline,True
+AUS,2020/21,development,Western Sydney Wanderers,26,0,26,baseline,True
+AUS,2020/21,development,Western United,26,0,26,baseline,True
+AUS,2021/22,development,Adelaide United,26,26,52,continuing,False
+AUS,2021/22,development,Brisbane Roar,26,26,52,continuing,False
+AUS,2021/22,development,Central Coast Mariners,26,26,52,continuing,False
+AUS,2021/22,development,Macarthur,26,26,52,continuing,False
+AUS,2021/22,development,Melbourne City,25,26,51,continuing,False
+AUS,2021/22,development,Melbourne Victory,26,26,52,continuing,False
+AUS,2021/22,development,Newcastle Jets,26,26,52,continuing,False
+AUS,2021/22,development,Perth Glory,26,26,52,continuing,False
+AUS,2021/22,development,Sydney,24,26,50,continuing,False
+AUS,2021/22,development,Wellington Phoenix,26,26,52,continuing,False
+AUS,2021/22,development,Western Sydney Wanderers,26,26,52,continuing,False
+AUS,2021/22,development,Western United,25,26,51,continuing,False
+AUS,2022/23,development,Adelaide United,26,52,78,continuing,False
+AUS,2022/23,development,Brisbane Roar,26,52,78,continuing,False
+AUS,2022/23,development,Central Coast Mariners,26,52,78,continuing,False
+AUS,2022/23,development,Macarthur,26,52,78,continuing,False
+AUS,2022/23,development,Melbourne City,26,51,77,continuing,False
+AUS,2022/23,development,Melbourne Victory,26,52,78,continuing,False
+AUS,2022/23,development,Newcastle Jets,26,52,78,continuing,False
+AUS,2022/23,development,Perth Glory,26,52,78,continuing,False
+AUS,2022/23,development,Sydney,26,50,76,continuing,False
+AUS,2022/23,development,Wellington Phoenix,26,52,78,continuing,False
+AUS,2022/23,development,Western Sydney Wanderers,26,52,78,continuing,False
+AUS,2022/23,development,Western United,26,51,77,continuing,False
+AUS,2023/24,development,Adelaide United,27,78,105,continuing,False
+AUS,2023/24,development,Brisbane Roar,27,78,105,continuing,False
+AUS,2023/24,development,Central Coast Mariners,27,78,105,continuing,False
+AUS,2023/24,development,Macarthur,27,78,105,continuing,False
+AUS,2023/24,development,Melbourne City,27,77,104,continuing,False
+AUS,2023/24,development,Melbourne Victory,27,78,105,continuing,False
+AUS,2023/24,development,Newcastle Jets,27,78,105,continuing,False
+AUS,2023/24,development,Perth Glory,27,78,105,continuing,False
+AUS,2023/24,development,Sydney,27,76,103,continuing,False
+AUS,2023/24,development,Wellington Phoenix,27,78,105,continuing,False
+AUS,2023/24,development,Western Sydney Wanderers,27,78,105,continuing,False
+AUS,2023/24,development,Western United,27,77,104,continuing,False
+AUS,2024/25,validation,Adelaide United,26,105,131,continuing,False
+AUS,2024/25,validation,Auckland,26,0,26,entry_or_reorganisation,True
+AUS,2024/25,validation,Brisbane Roar,26,105,131,continuing,False
+AUS,2024/25,validation,Central Coast Mariners,26,105,131,continuing,False
+AUS,2024/25,validation,Macarthur,26,105,131,continuing,False
+AUS,2024/25,validation,Melbourne City,26,104,130,continuing,False
+AUS,2024/25,validation,Melbourne Victory,26,105,131,continuing,False
+AUS,2024/25,validation,Newcastle Jets,26,105,131,continuing,False
+AUS,2024/25,validation,Perth Glory,26,105,131,continuing,False
+AUS,2024/25,validation,Sydney,26,103,129,continuing,False
+AUS,2024/25,validation,Wellington Phoenix,26,105,131,continuing,False
+AUS,2024/25,validation,Western Sydney Wanderers,26,105,131,continuing,False
+AUS,2024/25,validation,Western United,26,104,130,continuing,False
+AUS,2025/26,test,Adelaide United,26,131,157,continuing,False
+AUS,2025/26,test,Auckland,26,26,52,continuing,False
+AUS,2025/26,test,Brisbane Roar,26,131,157,continuing,False
+AUS,2025/26,test,Central Coast Mariners,26,131,157,continuing,False
+AUS,2025/26,test,Macarthur,26,131,157,continuing,False
+AUS,2025/26,test,Melbourne City,26,130,156,continuing,False
+AUS,2025/26,test,Melbourne Victory,26,131,157,continuing,False
+AUS,2025/26,test,Newcastle Jets,26,131,157,continuing,False
+AUS,2025/26,test,Perth Glory,26,131,157,continuing,False
+AUS,2025/26,test,Sydney,26,129,155,continuing,False
+AUS,2025/26,test,Wellington Phoenix,26,131,157,continuing,False
+AUS,2025/26,test,Western Sydney Wanderers,26,131,157,continuing,False
