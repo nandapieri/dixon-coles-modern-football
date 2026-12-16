@@ -1,0 +1,178 @@
+league,configuration,status,error,n,dates,first,last
+ALG,dixon_coles,unseen_team,Mostaganem,1,1,2024-09-28,2024-09-28
+ALG,dixon_coles,unseen_team,Olympique Akbou,1,1,2024-09-20,2024-09-20
+ALG,dixon_coles_weighted_xi_0,unseen_team,Mostaganem,1,1,2024-09-28,2024-09-28
+ALG,dixon_coles_weighted_xi_0,unseen_team,Olympique Akbou,1,1,2024-09-20,2024-09-20
+ALG,dixon_coles_weighted_xi_0.0009,unseen_team,Mostaganem,1,1,2024-09-28,2024-09-28
+ALG,dixon_coles_weighted_xi_0.0009,unseen_team,Olympique Akbou,1,1,2024-09-20,2024-09-20
+ALG,dixon_coles_weighted_xi_0.0018,unseen_team,Mostaganem,1,1,2024-09-28,2024-09-28
+ALG,dixon_coles_weighted_xi_0.0018,unseen_team,Olympique Akbou,1,1,2024-09-20,2024-09-20
+ALG,dixon_coles_weighted_xi_0.0036,unseen_team,Mostaganem,1,1,2024-09-28,2024-09-28
+ALG,dixon_coles_weighted_xi_0.0036,unseen_team,Olympique Akbou,1,1,2024-09-20,2024-09-20
+ALG,dixon_coles_weighted_xi_0.005,unseen_team,Mostaganem,1,1,2024-09-28,2024-09-28
+ALG,dixon_coles_weighted_xi_0.005,unseen_team,Olympique Akbou,1,1,2024-09-20,2024-09-20
+ALG,dixon_coles_weighted_xi_0.007,unseen_team,Mostaganem,1,1,2024-09-28,2024-09-28
+ALG,dixon_coles_weighted_xi_0.007,unseen_team,Olympique Akbou,1,1,2024-09-20,2024-09-20
+ALG,poisson,unseen_team,Mostaganem,1,1,2024-09-28,2024-09-28
+ALG,poisson,unseen_team,Olympique Akbou,1,1,2024-09-20,2024-09-20
+AUS,dixon_coles,unseen_team,Auckland,1,1,2024-10-19,2024-10-19
+AUS,dixon_coles_weighted_xi_0,unseen_team,Auckland,1,1,2024-10-19,2024-10-19
+AUS,dixon_coles_weighted_xi_0.0009,fit_failed,Optimization failed with message: Iteration limit reached,1,1,2025-01-15,2025-01-15
+AUS,dixon_coles_weighted_xi_0.0009,unseen_team,Auckland,1,1,2024-10-19,2024-10-19
+AUS,dixon_coles_weighted_xi_0.0018,unseen_team,Auckland,1,1,2024-10-19,2024-10-19
+AUS,dixon_coles_weighted_xi_0.0036,unseen_team,Auckland,1,1,2024-10-19,2024-10-19
+AUS,dixon_coles_weighted_xi_0.005,unseen_team,Auckland,1,1,2024-10-19,2024-10-19
+AUS,dixon_coles_weighted_xi_0.007,unseen_team,Auckland,1,1,2024-10-19,2024-10-19
+AUS,poisson,unseen_team,Auckland,1,1,2024-10-19,2024-10-19
+BRA,dixon_coles,unseen_team,Mirassol,1,1,2025-03-29,2025-03-29
+BRA,dixon_coles_weighted_xi_0,unseen_team,Mirassol,1,1,2025-03-29,2025-03-29
+BRA,dixon_coles_weighted_xi_0.0009,unseen_team,Mirassol,1,1,2025-03-29,2025-03-29
+BRA,dixon_coles_weighted_xi_0.0018,unseen_team,Mirassol,1,1,2025-03-29,2025-03-29
+BRA,dixon_coles_weighted_xi_0.0036,unseen_team,Mirassol,1,1,2025-03-29,2025-03-29
+BRA,dixon_coles_weighted_xi_0.005,unseen_team,Mirassol,1,1,2025-03-29,2025-03-29
+BRA,dixon_coles_weighted_xi_0.007,unseen_team,Mirassol,1,1,2025-03-29,2025-03-29
+BRA,poisson,unseen_team,Mirassol,1,1,2025-03-29,2025-03-29
+BRB,dixon_coles,unseen_team,Amazonas,1,1,2024-04-20,2024-04-20
+BRB,dixon_coles,unseen_team,Santos | Paysandu,1,1,2024-04-20,2024-04-20
+BRB,dixon_coles_weighted_xi_0,unseen_team,Amazonas,1,1,2024-04-20,2024-04-20
+BRB,dixon_coles_weighted_xi_0,unseen_team,Santos | Paysandu,1,1,2024-04-20,2024-04-20
+BRB,dixon_coles_weighted_xi_0.0009,unseen_team,Amazonas,1,1,2024-04-20,2024-04-20
+BRB,dixon_coles_weighted_xi_0.0009,unseen_team,Santos | Paysandu,1,1,2024-04-20,2024-04-20
+BRB,dixon_coles_weighted_xi_0.0018,unseen_team,Amazonas,1,1,2024-04-20,2024-04-20
+BRB,dixon_coles_weighted_xi_0.0018,unseen_team,Santos | Paysandu,1,1,2024-04-20,2024-04-20
+BRB,dixon_coles_weighted_xi_0.0036,unseen_team,Amazonas,1,1,2024-04-20,2024-04-20
+BRB,dixon_coles_weighted_xi_0.0036,unseen_team,Santos | Paysandu,1,1,2024-04-20,2024-04-20
+BRB,dixon_coles_weighted_xi_0.005,unseen_team,Amazonas,1,1,2024-04-20,2024-04-20
+BRB,dixon_coles_weighted_xi_0.005,unseen_team,Santos | Paysandu,1,1,2024-04-20,2024-04-20
+BRB,dixon_coles_weighted_xi_0.007,unseen_team,Amazonas,1,1,2024-04-20,2024-04-20
+BRB,dixon_coles_weighted_xi_0.007,unseen_team,Santos | Paysandu,1,1,2024-04-20,2024-04-20
+BRB,poisson,unseen_team,Amazonas,1,1,2024-04-20,2024-04-20
+BRB,poisson,unseen_team,Santos | Paysandu,1,1,2024-04-20,2024-04-20
+CHL,dixon_coles,unseen_team,Cobreloa,1,1,2024-02-18,2024-02-18
+CHL,dixon_coles_weighted_xi_0,unseen_team,Cobreloa,1,1,2024-02-18,2024-02-18
+CHL,dixon_coles_weighted_xi_0.0009,unseen_team,Cobreloa,1,1,2024-02-18,2024-02-18
+CHL,dixon_coles_weighted_xi_0.0018,unseen_team,Cobreloa,1,1,2024-02-18,2024-02-18
+CHL,dixon_coles_weighted_xi_0.0036,unseen_team,Cobreloa,1,1,2024-02-18,2024-02-18
+CHL,dixon_coles_weighted_xi_0.005,unseen_team,Cobreloa,1,1,2024-02-18,2024-02-18
+CHL,dixon_coles_weighted_xi_0.007,invalid_probabilities,goal_matrix contains negative probabilities,1,1,2024-03-15,2024-03-15
+CHL,dixon_coles_weighted_xi_0.007,unseen_team,Cobreloa,1,1,2024-02-18,2024-02-18
+CHL,poisson,unseen_team,Cobreloa,1,1,2024-02-18,2024-02-18
+CHN,dixon_coles,fit_failed,Optimization failed with message: Iteration limit reached,5,2,2025-04-01,2025-10-18
+CHN,dixon_coles,unseen_team,Dalian Yingbo,1,1,2025-02-23,2025-02-23
+CHN,dixon_coles,unseen_team,Yunnan Yukun,1,1,2025-02-22,2025-02-22
+CHN,dixon_coles_weighted_xi_0,fit_failed,Optimization failed with message: Iteration limit reached,5,2,2025-04-01,2025-10-18
+CHN,dixon_coles_weighted_xi_0,unseen_team,Dalian Yingbo,1,1,2025-02-23,2025-02-23
+CHN,dixon_coles_weighted_xi_0,unseen_team,Yunnan Yukun,1,1,2025-02-22,2025-02-22
+CHN,dixon_coles_weighted_xi_0.0009,unseen_team,Dalian Yingbo,1,1,2025-02-23,2025-02-23
+CHN,dixon_coles_weighted_xi_0.0009,unseen_team,Yunnan Yukun,1,1,2025-02-22,2025-02-22
+CHN,dixon_coles_weighted_xi_0.0018,unseen_team,Dalian Yingbo,1,1,2025-02-23,2025-02-23
+CHN,dixon_coles_weighted_xi_0.0018,unseen_team,Yunnan Yukun,1,1,2025-02-22,2025-02-22
+CHN,dixon_coles_weighted_xi_0.0036,fit_failed,Optimization failed with message: Iteration limit reached,3,1,2025-10-31,2025-10-31
+CHN,dixon_coles_weighted_xi_0.0036,unseen_team,Dalian Yingbo,1,1,2025-02-23,2025-02-23
+CHN,dixon_coles_weighted_xi_0.0036,unseen_team,Yunnan Yukun,1,1,2025-02-22,2025-02-22
+CHN,dixon_coles_weighted_xi_0.005,unseen_team,Dalian Yingbo,1,1,2025-02-23,2025-02-23
+CHN,dixon_coles_weighted_xi_0.005,unseen_team,Yunnan Yukun,1,1,2025-02-22,2025-02-22
+CHN,dixon_coles_weighted_xi_0.007,unseen_team,Dalian Yingbo,1,1,2025-02-23,2025-02-23
+CHN,dixon_coles_weighted_xi_0.007,unseen_team,Yunnan Yukun,1,1,2025-02-22,2025-02-22
+CHN,poisson,unseen_team,Dalian Yingbo,1,1,2025-02-23,2025-02-23
+CHN,poisson,unseen_team,Yunnan Yukun,1,1,2025-02-22,2025-02-22
+ECU,dixon_coles,fit_failed,Optimization failed with message: Iteration limit reached,4,2,2024-03-09,2024-03-11
+ECU,dixon_coles,unseen_team,Imbabura,1,1,2024-03-03,2024-03-03
+ECU,dixon_coles_weighted_xi_0,fit_failed,Optimization failed with message: Iteration limit reached,4,2,2024-03-09,2024-03-11
+ECU,dixon_coles_weighted_xi_0,unseen_team,Imbabura,1,1,2024-03-03,2024-03-03
+ECU,dixon_coles_weighted_xi_0.0009,unseen_team,Imbabura,1,1,2024-03-03,2024-03-03
+ECU,dixon_coles_weighted_xi_0.0018,fit_failed,Optimization failed with message: Iteration limit reached,1,1,2024-05-03,2024-05-03
+ECU,dixon_coles_weighted_xi_0.0018,unseen_team,Imbabura,1,1,2024-03-03,2024-03-03
+ECU,dixon_coles_weighted_xi_0.0036,unseen_team,Imbabura,1,1,2024-03-03,2024-03-03
+ECU,dixon_coles_weighted_xi_0.005,unseen_team,Imbabura,1,1,2024-03-03,2024-03-03
+ECU,dixon_coles_weighted_xi_0.007,unseen_team,Imbabura,1,1,2024-03-03,2024-03-03
+ECU,poisson,unseen_team,Imbabura,1,1,2024-03-03,2024-03-03
+IND,dixon_coles,unseen_team,Mohammedan,1,1,2024-09-16,2024-09-16
+IND,dixon_coles_weighted_xi_0,unseen_team,Mohammedan,1,1,2024-09-16,2024-09-16
+IND,dixon_coles_weighted_xi_0.0009,fit_failed,Optimization failed with message: Iteration limit reached,1,1,2025-01-02,2025-01-02
+IND,dixon_coles_weighted_xi_0.0009,unseen_team,Mohammedan,1,1,2024-09-16,2024-09-16
+IND,dixon_coles_weighted_xi_0.0018,unseen_team,Mohammedan,1,1,2024-09-16,2024-09-16
+IND,dixon_coles_weighted_xi_0.0036,unseen_team,Mohammedan,1,1,2024-09-16,2024-09-16
+IND,dixon_coles_weighted_xi_0.005,unseen_team,Mohammedan,1,1,2024-09-16,2024-09-16
+IND,dixon_coles_weighted_xi_0.007,unseen_team,Mohammedan,1,1,2024-09-16,2024-09-16
+IND,poisson,unseen_team,Mohammedan,1,1,2024-09-16,2024-09-16
+J2,dixon_coles,unseen_team,Kagoshima United,1,1,2024-02-25,2024-02-25
+J2,dixon_coles_weighted_xi_0,unseen_team,Kagoshima United,1,1,2024-02-25,2024-02-25
+J2,dixon_coles_weighted_xi_0.0009,unseen_team,Kagoshima United,1,1,2024-02-25,2024-02-25
+J2,dixon_coles_weighted_xi_0.0018,unseen_team,Kagoshima United,1,1,2024-02-25,2024-02-25
+J2,dixon_coles_weighted_xi_0.0036,unseen_team,Kagoshima United,1,1,2024-02-25,2024-02-25
+J2,dixon_coles_weighted_xi_0.005,unseen_team,Kagoshima United,1,1,2024-02-25,2024-02-25
+J2,dixon_coles_weighted_xi_0.007,unseen_team,Kagoshima United,1,1,2024-02-25,2024-02-25
+J2,poisson,unseen_team,Kagoshima United,1,1,2024-02-25,2024-02-25
+JPN,dixon_coles,unseen_team,Machida,1,1,2024-02-24,2024-02-24
+JPN,dixon_coles,unseen_team,Verdy,1,1,2024-02-25,2024-02-25
+JPN,dixon_coles_weighted_xi_0,unseen_team,Machida,1,1,2024-02-24,2024-02-24
+JPN,dixon_coles_weighted_xi_0,unseen_team,Verdy,1,1,2024-02-25,2024-02-25
+JPN,dixon_coles_weighted_xi_0.0009,unseen_team,Machida,1,1,2024-02-24,2024-02-24
+JPN,dixon_coles_weighted_xi_0.0009,unseen_team,Verdy,1,1,2024-02-25,2024-02-25
+JPN,dixon_coles_weighted_xi_0.0018,unseen_team,Machida,1,1,2024-02-24,2024-02-24
+JPN,dixon_coles_weighted_xi_0.0018,unseen_team,Verdy,1,1,2024-02-25,2024-02-25
+JPN,dixon_coles_weighted_xi_0.0036,unseen_team,Machida,1,1,2024-02-24,2024-02-24
+JPN,dixon_coles_weighted_xi_0.0036,unseen_team,Verdy,1,1,2024-02-25,2024-02-25
+JPN,dixon_coles_weighted_xi_0.005,unseen_team,Machida,1,1,2024-02-24,2024-02-24
+JPN,dixon_coles_weighted_xi_0.005,unseen_team,Verdy,1,1,2024-02-25,2024-02-25
+JPN,dixon_coles_weighted_xi_0.007,unseen_team,Machida,1,1,2024-02-24,2024-02-24
+JPN,dixon_coles_weighted_xi_0.007,unseen_team,Verdy,1,1,2024-02-25,2024-02-25
+JPN,poisson,unseen_team,Machida,1,1,2024-02-24,2024-02-24
+JPN,poisson,unseen_team,Verdy,1,1,2024-02-25,2024-02-25
+K1,dixon_coles,fit_failed,Optimization failed with message: Iteration limit reached,12,6,2024-03-03,2024-05-18
+K1,dixon_coles_weighted_xi_0,fit_failed,Optimization failed with message: Iteration limit reached,12,6,2024-03-03,2024-05-18
+K1,dixon_coles_weighted_xi_0.0009,fit_failed,Optimization failed with message: Iteration limit reached,5,2,2024-03-01,2024-06-01
+K2,dixon_coles,fit_failed,Optimization failed with message: Iteration limit reached,59,23,2024-03-01,2024-10-30
+K2,dixon_coles,unseen_team,Suwon Bluewings,1,1,2024-03-03,2024-03-03
+K2,dixon_coles_weighted_xi_0,fit_failed,Optimization failed with message: Iteration limit reached,59,23,2024-03-01,2024-10-30
+K2,dixon_coles_weighted_xi_0,unseen_team,Suwon Bluewings,1,1,2024-03-03,2024-03-03
+K2,dixon_coles_weighted_xi_0.0009,fit_failed,Optimization failed with message: Iteration limit reached,64,25,2024-03-31,2024-10-30
+K2,dixon_coles_weighted_xi_0.0009,unseen_team,Suwon Bluewings,1,1,2024-03-03,2024-03-03
+K2,dixon_coles_weighted_xi_0.0018,fit_failed,Optimization failed with message: Iteration limit reached,6,3,2024-08-10,2024-10-06
+K2,dixon_coles_weighted_xi_0.0018,unseen_team,Suwon Bluewings,1,1,2024-03-03,2024-03-03
+K2,dixon_coles_weighted_xi_0.0036,fit_failed,Optimization failed with message: Iteration limit reached,9,3,2024-09-15,2024-10-26
+K2,dixon_coles_weighted_xi_0.0036,unseen_team,Suwon Bluewings,1,1,2024-03-03,2024-03-03
+K2,dixon_coles_weighted_xi_0.005,unseen_team,Suwon Bluewings,1,1,2024-03-03,2024-03-03
+K2,dixon_coles_weighted_xi_0.007,unseen_team,Suwon Bluewings,1,1,2024-03-03,2024-03-03
+K2,poisson,unseen_team,Suwon Bluewings,1,1,2024-03-03,2024-03-03
+QAT,dixon_coles,fit_failed,Optimization failed with message: Iteration limit reached,13,5,2024-08-09,2025-02-22
+QAT,dixon_coles,unseen_team,Al Shahaniya,1,1,2024-08-11,2024-08-11
+QAT,dixon_coles_weighted_xi_0,fit_failed,Optimization failed with message: Iteration limit reached,13,5,2024-08-09,2025-02-22
+QAT,dixon_coles_weighted_xi_0,unseen_team,Al Shahaniya,1,1,2024-08-11,2024-08-11
+QAT,dixon_coles_weighted_xi_0.0009,fit_failed,Optimization failed with message: Iteration limit reached,26,10,2024-08-10,2025-03-29
+QAT,dixon_coles_weighted_xi_0.0009,unseen_team,Al Shahaniya,1,1,2024-08-11,2024-08-11
+QAT,dixon_coles_weighted_xi_0.0018,fit_failed,Optimization failed with message: Iteration limit reached,11,4,2024-09-27,2025-01-31
+QAT,dixon_coles_weighted_xi_0.0018,unseen_team,Al Shahaniya,1,1,2024-08-11,2024-08-11
+QAT,dixon_coles_weighted_xi_0.0036,unseen_team,Al Shahaniya,1,1,2024-08-11,2024-08-11
+QAT,dixon_coles_weighted_xi_0.005,unseen_team,Al Shahaniya,1,1,2024-08-11,2024-08-11
+QAT,dixon_coles_weighted_xi_0.007,unseen_team,Al Shahaniya,1,1,2024-08-11,2024-08-11
+QAT,poisson,unseen_team,Al Shahaniya,1,1,2024-08-11,2024-08-11
+SAU,dixon_coles,unseen_team,Al Kholood,1,1,2024-08-24,2024-08-24
+SAU,dixon_coles,unseen_team,Al Orubah,1,1,2024-08-23,2024-08-23
+SAU,dixon_coles_weighted_xi_0,unseen_team,Al Kholood,1,1,2024-08-24,2024-08-24
+SAU,dixon_coles_weighted_xi_0,unseen_team,Al Orubah,1,1,2024-08-23,2024-08-23
+SAU,dixon_coles_weighted_xi_0.0009,unseen_team,Al Kholood,1,1,2024-08-24,2024-08-24
+SAU,dixon_coles_weighted_xi_0.0009,unseen_team,Al Orubah,1,1,2024-08-23,2024-08-23
+SAU,dixon_coles_weighted_xi_0.0018,unseen_team,Al Kholood,1,1,2024-08-24,2024-08-24
+SAU,dixon_coles_weighted_xi_0.0018,unseen_team,Al Orubah,1,1,2024-08-23,2024-08-23
+SAU,dixon_coles_weighted_xi_0.0036,unseen_team,Al Kholood,1,1,2024-08-24,2024-08-24
+SAU,dixon_coles_weighted_xi_0.0036,unseen_team,Al Orubah,1,1,2024-08-23,2024-08-23
+SAU,dixon_coles_weighted_xi_0.005,unseen_team,Al Kholood,1,1,2024-08-24,2024-08-24
+SAU,dixon_coles_weighted_xi_0.005,unseen_team,Al Orubah,1,1,2024-08-23,2024-08-23
+SAU,dixon_coles_weighted_xi_0.007,unseen_team,Al Kholood,1,1,2024-08-24,2024-08-24
+SAU,dixon_coles_weighted_xi_0.007,unseen_team,Al Orubah,1,1,2024-08-23,2024-08-23
+SAU,poisson,unseen_team,Al Kholood,1,1,2024-08-24,2024-08-24
+SAU,poisson,unseen_team,Al Orubah,1,1,2024-08-23,2024-08-23
+THA,dixon_coles_weighted_xi_0.007,fit_failed,Optimization failed with message: Iteration limit reached,4,2,2025-03-15,2025-04-10
+UAE,dixon_coles,fit_failed,Optimization failed with message: Iteration limit reached,35,12,2024-09-22,2025-05-25
+UAE,dixon_coles,unseen_team,Dibba Al Hisn,1,1,2024-08-24,2024-08-24
+UAE,dixon_coles_weighted_xi_0,fit_failed,Optimization failed with message: Iteration limit reached,35,12,2024-09-22,2025-05-25
+UAE,dixon_coles_weighted_xi_0,unseen_team,Dibba Al Hisn,1,1,2024-08-24,2024-08-24
+UAE,dixon_coles_weighted_xi_0.0009,fit_failed,Optimization failed with message: Iteration limit reached,7,3,2025-01-06,2025-05-05
+UAE,dixon_coles_weighted_xi_0.0009,unseen_team,Dibba Al Hisn,1,1,2024-08-24,2024-08-24
+UAE,dixon_coles_weighted_xi_0.0018,unseen_team,Dibba Al Hisn,1,1,2024-08-24,2024-08-24
+UAE,dixon_coles_weighted_xi_0.0036,unseen_team,Dibba Al Hisn,1,1,2024-08-24,2024-08-24
+UAE,dixon_coles_weighted_xi_0.005,unseen_team,Dibba Al Hisn,1,1,2024-08-24,2024-08-24
+UAE,dixon_coles_weighted_xi_0.007,unseen_team,Dibba Al Hisn,1,1,2024-08-24,2024-08-24
+UAE,poisson,unseen_team,Dibba Al Hisn,1,1,2024-08-24,2024-08-24

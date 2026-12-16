@@ -1,0 +1,9 @@
+feature,outcome,n,pearson,spearman,status,pearson_direction,spearman_direction,slope,intercept,r_squared,missing_n,missing_units,scope
+validation_poisson_abs_contrast,P_mae,19,0.11466060621800304,0.22280701754385965,ok,positive,positive,0.16994633403373985,0.01656672695970069,0.013147054618279959,0,,exploratory retrospective
+validation_poisson_abs_contrast,P_abs_contrast,19,0.2190633979933046,0.12105263157894731,ok,positive,positive,0.3552879654880066,0.005208855613570464,0.04798877234037297,0,,exploratory retrospective
+validation_poisson_abs_contrast,DC_mae,19,0.08652408658925213,0.1631578947368421,ok,positive,positive,0.1223577961429922,0.016766445750270153,0.007486417560104401,0,,exploratory retrospective
+validation_poisson_abs_contrast,A_mae_gain,19,0.2109804301303607,0.3947368421052631,ok,positive,positive,0.047588537890747525,-0.00019971879056946744,0.04451274189799201,0,,exploratory retrospective
+validation_poisson_mae,P_mae,19,0.1842973668081251,0.17192982456140343,ok,positive,positive,0.2626578707755994,0.013547436542954842,0.033965519412408614,0,,exploratory retrospective
+validation_poisson_mae,P_abs_contrast,19,0.03336263136683155,-0.05964912280701755,ok,positive,negative,0.05202890622324062,0.007471949692674166,0.0011130651717190924,0,,exploratory retrospective
+validation_poisson_mae,DC_mae,19,0.17772874171349481,0.11228070175438597,ok,positive,positive,0.24167181905484483,0.013685839062918238,0.03158750563106215,0,,exploratory retrospective
+validation_poisson_mae,A_mae_gain,19,0.09676021584149294,0.2421052631578947,ok,positive,positive,0.020986051720754708,-0.00013840251996339456,0.009362539369692302,0,,exploratory retrospective

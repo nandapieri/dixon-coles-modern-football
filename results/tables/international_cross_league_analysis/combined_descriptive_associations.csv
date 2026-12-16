@@ -1,0 +1,13 @@
+sample,id,metric,expectation,feature,outcome,n,pearson,spearman,status,pearson_direction,spearman_direction,slope,intercept,r_squared,missing_n,missing_units
+Combined supplementary,H1,log_loss,nondirectional,dc_low_score_pct,A_log_loss_delta,30,-0.07984922348755542,-0.0224694104560623,ok,negative,negative,-2.3712116383691387e-05,0.0021383399875512,0.006375898491565573,0,
+Combined supplementary,H2,log_loss,negative,validation_dc_rho_median,A_log_loss_delta,30,-0.3667098289096651,-0.23070077864293656,ok,negative,negative,-0.014391034720193993,0.0005502413611501804,0.13447609861895585,0,
+Combined supplementary,H3,log_loss,positive,validation_dc_rho_median_abs,A_log_loss_delta,30,0.2628317585990762,0.06206896551724136,ok,positive,positive,0.011901128390441646,0.0005994785344049675,0.06908053332828307,0,
+Combined supplementary,H4,log_loss,positive,validation_poisson_abs_contrast,A_log_loss_delta,30,0.20754191374823955,0.239599555061179,ok,positive,positive,0.0747149421716716,0.0006587781916164987,0.043073645962281706,0,
+Combined supplementary,H5,log_loss,negative,avg_total_goals,B_log_loss_delta,30,-0.32480853380542163,-0.3610247227350277,ok,negative,negative,-0.00926034049498501,0.030817357981007574,0.10550058363282773,0,
+Combined supplementary,H6,log_loss,positive,dc_low_score_pct,B_log_loss_delta,30,0.3175941657566866,0.3815147131678609,ok,positive,positive,0.0004095825159027761,-0.009679394459807021,0.10086605412268572,0,
+Combined supplementary,H1,rps,nondirectional,dc_low_score_pct,A_rps_delta,30,-0.08294708295971767,-0.16751946607341484,ok,negative,negative,-2.234842523267615e-06,0.00017423107087768274,0.006880218571526286,0,
+Combined supplementary,H2,rps,negative,validation_dc_rho_median,A_rps_delta,30,-0.30512659805589226,-0.2484983314794215,ok,negative,negative,-0.001086414930232666,3.749824150711599e-05,0.09310224084116203,0,
+Combined supplementary,H3,rps,positive,validation_dc_rho_median_abs,A_rps_delta,30,0.21187349966406405,0.10255839822024468,ok,positive,positive,0.0008704285503264807,4.272396927140541e-05,0.04489037985989815,0,
+Combined supplementary,H4,rps,positive,validation_poisson_abs_contrast,A_rps_delta,30,0.2870693771313084,0.2418242491657396,ok,positive,positive,0.009376369261562144,1.6612257136628304e-05,0.08240882728655738,0,
+Combined supplementary,H5,rps,negative,avg_total_goals,B_rps_delta,30,-0.3418349658979833,-0.31380865782458606,ok,negative,negative,-0.0030767398872085508,0.010239028584289591,0.1168511439104754,0,
+Combined supplementary,H6,rps,positive,dc_low_score_pct,B_rps_delta,30,0.3192033479534066,0.3222719147424954,ok,positive,positive,0.00012996041949358097,-0.0029840974208496054,0.10189077734466356,0,

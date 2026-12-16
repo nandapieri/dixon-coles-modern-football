@@ -1,0 +1,30 @@
+id,mode,rule,task18
+primary,evaluation,"All 19, pairwise, match weighted, one week",descriptive
+volume,evaluation,Exclude K2 QAT UAE IND AUS,descriptive
+india,evaluation,Exclude IND including shortened test,descriptive
+top,evaluation,Exclude BRB J2 K2,descriptive
+league,evaluation,Omit each code in turn,descriptive
+jurisdiction,evaluation,Omit each jurisdiction in turn,descriptive
+region,evaluation,Omit each inventory region in turn,descriptive
+three,evaluation,Common valid forecasts across all three models,descriptive
+coverage,evaluation,Pair coverage >=95 percent by comparison,descriptive
+missing,diagnostic,Coverage vs gains and available vs unavailable fixtures,descriptive
+equal,evaluation,Average league means,descriptive
+jurisdiction_mean,evaluation,Average league features and gains within jurisdiction then weight jurisdictions equally,descriptive
+cluster,evaluation,Resample whole jurisdictions with replacement,deferred
+long_blocks,evaluation,Separate two and four week blocks,deferred
+synchronized,evaluation,"Shared union calendar draws for one, two and four weeks",deferred
+positive,evaluation,B associations only where selected xi > 0,descriptive
+calendar,infeasible,No all-league common test dates,infeasible
+context_test,evaluation,Remove test rows with venue_context other than unknown,descriptive
+groups_test,evaluation,"Remove test championship, relegation_group and qualification_group",descriptive
+pandemic,refit,Drop opening development cycle for all 2020 starters plus MAR 2019/20 and 2020/21 and CHN 2021,deferred
+hubs,refit,Remove centralised and Orlando_hub records,deferred
+relocation,refit,Remove possible_relocation and Unite_round records,deferred
+regular,refit,"Remove championship, relegation_group and qualification_group in every period",deferred
+china,refit,CHN omit 2021 and 2022,deferred
+mls,refit,USA omit 2020,deferred
+korea,refit,K1 and K2 omit 2020,deferred
+japan,refit,JPN and J2 omit 2020,deferred
+thailand,refit,THA omit 2020/21,deferred
+sangmu,refit,K1 merge Sangju Sangmu into Gimcheon Sangmu FC,deferred
