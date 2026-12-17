@@ -2,18 +2,51 @@
 
 ## 1. Project Overview
 
-Classical football score models provide a statistical framework for estimating
-match outcome probabilities. This project investigates whether the approach of
-Dixon and Coles (1997) remains effective in contemporary European football,
-beginning with the Premier League and subsequently extending to other leagues.
-The intended outputs are a reproducible statistical investigation and an academic
-paper in English.
+This project evaluates independent Poisson, Dixon-Coles and time-weighted
+Dixon-Coles forecasts of home wins, draws and away wins. It asks whether the
+models improve out-of-sample predictions and whether league characteristics
+help explain the size of those gains.
 
-The study is a contemporary evaluation inspired by *Modelling Association Football
-Scores and Inefficiencies in the Football Betting Market* (Dixon & Coles, 1997),
-not an exact replication of the original paper's historical experiments.
+| Study | Scope | Results |
+| --- | --- | --- |
+| 1 | Five major European leagues | [Model evaluation](docs/multi_league_results.md) · [Inference](docs/statistical_inference_results.md) |
+| 2 | Expanded European sample of 11 competitions in seven countries | [Cross-league analysis](docs/european_cross_league_analysis.md) · [Inference](docs/european_statistical_inference.md) |
+| 3 | External validation in 19 previously unexamined competitions across 16 jurisdictions | [Findings](docs/study3_final_scientific_findings.md) · [Executed notebook](notebooks/16_international_statistical_inference.ipynb) |
 
 ## Results at a glance
+
+### Study 3 · International external validation
+
+**Temporal weighting produced the most robust improvement.** It reduced mean
+test log loss by 0.812% relative to unweighted Dixon-Coles. The correction alone
+reduced log loss by 0.107% relative to independent Poisson. Both comparisons
+improved log loss in 15 of 19 competitions.
+
+| Comparison | Paired matches | Mean log-loss gain | Pointwise 95% bootstrap CI | Holm p |
+| --- | ---: | ---: | ---: | ---: |
+| Independent Poisson → Dixon-Coles | 5,127 | +0.001117 | [+0.000236, +0.002058] | 0.0166 |
+| Dixon-Coles → Time-weighted Dixon-Coles | 5,124 | +0.008462 | [+0.004667, +0.012284] | 0.0002 |
+
+These estimates weight each successfully paired match equally. The primary
+bootstrap resampled calendar weeks independently within competitions. When
+weeks were resampled jointly across leagues, the interval for the correction
+included zero. The interval for temporal weighting remained positive.
+
+[Performance and RPS](docs/international_statistical_inference.md) ·
+[Sensitivity results](docs/study3_sensitivity_results.md) ·
+[Tables](results/tables/international_statistical_inference/) ·
+[Figures](results/figures/international_statistical_inference/)
+
+### Studies 2 and 3 · What explains the gains?
+
+The pre-test frequency of 0–0, 1–0, 0–1 and 1–1 had a Pearson correlation
+with the correction’s log-loss gain of −0.184 in Europe and +0.001 internationally.
+The international 95% competition-pairs interval [−0.509, +0.468] leaves
+substantial associations in either direction plausible. The five secondary
+associations also remained uncertain after multiplicity adjustment.
+[External validation assessment](docs/study3_external_validation.md)
+
+### Study 1 · Initial five-league evaluation
 
 In the 2025/26 test season, unweighted Dixon-Coles had lower multiclass log loss
 than independent Poisson in all five leagues. Time weighting lowered log loss
@@ -33,7 +66,7 @@ statistical significance after Holm adjustment.
 [Pooled estimates](results/tables/statistical_inference_pooled.csv) ·
 [Inference methods and limitations](docs/statistical_inference_results.md)
 
-## Medium figures
+### Study 1 · Medium figures
 
 The executed [visualization notebook](notebooks/06_medium_visualizations.ipynb)
 generates three publication-ready, 300 DPI PNGs for *Is Dixon-Coles Still Better
@@ -47,33 +80,45 @@ Than Poisson? Testing a 1997 Football Model in 2026*.
 
 ## 2. Research Objectives
 
-The investigation will address four questions:
+The investigation addresses four questions:
 
 - Does Dixon-Coles improve football score probability estimates compared with an independent Poisson model?
 - Does temporal weighting improve predictive performance?
-- How do model performance and assumptions vary across European leagues and seasons?
-- Are the models well calibrated on unseen matches?
+- How do model performance and assumptions vary across competitions and seasons?
+- Are the models well calibrated on unseen matches? (Planned)
 
 Comparisons with betting markets may form a secondary analysis; they are not the
 primary research objective.
 
 ## 3. Dataset
 
-The data source is [Football-Data.co.uk](https://www.football-data.co.uk/), which
-provides historical football results and betting odds. Seven Excel files are
-currently stored locally in `data/raw/`, covering seasons **2020/21–2026/27**.
-The supplied data includes match dates, teams, final scores, and historical
-betting odds. The first diagnostic audit is documented in
-[`docs/data_audit_report.md`](docs/data_audit_report.md); it does not establish
-external source accuracy or complete fixture coverage.
+The initial European audit used seven [Football-Data.co.uk](https://www.football-data.co.uk/)
+workbooks covering 2020/21–2026/27. The ongoing 2026/27 season was kept separate
+at the snapshot date. See the [audit](docs/data_audit_report.md), [five-league
+preparation](docs/data_preparation.md) and [extended evaluation](docs/extended_model_evaluation.md).
 
-The **2026/27 season is ongoing** and will be treated separately from completed
-seasons. Preparation currently covers E0, SP1, D1, I1, and F1. Rules, match counts,
-and development/validation/test partitions are documented in
-[`docs/data_preparation.md`](docs/data_preparation.md). Audit and preparation
-results are reported separately from model evaluation.
+Study 3 used the 15 December 2026 snapshot. The [source register](docs/international_data_sources.md)
+covers Football-Data, eatpizzanot, OpenFootball and Kaggle. The [international audit](docs/international_data_audit_expansion.md)
+and [selection report](docs/international_candidate_selection.md) document coverage,
+competition formats and verification limits. Independent fixture verification
+was partial. Neutral venue status remains unknown.
 
 ## 4. Methodology and Current Scope
+
+### International design
+
+Under [protocol 1.0.0](docs/study3_research_protocol.md), each competition
+contributed four development cycles, one validation cycle and one test cycle
+aligned to its calendar. The primary sample contained 20,153 development,
+5,165 validation and 5,215 test matches. Decay was selected on each competition’s
+common validation sample before test evaluation. Argentina was previously
+examined and remains supplementary. The protocol was frozen internally.
+
+[International model evaluation](docs/international_model_evaluation.md) ·
+[Cross-continental analysis](docs/international_cross_league_analysis.md) ·
+[Statistical plan](docs/study3_statistical_analysis_plan.md)
+
+### Study 1 implementation
 
 The initial Premier League comparison is implemented in
 [`notebooks/03_statistical_models.ipynb`](notebooks/03_statistical_models.ipynb):
@@ -143,7 +188,6 @@ equivalence. Coverage, model failures (especially D1), approximate block depende
 fixed-forecast uncertainty, and prior inspection of 2025/26 limit interpretation.
 Full results and assumptions are in
 [`docs/statistical_inference_results.md`](docs/statistical_inference_results.md).
-No additional modelling or manuscript writing was undertaken.
 
 ## 5. Technology Stack
 
@@ -158,109 +202,16 @@ versions, including transitive dependencies and build tools, are recorded in
 
 ## 6. Project Structure
 
-The current structure is shown below, omitting Git internals, caches, and generated
-package metadata. Raw datasets are stored locally; the original paper PDF is
-included in `docs/` as a research reference.
-
-```text
-.
-├── .venv/                         # Local Python environment
-├── .vscode/
-│   ├── extensions.json
-│   └── settings.json
-├── data/
-│   ├── raw/
-│   │   ├── .gitkeep
-│   │   ├── all-euro-data-2020-2021.xlsx
-│   │   ├── all-euro-data-2021-2022.xlsx
-│   │   ├── all-euro-data-2022-2023.xlsx
-│   │   ├── all-euro-data-2023-2024.xlsx
-│   │   ├── all-euro-data-2024-2025.xlsx
-│   │   ├── all-euro-data-2025-2026.xlsx
-│   │   └── all-euro-data-2026-2027.xlsx
-│   └── processed/                # Local, Git-ignored outputs
-│       ├── .gitkeep
-│       ├── audit_diagnostics.json
-│       ├── matches_all.csv
-│       ├── matches_development.csv
-│       ├── matches_validation.csv
-│       ├── matches_test.csv
-│       ├── matches_ongoing_2026_27.csv
-│       ├── preparation_manifest.json
-│       ├── modelling_manifest.json
-│       ├── task05_modelling/       # Local historical prediction snapshots
-│       ├── multi_league_validation_predictions.csv
-│       ├── multi_league_manifest.json
-│       └── inference_manifest.json
-├── docs/
-│   ├── .gitkeep
-│   ├── data_audit_report.md
-│   ├── data_preparation.md
-│   ├── multi_league_results.md
-│   ├── statistical_inference_results.md
-│   └── Modelling Association Football Scores and Inefficiencies in the Football Betting Market.pdf
-├── notebooks/
-│   ├── .gitkeep
-│   ├── 01_data_audit.ipynb
-│   ├── 02_data_preparation.ipynb
-│   ├── 03_statistical_models.ipynb
-│   ├── 04_multi_league_evaluation.ipynb
-│   ├── 05_statistical_inference.ipynb
-│   └── 06_medium_visualizations.ipynb
-├── paper/
-│   └── .gitkeep
-├── results/
-│   ├── figures/
-│   │   ├── .gitkeep
-│   │   ├── multi_league_log_loss.png
-│   │   ├── multi_league_rps.png
-│   │   ├── log_loss_differences_ci.png
-│   │   ├── medium_01_low_score_probabilities.png
-│   │   ├── medium_02_model_performance.png
-│   │   ├── medium_03_statistical_uncertainty.png
-│   │   └── rps_differences_ci.png
-│   └── tables/
-│       ├── .gitkeep
-│       ├── data_inventory.csv
-│       ├── data_quality_summary.csv
-│       ├── duplicate_report.csv
-│       ├── team_consistency_report.csv
-│       ├── odds_coverage.csv
-│       ├── premier_league_validation_predictions.csv  # Local
-│       ├── premier_league_validation_metrics.csv
-│       ├── premier_league_decay_selection.csv
-│       ├── premier_league_test_predictions.csv        # Local
-│       ├── premier_league_test_metrics.csv
-│       ├── task05/                # Historical aggregate tables and archive manifest
-│       ├── multi_league_decay_selection.csv
-│       ├── multi_league_validation_metrics.csv
-│       ├── multi_league_test_metrics.csv
-│       ├── multi_league_test_predictions.csv         # Local
-│       ├── statistical_inference_by_league.csv
-│       ├── statistical_inference_pooled.csv
-│       └── prediction_coverage.csv
-├── src/
-│   └── dixon_coles_modern/
-│       ├── __init__.py
-│       ├── audit.py
-│       ├── prepare.py
-│       ├── models.py
-│       ├── evaluation.py
-│       └── inference.py
-├── tests/
-│   ├── test_environment.py
-│   ├── test_audit.py
-│   ├── test_prepare.py
-│   ├── test_models.py
-│   ├── test_evaluation.py
-│   ├── test_multi_league.py
-│   └── test_inference.py
-├── .gitignore
-├── .python-version
-├── README.md
-├── pyproject.toml
-└── requirements.lock.txt
-```
+| Path | Contents |
+| --- | --- |
+| [config](config/) | Frozen Study 3 configuration |
+| [docs](docs/) | Protocols, source registers, study reports and execution logs |
+| [notebooks](notebooks/) | Executed analyses from data audit through international inference |
+| [src/dixon_coles_modern](src/dixon_coles_modern/) | Model adapters, metrics and statistical routines |
+| [scripts](scripts/) | Data audits, protocol validation, evaluation and inference workflows |
+| [tests](tests/) | Automated checks |
+| [results/tables](results/tables/) and [results/figures](results/figures/) | Versioned summaries and graphics |
+| `data/raw/` and `data/processed/` | Local source files, processed matches and checkpoints |
 
 ## 7. Getting Started
 
@@ -283,6 +234,21 @@ Install the recorded dependencies and the local package:
 python -m pip install -r requirements.lock.txt
 python -m pip install --no-deps --no-build-isolation -e .
 ```
+
+### Reproducing the studies
+
+A fresh checkout supports reading the executed notebooks and aggregate results.
+Full execution and data-dependent tests require local inputs. Keep the approved
+snapshot and archived forecasts intact when replaying the studies.
+
+- **Study 3** — Follow the [evaluation log](docs/study3_execution_log.md) and
+  [inference runbook](docs/study3_inference_execution_log.md) for prerequisites,
+  validation, checkpoint recovery and independent table reproduction.
+- **Study 2** — See [European inference](notebooks/10_european_statistical_inference.ipynb)
+  and its [protocol](docs/study_2_inference_protocol.md).
+- **Study 1** — The steps below cover notebooks 01–06.
+
+### Study 1 notebook workflow
 
 In VS Code, open the project folder and install the recommended Python and Jupyter
 extensions. Use **Python: Select Interpreter** to choose `.venv/bin/python`.
@@ -343,25 +309,15 @@ leave the environment. All installations should remain inside `.venv`.
 
 ## 8. Research Progress
 
-- [x] Project initialization
-- [x] Raw data collected
-- [x] Original paper added to local documentation
-- [x] Data quality audit
-- [x] Data preparation
-- [ ] Exploratory data analysis
-- [x] Statistical modelling — five-league comparison, including E0 decay refinement
-- [x] Model evaluation — five-league log loss and RPS; calibration remains planned
-- [x] Statistical inference — paired calendar-week bootstrap
-- [x] Publication figures — three Medium PNGs and an executed visualization notebook
-- [ ] Robustness analysis
-- [ ] Scientific manuscript
+- [x] Study 1 — Five-league evaluation, paired inference and publication figures
+- [x] Study 2 — European scoring profiles, extended evaluation and inference
+- [x] Study 3 — International audit, frozen protocol, evaluation and external validation
+- [x] Task 19 — All feasible sensitivity analyses and [publication handover](docs/study3_publication_handover.md)
+- [ ] Task 20 — Scientific manuscript
 
-Collection indicates local file availability, not validated data quality or
-complete coverage of the ongoing season. Model evaluation covers five leagues,
-with explicit failure accounting. Initial paired inference is complete under
-the documented bootstrap assumptions; no evidence of improvement remains after
-the specified pooled Holm correction. This is not proof of equivalence or a
-general conclusion about classical models.
+Of 29 registered sensitivity entries, 27 ran in full. The competitions shared
+no common test-date window. The regular-stage variant ran for Ecuador and
+K League 1, but removing final groups disconnected China’s 2021 schedule.
 
 ## 9. References
 
@@ -374,22 +330,12 @@ Football-Data.co.uk. *Historical football results and betting odds*.
 
 ## 10. Data Availability and Reproducibility
 
-Raw Excel datasets in `data/raw/` are stored locally and are not intended for
-redistribution through this repository. Obtain datasets from the source provider
-and place them in the documented local directory. The original paper PDF is
-included in `docs/` as a research reference. No licensing or redistribution
-permissions are asserted here.
+Raw datasets, processed matches, fit caches and fixture-level prediction archives
+are kept locally. Consult the [international download manifest](results/tables/international_data_audit/download_manifest.csv)
+for provenance and provider terms. Source availability and redistribution rights
+vary. The original paper PDF is included in `docs/` as a research reference.
 
-The repository records the Python version, dependency versions, package structure,
-and environment smoke tests. The dependency lock captures the initial environment;
-other operating systems or architectures may require a different resolution.
-Preparation procedures and counts are documented in `docs/data_preparation.md`;
-source provenance and hashes are retained in the local prepared datasets and
-manifest. The executed modelling notebook documents the initial E0 evaluation;
-its match-level prediction CSVs are excluded from Git. Aggregate metrics are
-versioned. Initial paired inference is documented separately; further robustness
-analysis, calibration and paper preparation remain incomplete.
-
-## Study 3 planning
-
-[Task 14 competition calendars and coverage audit](docs/study3_calendar.md)
+Task 19 reproduced all 34 statistical CSVs byte for byte from the sealed forecasts
+using independent statistical caches. The [publication manifest](results/tables/international_statistical_inference/publication_input_manifest.csv)
+records the input manifest and output hashes. See the [execution log](docs/study3_inference_execution_log.md)
+for the tested environment, local prerequisites and limitations.
