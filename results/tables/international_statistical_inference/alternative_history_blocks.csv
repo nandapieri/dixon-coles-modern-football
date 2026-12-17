@@ -1,0 +1,1135 @@
+variant,comparison,method,league,occupied,sparse,cohort,scope,affected
+pandemic,A,within1,ALG,36,False,variant,complete,ALG AUS BRB CHL CHN ECU IND J2 JPN K1 K2 MAR MEX QAT SAU THA UAE USA
+pandemic,A,within1,AUS,26,False,variant,complete,ALG AUS BRB CHL CHN ECU IND J2 JPN K1 K2 MAR MEX QAT SAU THA UAE USA
+pandemic,A,within1,BRA,37,False,variant,complete,ALG AUS BRB CHL CHN ECU IND J2 JPN K1 K2 MAR MEX QAT SAU THA UAE USA
+pandemic,A,within1,BRB,34,False,variant,complete,ALG AUS BRB CHL CHN ECU IND J2 JPN K1 K2 MAR MEX QAT SAU THA UAE USA
+pandemic,A,within1,CHL,36,False,variant,complete,ALG AUS BRB CHL CHN ECU IND J2 JPN K1 K2 MAR MEX QAT SAU THA UAE USA
+pandemic,A,within1,CHN,29,False,variant,complete,ALG AUS BRB CHL CHN ECU IND J2 JPN K1 K2 MAR MEX QAT SAU THA UAE USA
+pandemic,A,within1,ECU,44,False,variant,complete,ALG AUS BRB CHL CHN ECU IND J2 JPN K1 K2 MAR MEX QAT SAU THA UAE USA
+pandemic,A,within1,IND,15,False,variant,complete,ALG AUS BRB CHL CHN ECU IND J2 JPN K1 K2 MAR MEX QAT SAU THA UAE USA
+pandemic,A,within1,J2,37,False,variant,complete,ALG AUS BRB CHL CHN ECU IND J2 JPN K1 K2 MAR MEX QAT SAU THA UAE USA
+pandemic,A,within1,JPN,34,False,variant,complete,ALG AUS BRB CHL CHN ECU IND J2 JPN K1 K2 MAR MEX QAT SAU THA UAE USA
+pandemic,A,within1,K1,37,False,variant,complete,ALG AUS BRB CHL CHN ECU IND J2 JPN K1 K2 MAR MEX QAT SAU THA UAE USA
+pandemic,A,within1,K2,35,False,variant,complete,ALG AUS BRB CHL CHN ECU IND J2 JPN K1 K2 MAR MEX QAT SAU THA UAE USA
+pandemic,A,within1,MAR,32,False,variant,complete,ALG AUS BRB CHL CHN ECU IND J2 JPN K1 K2 MAR MEX QAT SAU THA UAE USA
+pandemic,A,within1,MEX,29,False,variant,complete,ALG AUS BRB CHL CHN ECU IND J2 JPN K1 K2 MAR MEX QAT SAU THA UAE USA
+pandemic,A,within1,QAT,24,False,variant,complete,ALG AUS BRB CHL CHN ECU IND J2 JPN K1 K2 MAR MEX QAT SAU THA UAE USA
+pandemic,A,within1,SAU,29,False,variant,complete,ALG AUS BRB CHL CHN ECU IND J2 JPN K1 K2 MAR MEX QAT SAU THA UAE USA
+pandemic,A,within1,THA,34,False,variant,complete,ALG AUS BRB CHL CHN ECU IND J2 JPN K1 K2 MAR MEX QAT SAU THA UAE USA
+pandemic,A,within1,UAE,28,False,variant,complete,ALG AUS BRB CHL CHN ECU IND J2 JPN K1 K2 MAR MEX QAT SAU THA UAE USA
+pandemic,A,within1,USA,33,False,variant,complete,ALG AUS BRB CHL CHN ECU IND J2 JPN K1 K2 MAR MEX QAT SAU THA UAE USA
+pandemic,A,within1,ALG,36,False,matched_variant,complete,ALG AUS BRB CHL CHN ECU IND J2 JPN K1 K2 MAR MEX QAT SAU THA UAE USA
+pandemic,A,within1,AUS,26,False,matched_variant,complete,ALG AUS BRB CHL CHN ECU IND J2 JPN K1 K2 MAR MEX QAT SAU THA UAE USA
+pandemic,A,within1,BRA,37,False,matched_variant,complete,ALG AUS BRB CHL CHN ECU IND J2 JPN K1 K2 MAR MEX QAT SAU THA UAE USA
+pandemic,A,within1,BRB,34,False,matched_variant,complete,ALG AUS BRB CHL CHN ECU IND J2 JPN K1 K2 MAR MEX QAT SAU THA UAE USA
+pandemic,A,within1,CHL,36,False,matched_variant,complete,ALG AUS BRB CHL CHN ECU IND J2 JPN K1 K2 MAR MEX QAT SAU THA UAE USA
+pandemic,A,within1,CHN,29,False,matched_variant,complete,ALG AUS BRB CHL CHN ECU IND J2 JPN K1 K2 MAR MEX QAT SAU THA UAE USA
+pandemic,A,within1,ECU,44,False,matched_variant,complete,ALG AUS BRB CHL CHN ECU IND J2 JPN K1 K2 MAR MEX QAT SAU THA UAE USA
+pandemic,A,within1,IND,15,False,matched_variant,complete,ALG AUS BRB CHL CHN ECU IND J2 JPN K1 K2 MAR MEX QAT SAU THA UAE USA
+pandemic,A,within1,J2,37,False,matched_variant,complete,ALG AUS BRB CHL CHN ECU IND J2 JPN K1 K2 MAR MEX QAT SAU THA UAE USA
+pandemic,A,within1,JPN,34,False,matched_variant,complete,ALG AUS BRB CHL CHN ECU IND J2 JPN K1 K2 MAR MEX QAT SAU THA UAE USA
+pandemic,A,within1,K1,37,False,matched_variant,complete,ALG AUS BRB CHL CHN ECU IND J2 JPN K1 K2 MAR MEX QAT SAU THA UAE USA
+pandemic,A,within1,K2,31,False,matched_variant,complete,ALG AUS BRB CHL CHN ECU IND J2 JPN K1 K2 MAR MEX QAT SAU THA UAE USA
+pandemic,A,within1,MAR,32,False,matched_variant,complete,ALG AUS BRB CHL CHN ECU IND J2 JPN K1 K2 MAR MEX QAT SAU THA UAE USA
+pandemic,A,within1,MEX,29,False,matched_variant,complete,ALG AUS BRB CHL CHN ECU IND J2 JPN K1 K2 MAR MEX QAT SAU THA UAE USA
+pandemic,A,within1,QAT,24,False,matched_variant,complete,ALG AUS BRB CHL CHN ECU IND J2 JPN K1 K2 MAR MEX QAT SAU THA UAE USA
+pandemic,A,within1,SAU,29,False,matched_variant,complete,ALG AUS BRB CHL CHN ECU IND J2 JPN K1 K2 MAR MEX QAT SAU THA UAE USA
+pandemic,A,within1,THA,34,False,matched_variant,complete,ALG AUS BRB CHL CHN ECU IND J2 JPN K1 K2 MAR MEX QAT SAU THA UAE USA
+pandemic,A,within1,UAE,28,False,matched_variant,complete,ALG AUS BRB CHL CHN ECU IND J2 JPN K1 K2 MAR MEX QAT SAU THA UAE USA
+pandemic,A,within1,USA,33,False,matched_variant,complete,ALG AUS BRB CHL CHN ECU IND J2 JPN K1 K2 MAR MEX QAT SAU THA UAE USA
+pandemic,A,within1,ALG,36,False,matched_primary,complete,ALG AUS BRB CHL CHN ECU IND J2 JPN K1 K2 MAR MEX QAT SAU THA UAE USA
+pandemic,A,within1,AUS,26,False,matched_primary,complete,ALG AUS BRB CHL CHN ECU IND J2 JPN K1 K2 MAR MEX QAT SAU THA UAE USA
+pandemic,A,within1,BRA,37,False,matched_primary,complete,ALG AUS BRB CHL CHN ECU IND J2 JPN K1 K2 MAR MEX QAT SAU THA UAE USA
+pandemic,A,within1,BRB,34,False,matched_primary,complete,ALG AUS BRB CHL CHN ECU IND J2 JPN K1 K2 MAR MEX QAT SAU THA UAE USA
+pandemic,A,within1,CHL,36,False,matched_primary,complete,ALG AUS BRB CHL CHN ECU IND J2 JPN K1 K2 MAR MEX QAT SAU THA UAE USA
+pandemic,A,within1,CHN,29,False,matched_primary,complete,ALG AUS BRB CHL CHN ECU IND J2 JPN K1 K2 MAR MEX QAT SAU THA UAE USA
+pandemic,A,within1,ECU,44,False,matched_primary,complete,ALG AUS BRB CHL CHN ECU IND J2 JPN K1 K2 MAR MEX QAT SAU THA UAE USA
+pandemic,A,within1,IND,15,False,matched_primary,complete,ALG AUS BRB CHL CHN ECU IND J2 JPN K1 K2 MAR MEX QAT SAU THA UAE USA
+pandemic,A,within1,J2,37,False,matched_primary,complete,ALG AUS BRB CHL CHN ECU IND J2 JPN K1 K2 MAR MEX QAT SAU THA UAE USA
+pandemic,A,within1,JPN,34,False,matched_primary,complete,ALG AUS BRB CHL CHN ECU IND J2 JPN K1 K2 MAR MEX QAT SAU THA UAE USA
+pandemic,A,within1,K1,37,False,matched_primary,complete,ALG AUS BRB CHL CHN ECU IND J2 JPN K1 K2 MAR MEX QAT SAU THA UAE USA
+pandemic,A,within1,K2,31,False,matched_primary,complete,ALG AUS BRB CHL CHN ECU IND J2 JPN K1 K2 MAR MEX QAT SAU THA UAE USA
+pandemic,A,within1,MAR,32,False,matched_primary,complete,ALG AUS BRB CHL CHN ECU IND J2 JPN K1 K2 MAR MEX QAT SAU THA UAE USA
+pandemic,A,within1,MEX,29,False,matched_primary,complete,ALG AUS BRB CHL CHN ECU IND J2 JPN K1 K2 MAR MEX QAT SAU THA UAE USA
+pandemic,A,within1,QAT,24,False,matched_primary,complete,ALG AUS BRB CHL CHN ECU IND J2 JPN K1 K2 MAR MEX QAT SAU THA UAE USA
+pandemic,A,within1,SAU,29,False,matched_primary,complete,ALG AUS BRB CHL CHN ECU IND J2 JPN K1 K2 MAR MEX QAT SAU THA UAE USA
+pandemic,A,within1,THA,34,False,matched_primary,complete,ALG AUS BRB CHL CHN ECU IND J2 JPN K1 K2 MAR MEX QAT SAU THA UAE USA
+pandemic,A,within1,UAE,28,False,matched_primary,complete,ALG AUS BRB CHL CHN ECU IND J2 JPN K1 K2 MAR MEX QAT SAU THA UAE USA
+pandemic,A,within1,USA,33,False,matched_primary,complete,ALG AUS BRB CHL CHN ECU IND J2 JPN K1 K2 MAR MEX QAT SAU THA UAE USA
+pandemic,B,within1,ALG,36,False,variant,complete,ALG AUS BRB CHL CHN ECU IND J2 JPN K1 K2 MAR MEX QAT SAU THA UAE USA
+pandemic,B,within1,AUS,26,False,variant,complete,ALG AUS BRB CHL CHN ECU IND J2 JPN K1 K2 MAR MEX QAT SAU THA UAE USA
+pandemic,B,within1,BRA,37,False,variant,complete,ALG AUS BRB CHL CHN ECU IND J2 JPN K1 K2 MAR MEX QAT SAU THA UAE USA
+pandemic,B,within1,BRB,34,False,variant,complete,ALG AUS BRB CHL CHN ECU IND J2 JPN K1 K2 MAR MEX QAT SAU THA UAE USA
+pandemic,B,within1,CHL,36,False,variant,complete,ALG AUS BRB CHL CHN ECU IND J2 JPN K1 K2 MAR MEX QAT SAU THA UAE USA
+pandemic,B,within1,CHN,29,False,variant,complete,ALG AUS BRB CHL CHN ECU IND J2 JPN K1 K2 MAR MEX QAT SAU THA UAE USA
+pandemic,B,within1,ECU,44,False,variant,complete,ALG AUS BRB CHL CHN ECU IND J2 JPN K1 K2 MAR MEX QAT SAU THA UAE USA
+pandemic,B,within1,IND,15,False,variant,complete,ALG AUS BRB CHL CHN ECU IND J2 JPN K1 K2 MAR MEX QAT SAU THA UAE USA
+pandemic,B,within1,J2,37,False,variant,complete,ALG AUS BRB CHL CHN ECU IND J2 JPN K1 K2 MAR MEX QAT SAU THA UAE USA
+pandemic,B,within1,JPN,34,False,variant,complete,ALG AUS BRB CHL CHN ECU IND J2 JPN K1 K2 MAR MEX QAT SAU THA UAE USA
+pandemic,B,within1,K1,37,False,variant,complete,ALG AUS BRB CHL CHN ECU IND J2 JPN K1 K2 MAR MEX QAT SAU THA UAE USA
+pandemic,B,within1,K2,35,False,variant,complete,ALG AUS BRB CHL CHN ECU IND J2 JPN K1 K2 MAR MEX QAT SAU THA UAE USA
+pandemic,B,within1,MAR,32,False,variant,complete,ALG AUS BRB CHL CHN ECU IND J2 JPN K1 K2 MAR MEX QAT SAU THA UAE USA
+pandemic,B,within1,MEX,29,False,variant,complete,ALG AUS BRB CHL CHN ECU IND J2 JPN K1 K2 MAR MEX QAT SAU THA UAE USA
+pandemic,B,within1,QAT,24,False,variant,complete,ALG AUS BRB CHL CHN ECU IND J2 JPN K1 K2 MAR MEX QAT SAU THA UAE USA
+pandemic,B,within1,SAU,29,False,variant,complete,ALG AUS BRB CHL CHN ECU IND J2 JPN K1 K2 MAR MEX QAT SAU THA UAE USA
+pandemic,B,within1,THA,34,False,variant,complete,ALG AUS BRB CHL CHN ECU IND J2 JPN K1 K2 MAR MEX QAT SAU THA UAE USA
+pandemic,B,within1,UAE,28,False,variant,complete,ALG AUS BRB CHL CHN ECU IND J2 JPN K1 K2 MAR MEX QAT SAU THA UAE USA
+pandemic,B,within1,USA,33,False,variant,complete,ALG AUS BRB CHL CHN ECU IND J2 JPN K1 K2 MAR MEX QAT SAU THA UAE USA
+pandemic,B,within1,ALG,36,False,matched_variant,complete,ALG AUS BRB CHL CHN ECU IND J2 JPN K1 K2 MAR MEX QAT SAU THA UAE USA
+pandemic,B,within1,AUS,26,False,matched_variant,complete,ALG AUS BRB CHL CHN ECU IND J2 JPN K1 K2 MAR MEX QAT SAU THA UAE USA
+pandemic,B,within1,BRA,37,False,matched_variant,complete,ALG AUS BRB CHL CHN ECU IND J2 JPN K1 K2 MAR MEX QAT SAU THA UAE USA
+pandemic,B,within1,BRB,34,False,matched_variant,complete,ALG AUS BRB CHL CHN ECU IND J2 JPN K1 K2 MAR MEX QAT SAU THA UAE USA
+pandemic,B,within1,CHL,36,False,matched_variant,complete,ALG AUS BRB CHL CHN ECU IND J2 JPN K1 K2 MAR MEX QAT SAU THA UAE USA
+pandemic,B,within1,CHN,29,False,matched_variant,complete,ALG AUS BRB CHL CHN ECU IND J2 JPN K1 K2 MAR MEX QAT SAU THA UAE USA
+pandemic,B,within1,ECU,44,False,matched_variant,complete,ALG AUS BRB CHL CHN ECU IND J2 JPN K1 K2 MAR MEX QAT SAU THA UAE USA
+pandemic,B,within1,IND,15,False,matched_variant,complete,ALG AUS BRB CHL CHN ECU IND J2 JPN K1 K2 MAR MEX QAT SAU THA UAE USA
+pandemic,B,within1,J2,37,False,matched_variant,complete,ALG AUS BRB CHL CHN ECU IND J2 JPN K1 K2 MAR MEX QAT SAU THA UAE USA
+pandemic,B,within1,JPN,34,False,matched_variant,complete,ALG AUS BRB CHL CHN ECU IND J2 JPN K1 K2 MAR MEX QAT SAU THA UAE USA
+pandemic,B,within1,K1,37,False,matched_variant,complete,ALG AUS BRB CHL CHN ECU IND J2 JPN K1 K2 MAR MEX QAT SAU THA UAE USA
+pandemic,B,within1,K2,31,False,matched_variant,complete,ALG AUS BRB CHL CHN ECU IND J2 JPN K1 K2 MAR MEX QAT SAU THA UAE USA
+pandemic,B,within1,MAR,32,False,matched_variant,complete,ALG AUS BRB CHL CHN ECU IND J2 JPN K1 K2 MAR MEX QAT SAU THA UAE USA
+pandemic,B,within1,MEX,29,False,matched_variant,complete,ALG AUS BRB CHL CHN ECU IND J2 JPN K1 K2 MAR MEX QAT SAU THA UAE USA
+pandemic,B,within1,QAT,24,False,matched_variant,complete,ALG AUS BRB CHL CHN ECU IND J2 JPN K1 K2 MAR MEX QAT SAU THA UAE USA
+pandemic,B,within1,SAU,29,False,matched_variant,complete,ALG AUS BRB CHL CHN ECU IND J2 JPN K1 K2 MAR MEX QAT SAU THA UAE USA
+pandemic,B,within1,THA,34,False,matched_variant,complete,ALG AUS BRB CHL CHN ECU IND J2 JPN K1 K2 MAR MEX QAT SAU THA UAE USA
+pandemic,B,within1,UAE,28,False,matched_variant,complete,ALG AUS BRB CHL CHN ECU IND J2 JPN K1 K2 MAR MEX QAT SAU THA UAE USA
+pandemic,B,within1,USA,33,False,matched_variant,complete,ALG AUS BRB CHL CHN ECU IND J2 JPN K1 K2 MAR MEX QAT SAU THA UAE USA
+pandemic,B,within1,ALG,36,False,matched_primary,complete,ALG AUS BRB CHL CHN ECU IND J2 JPN K1 K2 MAR MEX QAT SAU THA UAE USA
+pandemic,B,within1,AUS,26,False,matched_primary,complete,ALG AUS BRB CHL CHN ECU IND J2 JPN K1 K2 MAR MEX QAT SAU THA UAE USA
+pandemic,B,within1,BRA,37,False,matched_primary,complete,ALG AUS BRB CHL CHN ECU IND J2 JPN K1 K2 MAR MEX QAT SAU THA UAE USA
+pandemic,B,within1,BRB,34,False,matched_primary,complete,ALG AUS BRB CHL CHN ECU IND J2 JPN K1 K2 MAR MEX QAT SAU THA UAE USA
+pandemic,B,within1,CHL,36,False,matched_primary,complete,ALG AUS BRB CHL CHN ECU IND J2 JPN K1 K2 MAR MEX QAT SAU THA UAE USA
+pandemic,B,within1,CHN,29,False,matched_primary,complete,ALG AUS BRB CHL CHN ECU IND J2 JPN K1 K2 MAR MEX QAT SAU THA UAE USA
+pandemic,B,within1,ECU,44,False,matched_primary,complete,ALG AUS BRB CHL CHN ECU IND J2 JPN K1 K2 MAR MEX QAT SAU THA UAE USA
+pandemic,B,within1,IND,15,False,matched_primary,complete,ALG AUS BRB CHL CHN ECU IND J2 JPN K1 K2 MAR MEX QAT SAU THA UAE USA
+pandemic,B,within1,J2,37,False,matched_primary,complete,ALG AUS BRB CHL CHN ECU IND J2 JPN K1 K2 MAR MEX QAT SAU THA UAE USA
+pandemic,B,within1,JPN,34,False,matched_primary,complete,ALG AUS BRB CHL CHN ECU IND J2 JPN K1 K2 MAR MEX QAT SAU THA UAE USA
+pandemic,B,within1,K1,37,False,matched_primary,complete,ALG AUS BRB CHL CHN ECU IND J2 JPN K1 K2 MAR MEX QAT SAU THA UAE USA
+pandemic,B,within1,K2,31,False,matched_primary,complete,ALG AUS BRB CHL CHN ECU IND J2 JPN K1 K2 MAR MEX QAT SAU THA UAE USA
+pandemic,B,within1,MAR,32,False,matched_primary,complete,ALG AUS BRB CHL CHN ECU IND J2 JPN K1 K2 MAR MEX QAT SAU THA UAE USA
+pandemic,B,within1,MEX,29,False,matched_primary,complete,ALG AUS BRB CHL CHN ECU IND J2 JPN K1 K2 MAR MEX QAT SAU THA UAE USA
+pandemic,B,within1,QAT,24,False,matched_primary,complete,ALG AUS BRB CHL CHN ECU IND J2 JPN K1 K2 MAR MEX QAT SAU THA UAE USA
+pandemic,B,within1,SAU,29,False,matched_primary,complete,ALG AUS BRB CHL CHN ECU IND J2 JPN K1 K2 MAR MEX QAT SAU THA UAE USA
+pandemic,B,within1,THA,34,False,matched_primary,complete,ALG AUS BRB CHL CHN ECU IND J2 JPN K1 K2 MAR MEX QAT SAU THA UAE USA
+pandemic,B,within1,UAE,28,False,matched_primary,complete,ALG AUS BRB CHL CHN ECU IND J2 JPN K1 K2 MAR MEX QAT SAU THA UAE USA
+pandemic,B,within1,USA,33,False,matched_primary,complete,ALG AUS BRB CHL CHN ECU IND J2 JPN K1 K2 MAR MEX QAT SAU THA UAE USA
+hubs,A,within1,ALG,36,False,variant,complete,CHN IND USA
+hubs,A,within1,AUS,26,False,variant,complete,CHN IND USA
+hubs,A,within1,BRA,37,False,variant,complete,CHN IND USA
+hubs,A,within1,BRB,34,False,variant,complete,CHN IND USA
+hubs,A,within1,CHL,36,False,variant,complete,CHN IND USA
+hubs,A,within1,CHN,29,False,variant,complete,CHN IND USA
+hubs,A,within1,ECU,44,False,variant,complete,CHN IND USA
+hubs,A,within1,IND,15,False,variant,complete,CHN IND USA
+hubs,A,within1,J2,37,False,variant,complete,CHN IND USA
+hubs,A,within1,JPN,34,False,variant,complete,CHN IND USA
+hubs,A,within1,K1,37,False,variant,complete,CHN IND USA
+hubs,A,within1,K2,36,False,variant,complete,CHN IND USA
+hubs,A,within1,MAR,32,False,variant,complete,CHN IND USA
+hubs,A,within1,MEX,29,False,variant,complete,CHN IND USA
+hubs,A,within1,QAT,24,False,variant,complete,CHN IND USA
+hubs,A,within1,SAU,29,False,variant,complete,CHN IND USA
+hubs,A,within1,THA,34,False,variant,complete,CHN IND USA
+hubs,A,within1,UAE,28,False,variant,complete,CHN IND USA
+hubs,A,within1,USA,33,False,variant,complete,CHN IND USA
+hubs,A,within1,ALG,36,False,matched_variant,complete,CHN IND USA
+hubs,A,within1,AUS,26,False,matched_variant,complete,CHN IND USA
+hubs,A,within1,BRA,37,False,matched_variant,complete,CHN IND USA
+hubs,A,within1,BRB,34,False,matched_variant,complete,CHN IND USA
+hubs,A,within1,CHL,36,False,matched_variant,complete,CHN IND USA
+hubs,A,within1,CHN,29,False,matched_variant,complete,CHN IND USA
+hubs,A,within1,ECU,44,False,matched_variant,complete,CHN IND USA
+hubs,A,within1,IND,15,False,matched_variant,complete,CHN IND USA
+hubs,A,within1,J2,37,False,matched_variant,complete,CHN IND USA
+hubs,A,within1,JPN,34,False,matched_variant,complete,CHN IND USA
+hubs,A,within1,K1,37,False,matched_variant,complete,CHN IND USA
+hubs,A,within1,K2,36,False,matched_variant,complete,CHN IND USA
+hubs,A,within1,MAR,32,False,matched_variant,complete,CHN IND USA
+hubs,A,within1,MEX,29,False,matched_variant,complete,CHN IND USA
+hubs,A,within1,QAT,24,False,matched_variant,complete,CHN IND USA
+hubs,A,within1,SAU,29,False,matched_variant,complete,CHN IND USA
+hubs,A,within1,THA,34,False,matched_variant,complete,CHN IND USA
+hubs,A,within1,UAE,28,False,matched_variant,complete,CHN IND USA
+hubs,A,within1,USA,33,False,matched_variant,complete,CHN IND USA
+hubs,A,within1,ALG,36,False,matched_primary,complete,CHN IND USA
+hubs,A,within1,AUS,26,False,matched_primary,complete,CHN IND USA
+hubs,A,within1,BRA,37,False,matched_primary,complete,CHN IND USA
+hubs,A,within1,BRB,34,False,matched_primary,complete,CHN IND USA
+hubs,A,within1,CHL,36,False,matched_primary,complete,CHN IND USA
+hubs,A,within1,CHN,29,False,matched_primary,complete,CHN IND USA
+hubs,A,within1,ECU,44,False,matched_primary,complete,CHN IND USA
+hubs,A,within1,IND,15,False,matched_primary,complete,CHN IND USA
+hubs,A,within1,J2,37,False,matched_primary,complete,CHN IND USA
+hubs,A,within1,JPN,34,False,matched_primary,complete,CHN IND USA
+hubs,A,within1,K1,37,False,matched_primary,complete,CHN IND USA
+hubs,A,within1,K2,36,False,matched_primary,complete,CHN IND USA
+hubs,A,within1,MAR,32,False,matched_primary,complete,CHN IND USA
+hubs,A,within1,MEX,29,False,matched_primary,complete,CHN IND USA
+hubs,A,within1,QAT,24,False,matched_primary,complete,CHN IND USA
+hubs,A,within1,SAU,29,False,matched_primary,complete,CHN IND USA
+hubs,A,within1,THA,34,False,matched_primary,complete,CHN IND USA
+hubs,A,within1,UAE,28,False,matched_primary,complete,CHN IND USA
+hubs,A,within1,USA,33,False,matched_primary,complete,CHN IND USA
+hubs,B,within1,ALG,36,False,variant,complete,CHN IND USA
+hubs,B,within1,AUS,26,False,variant,complete,CHN IND USA
+hubs,B,within1,BRA,37,False,variant,complete,CHN IND USA
+hubs,B,within1,BRB,34,False,variant,complete,CHN IND USA
+hubs,B,within1,CHL,36,False,variant,complete,CHN IND USA
+hubs,B,within1,CHN,29,False,variant,complete,CHN IND USA
+hubs,B,within1,ECU,44,False,variant,complete,CHN IND USA
+hubs,B,within1,IND,15,False,variant,complete,CHN IND USA
+hubs,B,within1,J2,37,False,variant,complete,CHN IND USA
+hubs,B,within1,JPN,34,False,variant,complete,CHN IND USA
+hubs,B,within1,K1,37,False,variant,complete,CHN IND USA
+hubs,B,within1,K2,36,False,variant,complete,CHN IND USA
+hubs,B,within1,MAR,32,False,variant,complete,CHN IND USA
+hubs,B,within1,MEX,29,False,variant,complete,CHN IND USA
+hubs,B,within1,QAT,24,False,variant,complete,CHN IND USA
+hubs,B,within1,SAU,29,False,variant,complete,CHN IND USA
+hubs,B,within1,THA,34,False,variant,complete,CHN IND USA
+hubs,B,within1,UAE,28,False,variant,complete,CHN IND USA
+hubs,B,within1,USA,33,False,variant,complete,CHN IND USA
+hubs,B,within1,ALG,36,False,matched_variant,complete,CHN IND USA
+hubs,B,within1,AUS,26,False,matched_variant,complete,CHN IND USA
+hubs,B,within1,BRA,37,False,matched_variant,complete,CHN IND USA
+hubs,B,within1,BRB,34,False,matched_variant,complete,CHN IND USA
+hubs,B,within1,CHL,36,False,matched_variant,complete,CHN IND USA
+hubs,B,within1,CHN,29,False,matched_variant,complete,CHN IND USA
+hubs,B,within1,ECU,44,False,matched_variant,complete,CHN IND USA
+hubs,B,within1,IND,15,False,matched_variant,complete,CHN IND USA
+hubs,B,within1,J2,37,False,matched_variant,complete,CHN IND USA
+hubs,B,within1,JPN,34,False,matched_variant,complete,CHN IND USA
+hubs,B,within1,K1,37,False,matched_variant,complete,CHN IND USA
+hubs,B,within1,K2,36,False,matched_variant,complete,CHN IND USA
+hubs,B,within1,MAR,32,False,matched_variant,complete,CHN IND USA
+hubs,B,within1,MEX,29,False,matched_variant,complete,CHN IND USA
+hubs,B,within1,QAT,24,False,matched_variant,complete,CHN IND USA
+hubs,B,within1,SAU,29,False,matched_variant,complete,CHN IND USA
+hubs,B,within1,THA,34,False,matched_variant,complete,CHN IND USA
+hubs,B,within1,UAE,28,False,matched_variant,complete,CHN IND USA
+hubs,B,within1,USA,33,False,matched_variant,complete,CHN IND USA
+hubs,B,within1,ALG,36,False,matched_primary,complete,CHN IND USA
+hubs,B,within1,AUS,26,False,matched_primary,complete,CHN IND USA
+hubs,B,within1,BRA,37,False,matched_primary,complete,CHN IND USA
+hubs,B,within1,BRB,34,False,matched_primary,complete,CHN IND USA
+hubs,B,within1,CHL,36,False,matched_primary,complete,CHN IND USA
+hubs,B,within1,CHN,29,False,matched_primary,complete,CHN IND USA
+hubs,B,within1,ECU,44,False,matched_primary,complete,CHN IND USA
+hubs,B,within1,IND,15,False,matched_primary,complete,CHN IND USA
+hubs,B,within1,J2,37,False,matched_primary,complete,CHN IND USA
+hubs,B,within1,JPN,34,False,matched_primary,complete,CHN IND USA
+hubs,B,within1,K1,37,False,matched_primary,complete,CHN IND USA
+hubs,B,within1,K2,36,False,matched_primary,complete,CHN IND USA
+hubs,B,within1,MAR,32,False,matched_primary,complete,CHN IND USA
+hubs,B,within1,MEX,29,False,matched_primary,complete,CHN IND USA
+hubs,B,within1,QAT,24,False,matched_primary,complete,CHN IND USA
+hubs,B,within1,SAU,29,False,matched_primary,complete,CHN IND USA
+hubs,B,within1,THA,34,False,matched_primary,complete,CHN IND USA
+hubs,B,within1,UAE,28,False,matched_primary,complete,CHN IND USA
+hubs,B,within1,USA,33,False,matched_primary,complete,CHN IND USA
+relocation,A,within1,ALG,36,False,variant,complete,AUS
+relocation,A,within1,AUS,26,False,variant,complete,AUS
+relocation,A,within1,BRA,37,False,variant,complete,AUS
+relocation,A,within1,BRB,34,False,variant,complete,AUS
+relocation,A,within1,CHL,36,False,variant,complete,AUS
+relocation,A,within1,CHN,29,False,variant,complete,AUS
+relocation,A,within1,ECU,44,False,variant,complete,AUS
+relocation,A,within1,IND,15,False,variant,complete,AUS
+relocation,A,within1,J2,37,False,variant,complete,AUS
+relocation,A,within1,JPN,34,False,variant,complete,AUS
+relocation,A,within1,K1,37,False,variant,complete,AUS
+relocation,A,within1,K2,36,False,variant,complete,AUS
+relocation,A,within1,MAR,32,False,variant,complete,AUS
+relocation,A,within1,MEX,29,False,variant,complete,AUS
+relocation,A,within1,QAT,24,False,variant,complete,AUS
+relocation,A,within1,SAU,29,False,variant,complete,AUS
+relocation,A,within1,THA,34,False,variant,complete,AUS
+relocation,A,within1,UAE,28,False,variant,complete,AUS
+relocation,A,within1,USA,33,False,variant,complete,AUS
+relocation,A,within1,ALG,36,False,matched_variant,complete,AUS
+relocation,A,within1,AUS,26,False,matched_variant,complete,AUS
+relocation,A,within1,BRA,37,False,matched_variant,complete,AUS
+relocation,A,within1,BRB,34,False,matched_variant,complete,AUS
+relocation,A,within1,CHL,36,False,matched_variant,complete,AUS
+relocation,A,within1,CHN,29,False,matched_variant,complete,AUS
+relocation,A,within1,ECU,44,False,matched_variant,complete,AUS
+relocation,A,within1,IND,15,False,matched_variant,complete,AUS
+relocation,A,within1,J2,37,False,matched_variant,complete,AUS
+relocation,A,within1,JPN,34,False,matched_variant,complete,AUS
+relocation,A,within1,K1,37,False,matched_variant,complete,AUS
+relocation,A,within1,K2,36,False,matched_variant,complete,AUS
+relocation,A,within1,MAR,32,False,matched_variant,complete,AUS
+relocation,A,within1,MEX,29,False,matched_variant,complete,AUS
+relocation,A,within1,QAT,24,False,matched_variant,complete,AUS
+relocation,A,within1,SAU,29,False,matched_variant,complete,AUS
+relocation,A,within1,THA,34,False,matched_variant,complete,AUS
+relocation,A,within1,UAE,28,False,matched_variant,complete,AUS
+relocation,A,within1,USA,33,False,matched_variant,complete,AUS
+relocation,A,within1,ALG,36,False,matched_primary,complete,AUS
+relocation,A,within1,AUS,26,False,matched_primary,complete,AUS
+relocation,A,within1,BRA,37,False,matched_primary,complete,AUS
+relocation,A,within1,BRB,34,False,matched_primary,complete,AUS
+relocation,A,within1,CHL,36,False,matched_primary,complete,AUS
+relocation,A,within1,CHN,29,False,matched_primary,complete,AUS
+relocation,A,within1,ECU,44,False,matched_primary,complete,AUS
+relocation,A,within1,IND,15,False,matched_primary,complete,AUS
+relocation,A,within1,J2,37,False,matched_primary,complete,AUS
+relocation,A,within1,JPN,34,False,matched_primary,complete,AUS
+relocation,A,within1,K1,37,False,matched_primary,complete,AUS
+relocation,A,within1,K2,36,False,matched_primary,complete,AUS
+relocation,A,within1,MAR,32,False,matched_primary,complete,AUS
+relocation,A,within1,MEX,29,False,matched_primary,complete,AUS
+relocation,A,within1,QAT,24,False,matched_primary,complete,AUS
+relocation,A,within1,SAU,29,False,matched_primary,complete,AUS
+relocation,A,within1,THA,34,False,matched_primary,complete,AUS
+relocation,A,within1,UAE,28,False,matched_primary,complete,AUS
+relocation,A,within1,USA,33,False,matched_primary,complete,AUS
+relocation,B,within1,ALG,36,False,variant,complete,AUS
+relocation,B,within1,AUS,26,False,variant,complete,AUS
+relocation,B,within1,BRA,37,False,variant,complete,AUS
+relocation,B,within1,BRB,34,False,variant,complete,AUS
+relocation,B,within1,CHL,36,False,variant,complete,AUS
+relocation,B,within1,CHN,29,False,variant,complete,AUS
+relocation,B,within1,ECU,44,False,variant,complete,AUS
+relocation,B,within1,IND,15,False,variant,complete,AUS
+relocation,B,within1,J2,37,False,variant,complete,AUS
+relocation,B,within1,JPN,34,False,variant,complete,AUS
+relocation,B,within1,K1,37,False,variant,complete,AUS
+relocation,B,within1,K2,36,False,variant,complete,AUS
+relocation,B,within1,MAR,32,False,variant,complete,AUS
+relocation,B,within1,MEX,29,False,variant,complete,AUS
+relocation,B,within1,QAT,24,False,variant,complete,AUS
+relocation,B,within1,SAU,29,False,variant,complete,AUS
+relocation,B,within1,THA,34,False,variant,complete,AUS
+relocation,B,within1,UAE,28,False,variant,complete,AUS
+relocation,B,within1,USA,33,False,variant,complete,AUS
+relocation,B,within1,ALG,36,False,matched_variant,complete,AUS
+relocation,B,within1,AUS,26,False,matched_variant,complete,AUS
+relocation,B,within1,BRA,37,False,matched_variant,complete,AUS
+relocation,B,within1,BRB,34,False,matched_variant,complete,AUS
+relocation,B,within1,CHL,36,False,matched_variant,complete,AUS
+relocation,B,within1,CHN,29,False,matched_variant,complete,AUS
+relocation,B,within1,ECU,44,False,matched_variant,complete,AUS
+relocation,B,within1,IND,15,False,matched_variant,complete,AUS
+relocation,B,within1,J2,37,False,matched_variant,complete,AUS
+relocation,B,within1,JPN,34,False,matched_variant,complete,AUS
+relocation,B,within1,K1,37,False,matched_variant,complete,AUS
+relocation,B,within1,K2,36,False,matched_variant,complete,AUS
+relocation,B,within1,MAR,32,False,matched_variant,complete,AUS
+relocation,B,within1,MEX,29,False,matched_variant,complete,AUS
+relocation,B,within1,QAT,24,False,matched_variant,complete,AUS
+relocation,B,within1,SAU,29,False,matched_variant,complete,AUS
+relocation,B,within1,THA,34,False,matched_variant,complete,AUS
+relocation,B,within1,UAE,28,False,matched_variant,complete,AUS
+relocation,B,within1,USA,33,False,matched_variant,complete,AUS
+relocation,B,within1,ALG,36,False,matched_primary,complete,AUS
+relocation,B,within1,AUS,26,False,matched_primary,complete,AUS
+relocation,B,within1,BRA,37,False,matched_primary,complete,AUS
+relocation,B,within1,BRB,34,False,matched_primary,complete,AUS
+relocation,B,within1,CHL,36,False,matched_primary,complete,AUS
+relocation,B,within1,CHN,29,False,matched_primary,complete,AUS
+relocation,B,within1,ECU,44,False,matched_primary,complete,AUS
+relocation,B,within1,IND,15,False,matched_primary,complete,AUS
+relocation,B,within1,J2,37,False,matched_primary,complete,AUS
+relocation,B,within1,JPN,34,False,matched_primary,complete,AUS
+relocation,B,within1,K1,37,False,matched_primary,complete,AUS
+relocation,B,within1,K2,36,False,matched_primary,complete,AUS
+relocation,B,within1,MAR,32,False,matched_primary,complete,AUS
+relocation,B,within1,MEX,29,False,matched_primary,complete,AUS
+relocation,B,within1,QAT,24,False,matched_primary,complete,AUS
+relocation,B,within1,SAU,29,False,matched_primary,complete,AUS
+relocation,B,within1,THA,34,False,matched_primary,complete,AUS
+relocation,B,within1,UAE,28,False,matched_primary,complete,AUS
+relocation,B,within1,USA,33,False,matched_primary,complete,AUS
+regular,A,within1,ALG,36,False,variant,partial,ECU K1
+regular,A,within1,AUS,26,False,variant,partial,ECU K1
+regular,A,within1,BRA,37,False,variant,partial,ECU K1
+regular,A,within1,BRB,34,False,variant,partial,ECU K1
+regular,A,within1,CHL,36,False,variant,partial,ECU K1
+regular,A,within1,ECU,33,False,variant,partial,ECU K1
+regular,A,within1,IND,15,False,variant,partial,ECU K1
+regular,A,within1,J2,37,False,variant,partial,ECU K1
+regular,A,within1,JPN,34,False,variant,partial,ECU K1
+regular,A,within1,K1,32,False,variant,partial,ECU K1
+regular,A,within1,K2,36,False,variant,partial,ECU K1
+regular,A,within1,MAR,32,False,variant,partial,ECU K1
+regular,A,within1,MEX,29,False,variant,partial,ECU K1
+regular,A,within1,QAT,24,False,variant,partial,ECU K1
+regular,A,within1,SAU,29,False,variant,partial,ECU K1
+regular,A,within1,THA,34,False,variant,partial,ECU K1
+regular,A,within1,UAE,28,False,variant,partial,ECU K1
+regular,A,within1,USA,33,False,variant,partial,ECU K1
+regular,A,within1,ALG,36,False,matched_variant,partial,ECU K1
+regular,A,within1,AUS,26,False,matched_variant,partial,ECU K1
+regular,A,within1,BRA,37,False,matched_variant,partial,ECU K1
+regular,A,within1,BRB,34,False,matched_variant,partial,ECU K1
+regular,A,within1,CHL,36,False,matched_variant,partial,ECU K1
+regular,A,within1,ECU,33,False,matched_variant,partial,ECU K1
+regular,A,within1,IND,15,False,matched_variant,partial,ECU K1
+regular,A,within1,J2,37,False,matched_variant,partial,ECU K1
+regular,A,within1,JPN,34,False,matched_variant,partial,ECU K1
+regular,A,within1,K1,32,False,matched_variant,partial,ECU K1
+regular,A,within1,K2,36,False,matched_variant,partial,ECU K1
+regular,A,within1,MAR,32,False,matched_variant,partial,ECU K1
+regular,A,within1,MEX,29,False,matched_variant,partial,ECU K1
+regular,A,within1,QAT,24,False,matched_variant,partial,ECU K1
+regular,A,within1,SAU,29,False,matched_variant,partial,ECU K1
+regular,A,within1,THA,34,False,matched_variant,partial,ECU K1
+regular,A,within1,UAE,28,False,matched_variant,partial,ECU K1
+regular,A,within1,USA,33,False,matched_variant,partial,ECU K1
+regular,A,within1,ALG,36,False,matched_primary,partial,ECU K1
+regular,A,within1,AUS,26,False,matched_primary,partial,ECU K1
+regular,A,within1,BRA,37,False,matched_primary,partial,ECU K1
+regular,A,within1,BRB,34,False,matched_primary,partial,ECU K1
+regular,A,within1,CHL,36,False,matched_primary,partial,ECU K1
+regular,A,within1,ECU,33,False,matched_primary,partial,ECU K1
+regular,A,within1,IND,15,False,matched_primary,partial,ECU K1
+regular,A,within1,J2,37,False,matched_primary,partial,ECU K1
+regular,A,within1,JPN,34,False,matched_primary,partial,ECU K1
+regular,A,within1,K1,32,False,matched_primary,partial,ECU K1
+regular,A,within1,K2,36,False,matched_primary,partial,ECU K1
+regular,A,within1,MAR,32,False,matched_primary,partial,ECU K1
+regular,A,within1,MEX,29,False,matched_primary,partial,ECU K1
+regular,A,within1,QAT,24,False,matched_primary,partial,ECU K1
+regular,A,within1,SAU,29,False,matched_primary,partial,ECU K1
+regular,A,within1,THA,34,False,matched_primary,partial,ECU K1
+regular,A,within1,UAE,28,False,matched_primary,partial,ECU K1
+regular,A,within1,USA,33,False,matched_primary,partial,ECU K1
+regular,B,within1,ALG,36,False,variant,partial,ECU K1
+regular,B,within1,AUS,26,False,variant,partial,ECU K1
+regular,B,within1,BRA,37,False,variant,partial,ECU K1
+regular,B,within1,BRB,34,False,variant,partial,ECU K1
+regular,B,within1,CHL,36,False,variant,partial,ECU K1
+regular,B,within1,ECU,33,False,variant,partial,ECU K1
+regular,B,within1,IND,15,False,variant,partial,ECU K1
+regular,B,within1,J2,37,False,variant,partial,ECU K1
+regular,B,within1,JPN,34,False,variant,partial,ECU K1
+regular,B,within1,K1,32,False,variant,partial,ECU K1
+regular,B,within1,K2,36,False,variant,partial,ECU K1
+regular,B,within1,MAR,32,False,variant,partial,ECU K1
+regular,B,within1,MEX,29,False,variant,partial,ECU K1
+regular,B,within1,QAT,24,False,variant,partial,ECU K1
+regular,B,within1,SAU,29,False,variant,partial,ECU K1
+regular,B,within1,THA,34,False,variant,partial,ECU K1
+regular,B,within1,UAE,28,False,variant,partial,ECU K1
+regular,B,within1,USA,33,False,variant,partial,ECU K1
+regular,B,within1,ALG,36,False,matched_variant,partial,ECU K1
+regular,B,within1,AUS,26,False,matched_variant,partial,ECU K1
+regular,B,within1,BRA,37,False,matched_variant,partial,ECU K1
+regular,B,within1,BRB,34,False,matched_variant,partial,ECU K1
+regular,B,within1,CHL,36,False,matched_variant,partial,ECU K1
+regular,B,within1,ECU,33,False,matched_variant,partial,ECU K1
+regular,B,within1,IND,15,False,matched_variant,partial,ECU K1
+regular,B,within1,J2,37,False,matched_variant,partial,ECU K1
+regular,B,within1,JPN,34,False,matched_variant,partial,ECU K1
+regular,B,within1,K1,32,False,matched_variant,partial,ECU K1
+regular,B,within1,K2,36,False,matched_variant,partial,ECU K1
+regular,B,within1,MAR,32,False,matched_variant,partial,ECU K1
+regular,B,within1,MEX,29,False,matched_variant,partial,ECU K1
+regular,B,within1,QAT,24,False,matched_variant,partial,ECU K1
+regular,B,within1,SAU,29,False,matched_variant,partial,ECU K1
+regular,B,within1,THA,34,False,matched_variant,partial,ECU K1
+regular,B,within1,UAE,28,False,matched_variant,partial,ECU K1
+regular,B,within1,USA,33,False,matched_variant,partial,ECU K1
+regular,B,within1,ALG,36,False,matched_primary,partial,ECU K1
+regular,B,within1,AUS,26,False,matched_primary,partial,ECU K1
+regular,B,within1,BRA,37,False,matched_primary,partial,ECU K1
+regular,B,within1,BRB,34,False,matched_primary,partial,ECU K1
+regular,B,within1,CHL,36,False,matched_primary,partial,ECU K1
+regular,B,within1,ECU,33,False,matched_primary,partial,ECU K1
+regular,B,within1,IND,15,False,matched_primary,partial,ECU K1
+regular,B,within1,J2,37,False,matched_primary,partial,ECU K1
+regular,B,within1,JPN,34,False,matched_primary,partial,ECU K1
+regular,B,within1,K1,32,False,matched_primary,partial,ECU K1
+regular,B,within1,K2,36,False,matched_primary,partial,ECU K1
+regular,B,within1,MAR,32,False,matched_primary,partial,ECU K1
+regular,B,within1,MEX,29,False,matched_primary,partial,ECU K1
+regular,B,within1,QAT,24,False,matched_primary,partial,ECU K1
+regular,B,within1,SAU,29,False,matched_primary,partial,ECU K1
+regular,B,within1,THA,34,False,matched_primary,partial,ECU K1
+regular,B,within1,UAE,28,False,matched_primary,partial,ECU K1
+regular,B,within1,USA,33,False,matched_primary,partial,ECU K1
+china,A,within1,ALG,36,False,variant,complete,CHN
+china,A,within1,AUS,26,False,variant,complete,CHN
+china,A,within1,BRA,37,False,variant,complete,CHN
+china,A,within1,BRB,34,False,variant,complete,CHN
+china,A,within1,CHL,36,False,variant,complete,CHN
+china,A,within1,CHN,29,False,variant,complete,CHN
+china,A,within1,ECU,44,False,variant,complete,CHN
+china,A,within1,IND,15,False,variant,complete,CHN
+china,A,within1,J2,37,False,variant,complete,CHN
+china,A,within1,JPN,34,False,variant,complete,CHN
+china,A,within1,K1,37,False,variant,complete,CHN
+china,A,within1,K2,36,False,variant,complete,CHN
+china,A,within1,MAR,32,False,variant,complete,CHN
+china,A,within1,MEX,29,False,variant,complete,CHN
+china,A,within1,QAT,24,False,variant,complete,CHN
+china,A,within1,SAU,29,False,variant,complete,CHN
+china,A,within1,THA,34,False,variant,complete,CHN
+china,A,within1,UAE,28,False,variant,complete,CHN
+china,A,within1,USA,33,False,variant,complete,CHN
+china,A,within1,ALG,36,False,matched_variant,complete,CHN
+china,A,within1,AUS,26,False,matched_variant,complete,CHN
+china,A,within1,BRA,37,False,matched_variant,complete,CHN
+china,A,within1,BRB,34,False,matched_variant,complete,CHN
+china,A,within1,CHL,36,False,matched_variant,complete,CHN
+china,A,within1,CHN,29,False,matched_variant,complete,CHN
+china,A,within1,ECU,44,False,matched_variant,complete,CHN
+china,A,within1,IND,15,False,matched_variant,complete,CHN
+china,A,within1,J2,37,False,matched_variant,complete,CHN
+china,A,within1,JPN,34,False,matched_variant,complete,CHN
+china,A,within1,K1,37,False,matched_variant,complete,CHN
+china,A,within1,K2,36,False,matched_variant,complete,CHN
+china,A,within1,MAR,32,False,matched_variant,complete,CHN
+china,A,within1,MEX,29,False,matched_variant,complete,CHN
+china,A,within1,QAT,24,False,matched_variant,complete,CHN
+china,A,within1,SAU,29,False,matched_variant,complete,CHN
+china,A,within1,THA,34,False,matched_variant,complete,CHN
+china,A,within1,UAE,28,False,matched_variant,complete,CHN
+china,A,within1,USA,33,False,matched_variant,complete,CHN
+china,A,within1,ALG,36,False,matched_primary,complete,CHN
+china,A,within1,AUS,26,False,matched_primary,complete,CHN
+china,A,within1,BRA,37,False,matched_primary,complete,CHN
+china,A,within1,BRB,34,False,matched_primary,complete,CHN
+china,A,within1,CHL,36,False,matched_primary,complete,CHN
+china,A,within1,CHN,29,False,matched_primary,complete,CHN
+china,A,within1,ECU,44,False,matched_primary,complete,CHN
+china,A,within1,IND,15,False,matched_primary,complete,CHN
+china,A,within1,J2,37,False,matched_primary,complete,CHN
+china,A,within1,JPN,34,False,matched_primary,complete,CHN
+china,A,within1,K1,37,False,matched_primary,complete,CHN
+china,A,within1,K2,36,False,matched_primary,complete,CHN
+china,A,within1,MAR,32,False,matched_primary,complete,CHN
+china,A,within1,MEX,29,False,matched_primary,complete,CHN
+china,A,within1,QAT,24,False,matched_primary,complete,CHN
+china,A,within1,SAU,29,False,matched_primary,complete,CHN
+china,A,within1,THA,34,False,matched_primary,complete,CHN
+china,A,within1,UAE,28,False,matched_primary,complete,CHN
+china,A,within1,USA,33,False,matched_primary,complete,CHN
+china,B,within1,ALG,36,False,variant,complete,CHN
+china,B,within1,AUS,26,False,variant,complete,CHN
+china,B,within1,BRA,37,False,variant,complete,CHN
+china,B,within1,BRB,34,False,variant,complete,CHN
+china,B,within1,CHL,36,False,variant,complete,CHN
+china,B,within1,CHN,29,False,variant,complete,CHN
+china,B,within1,ECU,44,False,variant,complete,CHN
+china,B,within1,IND,15,False,variant,complete,CHN
+china,B,within1,J2,37,False,variant,complete,CHN
+china,B,within1,JPN,34,False,variant,complete,CHN
+china,B,within1,K1,37,False,variant,complete,CHN
+china,B,within1,K2,36,False,variant,complete,CHN
+china,B,within1,MAR,32,False,variant,complete,CHN
+china,B,within1,MEX,29,False,variant,complete,CHN
+china,B,within1,QAT,24,False,variant,complete,CHN
+china,B,within1,SAU,29,False,variant,complete,CHN
+china,B,within1,THA,34,False,variant,complete,CHN
+china,B,within1,UAE,28,False,variant,complete,CHN
+china,B,within1,USA,33,False,variant,complete,CHN
+china,B,within1,ALG,36,False,matched_variant,complete,CHN
+china,B,within1,AUS,26,False,matched_variant,complete,CHN
+china,B,within1,BRA,37,False,matched_variant,complete,CHN
+china,B,within1,BRB,34,False,matched_variant,complete,CHN
+china,B,within1,CHL,36,False,matched_variant,complete,CHN
+china,B,within1,CHN,29,False,matched_variant,complete,CHN
+china,B,within1,ECU,44,False,matched_variant,complete,CHN
+china,B,within1,IND,15,False,matched_variant,complete,CHN
+china,B,within1,J2,37,False,matched_variant,complete,CHN
+china,B,within1,JPN,34,False,matched_variant,complete,CHN
+china,B,within1,K1,37,False,matched_variant,complete,CHN
+china,B,within1,K2,36,False,matched_variant,complete,CHN
+china,B,within1,MAR,32,False,matched_variant,complete,CHN
+china,B,within1,MEX,29,False,matched_variant,complete,CHN
+china,B,within1,QAT,24,False,matched_variant,complete,CHN
+china,B,within1,SAU,29,False,matched_variant,complete,CHN
+china,B,within1,THA,34,False,matched_variant,complete,CHN
+china,B,within1,UAE,28,False,matched_variant,complete,CHN
+china,B,within1,USA,33,False,matched_variant,complete,CHN
+china,B,within1,ALG,36,False,matched_primary,complete,CHN
+china,B,within1,AUS,26,False,matched_primary,complete,CHN
+china,B,within1,BRA,37,False,matched_primary,complete,CHN
+china,B,within1,BRB,34,False,matched_primary,complete,CHN
+china,B,within1,CHL,36,False,matched_primary,complete,CHN
+china,B,within1,CHN,29,False,matched_primary,complete,CHN
+china,B,within1,ECU,44,False,matched_primary,complete,CHN
+china,B,within1,IND,15,False,matched_primary,complete,CHN
+china,B,within1,J2,37,False,matched_primary,complete,CHN
+china,B,within1,JPN,34,False,matched_primary,complete,CHN
+china,B,within1,K1,37,False,matched_primary,complete,CHN
+china,B,within1,K2,36,False,matched_primary,complete,CHN
+china,B,within1,MAR,32,False,matched_primary,complete,CHN
+china,B,within1,MEX,29,False,matched_primary,complete,CHN
+china,B,within1,QAT,24,False,matched_primary,complete,CHN
+china,B,within1,SAU,29,False,matched_primary,complete,CHN
+china,B,within1,THA,34,False,matched_primary,complete,CHN
+china,B,within1,UAE,28,False,matched_primary,complete,CHN
+china,B,within1,USA,33,False,matched_primary,complete,CHN
+mls,A,within1,ALG,36,False,variant,complete,USA
+mls,A,within1,AUS,26,False,variant,complete,USA
+mls,A,within1,BRA,37,False,variant,complete,USA
+mls,A,within1,BRB,34,False,variant,complete,USA
+mls,A,within1,CHL,36,False,variant,complete,USA
+mls,A,within1,CHN,29,False,variant,complete,USA
+mls,A,within1,ECU,44,False,variant,complete,USA
+mls,A,within1,IND,15,False,variant,complete,USA
+mls,A,within1,J2,37,False,variant,complete,USA
+mls,A,within1,JPN,34,False,variant,complete,USA
+mls,A,within1,K1,37,False,variant,complete,USA
+mls,A,within1,K2,36,False,variant,complete,USA
+mls,A,within1,MAR,32,False,variant,complete,USA
+mls,A,within1,MEX,29,False,variant,complete,USA
+mls,A,within1,QAT,24,False,variant,complete,USA
+mls,A,within1,SAU,29,False,variant,complete,USA
+mls,A,within1,THA,34,False,variant,complete,USA
+mls,A,within1,UAE,28,False,variant,complete,USA
+mls,A,within1,USA,33,False,variant,complete,USA
+mls,A,within1,ALG,36,False,matched_variant,complete,USA
+mls,A,within1,AUS,26,False,matched_variant,complete,USA
+mls,A,within1,BRA,37,False,matched_variant,complete,USA
+mls,A,within1,BRB,34,False,matched_variant,complete,USA
+mls,A,within1,CHL,36,False,matched_variant,complete,USA
+mls,A,within1,CHN,29,False,matched_variant,complete,USA
+mls,A,within1,ECU,44,False,matched_variant,complete,USA
+mls,A,within1,IND,15,False,matched_variant,complete,USA
+mls,A,within1,J2,37,False,matched_variant,complete,USA
+mls,A,within1,JPN,34,False,matched_variant,complete,USA
+mls,A,within1,K1,37,False,matched_variant,complete,USA
+mls,A,within1,K2,36,False,matched_variant,complete,USA
+mls,A,within1,MAR,32,False,matched_variant,complete,USA
+mls,A,within1,MEX,29,False,matched_variant,complete,USA
+mls,A,within1,QAT,24,False,matched_variant,complete,USA
+mls,A,within1,SAU,29,False,matched_variant,complete,USA
+mls,A,within1,THA,34,False,matched_variant,complete,USA
+mls,A,within1,UAE,28,False,matched_variant,complete,USA
+mls,A,within1,USA,33,False,matched_variant,complete,USA
+mls,A,within1,ALG,36,False,matched_primary,complete,USA
+mls,A,within1,AUS,26,False,matched_primary,complete,USA
+mls,A,within1,BRA,37,False,matched_primary,complete,USA
+mls,A,within1,BRB,34,False,matched_primary,complete,USA
+mls,A,within1,CHL,36,False,matched_primary,complete,USA
+mls,A,within1,CHN,29,False,matched_primary,complete,USA
+mls,A,within1,ECU,44,False,matched_primary,complete,USA
+mls,A,within1,IND,15,False,matched_primary,complete,USA
+mls,A,within1,J2,37,False,matched_primary,complete,USA
+mls,A,within1,JPN,34,False,matched_primary,complete,USA
+mls,A,within1,K1,37,False,matched_primary,complete,USA
+mls,A,within1,K2,36,False,matched_primary,complete,USA
+mls,A,within1,MAR,32,False,matched_primary,complete,USA
+mls,A,within1,MEX,29,False,matched_primary,complete,USA
+mls,A,within1,QAT,24,False,matched_primary,complete,USA
+mls,A,within1,SAU,29,False,matched_primary,complete,USA
+mls,A,within1,THA,34,False,matched_primary,complete,USA
+mls,A,within1,UAE,28,False,matched_primary,complete,USA
+mls,A,within1,USA,33,False,matched_primary,complete,USA
+mls,B,within1,ALG,36,False,variant,complete,USA
+mls,B,within1,AUS,26,False,variant,complete,USA
+mls,B,within1,BRA,37,False,variant,complete,USA
+mls,B,within1,BRB,34,False,variant,complete,USA
+mls,B,within1,CHL,36,False,variant,complete,USA
+mls,B,within1,CHN,29,False,variant,complete,USA
+mls,B,within1,ECU,44,False,variant,complete,USA
+mls,B,within1,IND,15,False,variant,complete,USA
+mls,B,within1,J2,37,False,variant,complete,USA
+mls,B,within1,JPN,34,False,variant,complete,USA
+mls,B,within1,K1,37,False,variant,complete,USA
+mls,B,within1,K2,36,False,variant,complete,USA
+mls,B,within1,MAR,32,False,variant,complete,USA
+mls,B,within1,MEX,29,False,variant,complete,USA
+mls,B,within1,QAT,24,False,variant,complete,USA
+mls,B,within1,SAU,29,False,variant,complete,USA
+mls,B,within1,THA,34,False,variant,complete,USA
+mls,B,within1,UAE,28,False,variant,complete,USA
+mls,B,within1,USA,33,False,variant,complete,USA
+mls,B,within1,ALG,36,False,matched_variant,complete,USA
+mls,B,within1,AUS,26,False,matched_variant,complete,USA
+mls,B,within1,BRA,37,False,matched_variant,complete,USA
+mls,B,within1,BRB,34,False,matched_variant,complete,USA
+mls,B,within1,CHL,36,False,matched_variant,complete,USA
+mls,B,within1,CHN,29,False,matched_variant,complete,USA
+mls,B,within1,ECU,44,False,matched_variant,complete,USA
+mls,B,within1,IND,15,False,matched_variant,complete,USA
+mls,B,within1,J2,37,False,matched_variant,complete,USA
+mls,B,within1,JPN,34,False,matched_variant,complete,USA
+mls,B,within1,K1,37,False,matched_variant,complete,USA
+mls,B,within1,K2,36,False,matched_variant,complete,USA
+mls,B,within1,MAR,32,False,matched_variant,complete,USA
+mls,B,within1,MEX,29,False,matched_variant,complete,USA
+mls,B,within1,QAT,24,False,matched_variant,complete,USA
+mls,B,within1,SAU,29,False,matched_variant,complete,USA
+mls,B,within1,THA,34,False,matched_variant,complete,USA
+mls,B,within1,UAE,28,False,matched_variant,complete,USA
+mls,B,within1,USA,33,False,matched_variant,complete,USA
+mls,B,within1,ALG,36,False,matched_primary,complete,USA
+mls,B,within1,AUS,26,False,matched_primary,complete,USA
+mls,B,within1,BRA,37,False,matched_primary,complete,USA
+mls,B,within1,BRB,34,False,matched_primary,complete,USA
+mls,B,within1,CHL,36,False,matched_primary,complete,USA
+mls,B,within1,CHN,29,False,matched_primary,complete,USA
+mls,B,within1,ECU,44,False,matched_primary,complete,USA
+mls,B,within1,IND,15,False,matched_primary,complete,USA
+mls,B,within1,J2,37,False,matched_primary,complete,USA
+mls,B,within1,JPN,34,False,matched_primary,complete,USA
+mls,B,within1,K1,37,False,matched_primary,complete,USA
+mls,B,within1,K2,36,False,matched_primary,complete,USA
+mls,B,within1,MAR,32,False,matched_primary,complete,USA
+mls,B,within1,MEX,29,False,matched_primary,complete,USA
+mls,B,within1,QAT,24,False,matched_primary,complete,USA
+mls,B,within1,SAU,29,False,matched_primary,complete,USA
+mls,B,within1,THA,34,False,matched_primary,complete,USA
+mls,B,within1,UAE,28,False,matched_primary,complete,USA
+mls,B,within1,USA,33,False,matched_primary,complete,USA
+korea,A,within1,ALG,36,False,variant,complete,K1 K2
+korea,A,within1,AUS,26,False,variant,complete,K1 K2
+korea,A,within1,BRA,37,False,variant,complete,K1 K2
+korea,A,within1,BRB,34,False,variant,complete,K1 K2
+korea,A,within1,CHL,36,False,variant,complete,K1 K2
+korea,A,within1,CHN,29,False,variant,complete,K1 K2
+korea,A,within1,ECU,44,False,variant,complete,K1 K2
+korea,A,within1,IND,15,False,variant,complete,K1 K2
+korea,A,within1,J2,37,False,variant,complete,K1 K2
+korea,A,within1,JPN,34,False,variant,complete,K1 K2
+korea,A,within1,K1,37,False,variant,complete,K1 K2
+korea,A,within1,K2,35,False,variant,complete,K1 K2
+korea,A,within1,MAR,32,False,variant,complete,K1 K2
+korea,A,within1,MEX,29,False,variant,complete,K1 K2
+korea,A,within1,QAT,24,False,variant,complete,K1 K2
+korea,A,within1,SAU,29,False,variant,complete,K1 K2
+korea,A,within1,THA,34,False,variant,complete,K1 K2
+korea,A,within1,UAE,28,False,variant,complete,K1 K2
+korea,A,within1,USA,33,False,variant,complete,K1 K2
+korea,A,within1,ALG,36,False,matched_variant,complete,K1 K2
+korea,A,within1,AUS,26,False,matched_variant,complete,K1 K2
+korea,A,within1,BRA,37,False,matched_variant,complete,K1 K2
+korea,A,within1,BRB,34,False,matched_variant,complete,K1 K2
+korea,A,within1,CHL,36,False,matched_variant,complete,K1 K2
+korea,A,within1,CHN,29,False,matched_variant,complete,K1 K2
+korea,A,within1,ECU,44,False,matched_variant,complete,K1 K2
+korea,A,within1,IND,15,False,matched_variant,complete,K1 K2
+korea,A,within1,J2,37,False,matched_variant,complete,K1 K2
+korea,A,within1,JPN,34,False,matched_variant,complete,K1 K2
+korea,A,within1,K1,37,False,matched_variant,complete,K1 K2
+korea,A,within1,K2,31,False,matched_variant,complete,K1 K2
+korea,A,within1,MAR,32,False,matched_variant,complete,K1 K2
+korea,A,within1,MEX,29,False,matched_variant,complete,K1 K2
+korea,A,within1,QAT,24,False,matched_variant,complete,K1 K2
+korea,A,within1,SAU,29,False,matched_variant,complete,K1 K2
+korea,A,within1,THA,34,False,matched_variant,complete,K1 K2
+korea,A,within1,UAE,28,False,matched_variant,complete,K1 K2
+korea,A,within1,USA,33,False,matched_variant,complete,K1 K2
+korea,A,within1,ALG,36,False,matched_primary,complete,K1 K2
+korea,A,within1,AUS,26,False,matched_primary,complete,K1 K2
+korea,A,within1,BRA,37,False,matched_primary,complete,K1 K2
+korea,A,within1,BRB,34,False,matched_primary,complete,K1 K2
+korea,A,within1,CHL,36,False,matched_primary,complete,K1 K2
+korea,A,within1,CHN,29,False,matched_primary,complete,K1 K2
+korea,A,within1,ECU,44,False,matched_primary,complete,K1 K2
+korea,A,within1,IND,15,False,matched_primary,complete,K1 K2
+korea,A,within1,J2,37,False,matched_primary,complete,K1 K2
+korea,A,within1,JPN,34,False,matched_primary,complete,K1 K2
+korea,A,within1,K1,37,False,matched_primary,complete,K1 K2
+korea,A,within1,K2,31,False,matched_primary,complete,K1 K2
+korea,A,within1,MAR,32,False,matched_primary,complete,K1 K2
+korea,A,within1,MEX,29,False,matched_primary,complete,K1 K2
+korea,A,within1,QAT,24,False,matched_primary,complete,K1 K2
+korea,A,within1,SAU,29,False,matched_primary,complete,K1 K2
+korea,A,within1,THA,34,False,matched_primary,complete,K1 K2
+korea,A,within1,UAE,28,False,matched_primary,complete,K1 K2
+korea,A,within1,USA,33,False,matched_primary,complete,K1 K2
+korea,B,within1,ALG,36,False,variant,complete,K1 K2
+korea,B,within1,AUS,26,False,variant,complete,K1 K2
+korea,B,within1,BRA,37,False,variant,complete,K1 K2
+korea,B,within1,BRB,34,False,variant,complete,K1 K2
+korea,B,within1,CHL,36,False,variant,complete,K1 K2
+korea,B,within1,CHN,29,False,variant,complete,K1 K2
+korea,B,within1,ECU,44,False,variant,complete,K1 K2
+korea,B,within1,IND,15,False,variant,complete,K1 K2
+korea,B,within1,J2,37,False,variant,complete,K1 K2
+korea,B,within1,JPN,34,False,variant,complete,K1 K2
+korea,B,within1,K1,37,False,variant,complete,K1 K2
+korea,B,within1,K2,35,False,variant,complete,K1 K2
+korea,B,within1,MAR,32,False,variant,complete,K1 K2
+korea,B,within1,MEX,29,False,variant,complete,K1 K2
+korea,B,within1,QAT,24,False,variant,complete,K1 K2
+korea,B,within1,SAU,29,False,variant,complete,K1 K2
+korea,B,within1,THA,34,False,variant,complete,K1 K2
+korea,B,within1,UAE,28,False,variant,complete,K1 K2
+korea,B,within1,USA,33,False,variant,complete,K1 K2
+korea,B,within1,ALG,36,False,matched_variant,complete,K1 K2
+korea,B,within1,AUS,26,False,matched_variant,complete,K1 K2
+korea,B,within1,BRA,37,False,matched_variant,complete,K1 K2
+korea,B,within1,BRB,34,False,matched_variant,complete,K1 K2
+korea,B,within1,CHL,36,False,matched_variant,complete,K1 K2
+korea,B,within1,CHN,29,False,matched_variant,complete,K1 K2
+korea,B,within1,ECU,44,False,matched_variant,complete,K1 K2
+korea,B,within1,IND,15,False,matched_variant,complete,K1 K2
+korea,B,within1,J2,37,False,matched_variant,complete,K1 K2
+korea,B,within1,JPN,34,False,matched_variant,complete,K1 K2
+korea,B,within1,K1,37,False,matched_variant,complete,K1 K2
+korea,B,within1,K2,31,False,matched_variant,complete,K1 K2
+korea,B,within1,MAR,32,False,matched_variant,complete,K1 K2
+korea,B,within1,MEX,29,False,matched_variant,complete,K1 K2
+korea,B,within1,QAT,24,False,matched_variant,complete,K1 K2
+korea,B,within1,SAU,29,False,matched_variant,complete,K1 K2
+korea,B,within1,THA,34,False,matched_variant,complete,K1 K2
+korea,B,within1,UAE,28,False,matched_variant,complete,K1 K2
+korea,B,within1,USA,33,False,matched_variant,complete,K1 K2
+korea,B,within1,ALG,36,False,matched_primary,complete,K1 K2
+korea,B,within1,AUS,26,False,matched_primary,complete,K1 K2
+korea,B,within1,BRA,37,False,matched_primary,complete,K1 K2
+korea,B,within1,BRB,34,False,matched_primary,complete,K1 K2
+korea,B,within1,CHL,36,False,matched_primary,complete,K1 K2
+korea,B,within1,CHN,29,False,matched_primary,complete,K1 K2
+korea,B,within1,ECU,44,False,matched_primary,complete,K1 K2
+korea,B,within1,IND,15,False,matched_primary,complete,K1 K2
+korea,B,within1,J2,37,False,matched_primary,complete,K1 K2
+korea,B,within1,JPN,34,False,matched_primary,complete,K1 K2
+korea,B,within1,K1,37,False,matched_primary,complete,K1 K2
+korea,B,within1,K2,31,False,matched_primary,complete,K1 K2
+korea,B,within1,MAR,32,False,matched_primary,complete,K1 K2
+korea,B,within1,MEX,29,False,matched_primary,complete,K1 K2
+korea,B,within1,QAT,24,False,matched_primary,complete,K1 K2
+korea,B,within1,SAU,29,False,matched_primary,complete,K1 K2
+korea,B,within1,THA,34,False,matched_primary,complete,K1 K2
+korea,B,within1,UAE,28,False,matched_primary,complete,K1 K2
+korea,B,within1,USA,33,False,matched_primary,complete,K1 K2
+japan,A,within1,ALG,36,False,variant,complete,J2 JPN
+japan,A,within1,AUS,26,False,variant,complete,J2 JPN
+japan,A,within1,BRA,37,False,variant,complete,J2 JPN
+japan,A,within1,BRB,34,False,variant,complete,J2 JPN
+japan,A,within1,CHL,36,False,variant,complete,J2 JPN
+japan,A,within1,CHN,29,False,variant,complete,J2 JPN
+japan,A,within1,ECU,44,False,variant,complete,J2 JPN
+japan,A,within1,IND,15,False,variant,complete,J2 JPN
+japan,A,within1,J2,37,False,variant,complete,J2 JPN
+japan,A,within1,JPN,34,False,variant,complete,J2 JPN
+japan,A,within1,K1,37,False,variant,complete,J2 JPN
+japan,A,within1,K2,36,False,variant,complete,J2 JPN
+japan,A,within1,MAR,32,False,variant,complete,J2 JPN
+japan,A,within1,MEX,29,False,variant,complete,J2 JPN
+japan,A,within1,QAT,24,False,variant,complete,J2 JPN
+japan,A,within1,SAU,29,False,variant,complete,J2 JPN
+japan,A,within1,THA,34,False,variant,complete,J2 JPN
+japan,A,within1,UAE,28,False,variant,complete,J2 JPN
+japan,A,within1,USA,33,False,variant,complete,J2 JPN
+japan,A,within1,ALG,36,False,matched_variant,complete,J2 JPN
+japan,A,within1,AUS,26,False,matched_variant,complete,J2 JPN
+japan,A,within1,BRA,37,False,matched_variant,complete,J2 JPN
+japan,A,within1,BRB,34,False,matched_variant,complete,J2 JPN
+japan,A,within1,CHL,36,False,matched_variant,complete,J2 JPN
+japan,A,within1,CHN,29,False,matched_variant,complete,J2 JPN
+japan,A,within1,ECU,44,False,matched_variant,complete,J2 JPN
+japan,A,within1,IND,15,False,matched_variant,complete,J2 JPN
+japan,A,within1,J2,37,False,matched_variant,complete,J2 JPN
+japan,A,within1,JPN,34,False,matched_variant,complete,J2 JPN
+japan,A,within1,K1,37,False,matched_variant,complete,J2 JPN
+japan,A,within1,K2,36,False,matched_variant,complete,J2 JPN
+japan,A,within1,MAR,32,False,matched_variant,complete,J2 JPN
+japan,A,within1,MEX,29,False,matched_variant,complete,J2 JPN
+japan,A,within1,QAT,24,False,matched_variant,complete,J2 JPN
+japan,A,within1,SAU,29,False,matched_variant,complete,J2 JPN
+japan,A,within1,THA,34,False,matched_variant,complete,J2 JPN
+japan,A,within1,UAE,28,False,matched_variant,complete,J2 JPN
+japan,A,within1,USA,33,False,matched_variant,complete,J2 JPN
+japan,A,within1,ALG,36,False,matched_primary,complete,J2 JPN
+japan,A,within1,AUS,26,False,matched_primary,complete,J2 JPN
+japan,A,within1,BRA,37,False,matched_primary,complete,J2 JPN
+japan,A,within1,BRB,34,False,matched_primary,complete,J2 JPN
+japan,A,within1,CHL,36,False,matched_primary,complete,J2 JPN
+japan,A,within1,CHN,29,False,matched_primary,complete,J2 JPN
+japan,A,within1,ECU,44,False,matched_primary,complete,J2 JPN
+japan,A,within1,IND,15,False,matched_primary,complete,J2 JPN
+japan,A,within1,J2,37,False,matched_primary,complete,J2 JPN
+japan,A,within1,JPN,34,False,matched_primary,complete,J2 JPN
+japan,A,within1,K1,37,False,matched_primary,complete,J2 JPN
+japan,A,within1,K2,36,False,matched_primary,complete,J2 JPN
+japan,A,within1,MAR,32,False,matched_primary,complete,J2 JPN
+japan,A,within1,MEX,29,False,matched_primary,complete,J2 JPN
+japan,A,within1,QAT,24,False,matched_primary,complete,J2 JPN
+japan,A,within1,SAU,29,False,matched_primary,complete,J2 JPN
+japan,A,within1,THA,34,False,matched_primary,complete,J2 JPN
+japan,A,within1,UAE,28,False,matched_primary,complete,J2 JPN
+japan,A,within1,USA,33,False,matched_primary,complete,J2 JPN
+japan,B,within1,ALG,36,False,variant,complete,J2 JPN
+japan,B,within1,AUS,26,False,variant,complete,J2 JPN
+japan,B,within1,BRA,37,False,variant,complete,J2 JPN
+japan,B,within1,BRB,34,False,variant,complete,J2 JPN
+japan,B,within1,CHL,36,False,variant,complete,J2 JPN
+japan,B,within1,CHN,29,False,variant,complete,J2 JPN
+japan,B,within1,ECU,44,False,variant,complete,J2 JPN
+japan,B,within1,IND,15,False,variant,complete,J2 JPN
+japan,B,within1,J2,37,False,variant,complete,J2 JPN
+japan,B,within1,JPN,34,False,variant,complete,J2 JPN
+japan,B,within1,K1,37,False,variant,complete,J2 JPN
+japan,B,within1,K2,36,False,variant,complete,J2 JPN
+japan,B,within1,MAR,32,False,variant,complete,J2 JPN
+japan,B,within1,MEX,29,False,variant,complete,J2 JPN
+japan,B,within1,QAT,24,False,variant,complete,J2 JPN
+japan,B,within1,SAU,29,False,variant,complete,J2 JPN
+japan,B,within1,THA,34,False,variant,complete,J2 JPN
+japan,B,within1,UAE,28,False,variant,complete,J2 JPN
+japan,B,within1,USA,33,False,variant,complete,J2 JPN
+japan,B,within1,ALG,36,False,matched_variant,complete,J2 JPN
+japan,B,within1,AUS,26,False,matched_variant,complete,J2 JPN
+japan,B,within1,BRA,37,False,matched_variant,complete,J2 JPN
+japan,B,within1,BRB,34,False,matched_variant,complete,J2 JPN
+japan,B,within1,CHL,36,False,matched_variant,complete,J2 JPN
+japan,B,within1,CHN,29,False,matched_variant,complete,J2 JPN
+japan,B,within1,ECU,44,False,matched_variant,complete,J2 JPN
+japan,B,within1,IND,15,False,matched_variant,complete,J2 JPN
+japan,B,within1,J2,37,False,matched_variant,complete,J2 JPN
+japan,B,within1,JPN,34,False,matched_variant,complete,J2 JPN
+japan,B,within1,K1,37,False,matched_variant,complete,J2 JPN
+japan,B,within1,K2,36,False,matched_variant,complete,J2 JPN
+japan,B,within1,MAR,32,False,matched_variant,complete,J2 JPN
+japan,B,within1,MEX,29,False,matched_variant,complete,J2 JPN
+japan,B,within1,QAT,24,False,matched_variant,complete,J2 JPN
+japan,B,within1,SAU,29,False,matched_variant,complete,J2 JPN
+japan,B,within1,THA,34,False,matched_variant,complete,J2 JPN
+japan,B,within1,UAE,28,False,matched_variant,complete,J2 JPN
+japan,B,within1,USA,33,False,matched_variant,complete,J2 JPN
+japan,B,within1,ALG,36,False,matched_primary,complete,J2 JPN
+japan,B,within1,AUS,26,False,matched_primary,complete,J2 JPN
+japan,B,within1,BRA,37,False,matched_primary,complete,J2 JPN
+japan,B,within1,BRB,34,False,matched_primary,complete,J2 JPN
+japan,B,within1,CHL,36,False,matched_primary,complete,J2 JPN
+japan,B,within1,CHN,29,False,matched_primary,complete,J2 JPN
+japan,B,within1,ECU,44,False,matched_primary,complete,J2 JPN
+japan,B,within1,IND,15,False,matched_primary,complete,J2 JPN
+japan,B,within1,J2,37,False,matched_primary,complete,J2 JPN
+japan,B,within1,JPN,34,False,matched_primary,complete,J2 JPN
+japan,B,within1,K1,37,False,matched_primary,complete,J2 JPN
+japan,B,within1,K2,36,False,matched_primary,complete,J2 JPN
+japan,B,within1,MAR,32,False,matched_primary,complete,J2 JPN
+japan,B,within1,MEX,29,False,matched_primary,complete,J2 JPN
+japan,B,within1,QAT,24,False,matched_primary,complete,J2 JPN
+japan,B,within1,SAU,29,False,matched_primary,complete,J2 JPN
+japan,B,within1,THA,34,False,matched_primary,complete,J2 JPN
+japan,B,within1,UAE,28,False,matched_primary,complete,J2 JPN
+japan,B,within1,USA,33,False,matched_primary,complete,J2 JPN
+thailand,A,within1,ALG,36,False,variant,complete,THA
+thailand,A,within1,AUS,26,False,variant,complete,THA
+thailand,A,within1,BRA,37,False,variant,complete,THA
+thailand,A,within1,BRB,34,False,variant,complete,THA
+thailand,A,within1,CHL,36,False,variant,complete,THA
+thailand,A,within1,CHN,29,False,variant,complete,THA
+thailand,A,within1,ECU,44,False,variant,complete,THA
+thailand,A,within1,IND,15,False,variant,complete,THA
+thailand,A,within1,J2,37,False,variant,complete,THA
+thailand,A,within1,JPN,34,False,variant,complete,THA
+thailand,A,within1,K1,37,False,variant,complete,THA
+thailand,A,within1,K2,36,False,variant,complete,THA
+thailand,A,within1,MAR,32,False,variant,complete,THA
+thailand,A,within1,MEX,29,False,variant,complete,THA
+thailand,A,within1,QAT,24,False,variant,complete,THA
+thailand,A,within1,SAU,29,False,variant,complete,THA
+thailand,A,within1,THA,34,False,variant,complete,THA
+thailand,A,within1,UAE,28,False,variant,complete,THA
+thailand,A,within1,USA,33,False,variant,complete,THA
+thailand,A,within1,ALG,36,False,matched_variant,complete,THA
+thailand,A,within1,AUS,26,False,matched_variant,complete,THA
+thailand,A,within1,BRA,37,False,matched_variant,complete,THA
+thailand,A,within1,BRB,34,False,matched_variant,complete,THA
+thailand,A,within1,CHL,36,False,matched_variant,complete,THA
+thailand,A,within1,CHN,29,False,matched_variant,complete,THA
+thailand,A,within1,ECU,44,False,matched_variant,complete,THA
+thailand,A,within1,IND,15,False,matched_variant,complete,THA
+thailand,A,within1,J2,37,False,matched_variant,complete,THA
+thailand,A,within1,JPN,34,False,matched_variant,complete,THA
+thailand,A,within1,K1,37,False,matched_variant,complete,THA
+thailand,A,within1,K2,36,False,matched_variant,complete,THA
+thailand,A,within1,MAR,32,False,matched_variant,complete,THA
+thailand,A,within1,MEX,29,False,matched_variant,complete,THA
+thailand,A,within1,QAT,24,False,matched_variant,complete,THA
+thailand,A,within1,SAU,29,False,matched_variant,complete,THA
+thailand,A,within1,THA,34,False,matched_variant,complete,THA
+thailand,A,within1,UAE,28,False,matched_variant,complete,THA
+thailand,A,within1,USA,33,False,matched_variant,complete,THA
+thailand,A,within1,ALG,36,False,matched_primary,complete,THA
+thailand,A,within1,AUS,26,False,matched_primary,complete,THA
+thailand,A,within1,BRA,37,False,matched_primary,complete,THA
+thailand,A,within1,BRB,34,False,matched_primary,complete,THA
+thailand,A,within1,CHL,36,False,matched_primary,complete,THA
+thailand,A,within1,CHN,29,False,matched_primary,complete,THA
+thailand,A,within1,ECU,44,False,matched_primary,complete,THA
+thailand,A,within1,IND,15,False,matched_primary,complete,THA
+thailand,A,within1,J2,37,False,matched_primary,complete,THA
+thailand,A,within1,JPN,34,False,matched_primary,complete,THA
+thailand,A,within1,K1,37,False,matched_primary,complete,THA
+thailand,A,within1,K2,36,False,matched_primary,complete,THA
+thailand,A,within1,MAR,32,False,matched_primary,complete,THA
+thailand,A,within1,MEX,29,False,matched_primary,complete,THA
+thailand,A,within1,QAT,24,False,matched_primary,complete,THA
+thailand,A,within1,SAU,29,False,matched_primary,complete,THA
+thailand,A,within1,THA,34,False,matched_primary,complete,THA
+thailand,A,within1,UAE,28,False,matched_primary,complete,THA
+thailand,A,within1,USA,33,False,matched_primary,complete,THA
+thailand,B,within1,ALG,36,False,variant,complete,THA
+thailand,B,within1,AUS,26,False,variant,complete,THA
+thailand,B,within1,BRA,37,False,variant,complete,THA
+thailand,B,within1,BRB,34,False,variant,complete,THA
+thailand,B,within1,CHL,36,False,variant,complete,THA
+thailand,B,within1,CHN,29,False,variant,complete,THA
+thailand,B,within1,ECU,44,False,variant,complete,THA
+thailand,B,within1,IND,15,False,variant,complete,THA
+thailand,B,within1,J2,37,False,variant,complete,THA
+thailand,B,within1,JPN,34,False,variant,complete,THA
+thailand,B,within1,K1,37,False,variant,complete,THA
+thailand,B,within1,K2,36,False,variant,complete,THA
+thailand,B,within1,MAR,32,False,variant,complete,THA
+thailand,B,within1,MEX,29,False,variant,complete,THA
+thailand,B,within1,QAT,24,False,variant,complete,THA
+thailand,B,within1,SAU,29,False,variant,complete,THA
+thailand,B,within1,THA,34,False,variant,complete,THA
+thailand,B,within1,UAE,28,False,variant,complete,THA
+thailand,B,within1,USA,33,False,variant,complete,THA
+thailand,B,within1,ALG,36,False,matched_variant,complete,THA
+thailand,B,within1,AUS,26,False,matched_variant,complete,THA
+thailand,B,within1,BRA,37,False,matched_variant,complete,THA
+thailand,B,within1,BRB,34,False,matched_variant,complete,THA
+thailand,B,within1,CHL,36,False,matched_variant,complete,THA
+thailand,B,within1,CHN,29,False,matched_variant,complete,THA
+thailand,B,within1,ECU,44,False,matched_variant,complete,THA
+thailand,B,within1,IND,15,False,matched_variant,complete,THA
+thailand,B,within1,J2,37,False,matched_variant,complete,THA
+thailand,B,within1,JPN,34,False,matched_variant,complete,THA
+thailand,B,within1,K1,37,False,matched_variant,complete,THA
+thailand,B,within1,K2,36,False,matched_variant,complete,THA
+thailand,B,within1,MAR,32,False,matched_variant,complete,THA
+thailand,B,within1,MEX,29,False,matched_variant,complete,THA
+thailand,B,within1,QAT,24,False,matched_variant,complete,THA
+thailand,B,within1,SAU,29,False,matched_variant,complete,THA
+thailand,B,within1,THA,34,False,matched_variant,complete,THA
+thailand,B,within1,UAE,28,False,matched_variant,complete,THA
+thailand,B,within1,USA,33,False,matched_variant,complete,THA
+thailand,B,within1,ALG,36,False,matched_primary,complete,THA
+thailand,B,within1,AUS,26,False,matched_primary,complete,THA
+thailand,B,within1,BRA,37,False,matched_primary,complete,THA
+thailand,B,within1,BRB,34,False,matched_primary,complete,THA
+thailand,B,within1,CHL,36,False,matched_primary,complete,THA
+thailand,B,within1,CHN,29,False,matched_primary,complete,THA
+thailand,B,within1,ECU,44,False,matched_primary,complete,THA
+thailand,B,within1,IND,15,False,matched_primary,complete,THA
+thailand,B,within1,J2,37,False,matched_primary,complete,THA
+thailand,B,within1,JPN,34,False,matched_primary,complete,THA
+thailand,B,within1,K1,37,False,matched_primary,complete,THA
+thailand,B,within1,K2,36,False,matched_primary,complete,THA
+thailand,B,within1,MAR,32,False,matched_primary,complete,THA
+thailand,B,within1,MEX,29,False,matched_primary,complete,THA
+thailand,B,within1,QAT,24,False,matched_primary,complete,THA
+thailand,B,within1,SAU,29,False,matched_primary,complete,THA
+thailand,B,within1,THA,34,False,matched_primary,complete,THA
+thailand,B,within1,UAE,28,False,matched_primary,complete,THA
+thailand,B,within1,USA,33,False,matched_primary,complete,THA
+sangmu,A,within1,ALG,36,False,variant,complete,K1
+sangmu,A,within1,AUS,26,False,variant,complete,K1
+sangmu,A,within1,BRA,37,False,variant,complete,K1
+sangmu,A,within1,BRB,34,False,variant,complete,K1
+sangmu,A,within1,CHL,36,False,variant,complete,K1
+sangmu,A,within1,CHN,29,False,variant,complete,K1
+sangmu,A,within1,ECU,44,False,variant,complete,K1
+sangmu,A,within1,IND,15,False,variant,complete,K1
+sangmu,A,within1,J2,37,False,variant,complete,K1
+sangmu,A,within1,JPN,34,False,variant,complete,K1
+sangmu,A,within1,K1,37,False,variant,complete,K1
+sangmu,A,within1,K2,36,False,variant,complete,K1
+sangmu,A,within1,MAR,32,False,variant,complete,K1
+sangmu,A,within1,MEX,29,False,variant,complete,K1
+sangmu,A,within1,QAT,24,False,variant,complete,K1
+sangmu,A,within1,SAU,29,False,variant,complete,K1
+sangmu,A,within1,THA,34,False,variant,complete,K1
+sangmu,A,within1,UAE,28,False,variant,complete,K1
+sangmu,A,within1,USA,33,False,variant,complete,K1
+sangmu,A,within1,ALG,36,False,matched_variant,complete,K1
+sangmu,A,within1,AUS,26,False,matched_variant,complete,K1
+sangmu,A,within1,BRA,37,False,matched_variant,complete,K1
+sangmu,A,within1,BRB,34,False,matched_variant,complete,K1
+sangmu,A,within1,CHL,36,False,matched_variant,complete,K1
+sangmu,A,within1,CHN,29,False,matched_variant,complete,K1
+sangmu,A,within1,ECU,44,False,matched_variant,complete,K1
+sangmu,A,within1,IND,15,False,matched_variant,complete,K1
+sangmu,A,within1,J2,37,False,matched_variant,complete,K1
+sangmu,A,within1,JPN,34,False,matched_variant,complete,K1
+sangmu,A,within1,K1,37,False,matched_variant,complete,K1
+sangmu,A,within1,K2,36,False,matched_variant,complete,K1
+sangmu,A,within1,MAR,32,False,matched_variant,complete,K1
+sangmu,A,within1,MEX,29,False,matched_variant,complete,K1
+sangmu,A,within1,QAT,24,False,matched_variant,complete,K1
+sangmu,A,within1,SAU,29,False,matched_variant,complete,K1
+sangmu,A,within1,THA,34,False,matched_variant,complete,K1
+sangmu,A,within1,UAE,28,False,matched_variant,complete,K1
+sangmu,A,within1,USA,33,False,matched_variant,complete,K1
+sangmu,A,within1,ALG,36,False,matched_primary,complete,K1
+sangmu,A,within1,AUS,26,False,matched_primary,complete,K1
+sangmu,A,within1,BRA,37,False,matched_primary,complete,K1
+sangmu,A,within1,BRB,34,False,matched_primary,complete,K1
+sangmu,A,within1,CHL,36,False,matched_primary,complete,K1
+sangmu,A,within1,CHN,29,False,matched_primary,complete,K1
+sangmu,A,within1,ECU,44,False,matched_primary,complete,K1
+sangmu,A,within1,IND,15,False,matched_primary,complete,K1
+sangmu,A,within1,J2,37,False,matched_primary,complete,K1
+sangmu,A,within1,JPN,34,False,matched_primary,complete,K1
+sangmu,A,within1,K1,37,False,matched_primary,complete,K1
+sangmu,A,within1,K2,36,False,matched_primary,complete,K1
+sangmu,A,within1,MAR,32,False,matched_primary,complete,K1
+sangmu,A,within1,MEX,29,False,matched_primary,complete,K1
+sangmu,A,within1,QAT,24,False,matched_primary,complete,K1
+sangmu,A,within1,SAU,29,False,matched_primary,complete,K1
+sangmu,A,within1,THA,34,False,matched_primary,complete,K1
+sangmu,A,within1,UAE,28,False,matched_primary,complete,K1
+sangmu,A,within1,USA,33,False,matched_primary,complete,K1
+sangmu,B,within1,ALG,36,False,variant,complete,K1
+sangmu,B,within1,AUS,26,False,variant,complete,K1
+sangmu,B,within1,BRA,37,False,variant,complete,K1
+sangmu,B,within1,BRB,34,False,variant,complete,K1
+sangmu,B,within1,CHL,36,False,variant,complete,K1
+sangmu,B,within1,CHN,29,False,variant,complete,K1
+sangmu,B,within1,ECU,44,False,variant,complete,K1
+sangmu,B,within1,IND,15,False,variant,complete,K1
+sangmu,B,within1,J2,37,False,variant,complete,K1
+sangmu,B,within1,JPN,34,False,variant,complete,K1
+sangmu,B,within1,K1,37,False,variant,complete,K1
+sangmu,B,within1,K2,36,False,variant,complete,K1
+sangmu,B,within1,MAR,32,False,variant,complete,K1
+sangmu,B,within1,MEX,29,False,variant,complete,K1
+sangmu,B,within1,QAT,24,False,variant,complete,K1
+sangmu,B,within1,SAU,29,False,variant,complete,K1
+sangmu,B,within1,THA,34,False,variant,complete,K1
+sangmu,B,within1,UAE,28,False,variant,complete,K1
+sangmu,B,within1,USA,33,False,variant,complete,K1
+sangmu,B,within1,ALG,36,False,matched_variant,complete,K1
+sangmu,B,within1,AUS,26,False,matched_variant,complete,K1
+sangmu,B,within1,BRA,37,False,matched_variant,complete,K1
+sangmu,B,within1,BRB,34,False,matched_variant,complete,K1
+sangmu,B,within1,CHL,36,False,matched_variant,complete,K1
+sangmu,B,within1,CHN,29,False,matched_variant,complete,K1
+sangmu,B,within1,ECU,44,False,matched_variant,complete,K1
+sangmu,B,within1,IND,15,False,matched_variant,complete,K1
+sangmu,B,within1,J2,37,False,matched_variant,complete,K1
+sangmu,B,within1,JPN,34,False,matched_variant,complete,K1
+sangmu,B,within1,K1,37,False,matched_variant,complete,K1
+sangmu,B,within1,K2,36,False,matched_variant,complete,K1
+sangmu,B,within1,MAR,32,False,matched_variant,complete,K1
+sangmu,B,within1,MEX,29,False,matched_variant,complete,K1
+sangmu,B,within1,QAT,24,False,matched_variant,complete,K1
+sangmu,B,within1,SAU,29,False,matched_variant,complete,K1
+sangmu,B,within1,THA,34,False,matched_variant,complete,K1
+sangmu,B,within1,UAE,28,False,matched_variant,complete,K1
+sangmu,B,within1,USA,33,False,matched_variant,complete,K1
+sangmu,B,within1,ALG,36,False,matched_primary,complete,K1
+sangmu,B,within1,AUS,26,False,matched_primary,complete,K1
+sangmu,B,within1,BRA,37,False,matched_primary,complete,K1
+sangmu,B,within1,BRB,34,False,matched_primary,complete,K1
+sangmu,B,within1,CHL,36,False,matched_primary,complete,K1
+sangmu,B,within1,CHN,29,False,matched_primary,complete,K1
+sangmu,B,within1,ECU,44,False,matched_primary,complete,K1
+sangmu,B,within1,IND,15,False,matched_primary,complete,K1
+sangmu,B,within1,J2,37,False,matched_primary,complete,K1
+sangmu,B,within1,JPN,34,False,matched_primary,complete,K1
+sangmu,B,within1,K1,37,False,matched_primary,complete,K1
+sangmu,B,within1,K2,36,False,matched_primary,complete,K1
+sangmu,B,within1,MAR,32,False,matched_primary,complete,K1
+sangmu,B,within1,MEX,29,False,matched_primary,complete,K1
+sangmu,B,within1,QAT,24,False,matched_primary,complete,K1
+sangmu,B,within1,SAU,29,False,matched_primary,complete,K1
+sangmu,B,within1,THA,34,False,matched_primary,complete,K1
+sangmu,B,within1,UAE,28,False,matched_primary,complete,K1
+sangmu,B,within1,USA,33,False,matched_primary,complete,K1

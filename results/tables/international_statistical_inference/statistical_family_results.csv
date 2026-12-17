@@ -1,0 +1,33 @@
+member,family,metric,p_value,adjusted_p,family_size,correction
+A,log_loss_match_weighted_A B,log_loss,0.0165983401659834,0.0165983401659834,2.0,Holm
+A,log_loss_equal_competition_A B,log_loss,0.012798720127987202,0.012798720127987202,2.0,Holm
+A,rps_match_weighted_A B,rps,0.0821917808219178,0.0821917808219178,2.0,Holm
+A,rps_equal_competition_A B,rps,0.0796920307969203,0.0796920307969203,2.0,Holm
+B,log_loss_match_weighted_A B,log_loss,9.999000099990002e-05,0.00019998000199980003,2.0,Holm
+B,log_loss_equal_competition_A B,log_loss,0.00019998000199980003,0.00039996000399960006,2.0,Holm
+B,rps_match_weighted_A B,rps,9.999000099990002e-05,0.00019998000199980003,2.0,Holm
+B,rps_equal_competition_A B,rps,0.00029997000299970003,0.0005999400059994001,2.0,Holm
+H1,log_loss_Pearson_H1,log_loss,0.997060029399706,0.997060029399706,1.0,none
+H1,log_loss_Spearman_H1 H2 H3 H4 H5 H6,log_loss,0.8538414615853841,1.0,6.0,Holm
+H2,log_loss_Pearson_H2 H3 H4 H5 H6,log_loss,0.9632503674963251,1.0,5.0,Holm
+H2,log_loss_Spearman_H1 H2 H3 H4 H5 H6,log_loss,0.9910400895991041,1.0,6.0,Holm
+H3,log_loss_Pearson_H2 H3 H4 H5 H6,log_loss,0.6572334276657233,1.0,5.0,Holm
+H3,log_loss_Spearman_H1 H2 H3 H4 H5 H6,log_loss,0.5549744502554974,1.0,6.0,Holm
+H4,log_loss_Pearson_H2 H3 H4 H5 H6,log_loss,0.7979720202797972,1.0,5.0,Holm
+H4,log_loss_Spearman_H1 H2 H3 H4 H5 H6,log_loss,0.4883651163488365,1.0,6.0,Holm
+H1,rps_Pearson_H1 H2 H3 H4 H5 H6,rps,0.7090729092709073,1.0,6.0,Holm
+H1,rps_Spearman_H1 H2 H3 H4 H5 H6,rps,0.8357816421835782,1.0,6.0,Holm
+H2,rps_Pearson_H1 H2 H3 H4 H5 H6,rps,0.6431935680643194,1.0,6.0,Holm
+H2,rps_Spearman_H1 H2 H3 H4 H5 H6,rps,1.0,1.0,6.0,Holm
+H3,rps_Pearson_H1 H2 H3 H4 H5 H6,rps,0.38454615453845464,1.0,6.0,Holm
+H3,rps_Spearman_H1 H2 H3 H4 H5 H6,rps,0.6017339826601734,1.0,6.0,Holm
+H4,rps_Pearson_H1 H2 H3 H4 H5 H6,rps,0.5895541044589554,1.0,6.0,Holm
+H4,rps_Spearman_H1 H2 H3 H4 H5 H6,rps,0.4903650963490365,1.0,6.0,Holm
+H5,log_loss_Pearson_H2 H3 H4 H5 H6,log_loss,0.3806961930380696,1.0,5.0,Holm
+H5,log_loss_Spearman_H1 H2 H3 H4 H5 H6,log_loss,0.5872541274587254,1.0,6.0,Holm
+H6,log_loss_Pearson_H2 H3 H4 H5 H6,log_loss,0.46606533934660654,1.0,5.0,Holm
+H6,log_loss_Spearman_H1 H2 H3 H4 H5 H6,log_loss,0.7086129138708613,1.0,6.0,Holm
+H5,rps_Pearson_H1 H2 H3 H4 H5 H6,rps,0.34048659513404866,1.0,6.0,Holm
+H5,rps_Spearman_H1 H2 H3 H4 H5 H6,rps,0.5375546244537555,1.0,6.0,Holm
+H6,rps_Pearson_H1 H2 H3 H4 H5 H6,rps,0.45494545054549457,1.0,6.0,Holm
+H6,rps_Spearman_H1 H2 H3 H4 H5 H6,rps,0.6975330246697533,1.0,6.0,Holm

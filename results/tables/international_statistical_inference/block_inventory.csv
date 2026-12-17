@@ -1,0 +1,1972 @@
+variant,omitted,comparison,method,league,occupied,sparse
+primary,,A,within1,ALG,36,False
+primary,,A,within1,AUS,26,False
+primary,,A,within1,BRA,37,False
+primary,,A,within1,BRB,34,False
+primary,,A,within1,CHL,36,False
+primary,,A,within1,CHN,29,False
+primary,,A,within1,ECU,44,False
+primary,,A,within1,IND,15,False
+primary,,A,within1,J2,37,False
+primary,,A,within1,JPN,34,False
+primary,,A,within1,K1,37,False
+primary,,A,within1,K2,36,False
+primary,,A,within1,MAR,32,False
+primary,,A,within1,MEX,29,False
+primary,,A,within1,QAT,24,False
+primary,,A,within1,SAU,29,False
+primary,,A,within1,THA,34,False
+primary,,A,within1,UAE,28,False
+primary,,A,within1,USA,33,False
+primary,,B,within1,ALG,36,False
+primary,,B,within1,AUS,26,False
+primary,,B,within1,BRA,37,False
+primary,,B,within1,BRB,34,False
+primary,,B,within1,CHL,36,False
+primary,,B,within1,CHN,29,False
+primary,,B,within1,ECU,44,False
+primary,,B,within1,IND,15,False
+primary,,B,within1,J2,37,False
+primary,,B,within1,JPN,34,False
+primary,,B,within1,K1,37,False
+primary,,B,within1,K2,36,False
+primary,,B,within1,MAR,32,False
+primary,,B,within1,MEX,29,False
+primary,,B,within1,QAT,24,False
+primary,,B,within1,SAU,29,False
+primary,,B,within1,THA,34,False
+primary,,B,within1,UAE,28,False
+primary,,B,within1,USA,33,False
+context_test,,A,within1,ALG,36,False
+context_test,,A,within1,AUS,26,False
+context_test,,A,within1,BRA,37,False
+context_test,,A,within1,BRB,34,False
+context_test,,A,within1,CHL,36,False
+context_test,,A,within1,CHN,29,False
+context_test,,A,within1,ECU,44,False
+context_test,,A,within1,IND,15,False
+context_test,,A,within1,J2,37,False
+context_test,,A,within1,JPN,34,False
+context_test,,A,within1,K1,37,False
+context_test,,A,within1,K2,36,False
+context_test,,A,within1,MAR,32,False
+context_test,,A,within1,MEX,29,False
+context_test,,A,within1,QAT,24,False
+context_test,,A,within1,SAU,29,False
+context_test,,A,within1,THA,34,False
+context_test,,A,within1,UAE,28,False
+context_test,,A,within1,USA,33,False
+context_test,,B,within1,ALG,36,False
+context_test,,B,within1,AUS,26,False
+context_test,,B,within1,BRA,37,False
+context_test,,B,within1,BRB,34,False
+context_test,,B,within1,CHL,36,False
+context_test,,B,within1,CHN,29,False
+context_test,,B,within1,ECU,44,False
+context_test,,B,within1,IND,15,False
+context_test,,B,within1,J2,37,False
+context_test,,B,within1,JPN,34,False
+context_test,,B,within1,K1,37,False
+context_test,,B,within1,K2,36,False
+context_test,,B,within1,MAR,32,False
+context_test,,B,within1,MEX,29,False
+context_test,,B,within1,QAT,24,False
+context_test,,B,within1,SAU,29,False
+context_test,,B,within1,THA,34,False
+context_test,,B,within1,UAE,28,False
+context_test,,B,within1,USA,33,False
+coverage,,A,within1,ALG,36,False
+coverage,,A,within1,AUS,26,False
+coverage,,A,within1,BRA,37,False
+coverage,,A,within1,BRB,34,False
+coverage,,A,within1,CHL,36,False
+coverage,,A,within1,CHN,29,False
+coverage,,A,within1,ECU,44,False
+coverage,,A,within1,J2,37,False
+coverage,,A,within1,JPN,34,False
+coverage,,A,within1,K1,37,False
+coverage,,A,within1,MAR,32,False
+coverage,,A,within1,MEX,29,False
+coverage,,A,within1,QAT,24,False
+coverage,,A,within1,SAU,29,False
+coverage,,A,within1,THA,34,False
+coverage,,A,within1,UAE,28,False
+coverage,,A,within1,USA,33,False
+coverage,,B,within1,ALG,36,False
+coverage,,B,within1,AUS,26,False
+coverage,,B,within1,BRA,37,False
+coverage,,B,within1,BRB,34,False
+coverage,,B,within1,CHL,36,False
+coverage,,B,within1,CHN,29,False
+coverage,,B,within1,ECU,44,False
+coverage,,B,within1,J2,37,False
+coverage,,B,within1,JPN,34,False
+coverage,,B,within1,K1,37,False
+coverage,,B,within1,MAR,32,False
+coverage,,B,within1,MEX,29,False
+coverage,,B,within1,QAT,24,False
+coverage,,B,within1,SAU,29,False
+coverage,,B,within1,THA,34,False
+coverage,,B,within1,UAE,28,False
+coverage,,B,within1,USA,33,False
+equal,,A,within1,ALG,36,False
+equal,,A,within1,AUS,26,False
+equal,,A,within1,BRA,37,False
+equal,,A,within1,BRB,34,False
+equal,,A,within1,CHL,36,False
+equal,,A,within1,CHN,29,False
+equal,,A,within1,ECU,44,False
+equal,,A,within1,IND,15,False
+equal,,A,within1,J2,37,False
+equal,,A,within1,JPN,34,False
+equal,,A,within1,K1,37,False
+equal,,A,within1,K2,36,False
+equal,,A,within1,MAR,32,False
+equal,,A,within1,MEX,29,False
+equal,,A,within1,QAT,24,False
+equal,,A,within1,SAU,29,False
+equal,,A,within1,THA,34,False
+equal,,A,within1,UAE,28,False
+equal,,A,within1,USA,33,False
+equal,,B,within1,ALG,36,False
+equal,,B,within1,AUS,26,False
+equal,,B,within1,BRA,37,False
+equal,,B,within1,BRB,34,False
+equal,,B,within1,CHL,36,False
+equal,,B,within1,CHN,29,False
+equal,,B,within1,ECU,44,False
+equal,,B,within1,IND,15,False
+equal,,B,within1,J2,37,False
+equal,,B,within1,JPN,34,False
+equal,,B,within1,K1,37,False
+equal,,B,within1,K2,36,False
+equal,,B,within1,MAR,32,False
+equal,,B,within1,MEX,29,False
+equal,,B,within1,QAT,24,False
+equal,,B,within1,SAU,29,False
+equal,,B,within1,THA,34,False
+equal,,B,within1,UAE,28,False
+equal,,B,within1,USA,33,False
+groups_test,,A,within1,ALG,36,False
+groups_test,,A,within1,AUS,26,False
+groups_test,,A,within1,BRA,37,False
+groups_test,,A,within1,BRB,34,False
+groups_test,,A,within1,CHL,36,False
+groups_test,,A,within1,CHN,29,False
+groups_test,,A,within1,ECU,33,False
+groups_test,,A,within1,IND,15,False
+groups_test,,A,within1,J2,37,False
+groups_test,,A,within1,JPN,34,False
+groups_test,,A,within1,K1,32,False
+groups_test,,A,within1,K2,36,False
+groups_test,,A,within1,MAR,32,False
+groups_test,,A,within1,MEX,29,False
+groups_test,,A,within1,QAT,24,False
+groups_test,,A,within1,SAU,29,False
+groups_test,,A,within1,THA,34,False
+groups_test,,A,within1,UAE,28,False
+groups_test,,A,within1,USA,33,False
+groups_test,,B,within1,ALG,36,False
+groups_test,,B,within1,AUS,26,False
+groups_test,,B,within1,BRA,37,False
+groups_test,,B,within1,BRB,34,False
+groups_test,,B,within1,CHL,36,False
+groups_test,,B,within1,CHN,29,False
+groups_test,,B,within1,ECU,33,False
+groups_test,,B,within1,IND,15,False
+groups_test,,B,within1,J2,37,False
+groups_test,,B,within1,JPN,34,False
+groups_test,,B,within1,K1,32,False
+groups_test,,B,within1,K2,36,False
+groups_test,,B,within1,MAR,32,False
+groups_test,,B,within1,MEX,29,False
+groups_test,,B,within1,QAT,24,False
+groups_test,,B,within1,SAU,29,False
+groups_test,,B,within1,THA,34,False
+groups_test,,B,within1,UAE,28,False
+groups_test,,B,within1,USA,33,False
+india,,A,within1,ALG,36,False
+india,,A,within1,AUS,26,False
+india,,A,within1,BRA,37,False
+india,,A,within1,BRB,34,False
+india,,A,within1,CHL,36,False
+india,,A,within1,CHN,29,False
+india,,A,within1,ECU,44,False
+india,,A,within1,J2,37,False
+india,,A,within1,JPN,34,False
+india,,A,within1,K1,37,False
+india,,A,within1,K2,36,False
+india,,A,within1,MAR,32,False
+india,,A,within1,MEX,29,False
+india,,A,within1,QAT,24,False
+india,,A,within1,SAU,29,False
+india,,A,within1,THA,34,False
+india,,A,within1,UAE,28,False
+india,,A,within1,USA,33,False
+india,,B,within1,ALG,36,False
+india,,B,within1,AUS,26,False
+india,,B,within1,BRA,37,False
+india,,B,within1,BRB,34,False
+india,,B,within1,CHL,36,False
+india,,B,within1,CHN,29,False
+india,,B,within1,ECU,44,False
+india,,B,within1,J2,37,False
+india,,B,within1,JPN,34,False
+india,,B,within1,K1,37,False
+india,,B,within1,K2,36,False
+india,,B,within1,MAR,32,False
+india,,B,within1,MEX,29,False
+india,,B,within1,QAT,24,False
+india,,B,within1,SAU,29,False
+india,,B,within1,THA,34,False
+india,,B,within1,UAE,28,False
+india,,B,within1,USA,33,False
+jurisdiction,Algeria,A,within1,AUS,26,False
+jurisdiction,Algeria,A,within1,BRA,37,False
+jurisdiction,Algeria,A,within1,BRB,34,False
+jurisdiction,Algeria,A,within1,CHL,36,False
+jurisdiction,Algeria,A,within1,CHN,29,False
+jurisdiction,Algeria,A,within1,ECU,44,False
+jurisdiction,Algeria,A,within1,IND,15,False
+jurisdiction,Algeria,A,within1,J2,37,False
+jurisdiction,Algeria,A,within1,JPN,34,False
+jurisdiction,Algeria,A,within1,K1,37,False
+jurisdiction,Algeria,A,within1,K2,36,False
+jurisdiction,Algeria,A,within1,MAR,32,False
+jurisdiction,Algeria,A,within1,MEX,29,False
+jurisdiction,Algeria,A,within1,QAT,24,False
+jurisdiction,Algeria,A,within1,SAU,29,False
+jurisdiction,Algeria,A,within1,THA,34,False
+jurisdiction,Algeria,A,within1,UAE,28,False
+jurisdiction,Algeria,A,within1,USA,33,False
+jurisdiction,Algeria,B,within1,AUS,26,False
+jurisdiction,Algeria,B,within1,BRA,37,False
+jurisdiction,Algeria,B,within1,BRB,34,False
+jurisdiction,Algeria,B,within1,CHL,36,False
+jurisdiction,Algeria,B,within1,CHN,29,False
+jurisdiction,Algeria,B,within1,ECU,44,False
+jurisdiction,Algeria,B,within1,IND,15,False
+jurisdiction,Algeria,B,within1,J2,37,False
+jurisdiction,Algeria,B,within1,JPN,34,False
+jurisdiction,Algeria,B,within1,K1,37,False
+jurisdiction,Algeria,B,within1,K2,36,False
+jurisdiction,Algeria,B,within1,MAR,32,False
+jurisdiction,Algeria,B,within1,MEX,29,False
+jurisdiction,Algeria,B,within1,QAT,24,False
+jurisdiction,Algeria,B,within1,SAU,29,False
+jurisdiction,Algeria,B,within1,THA,34,False
+jurisdiction,Algeria,B,within1,UAE,28,False
+jurisdiction,Algeria,B,within1,USA,33,False
+jurisdiction,Australia and New Zealand,A,within1,ALG,36,False
+jurisdiction,Australia and New Zealand,A,within1,BRA,37,False
+jurisdiction,Australia and New Zealand,A,within1,BRB,34,False
+jurisdiction,Australia and New Zealand,A,within1,CHL,36,False
+jurisdiction,Australia and New Zealand,A,within1,CHN,29,False
+jurisdiction,Australia and New Zealand,A,within1,ECU,44,False
+jurisdiction,Australia and New Zealand,A,within1,IND,15,False
+jurisdiction,Australia and New Zealand,A,within1,J2,37,False
+jurisdiction,Australia and New Zealand,A,within1,JPN,34,False
+jurisdiction,Australia and New Zealand,A,within1,K1,37,False
+jurisdiction,Australia and New Zealand,A,within1,K2,36,False
+jurisdiction,Australia and New Zealand,A,within1,MAR,32,False
+jurisdiction,Australia and New Zealand,A,within1,MEX,29,False
+jurisdiction,Australia and New Zealand,A,within1,QAT,24,False
+jurisdiction,Australia and New Zealand,A,within1,SAU,29,False
+jurisdiction,Australia and New Zealand,A,within1,THA,34,False
+jurisdiction,Australia and New Zealand,A,within1,UAE,28,False
+jurisdiction,Australia and New Zealand,A,within1,USA,33,False
+jurisdiction,Australia and New Zealand,B,within1,ALG,36,False
+jurisdiction,Australia and New Zealand,B,within1,BRA,37,False
+jurisdiction,Australia and New Zealand,B,within1,BRB,34,False
+jurisdiction,Australia and New Zealand,B,within1,CHL,36,False
+jurisdiction,Australia and New Zealand,B,within1,CHN,29,False
+jurisdiction,Australia and New Zealand,B,within1,ECU,44,False
+jurisdiction,Australia and New Zealand,B,within1,IND,15,False
+jurisdiction,Australia and New Zealand,B,within1,J2,37,False
+jurisdiction,Australia and New Zealand,B,within1,JPN,34,False
+jurisdiction,Australia and New Zealand,B,within1,K1,37,False
+jurisdiction,Australia and New Zealand,B,within1,K2,36,False
+jurisdiction,Australia and New Zealand,B,within1,MAR,32,False
+jurisdiction,Australia and New Zealand,B,within1,MEX,29,False
+jurisdiction,Australia and New Zealand,B,within1,QAT,24,False
+jurisdiction,Australia and New Zealand,B,within1,SAU,29,False
+jurisdiction,Australia and New Zealand,B,within1,THA,34,False
+jurisdiction,Australia and New Zealand,B,within1,UAE,28,False
+jurisdiction,Australia and New Zealand,B,within1,USA,33,False
+jurisdiction,Brazil,A,within1,ALG,36,False
+jurisdiction,Brazil,A,within1,AUS,26,False
+jurisdiction,Brazil,A,within1,CHL,36,False
+jurisdiction,Brazil,A,within1,CHN,29,False
+jurisdiction,Brazil,A,within1,ECU,44,False
+jurisdiction,Brazil,A,within1,IND,15,False
+jurisdiction,Brazil,A,within1,J2,37,False
+jurisdiction,Brazil,A,within1,JPN,34,False
+jurisdiction,Brazil,A,within1,K1,37,False
+jurisdiction,Brazil,A,within1,K2,36,False
+jurisdiction,Brazil,A,within1,MAR,32,False
+jurisdiction,Brazil,A,within1,MEX,29,False
+jurisdiction,Brazil,A,within1,QAT,24,False
+jurisdiction,Brazil,A,within1,SAU,29,False
+jurisdiction,Brazil,A,within1,THA,34,False
+jurisdiction,Brazil,A,within1,UAE,28,False
+jurisdiction,Brazil,A,within1,USA,33,False
+jurisdiction,Brazil,B,within1,ALG,36,False
+jurisdiction,Brazil,B,within1,AUS,26,False
+jurisdiction,Brazil,B,within1,CHL,36,False
+jurisdiction,Brazil,B,within1,CHN,29,False
+jurisdiction,Brazil,B,within1,ECU,44,False
+jurisdiction,Brazil,B,within1,IND,15,False
+jurisdiction,Brazil,B,within1,J2,37,False
+jurisdiction,Brazil,B,within1,JPN,34,False
+jurisdiction,Brazil,B,within1,K1,37,False
+jurisdiction,Brazil,B,within1,K2,36,False
+jurisdiction,Brazil,B,within1,MAR,32,False
+jurisdiction,Brazil,B,within1,MEX,29,False
+jurisdiction,Brazil,B,within1,QAT,24,False
+jurisdiction,Brazil,B,within1,SAU,29,False
+jurisdiction,Brazil,B,within1,THA,34,False
+jurisdiction,Brazil,B,within1,UAE,28,False
+jurisdiction,Brazil,B,within1,USA,33,False
+jurisdiction,Chile,A,within1,ALG,36,False
+jurisdiction,Chile,A,within1,AUS,26,False
+jurisdiction,Chile,A,within1,BRA,37,False
+jurisdiction,Chile,A,within1,BRB,34,False
+jurisdiction,Chile,A,within1,CHN,29,False
+jurisdiction,Chile,A,within1,ECU,44,False
+jurisdiction,Chile,A,within1,IND,15,False
+jurisdiction,Chile,A,within1,J2,37,False
+jurisdiction,Chile,A,within1,JPN,34,False
+jurisdiction,Chile,A,within1,K1,37,False
+jurisdiction,Chile,A,within1,K2,36,False
+jurisdiction,Chile,A,within1,MAR,32,False
+jurisdiction,Chile,A,within1,MEX,29,False
+jurisdiction,Chile,A,within1,QAT,24,False
+jurisdiction,Chile,A,within1,SAU,29,False
+jurisdiction,Chile,A,within1,THA,34,False
+jurisdiction,Chile,A,within1,UAE,28,False
+jurisdiction,Chile,A,within1,USA,33,False
+jurisdiction,Chile,B,within1,ALG,36,False
+jurisdiction,Chile,B,within1,AUS,26,False
+jurisdiction,Chile,B,within1,BRA,37,False
+jurisdiction,Chile,B,within1,BRB,34,False
+jurisdiction,Chile,B,within1,CHN,29,False
+jurisdiction,Chile,B,within1,ECU,44,False
+jurisdiction,Chile,B,within1,IND,15,False
+jurisdiction,Chile,B,within1,J2,37,False
+jurisdiction,Chile,B,within1,JPN,34,False
+jurisdiction,Chile,B,within1,K1,37,False
+jurisdiction,Chile,B,within1,K2,36,False
+jurisdiction,Chile,B,within1,MAR,32,False
+jurisdiction,Chile,B,within1,MEX,29,False
+jurisdiction,Chile,B,within1,QAT,24,False
+jurisdiction,Chile,B,within1,SAU,29,False
+jurisdiction,Chile,B,within1,THA,34,False
+jurisdiction,Chile,B,within1,UAE,28,False
+jurisdiction,Chile,B,within1,USA,33,False
+jurisdiction,China,A,within1,ALG,36,False
+jurisdiction,China,A,within1,AUS,26,False
+jurisdiction,China,A,within1,BRA,37,False
+jurisdiction,China,A,within1,BRB,34,False
+jurisdiction,China,A,within1,CHL,36,False
+jurisdiction,China,A,within1,ECU,44,False
+jurisdiction,China,A,within1,IND,15,False
+jurisdiction,China,A,within1,J2,37,False
+jurisdiction,China,A,within1,JPN,34,False
+jurisdiction,China,A,within1,K1,37,False
+jurisdiction,China,A,within1,K2,36,False
+jurisdiction,China,A,within1,MAR,32,False
+jurisdiction,China,A,within1,MEX,29,False
+jurisdiction,China,A,within1,QAT,24,False
+jurisdiction,China,A,within1,SAU,29,False
+jurisdiction,China,A,within1,THA,34,False
+jurisdiction,China,A,within1,UAE,28,False
+jurisdiction,China,A,within1,USA,33,False
+jurisdiction,China,B,within1,ALG,36,False
+jurisdiction,China,B,within1,AUS,26,False
+jurisdiction,China,B,within1,BRA,37,False
+jurisdiction,China,B,within1,BRB,34,False
+jurisdiction,China,B,within1,CHL,36,False
+jurisdiction,China,B,within1,ECU,44,False
+jurisdiction,China,B,within1,IND,15,False
+jurisdiction,China,B,within1,J2,37,False
+jurisdiction,China,B,within1,JPN,34,False
+jurisdiction,China,B,within1,K1,37,False
+jurisdiction,China,B,within1,K2,36,False
+jurisdiction,China,B,within1,MAR,32,False
+jurisdiction,China,B,within1,MEX,29,False
+jurisdiction,China,B,within1,QAT,24,False
+jurisdiction,China,B,within1,SAU,29,False
+jurisdiction,China,B,within1,THA,34,False
+jurisdiction,China,B,within1,UAE,28,False
+jurisdiction,China,B,within1,USA,33,False
+jurisdiction,Ecuador,A,within1,ALG,36,False
+jurisdiction,Ecuador,A,within1,AUS,26,False
+jurisdiction,Ecuador,A,within1,BRA,37,False
+jurisdiction,Ecuador,A,within1,BRB,34,False
+jurisdiction,Ecuador,A,within1,CHL,36,False
+jurisdiction,Ecuador,A,within1,CHN,29,False
+jurisdiction,Ecuador,A,within1,IND,15,False
+jurisdiction,Ecuador,A,within1,J2,37,False
+jurisdiction,Ecuador,A,within1,JPN,34,False
+jurisdiction,Ecuador,A,within1,K1,37,False
+jurisdiction,Ecuador,A,within1,K2,36,False
+jurisdiction,Ecuador,A,within1,MAR,32,False
+jurisdiction,Ecuador,A,within1,MEX,29,False
+jurisdiction,Ecuador,A,within1,QAT,24,False
+jurisdiction,Ecuador,A,within1,SAU,29,False
+jurisdiction,Ecuador,A,within1,THA,34,False
+jurisdiction,Ecuador,A,within1,UAE,28,False
+jurisdiction,Ecuador,A,within1,USA,33,False
+jurisdiction,Ecuador,B,within1,ALG,36,False
+jurisdiction,Ecuador,B,within1,AUS,26,False
+jurisdiction,Ecuador,B,within1,BRA,37,False
+jurisdiction,Ecuador,B,within1,BRB,34,False
+jurisdiction,Ecuador,B,within1,CHL,36,False
+jurisdiction,Ecuador,B,within1,CHN,29,False
+jurisdiction,Ecuador,B,within1,IND,15,False
+jurisdiction,Ecuador,B,within1,J2,37,False
+jurisdiction,Ecuador,B,within1,JPN,34,False
+jurisdiction,Ecuador,B,within1,K1,37,False
+jurisdiction,Ecuador,B,within1,K2,36,False
+jurisdiction,Ecuador,B,within1,MAR,32,False
+jurisdiction,Ecuador,B,within1,MEX,29,False
+jurisdiction,Ecuador,B,within1,QAT,24,False
+jurisdiction,Ecuador,B,within1,SAU,29,False
+jurisdiction,Ecuador,B,within1,THA,34,False
+jurisdiction,Ecuador,B,within1,UAE,28,False
+jurisdiction,Ecuador,B,within1,USA,33,False
+jurisdiction,India,A,within1,ALG,36,False
+jurisdiction,India,A,within1,AUS,26,False
+jurisdiction,India,A,within1,BRA,37,False
+jurisdiction,India,A,within1,BRB,34,False
+jurisdiction,India,A,within1,CHL,36,False
+jurisdiction,India,A,within1,CHN,29,False
+jurisdiction,India,A,within1,ECU,44,False
+jurisdiction,India,A,within1,J2,37,False
+jurisdiction,India,A,within1,JPN,34,False
+jurisdiction,India,A,within1,K1,37,False
+jurisdiction,India,A,within1,K2,36,False
+jurisdiction,India,A,within1,MAR,32,False
+jurisdiction,India,A,within1,MEX,29,False
+jurisdiction,India,A,within1,QAT,24,False
+jurisdiction,India,A,within1,SAU,29,False
+jurisdiction,India,A,within1,THA,34,False
+jurisdiction,India,A,within1,UAE,28,False
+jurisdiction,India,A,within1,USA,33,False
+jurisdiction,India,B,within1,ALG,36,False
+jurisdiction,India,B,within1,AUS,26,False
+jurisdiction,India,B,within1,BRA,37,False
+jurisdiction,India,B,within1,BRB,34,False
+jurisdiction,India,B,within1,CHL,36,False
+jurisdiction,India,B,within1,CHN,29,False
+jurisdiction,India,B,within1,ECU,44,False
+jurisdiction,India,B,within1,J2,37,False
+jurisdiction,India,B,within1,JPN,34,False
+jurisdiction,India,B,within1,K1,37,False
+jurisdiction,India,B,within1,K2,36,False
+jurisdiction,India,B,within1,MAR,32,False
+jurisdiction,India,B,within1,MEX,29,False
+jurisdiction,India,B,within1,QAT,24,False
+jurisdiction,India,B,within1,SAU,29,False
+jurisdiction,India,B,within1,THA,34,False
+jurisdiction,India,B,within1,UAE,28,False
+jurisdiction,India,B,within1,USA,33,False
+jurisdiction,Japan,A,within1,ALG,36,False
+jurisdiction,Japan,A,within1,AUS,26,False
+jurisdiction,Japan,A,within1,BRA,37,False
+jurisdiction,Japan,A,within1,BRB,34,False
+jurisdiction,Japan,A,within1,CHL,36,False
+jurisdiction,Japan,A,within1,CHN,29,False
+jurisdiction,Japan,A,within1,ECU,44,False
+jurisdiction,Japan,A,within1,IND,15,False
+jurisdiction,Japan,A,within1,K1,37,False
+jurisdiction,Japan,A,within1,K2,36,False
+jurisdiction,Japan,A,within1,MAR,32,False
+jurisdiction,Japan,A,within1,MEX,29,False
+jurisdiction,Japan,A,within1,QAT,24,False
+jurisdiction,Japan,A,within1,SAU,29,False
+jurisdiction,Japan,A,within1,THA,34,False
+jurisdiction,Japan,A,within1,UAE,28,False
+jurisdiction,Japan,A,within1,USA,33,False
+jurisdiction,Japan,B,within1,ALG,36,False
+jurisdiction,Japan,B,within1,AUS,26,False
+jurisdiction,Japan,B,within1,BRA,37,False
+jurisdiction,Japan,B,within1,BRB,34,False
+jurisdiction,Japan,B,within1,CHL,36,False
+jurisdiction,Japan,B,within1,CHN,29,False
+jurisdiction,Japan,B,within1,ECU,44,False
+jurisdiction,Japan,B,within1,IND,15,False
+jurisdiction,Japan,B,within1,K1,37,False
+jurisdiction,Japan,B,within1,K2,36,False
+jurisdiction,Japan,B,within1,MAR,32,False
+jurisdiction,Japan,B,within1,MEX,29,False
+jurisdiction,Japan,B,within1,QAT,24,False
+jurisdiction,Japan,B,within1,SAU,29,False
+jurisdiction,Japan,B,within1,THA,34,False
+jurisdiction,Japan,B,within1,UAE,28,False
+jurisdiction,Japan,B,within1,USA,33,False
+jurisdiction,Mexico,A,within1,ALG,36,False
+jurisdiction,Mexico,A,within1,AUS,26,False
+jurisdiction,Mexico,A,within1,BRA,37,False
+jurisdiction,Mexico,A,within1,BRB,34,False
+jurisdiction,Mexico,A,within1,CHL,36,False
+jurisdiction,Mexico,A,within1,CHN,29,False
+jurisdiction,Mexico,A,within1,ECU,44,False
+jurisdiction,Mexico,A,within1,IND,15,False
+jurisdiction,Mexico,A,within1,J2,37,False
+jurisdiction,Mexico,A,within1,JPN,34,False
+jurisdiction,Mexico,A,within1,K1,37,False
+jurisdiction,Mexico,A,within1,K2,36,False
+jurisdiction,Mexico,A,within1,MAR,32,False
+jurisdiction,Mexico,A,within1,QAT,24,False
+jurisdiction,Mexico,A,within1,SAU,29,False
+jurisdiction,Mexico,A,within1,THA,34,False
+jurisdiction,Mexico,A,within1,UAE,28,False
+jurisdiction,Mexico,A,within1,USA,33,False
+jurisdiction,Mexico,B,within1,ALG,36,False
+jurisdiction,Mexico,B,within1,AUS,26,False
+jurisdiction,Mexico,B,within1,BRA,37,False
+jurisdiction,Mexico,B,within1,BRB,34,False
+jurisdiction,Mexico,B,within1,CHL,36,False
+jurisdiction,Mexico,B,within1,CHN,29,False
+jurisdiction,Mexico,B,within1,ECU,44,False
+jurisdiction,Mexico,B,within1,IND,15,False
+jurisdiction,Mexico,B,within1,J2,37,False
+jurisdiction,Mexico,B,within1,JPN,34,False
+jurisdiction,Mexico,B,within1,K1,37,False
+jurisdiction,Mexico,B,within1,K2,36,False
+jurisdiction,Mexico,B,within1,MAR,32,False
+jurisdiction,Mexico,B,within1,QAT,24,False
+jurisdiction,Mexico,B,within1,SAU,29,False
+jurisdiction,Mexico,B,within1,THA,34,False
+jurisdiction,Mexico,B,within1,UAE,28,False
+jurisdiction,Mexico,B,within1,USA,33,False
+jurisdiction,Morocco,A,within1,ALG,36,False
+jurisdiction,Morocco,A,within1,AUS,26,False
+jurisdiction,Morocco,A,within1,BRA,37,False
+jurisdiction,Morocco,A,within1,BRB,34,False
+jurisdiction,Morocco,A,within1,CHL,36,False
+jurisdiction,Morocco,A,within1,CHN,29,False
+jurisdiction,Morocco,A,within1,ECU,44,False
+jurisdiction,Morocco,A,within1,IND,15,False
+jurisdiction,Morocco,A,within1,J2,37,False
+jurisdiction,Morocco,A,within1,JPN,34,False
+jurisdiction,Morocco,A,within1,K1,37,False
+jurisdiction,Morocco,A,within1,K2,36,False
+jurisdiction,Morocco,A,within1,MEX,29,False
+jurisdiction,Morocco,A,within1,QAT,24,False
+jurisdiction,Morocco,A,within1,SAU,29,False
+jurisdiction,Morocco,A,within1,THA,34,False
+jurisdiction,Morocco,A,within1,UAE,28,False
+jurisdiction,Morocco,A,within1,USA,33,False
+jurisdiction,Morocco,B,within1,ALG,36,False
+jurisdiction,Morocco,B,within1,AUS,26,False
+jurisdiction,Morocco,B,within1,BRA,37,False
+jurisdiction,Morocco,B,within1,BRB,34,False
+jurisdiction,Morocco,B,within1,CHL,36,False
+jurisdiction,Morocco,B,within1,CHN,29,False
+jurisdiction,Morocco,B,within1,ECU,44,False
+jurisdiction,Morocco,B,within1,IND,15,False
+jurisdiction,Morocco,B,within1,J2,37,False
+jurisdiction,Morocco,B,within1,JPN,34,False
+jurisdiction,Morocco,B,within1,K1,37,False
+jurisdiction,Morocco,B,within1,K2,36,False
+jurisdiction,Morocco,B,within1,MEX,29,False
+jurisdiction,Morocco,B,within1,QAT,24,False
+jurisdiction,Morocco,B,within1,SAU,29,False
+jurisdiction,Morocco,B,within1,THA,34,False
+jurisdiction,Morocco,B,within1,UAE,28,False
+jurisdiction,Morocco,B,within1,USA,33,False
+jurisdiction,Qatar,A,within1,ALG,36,False
+jurisdiction,Qatar,A,within1,AUS,26,False
+jurisdiction,Qatar,A,within1,BRA,37,False
+jurisdiction,Qatar,A,within1,BRB,34,False
+jurisdiction,Qatar,A,within1,CHL,36,False
+jurisdiction,Qatar,A,within1,CHN,29,False
+jurisdiction,Qatar,A,within1,ECU,44,False
+jurisdiction,Qatar,A,within1,IND,15,False
+jurisdiction,Qatar,A,within1,J2,37,False
+jurisdiction,Qatar,A,within1,JPN,34,False
+jurisdiction,Qatar,A,within1,K1,37,False
+jurisdiction,Qatar,A,within1,K2,36,False
+jurisdiction,Qatar,A,within1,MAR,32,False
+jurisdiction,Qatar,A,within1,MEX,29,False
+jurisdiction,Qatar,A,within1,SAU,29,False
+jurisdiction,Qatar,A,within1,THA,34,False
+jurisdiction,Qatar,A,within1,UAE,28,False
+jurisdiction,Qatar,A,within1,USA,33,False
+jurisdiction,Qatar,B,within1,ALG,36,False
+jurisdiction,Qatar,B,within1,AUS,26,False
+jurisdiction,Qatar,B,within1,BRA,37,False
+jurisdiction,Qatar,B,within1,BRB,34,False
+jurisdiction,Qatar,B,within1,CHL,36,False
+jurisdiction,Qatar,B,within1,CHN,29,False
+jurisdiction,Qatar,B,within1,ECU,44,False
+jurisdiction,Qatar,B,within1,IND,15,False
+jurisdiction,Qatar,B,within1,J2,37,False
+jurisdiction,Qatar,B,within1,JPN,34,False
+jurisdiction,Qatar,B,within1,K1,37,False
+jurisdiction,Qatar,B,within1,K2,36,False
+jurisdiction,Qatar,B,within1,MAR,32,False
+jurisdiction,Qatar,B,within1,MEX,29,False
+jurisdiction,Qatar,B,within1,SAU,29,False
+jurisdiction,Qatar,B,within1,THA,34,False
+jurisdiction,Qatar,B,within1,UAE,28,False
+jurisdiction,Qatar,B,within1,USA,33,False
+jurisdiction,Saudi Arabia,A,within1,ALG,36,False
+jurisdiction,Saudi Arabia,A,within1,AUS,26,False
+jurisdiction,Saudi Arabia,A,within1,BRA,37,False
+jurisdiction,Saudi Arabia,A,within1,BRB,34,False
+jurisdiction,Saudi Arabia,A,within1,CHL,36,False
+jurisdiction,Saudi Arabia,A,within1,CHN,29,False
+jurisdiction,Saudi Arabia,A,within1,ECU,44,False
+jurisdiction,Saudi Arabia,A,within1,IND,15,False
+jurisdiction,Saudi Arabia,A,within1,J2,37,False
+jurisdiction,Saudi Arabia,A,within1,JPN,34,False
+jurisdiction,Saudi Arabia,A,within1,K1,37,False
+jurisdiction,Saudi Arabia,A,within1,K2,36,False
+jurisdiction,Saudi Arabia,A,within1,MAR,32,False
+jurisdiction,Saudi Arabia,A,within1,MEX,29,False
+jurisdiction,Saudi Arabia,A,within1,QAT,24,False
+jurisdiction,Saudi Arabia,A,within1,THA,34,False
+jurisdiction,Saudi Arabia,A,within1,UAE,28,False
+jurisdiction,Saudi Arabia,A,within1,USA,33,False
+jurisdiction,Saudi Arabia,B,within1,ALG,36,False
+jurisdiction,Saudi Arabia,B,within1,AUS,26,False
+jurisdiction,Saudi Arabia,B,within1,BRA,37,False
+jurisdiction,Saudi Arabia,B,within1,BRB,34,False
+jurisdiction,Saudi Arabia,B,within1,CHL,36,False
+jurisdiction,Saudi Arabia,B,within1,CHN,29,False
+jurisdiction,Saudi Arabia,B,within1,ECU,44,False
+jurisdiction,Saudi Arabia,B,within1,IND,15,False
+jurisdiction,Saudi Arabia,B,within1,J2,37,False
+jurisdiction,Saudi Arabia,B,within1,JPN,34,False
+jurisdiction,Saudi Arabia,B,within1,K1,37,False
+jurisdiction,Saudi Arabia,B,within1,K2,36,False
+jurisdiction,Saudi Arabia,B,within1,MAR,32,False
+jurisdiction,Saudi Arabia,B,within1,MEX,29,False
+jurisdiction,Saudi Arabia,B,within1,QAT,24,False
+jurisdiction,Saudi Arabia,B,within1,THA,34,False
+jurisdiction,Saudi Arabia,B,within1,UAE,28,False
+jurisdiction,Saudi Arabia,B,within1,USA,33,False
+jurisdiction,South Korea,A,within1,ALG,36,False
+jurisdiction,South Korea,A,within1,AUS,26,False
+jurisdiction,South Korea,A,within1,BRA,37,False
+jurisdiction,South Korea,A,within1,BRB,34,False
+jurisdiction,South Korea,A,within1,CHL,36,False
+jurisdiction,South Korea,A,within1,CHN,29,False
+jurisdiction,South Korea,A,within1,ECU,44,False
+jurisdiction,South Korea,A,within1,IND,15,False
+jurisdiction,South Korea,A,within1,J2,37,False
+jurisdiction,South Korea,A,within1,JPN,34,False
+jurisdiction,South Korea,A,within1,MAR,32,False
+jurisdiction,South Korea,A,within1,MEX,29,False
+jurisdiction,South Korea,A,within1,QAT,24,False
+jurisdiction,South Korea,A,within1,SAU,29,False
+jurisdiction,South Korea,A,within1,THA,34,False
+jurisdiction,South Korea,A,within1,UAE,28,False
+jurisdiction,South Korea,A,within1,USA,33,False
+jurisdiction,South Korea,B,within1,ALG,36,False
+jurisdiction,South Korea,B,within1,AUS,26,False
+jurisdiction,South Korea,B,within1,BRA,37,False
+jurisdiction,South Korea,B,within1,BRB,34,False
+jurisdiction,South Korea,B,within1,CHL,36,False
+jurisdiction,South Korea,B,within1,CHN,29,False
+jurisdiction,South Korea,B,within1,ECU,44,False
+jurisdiction,South Korea,B,within1,IND,15,False
+jurisdiction,South Korea,B,within1,J2,37,False
+jurisdiction,South Korea,B,within1,JPN,34,False
+jurisdiction,South Korea,B,within1,MAR,32,False
+jurisdiction,South Korea,B,within1,MEX,29,False
+jurisdiction,South Korea,B,within1,QAT,24,False
+jurisdiction,South Korea,B,within1,SAU,29,False
+jurisdiction,South Korea,B,within1,THA,34,False
+jurisdiction,South Korea,B,within1,UAE,28,False
+jurisdiction,South Korea,B,within1,USA,33,False
+jurisdiction,Thailand,A,within1,ALG,36,False
+jurisdiction,Thailand,A,within1,AUS,26,False
+jurisdiction,Thailand,A,within1,BRA,37,False
+jurisdiction,Thailand,A,within1,BRB,34,False
+jurisdiction,Thailand,A,within1,CHL,36,False
+jurisdiction,Thailand,A,within1,CHN,29,False
+jurisdiction,Thailand,A,within1,ECU,44,False
+jurisdiction,Thailand,A,within1,IND,15,False
+jurisdiction,Thailand,A,within1,J2,37,False
+jurisdiction,Thailand,A,within1,JPN,34,False
+jurisdiction,Thailand,A,within1,K1,37,False
+jurisdiction,Thailand,A,within1,K2,36,False
+jurisdiction,Thailand,A,within1,MAR,32,False
+jurisdiction,Thailand,A,within1,MEX,29,False
+jurisdiction,Thailand,A,within1,QAT,24,False
+jurisdiction,Thailand,A,within1,SAU,29,False
+jurisdiction,Thailand,A,within1,UAE,28,False
+jurisdiction,Thailand,A,within1,USA,33,False
+jurisdiction,Thailand,B,within1,ALG,36,False
+jurisdiction,Thailand,B,within1,AUS,26,False
+jurisdiction,Thailand,B,within1,BRA,37,False
+jurisdiction,Thailand,B,within1,BRB,34,False
+jurisdiction,Thailand,B,within1,CHL,36,False
+jurisdiction,Thailand,B,within1,CHN,29,False
+jurisdiction,Thailand,B,within1,ECU,44,False
+jurisdiction,Thailand,B,within1,IND,15,False
+jurisdiction,Thailand,B,within1,J2,37,False
+jurisdiction,Thailand,B,within1,JPN,34,False
+jurisdiction,Thailand,B,within1,K1,37,False
+jurisdiction,Thailand,B,within1,K2,36,False
+jurisdiction,Thailand,B,within1,MAR,32,False
+jurisdiction,Thailand,B,within1,MEX,29,False
+jurisdiction,Thailand,B,within1,QAT,24,False
+jurisdiction,Thailand,B,within1,SAU,29,False
+jurisdiction,Thailand,B,within1,UAE,28,False
+jurisdiction,Thailand,B,within1,USA,33,False
+jurisdiction,UAE,A,within1,ALG,36,False
+jurisdiction,UAE,A,within1,AUS,26,False
+jurisdiction,UAE,A,within1,BRA,37,False
+jurisdiction,UAE,A,within1,BRB,34,False
+jurisdiction,UAE,A,within1,CHL,36,False
+jurisdiction,UAE,A,within1,CHN,29,False
+jurisdiction,UAE,A,within1,ECU,44,False
+jurisdiction,UAE,A,within1,IND,15,False
+jurisdiction,UAE,A,within1,J2,37,False
+jurisdiction,UAE,A,within1,JPN,34,False
+jurisdiction,UAE,A,within1,K1,37,False
+jurisdiction,UAE,A,within1,K2,36,False
+jurisdiction,UAE,A,within1,MAR,32,False
+jurisdiction,UAE,A,within1,MEX,29,False
+jurisdiction,UAE,A,within1,QAT,24,False
+jurisdiction,UAE,A,within1,SAU,29,False
+jurisdiction,UAE,A,within1,THA,34,False
+jurisdiction,UAE,A,within1,USA,33,False
+jurisdiction,UAE,B,within1,ALG,36,False
+jurisdiction,UAE,B,within1,AUS,26,False
+jurisdiction,UAE,B,within1,BRA,37,False
+jurisdiction,UAE,B,within1,BRB,34,False
+jurisdiction,UAE,B,within1,CHL,36,False
+jurisdiction,UAE,B,within1,CHN,29,False
+jurisdiction,UAE,B,within1,ECU,44,False
+jurisdiction,UAE,B,within1,IND,15,False
+jurisdiction,UAE,B,within1,J2,37,False
+jurisdiction,UAE,B,within1,JPN,34,False
+jurisdiction,UAE,B,within1,K1,37,False
+jurisdiction,UAE,B,within1,K2,36,False
+jurisdiction,UAE,B,within1,MAR,32,False
+jurisdiction,UAE,B,within1,MEX,29,False
+jurisdiction,UAE,B,within1,QAT,24,False
+jurisdiction,UAE,B,within1,SAU,29,False
+jurisdiction,UAE,B,within1,THA,34,False
+jurisdiction,UAE,B,within1,USA,33,False
+jurisdiction,USA and Canada,A,within1,ALG,36,False
+jurisdiction,USA and Canada,A,within1,AUS,26,False
+jurisdiction,USA and Canada,A,within1,BRA,37,False
+jurisdiction,USA and Canada,A,within1,BRB,34,False
+jurisdiction,USA and Canada,A,within1,CHL,36,False
+jurisdiction,USA and Canada,A,within1,CHN,29,False
+jurisdiction,USA and Canada,A,within1,ECU,44,False
+jurisdiction,USA and Canada,A,within1,IND,15,False
+jurisdiction,USA and Canada,A,within1,J2,37,False
+jurisdiction,USA and Canada,A,within1,JPN,34,False
+jurisdiction,USA and Canada,A,within1,K1,37,False
+jurisdiction,USA and Canada,A,within1,K2,36,False
+jurisdiction,USA and Canada,A,within1,MAR,32,False
+jurisdiction,USA and Canada,A,within1,MEX,29,False
+jurisdiction,USA and Canada,A,within1,QAT,24,False
+jurisdiction,USA and Canada,A,within1,SAU,29,False
+jurisdiction,USA and Canada,A,within1,THA,34,False
+jurisdiction,USA and Canada,A,within1,UAE,28,False
+jurisdiction,USA and Canada,B,within1,ALG,36,False
+jurisdiction,USA and Canada,B,within1,AUS,26,False
+jurisdiction,USA and Canada,B,within1,BRA,37,False
+jurisdiction,USA and Canada,B,within1,BRB,34,False
+jurisdiction,USA and Canada,B,within1,CHL,36,False
+jurisdiction,USA and Canada,B,within1,CHN,29,False
+jurisdiction,USA and Canada,B,within1,ECU,44,False
+jurisdiction,USA and Canada,B,within1,IND,15,False
+jurisdiction,USA and Canada,B,within1,J2,37,False
+jurisdiction,USA and Canada,B,within1,JPN,34,False
+jurisdiction,USA and Canada,B,within1,K1,37,False
+jurisdiction,USA and Canada,B,within1,K2,36,False
+jurisdiction,USA and Canada,B,within1,MAR,32,False
+jurisdiction,USA and Canada,B,within1,MEX,29,False
+jurisdiction,USA and Canada,B,within1,QAT,24,False
+jurisdiction,USA and Canada,B,within1,SAU,29,False
+jurisdiction,USA and Canada,B,within1,THA,34,False
+jurisdiction,USA and Canada,B,within1,UAE,28,False
+jurisdiction_mean,,A,within1,ALG,36,False
+jurisdiction_mean,,A,within1,AUS,26,False
+jurisdiction_mean,,A,within1,BRA,37,False
+jurisdiction_mean,,A,within1,BRB,34,False
+jurisdiction_mean,,A,within1,CHL,36,False
+jurisdiction_mean,,A,within1,CHN,29,False
+jurisdiction_mean,,A,within1,ECU,44,False
+jurisdiction_mean,,A,within1,IND,15,False
+jurisdiction_mean,,A,within1,J2,37,False
+jurisdiction_mean,,A,within1,JPN,34,False
+jurisdiction_mean,,A,within1,K1,37,False
+jurisdiction_mean,,A,within1,K2,36,False
+jurisdiction_mean,,A,within1,MAR,32,False
+jurisdiction_mean,,A,within1,MEX,29,False
+jurisdiction_mean,,A,within1,QAT,24,False
+jurisdiction_mean,,A,within1,SAU,29,False
+jurisdiction_mean,,A,within1,THA,34,False
+jurisdiction_mean,,A,within1,UAE,28,False
+jurisdiction_mean,,A,within1,USA,33,False
+jurisdiction_mean,,B,within1,ALG,36,False
+jurisdiction_mean,,B,within1,AUS,26,False
+jurisdiction_mean,,B,within1,BRA,37,False
+jurisdiction_mean,,B,within1,BRB,34,False
+jurisdiction_mean,,B,within1,CHL,36,False
+jurisdiction_mean,,B,within1,CHN,29,False
+jurisdiction_mean,,B,within1,ECU,44,False
+jurisdiction_mean,,B,within1,IND,15,False
+jurisdiction_mean,,B,within1,J2,37,False
+jurisdiction_mean,,B,within1,JPN,34,False
+jurisdiction_mean,,B,within1,K1,37,False
+jurisdiction_mean,,B,within1,K2,36,False
+jurisdiction_mean,,B,within1,MAR,32,False
+jurisdiction_mean,,B,within1,MEX,29,False
+jurisdiction_mean,,B,within1,QAT,24,False
+jurisdiction_mean,,B,within1,SAU,29,False
+jurisdiction_mean,,B,within1,THA,34,False
+jurisdiction_mean,,B,within1,UAE,28,False
+jurisdiction_mean,,B,within1,USA,33,False
+league,ALG,A,within1,AUS,26,False
+league,ALG,A,within1,BRA,37,False
+league,ALG,A,within1,BRB,34,False
+league,ALG,A,within1,CHL,36,False
+league,ALG,A,within1,CHN,29,False
+league,ALG,A,within1,ECU,44,False
+league,ALG,A,within1,IND,15,False
+league,ALG,A,within1,J2,37,False
+league,ALG,A,within1,JPN,34,False
+league,ALG,A,within1,K1,37,False
+league,ALG,A,within1,K2,36,False
+league,ALG,A,within1,MAR,32,False
+league,ALG,A,within1,MEX,29,False
+league,ALG,A,within1,QAT,24,False
+league,ALG,A,within1,SAU,29,False
+league,ALG,A,within1,THA,34,False
+league,ALG,A,within1,UAE,28,False
+league,ALG,A,within1,USA,33,False
+league,ALG,B,within1,AUS,26,False
+league,ALG,B,within1,BRA,37,False
+league,ALG,B,within1,BRB,34,False
+league,ALG,B,within1,CHL,36,False
+league,ALG,B,within1,CHN,29,False
+league,ALG,B,within1,ECU,44,False
+league,ALG,B,within1,IND,15,False
+league,ALG,B,within1,J2,37,False
+league,ALG,B,within1,JPN,34,False
+league,ALG,B,within1,K1,37,False
+league,ALG,B,within1,K2,36,False
+league,ALG,B,within1,MAR,32,False
+league,ALG,B,within1,MEX,29,False
+league,ALG,B,within1,QAT,24,False
+league,ALG,B,within1,SAU,29,False
+league,ALG,B,within1,THA,34,False
+league,ALG,B,within1,UAE,28,False
+league,ALG,B,within1,USA,33,False
+league,AUS,A,within1,ALG,36,False
+league,AUS,A,within1,BRA,37,False
+league,AUS,A,within1,BRB,34,False
+league,AUS,A,within1,CHL,36,False
+league,AUS,A,within1,CHN,29,False
+league,AUS,A,within1,ECU,44,False
+league,AUS,A,within1,IND,15,False
+league,AUS,A,within1,J2,37,False
+league,AUS,A,within1,JPN,34,False
+league,AUS,A,within1,K1,37,False
+league,AUS,A,within1,K2,36,False
+league,AUS,A,within1,MAR,32,False
+league,AUS,A,within1,MEX,29,False
+league,AUS,A,within1,QAT,24,False
+league,AUS,A,within1,SAU,29,False
+league,AUS,A,within1,THA,34,False
+league,AUS,A,within1,UAE,28,False
+league,AUS,A,within1,USA,33,False
+league,AUS,B,within1,ALG,36,False
+league,AUS,B,within1,BRA,37,False
+league,AUS,B,within1,BRB,34,False
+league,AUS,B,within1,CHL,36,False
+league,AUS,B,within1,CHN,29,False
+league,AUS,B,within1,ECU,44,False
+league,AUS,B,within1,IND,15,False
+league,AUS,B,within1,J2,37,False
+league,AUS,B,within1,JPN,34,False
+league,AUS,B,within1,K1,37,False
+league,AUS,B,within1,K2,36,False
+league,AUS,B,within1,MAR,32,False
+league,AUS,B,within1,MEX,29,False
+league,AUS,B,within1,QAT,24,False
+league,AUS,B,within1,SAU,29,False
+league,AUS,B,within1,THA,34,False
+league,AUS,B,within1,UAE,28,False
+league,AUS,B,within1,USA,33,False
+league,BRA,A,within1,ALG,36,False
+league,BRA,A,within1,AUS,26,False
+league,BRA,A,within1,BRB,34,False
+league,BRA,A,within1,CHL,36,False
+league,BRA,A,within1,CHN,29,False
+league,BRA,A,within1,ECU,44,False
+league,BRA,A,within1,IND,15,False
+league,BRA,A,within1,J2,37,False
+league,BRA,A,within1,JPN,34,False
+league,BRA,A,within1,K1,37,False
+league,BRA,A,within1,K2,36,False
+league,BRA,A,within1,MAR,32,False
+league,BRA,A,within1,MEX,29,False
+league,BRA,A,within1,QAT,24,False
+league,BRA,A,within1,SAU,29,False
+league,BRA,A,within1,THA,34,False
+league,BRA,A,within1,UAE,28,False
+league,BRA,A,within1,USA,33,False
+league,BRA,B,within1,ALG,36,False
+league,BRA,B,within1,AUS,26,False
+league,BRA,B,within1,BRB,34,False
+league,BRA,B,within1,CHL,36,False
+league,BRA,B,within1,CHN,29,False
+league,BRA,B,within1,ECU,44,False
+league,BRA,B,within1,IND,15,False
+league,BRA,B,within1,J2,37,False
+league,BRA,B,within1,JPN,34,False
+league,BRA,B,within1,K1,37,False
+league,BRA,B,within1,K2,36,False
+league,BRA,B,within1,MAR,32,False
+league,BRA,B,within1,MEX,29,False
+league,BRA,B,within1,QAT,24,False
+league,BRA,B,within1,SAU,29,False
+league,BRA,B,within1,THA,34,False
+league,BRA,B,within1,UAE,28,False
+league,BRA,B,within1,USA,33,False
+league,BRB,A,within1,ALG,36,False
+league,BRB,A,within1,AUS,26,False
+league,BRB,A,within1,BRA,37,False
+league,BRB,A,within1,CHL,36,False
+league,BRB,A,within1,CHN,29,False
+league,BRB,A,within1,ECU,44,False
+league,BRB,A,within1,IND,15,False
+league,BRB,A,within1,J2,37,False
+league,BRB,A,within1,JPN,34,False
+league,BRB,A,within1,K1,37,False
+league,BRB,A,within1,K2,36,False
+league,BRB,A,within1,MAR,32,False
+league,BRB,A,within1,MEX,29,False
+league,BRB,A,within1,QAT,24,False
+league,BRB,A,within1,SAU,29,False
+league,BRB,A,within1,THA,34,False
+league,BRB,A,within1,UAE,28,False
+league,BRB,A,within1,USA,33,False
+league,BRB,B,within1,ALG,36,False
+league,BRB,B,within1,AUS,26,False
+league,BRB,B,within1,BRA,37,False
+league,BRB,B,within1,CHL,36,False
+league,BRB,B,within1,CHN,29,False
+league,BRB,B,within1,ECU,44,False
+league,BRB,B,within1,IND,15,False
+league,BRB,B,within1,J2,37,False
+league,BRB,B,within1,JPN,34,False
+league,BRB,B,within1,K1,37,False
+league,BRB,B,within1,K2,36,False
+league,BRB,B,within1,MAR,32,False
+league,BRB,B,within1,MEX,29,False
+league,BRB,B,within1,QAT,24,False
+league,BRB,B,within1,SAU,29,False
+league,BRB,B,within1,THA,34,False
+league,BRB,B,within1,UAE,28,False
+league,BRB,B,within1,USA,33,False
+league,CHL,A,within1,ALG,36,False
+league,CHL,A,within1,AUS,26,False
+league,CHL,A,within1,BRA,37,False
+league,CHL,A,within1,BRB,34,False
+league,CHL,A,within1,CHN,29,False
+league,CHL,A,within1,ECU,44,False
+league,CHL,A,within1,IND,15,False
+league,CHL,A,within1,J2,37,False
+league,CHL,A,within1,JPN,34,False
+league,CHL,A,within1,K1,37,False
+league,CHL,A,within1,K2,36,False
+league,CHL,A,within1,MAR,32,False
+league,CHL,A,within1,MEX,29,False
+league,CHL,A,within1,QAT,24,False
+league,CHL,A,within1,SAU,29,False
+league,CHL,A,within1,THA,34,False
+league,CHL,A,within1,UAE,28,False
+league,CHL,A,within1,USA,33,False
+league,CHL,B,within1,ALG,36,False
+league,CHL,B,within1,AUS,26,False
+league,CHL,B,within1,BRA,37,False
+league,CHL,B,within1,BRB,34,False
+league,CHL,B,within1,CHN,29,False
+league,CHL,B,within1,ECU,44,False
+league,CHL,B,within1,IND,15,False
+league,CHL,B,within1,J2,37,False
+league,CHL,B,within1,JPN,34,False
+league,CHL,B,within1,K1,37,False
+league,CHL,B,within1,K2,36,False
+league,CHL,B,within1,MAR,32,False
+league,CHL,B,within1,MEX,29,False
+league,CHL,B,within1,QAT,24,False
+league,CHL,B,within1,SAU,29,False
+league,CHL,B,within1,THA,34,False
+league,CHL,B,within1,UAE,28,False
+league,CHL,B,within1,USA,33,False
+league,CHN,A,within1,ALG,36,False
+league,CHN,A,within1,AUS,26,False
+league,CHN,A,within1,BRA,37,False
+league,CHN,A,within1,BRB,34,False
+league,CHN,A,within1,CHL,36,False
+league,CHN,A,within1,ECU,44,False
+league,CHN,A,within1,IND,15,False
+league,CHN,A,within1,J2,37,False
+league,CHN,A,within1,JPN,34,False
+league,CHN,A,within1,K1,37,False
+league,CHN,A,within1,K2,36,False
+league,CHN,A,within1,MAR,32,False
+league,CHN,A,within1,MEX,29,False
+league,CHN,A,within1,QAT,24,False
+league,CHN,A,within1,SAU,29,False
+league,CHN,A,within1,THA,34,False
+league,CHN,A,within1,UAE,28,False
+league,CHN,A,within1,USA,33,False
+league,CHN,B,within1,ALG,36,False
+league,CHN,B,within1,AUS,26,False
+league,CHN,B,within1,BRA,37,False
+league,CHN,B,within1,BRB,34,False
+league,CHN,B,within1,CHL,36,False
+league,CHN,B,within1,ECU,44,False
+league,CHN,B,within1,IND,15,False
+league,CHN,B,within1,J2,37,False
+league,CHN,B,within1,JPN,34,False
+league,CHN,B,within1,K1,37,False
+league,CHN,B,within1,K2,36,False
+league,CHN,B,within1,MAR,32,False
+league,CHN,B,within1,MEX,29,False
+league,CHN,B,within1,QAT,24,False
+league,CHN,B,within1,SAU,29,False
+league,CHN,B,within1,THA,34,False
+league,CHN,B,within1,UAE,28,False
+league,CHN,B,within1,USA,33,False
+league,ECU,A,within1,ALG,36,False
+league,ECU,A,within1,AUS,26,False
+league,ECU,A,within1,BRA,37,False
+league,ECU,A,within1,BRB,34,False
+league,ECU,A,within1,CHL,36,False
+league,ECU,A,within1,CHN,29,False
+league,ECU,A,within1,IND,15,False
+league,ECU,A,within1,J2,37,False
+league,ECU,A,within1,JPN,34,False
+league,ECU,A,within1,K1,37,False
+league,ECU,A,within1,K2,36,False
+league,ECU,A,within1,MAR,32,False
+league,ECU,A,within1,MEX,29,False
+league,ECU,A,within1,QAT,24,False
+league,ECU,A,within1,SAU,29,False
+league,ECU,A,within1,THA,34,False
+league,ECU,A,within1,UAE,28,False
+league,ECU,A,within1,USA,33,False
+league,ECU,B,within1,ALG,36,False
+league,ECU,B,within1,AUS,26,False
+league,ECU,B,within1,BRA,37,False
+league,ECU,B,within1,BRB,34,False
+league,ECU,B,within1,CHL,36,False
+league,ECU,B,within1,CHN,29,False
+league,ECU,B,within1,IND,15,False
+league,ECU,B,within1,J2,37,False
+league,ECU,B,within1,JPN,34,False
+league,ECU,B,within1,K1,37,False
+league,ECU,B,within1,K2,36,False
+league,ECU,B,within1,MAR,32,False
+league,ECU,B,within1,MEX,29,False
+league,ECU,B,within1,QAT,24,False
+league,ECU,B,within1,SAU,29,False
+league,ECU,B,within1,THA,34,False
+league,ECU,B,within1,UAE,28,False
+league,ECU,B,within1,USA,33,False
+league,IND,A,within1,ALG,36,False
+league,IND,A,within1,AUS,26,False
+league,IND,A,within1,BRA,37,False
+league,IND,A,within1,BRB,34,False
+league,IND,A,within1,CHL,36,False
+league,IND,A,within1,CHN,29,False
+league,IND,A,within1,ECU,44,False
+league,IND,A,within1,J2,37,False
+league,IND,A,within1,JPN,34,False
+league,IND,A,within1,K1,37,False
+league,IND,A,within1,K2,36,False
+league,IND,A,within1,MAR,32,False
+league,IND,A,within1,MEX,29,False
+league,IND,A,within1,QAT,24,False
+league,IND,A,within1,SAU,29,False
+league,IND,A,within1,THA,34,False
+league,IND,A,within1,UAE,28,False
+league,IND,A,within1,USA,33,False
+league,IND,B,within1,ALG,36,False
+league,IND,B,within1,AUS,26,False
+league,IND,B,within1,BRA,37,False
+league,IND,B,within1,BRB,34,False
+league,IND,B,within1,CHL,36,False
+league,IND,B,within1,CHN,29,False
+league,IND,B,within1,ECU,44,False
+league,IND,B,within1,J2,37,False
+league,IND,B,within1,JPN,34,False
+league,IND,B,within1,K1,37,False
+league,IND,B,within1,K2,36,False
+league,IND,B,within1,MAR,32,False
+league,IND,B,within1,MEX,29,False
+league,IND,B,within1,QAT,24,False
+league,IND,B,within1,SAU,29,False
+league,IND,B,within1,THA,34,False
+league,IND,B,within1,UAE,28,False
+league,IND,B,within1,USA,33,False
+league,J2,A,within1,ALG,36,False
+league,J2,A,within1,AUS,26,False
+league,J2,A,within1,BRA,37,False
+league,J2,A,within1,BRB,34,False
+league,J2,A,within1,CHL,36,False
+league,J2,A,within1,CHN,29,False
+league,J2,A,within1,ECU,44,False
+league,J2,A,within1,IND,15,False
+league,J2,A,within1,JPN,34,False
+league,J2,A,within1,K1,37,False
+league,J2,A,within1,K2,36,False
+league,J2,A,within1,MAR,32,False
+league,J2,A,within1,MEX,29,False
+league,J2,A,within1,QAT,24,False
+league,J2,A,within1,SAU,29,False
+league,J2,A,within1,THA,34,False
+league,J2,A,within1,UAE,28,False
+league,J2,A,within1,USA,33,False
+league,J2,B,within1,ALG,36,False
+league,J2,B,within1,AUS,26,False
+league,J2,B,within1,BRA,37,False
+league,J2,B,within1,BRB,34,False
+league,J2,B,within1,CHL,36,False
+league,J2,B,within1,CHN,29,False
+league,J2,B,within1,ECU,44,False
+league,J2,B,within1,IND,15,False
+league,J2,B,within1,JPN,34,False
+league,J2,B,within1,K1,37,False
+league,J2,B,within1,K2,36,False
+league,J2,B,within1,MAR,32,False
+league,J2,B,within1,MEX,29,False
+league,J2,B,within1,QAT,24,False
+league,J2,B,within1,SAU,29,False
+league,J2,B,within1,THA,34,False
+league,J2,B,within1,UAE,28,False
+league,J2,B,within1,USA,33,False
+league,JPN,A,within1,ALG,36,False
+league,JPN,A,within1,AUS,26,False
+league,JPN,A,within1,BRA,37,False
+league,JPN,A,within1,BRB,34,False
+league,JPN,A,within1,CHL,36,False
+league,JPN,A,within1,CHN,29,False
+league,JPN,A,within1,ECU,44,False
+league,JPN,A,within1,IND,15,False
+league,JPN,A,within1,J2,37,False
+league,JPN,A,within1,K1,37,False
+league,JPN,A,within1,K2,36,False
+league,JPN,A,within1,MAR,32,False
+league,JPN,A,within1,MEX,29,False
+league,JPN,A,within1,QAT,24,False
+league,JPN,A,within1,SAU,29,False
+league,JPN,A,within1,THA,34,False
+league,JPN,A,within1,UAE,28,False
+league,JPN,A,within1,USA,33,False
+league,JPN,B,within1,ALG,36,False
+league,JPN,B,within1,AUS,26,False
+league,JPN,B,within1,BRA,37,False
+league,JPN,B,within1,BRB,34,False
+league,JPN,B,within1,CHL,36,False
+league,JPN,B,within1,CHN,29,False
+league,JPN,B,within1,ECU,44,False
+league,JPN,B,within1,IND,15,False
+league,JPN,B,within1,J2,37,False
+league,JPN,B,within1,K1,37,False
+league,JPN,B,within1,K2,36,False
+league,JPN,B,within1,MAR,32,False
+league,JPN,B,within1,MEX,29,False
+league,JPN,B,within1,QAT,24,False
+league,JPN,B,within1,SAU,29,False
+league,JPN,B,within1,THA,34,False
+league,JPN,B,within1,UAE,28,False
+league,JPN,B,within1,USA,33,False
+league,K1,A,within1,ALG,36,False
+league,K1,A,within1,AUS,26,False
+league,K1,A,within1,BRA,37,False
+league,K1,A,within1,BRB,34,False
+league,K1,A,within1,CHL,36,False
+league,K1,A,within1,CHN,29,False
+league,K1,A,within1,ECU,44,False
+league,K1,A,within1,IND,15,False
+league,K1,A,within1,J2,37,False
+league,K1,A,within1,JPN,34,False
+league,K1,A,within1,K2,36,False
+league,K1,A,within1,MAR,32,False
+league,K1,A,within1,MEX,29,False
+league,K1,A,within1,QAT,24,False
+league,K1,A,within1,SAU,29,False
+league,K1,A,within1,THA,34,False
+league,K1,A,within1,UAE,28,False
+league,K1,A,within1,USA,33,False
+league,K1,B,within1,ALG,36,False
+league,K1,B,within1,AUS,26,False
+league,K1,B,within1,BRA,37,False
+league,K1,B,within1,BRB,34,False
+league,K1,B,within1,CHL,36,False
+league,K1,B,within1,CHN,29,False
+league,K1,B,within1,ECU,44,False
+league,K1,B,within1,IND,15,False
+league,K1,B,within1,J2,37,False
+league,K1,B,within1,JPN,34,False
+league,K1,B,within1,K2,36,False
+league,K1,B,within1,MAR,32,False
+league,K1,B,within1,MEX,29,False
+league,K1,B,within1,QAT,24,False
+league,K1,B,within1,SAU,29,False
+league,K1,B,within1,THA,34,False
+league,K1,B,within1,UAE,28,False
+league,K1,B,within1,USA,33,False
+league,K2,A,within1,ALG,36,False
+league,K2,A,within1,AUS,26,False
+league,K2,A,within1,BRA,37,False
+league,K2,A,within1,BRB,34,False
+league,K2,A,within1,CHL,36,False
+league,K2,A,within1,CHN,29,False
+league,K2,A,within1,ECU,44,False
+league,K2,A,within1,IND,15,False
+league,K2,A,within1,J2,37,False
+league,K2,A,within1,JPN,34,False
+league,K2,A,within1,K1,37,False
+league,K2,A,within1,MAR,32,False
+league,K2,A,within1,MEX,29,False
+league,K2,A,within1,QAT,24,False
+league,K2,A,within1,SAU,29,False
+league,K2,A,within1,THA,34,False
+league,K2,A,within1,UAE,28,False
+league,K2,A,within1,USA,33,False
+league,K2,B,within1,ALG,36,False
+league,K2,B,within1,AUS,26,False
+league,K2,B,within1,BRA,37,False
+league,K2,B,within1,BRB,34,False
+league,K2,B,within1,CHL,36,False
+league,K2,B,within1,CHN,29,False
+league,K2,B,within1,ECU,44,False
+league,K2,B,within1,IND,15,False
+league,K2,B,within1,J2,37,False
+league,K2,B,within1,JPN,34,False
+league,K2,B,within1,K1,37,False
+league,K2,B,within1,MAR,32,False
+league,K2,B,within1,MEX,29,False
+league,K2,B,within1,QAT,24,False
+league,K2,B,within1,SAU,29,False
+league,K2,B,within1,THA,34,False
+league,K2,B,within1,UAE,28,False
+league,K2,B,within1,USA,33,False
+league,MAR,A,within1,ALG,36,False
+league,MAR,A,within1,AUS,26,False
+league,MAR,A,within1,BRA,37,False
+league,MAR,A,within1,BRB,34,False
+league,MAR,A,within1,CHL,36,False
+league,MAR,A,within1,CHN,29,False
+league,MAR,A,within1,ECU,44,False
+league,MAR,A,within1,IND,15,False
+league,MAR,A,within1,J2,37,False
+league,MAR,A,within1,JPN,34,False
+league,MAR,A,within1,K1,37,False
+league,MAR,A,within1,K2,36,False
+league,MAR,A,within1,MEX,29,False
+league,MAR,A,within1,QAT,24,False
+league,MAR,A,within1,SAU,29,False
+league,MAR,A,within1,THA,34,False
+league,MAR,A,within1,UAE,28,False
+league,MAR,A,within1,USA,33,False
+league,MAR,B,within1,ALG,36,False
+league,MAR,B,within1,AUS,26,False
+league,MAR,B,within1,BRA,37,False
+league,MAR,B,within1,BRB,34,False
+league,MAR,B,within1,CHL,36,False
+league,MAR,B,within1,CHN,29,False
+league,MAR,B,within1,ECU,44,False
+league,MAR,B,within1,IND,15,False
+league,MAR,B,within1,J2,37,False
+league,MAR,B,within1,JPN,34,False
+league,MAR,B,within1,K1,37,False
+league,MAR,B,within1,K2,36,False
+league,MAR,B,within1,MEX,29,False
+league,MAR,B,within1,QAT,24,False
+league,MAR,B,within1,SAU,29,False
+league,MAR,B,within1,THA,34,False
+league,MAR,B,within1,UAE,28,False
+league,MAR,B,within1,USA,33,False
+league,MEX,A,within1,ALG,36,False
+league,MEX,A,within1,AUS,26,False
+league,MEX,A,within1,BRA,37,False
+league,MEX,A,within1,BRB,34,False
+league,MEX,A,within1,CHL,36,False
+league,MEX,A,within1,CHN,29,False
+league,MEX,A,within1,ECU,44,False
+league,MEX,A,within1,IND,15,False
+league,MEX,A,within1,J2,37,False
+league,MEX,A,within1,JPN,34,False
+league,MEX,A,within1,K1,37,False
+league,MEX,A,within1,K2,36,False
+league,MEX,A,within1,MAR,32,False
+league,MEX,A,within1,QAT,24,False
+league,MEX,A,within1,SAU,29,False
+league,MEX,A,within1,THA,34,False
+league,MEX,A,within1,UAE,28,False
+league,MEX,A,within1,USA,33,False
+league,MEX,B,within1,ALG,36,False
+league,MEX,B,within1,AUS,26,False
+league,MEX,B,within1,BRA,37,False
+league,MEX,B,within1,BRB,34,False
+league,MEX,B,within1,CHL,36,False
+league,MEX,B,within1,CHN,29,False
+league,MEX,B,within1,ECU,44,False
+league,MEX,B,within1,IND,15,False
+league,MEX,B,within1,J2,37,False
+league,MEX,B,within1,JPN,34,False
+league,MEX,B,within1,K1,37,False
+league,MEX,B,within1,K2,36,False
+league,MEX,B,within1,MAR,32,False
+league,MEX,B,within1,QAT,24,False
+league,MEX,B,within1,SAU,29,False
+league,MEX,B,within1,THA,34,False
+league,MEX,B,within1,UAE,28,False
+league,MEX,B,within1,USA,33,False
+league,QAT,A,within1,ALG,36,False
+league,QAT,A,within1,AUS,26,False
+league,QAT,A,within1,BRA,37,False
+league,QAT,A,within1,BRB,34,False
+league,QAT,A,within1,CHL,36,False
+league,QAT,A,within1,CHN,29,False
+league,QAT,A,within1,ECU,44,False
+league,QAT,A,within1,IND,15,False
+league,QAT,A,within1,J2,37,False
+league,QAT,A,within1,JPN,34,False
+league,QAT,A,within1,K1,37,False
+league,QAT,A,within1,K2,36,False
+league,QAT,A,within1,MAR,32,False
+league,QAT,A,within1,MEX,29,False
+league,QAT,A,within1,SAU,29,False
+league,QAT,A,within1,THA,34,False
+league,QAT,A,within1,UAE,28,False
+league,QAT,A,within1,USA,33,False
+league,QAT,B,within1,ALG,36,False
+league,QAT,B,within1,AUS,26,False
+league,QAT,B,within1,BRA,37,False
+league,QAT,B,within1,BRB,34,False
+league,QAT,B,within1,CHL,36,False
+league,QAT,B,within1,CHN,29,False
+league,QAT,B,within1,ECU,44,False
+league,QAT,B,within1,IND,15,False
+league,QAT,B,within1,J2,37,False
+league,QAT,B,within1,JPN,34,False
+league,QAT,B,within1,K1,37,False
+league,QAT,B,within1,K2,36,False
+league,QAT,B,within1,MAR,32,False
+league,QAT,B,within1,MEX,29,False
+league,QAT,B,within1,SAU,29,False
+league,QAT,B,within1,THA,34,False
+league,QAT,B,within1,UAE,28,False
+league,QAT,B,within1,USA,33,False
+league,SAU,A,within1,ALG,36,False
+league,SAU,A,within1,AUS,26,False
+league,SAU,A,within1,BRA,37,False
+league,SAU,A,within1,BRB,34,False
+league,SAU,A,within1,CHL,36,False
+league,SAU,A,within1,CHN,29,False
+league,SAU,A,within1,ECU,44,False
+league,SAU,A,within1,IND,15,False
+league,SAU,A,within1,J2,37,False
+league,SAU,A,within1,JPN,34,False
+league,SAU,A,within1,K1,37,False
+league,SAU,A,within1,K2,36,False
+league,SAU,A,within1,MAR,32,False
+league,SAU,A,within1,MEX,29,False
+league,SAU,A,within1,QAT,24,False
+league,SAU,A,within1,THA,34,False
+league,SAU,A,within1,UAE,28,False
+league,SAU,A,within1,USA,33,False
+league,SAU,B,within1,ALG,36,False
+league,SAU,B,within1,AUS,26,False
+league,SAU,B,within1,BRA,37,False
+league,SAU,B,within1,BRB,34,False
+league,SAU,B,within1,CHL,36,False
+league,SAU,B,within1,CHN,29,False
+league,SAU,B,within1,ECU,44,False
+league,SAU,B,within1,IND,15,False
+league,SAU,B,within1,J2,37,False
+league,SAU,B,within1,JPN,34,False
+league,SAU,B,within1,K1,37,False
+league,SAU,B,within1,K2,36,False
+league,SAU,B,within1,MAR,32,False
+league,SAU,B,within1,MEX,29,False
+league,SAU,B,within1,QAT,24,False
+league,SAU,B,within1,THA,34,False
+league,SAU,B,within1,UAE,28,False
+league,SAU,B,within1,USA,33,False
+league,THA,A,within1,ALG,36,False
+league,THA,A,within1,AUS,26,False
+league,THA,A,within1,BRA,37,False
+league,THA,A,within1,BRB,34,False
+league,THA,A,within1,CHL,36,False
+league,THA,A,within1,CHN,29,False
+league,THA,A,within1,ECU,44,False
+league,THA,A,within1,IND,15,False
+league,THA,A,within1,J2,37,False
+league,THA,A,within1,JPN,34,False
+league,THA,A,within1,K1,37,False
+league,THA,A,within1,K2,36,False
+league,THA,A,within1,MAR,32,False
+league,THA,A,within1,MEX,29,False
+league,THA,A,within1,QAT,24,False
+league,THA,A,within1,SAU,29,False
+league,THA,A,within1,UAE,28,False
+league,THA,A,within1,USA,33,False
+league,THA,B,within1,ALG,36,False
+league,THA,B,within1,AUS,26,False
+league,THA,B,within1,BRA,37,False
+league,THA,B,within1,BRB,34,False
+league,THA,B,within1,CHL,36,False
+league,THA,B,within1,CHN,29,False
+league,THA,B,within1,ECU,44,False
+league,THA,B,within1,IND,15,False
+league,THA,B,within1,J2,37,False
+league,THA,B,within1,JPN,34,False
+league,THA,B,within1,K1,37,False
+league,THA,B,within1,K2,36,False
+league,THA,B,within1,MAR,32,False
+league,THA,B,within1,MEX,29,False
+league,THA,B,within1,QAT,24,False
+league,THA,B,within1,SAU,29,False
+league,THA,B,within1,UAE,28,False
+league,THA,B,within1,USA,33,False
+league,UAE,A,within1,ALG,36,False
+league,UAE,A,within1,AUS,26,False
+league,UAE,A,within1,BRA,37,False
+league,UAE,A,within1,BRB,34,False
+league,UAE,A,within1,CHL,36,False
+league,UAE,A,within1,CHN,29,False
+league,UAE,A,within1,ECU,44,False
+league,UAE,A,within1,IND,15,False
+league,UAE,A,within1,J2,37,False
+league,UAE,A,within1,JPN,34,False
+league,UAE,A,within1,K1,37,False
+league,UAE,A,within1,K2,36,False
+league,UAE,A,within1,MAR,32,False
+league,UAE,A,within1,MEX,29,False
+league,UAE,A,within1,QAT,24,False
+league,UAE,A,within1,SAU,29,False
+league,UAE,A,within1,THA,34,False
+league,UAE,A,within1,USA,33,False
+league,UAE,B,within1,ALG,36,False
+league,UAE,B,within1,AUS,26,False
+league,UAE,B,within1,BRA,37,False
+league,UAE,B,within1,BRB,34,False
+league,UAE,B,within1,CHL,36,False
+league,UAE,B,within1,CHN,29,False
+league,UAE,B,within1,ECU,44,False
+league,UAE,B,within1,IND,15,False
+league,UAE,B,within1,J2,37,False
+league,UAE,B,within1,JPN,34,False
+league,UAE,B,within1,K1,37,False
+league,UAE,B,within1,K2,36,False
+league,UAE,B,within1,MAR,32,False
+league,UAE,B,within1,MEX,29,False
+league,UAE,B,within1,QAT,24,False
+league,UAE,B,within1,SAU,29,False
+league,UAE,B,within1,THA,34,False
+league,UAE,B,within1,USA,33,False
+league,USA,A,within1,ALG,36,False
+league,USA,A,within1,AUS,26,False
+league,USA,A,within1,BRA,37,False
+league,USA,A,within1,BRB,34,False
+league,USA,A,within1,CHL,36,False
+league,USA,A,within1,CHN,29,False
+league,USA,A,within1,ECU,44,False
+league,USA,A,within1,IND,15,False
+league,USA,A,within1,J2,37,False
+league,USA,A,within1,JPN,34,False
+league,USA,A,within1,K1,37,False
+league,USA,A,within1,K2,36,False
+league,USA,A,within1,MAR,32,False
+league,USA,A,within1,MEX,29,False
+league,USA,A,within1,QAT,24,False
+league,USA,A,within1,SAU,29,False
+league,USA,A,within1,THA,34,False
+league,USA,A,within1,UAE,28,False
+league,USA,B,within1,ALG,36,False
+league,USA,B,within1,AUS,26,False
+league,USA,B,within1,BRA,37,False
+league,USA,B,within1,BRB,34,False
+league,USA,B,within1,CHL,36,False
+league,USA,B,within1,CHN,29,False
+league,USA,B,within1,ECU,44,False
+league,USA,B,within1,IND,15,False
+league,USA,B,within1,J2,37,False
+league,USA,B,within1,JPN,34,False
+league,USA,B,within1,K1,37,False
+league,USA,B,within1,K2,36,False
+league,USA,B,within1,MAR,32,False
+league,USA,B,within1,MEX,29,False
+league,USA,B,within1,QAT,24,False
+league,USA,B,within1,SAU,29,False
+league,USA,B,within1,THA,34,False
+league,USA,B,within1,UAE,28,False
+positive,,B,within1,ALG,36,False
+positive,,B,within1,AUS,26,False
+positive,,B,within1,BRA,37,False
+positive,,B,within1,BRB,34,False
+positive,,B,within1,CHL,36,False
+positive,,B,within1,CHN,29,False
+positive,,B,within1,ECU,44,False
+positive,,B,within1,IND,15,False
+positive,,B,within1,J2,37,False
+positive,,B,within1,JPN,34,False
+positive,,B,within1,K1,37,False
+positive,,B,within1,MAR,32,False
+positive,,B,within1,MEX,29,False
+positive,,B,within1,SAU,29,False
+positive,,B,within1,THA,34,False
+positive,,B,within1,UAE,28,False
+positive,,B,within1,USA,33,False
+region,Africa,A,within1,AUS,26,False
+region,Africa,A,within1,BRA,37,False
+region,Africa,A,within1,BRB,34,False
+region,Africa,A,within1,CHL,36,False
+region,Africa,A,within1,CHN,29,False
+region,Africa,A,within1,ECU,44,False
+region,Africa,A,within1,IND,15,False
+region,Africa,A,within1,J2,37,False
+region,Africa,A,within1,JPN,34,False
+region,Africa,A,within1,K1,37,False
+region,Africa,A,within1,K2,36,False
+region,Africa,A,within1,MEX,29,False
+region,Africa,A,within1,QAT,24,False
+region,Africa,A,within1,SAU,29,False
+region,Africa,A,within1,THA,34,False
+region,Africa,A,within1,UAE,28,False
+region,Africa,A,within1,USA,33,False
+region,Africa,B,within1,AUS,26,False
+region,Africa,B,within1,BRA,37,False
+region,Africa,B,within1,BRB,34,False
+region,Africa,B,within1,CHL,36,False
+region,Africa,B,within1,CHN,29,False
+region,Africa,B,within1,ECU,44,False
+region,Africa,B,within1,IND,15,False
+region,Africa,B,within1,J2,37,False
+region,Africa,B,within1,JPN,34,False
+region,Africa,B,within1,K1,37,False
+region,Africa,B,within1,K2,36,False
+region,Africa,B,within1,MEX,29,False
+region,Africa,B,within1,QAT,24,False
+region,Africa,B,within1,SAU,29,False
+region,Africa,B,within1,THA,34,False
+region,Africa,B,within1,UAE,28,False
+region,Africa,B,within1,USA,33,False
+region,Asia,A,within1,ALG,36,False
+region,Asia,A,within1,AUS,26,False
+region,Asia,A,within1,BRA,37,False
+region,Asia,A,within1,BRB,34,False
+region,Asia,A,within1,CHL,36,False
+region,Asia,A,within1,ECU,44,False
+region,Asia,A,within1,MAR,32,False
+region,Asia,A,within1,MEX,29,False
+region,Asia,A,within1,USA,33,False
+region,Asia,B,within1,ALG,36,False
+region,Asia,B,within1,AUS,26,False
+region,Asia,B,within1,BRA,37,False
+region,Asia,B,within1,BRB,34,False
+region,Asia,B,within1,CHL,36,False
+region,Asia,B,within1,ECU,44,False
+region,Asia,B,within1,MAR,32,False
+region,Asia,B,within1,MEX,29,False
+region,Asia,B,within1,USA,33,False
+region,North and Central America,A,within1,ALG,36,False
+region,North and Central America,A,within1,AUS,26,False
+region,North and Central America,A,within1,BRA,37,False
+region,North and Central America,A,within1,BRB,34,False
+region,North and Central America,A,within1,CHL,36,False
+region,North and Central America,A,within1,CHN,29,False
+region,North and Central America,A,within1,ECU,44,False
+region,North and Central America,A,within1,IND,15,False
+region,North and Central America,A,within1,J2,37,False
+region,North and Central America,A,within1,JPN,34,False
+region,North and Central America,A,within1,K1,37,False
+region,North and Central America,A,within1,K2,36,False
+region,North and Central America,A,within1,MAR,32,False
+region,North and Central America,A,within1,QAT,24,False
+region,North and Central America,A,within1,SAU,29,False
+region,North and Central America,A,within1,THA,34,False
+region,North and Central America,A,within1,UAE,28,False
+region,North and Central America,B,within1,ALG,36,False
+region,North and Central America,B,within1,AUS,26,False
+region,North and Central America,B,within1,BRA,37,False
+region,North and Central America,B,within1,BRB,34,False
+region,North and Central America,B,within1,CHL,36,False
+region,North and Central America,B,within1,CHN,29,False
+region,North and Central America,B,within1,ECU,44,False
+region,North and Central America,B,within1,IND,15,False
+region,North and Central America,B,within1,J2,37,False
+region,North and Central America,B,within1,JPN,34,False
+region,North and Central America,B,within1,K1,37,False
+region,North and Central America,B,within1,K2,36,False
+region,North and Central America,B,within1,MAR,32,False
+region,North and Central America,B,within1,QAT,24,False
+region,North and Central America,B,within1,SAU,29,False
+region,North and Central America,B,within1,THA,34,False
+region,North and Central America,B,within1,UAE,28,False
+region,Oceania,A,within1,ALG,36,False
+region,Oceania,A,within1,BRA,37,False
+region,Oceania,A,within1,BRB,34,False
+region,Oceania,A,within1,CHL,36,False
+region,Oceania,A,within1,CHN,29,False
+region,Oceania,A,within1,ECU,44,False
+region,Oceania,A,within1,IND,15,False
+region,Oceania,A,within1,J2,37,False
+region,Oceania,A,within1,JPN,34,False
+region,Oceania,A,within1,K1,37,False
+region,Oceania,A,within1,K2,36,False
+region,Oceania,A,within1,MAR,32,False
+region,Oceania,A,within1,MEX,29,False
+region,Oceania,A,within1,QAT,24,False
+region,Oceania,A,within1,SAU,29,False
+region,Oceania,A,within1,THA,34,False
+region,Oceania,A,within1,UAE,28,False
+region,Oceania,A,within1,USA,33,False
+region,Oceania,B,within1,ALG,36,False
+region,Oceania,B,within1,BRA,37,False
+region,Oceania,B,within1,BRB,34,False
+region,Oceania,B,within1,CHL,36,False
+region,Oceania,B,within1,CHN,29,False
+region,Oceania,B,within1,ECU,44,False
+region,Oceania,B,within1,IND,15,False
+region,Oceania,B,within1,J2,37,False
+region,Oceania,B,within1,JPN,34,False
+region,Oceania,B,within1,K1,37,False
+region,Oceania,B,within1,K2,36,False
+region,Oceania,B,within1,MAR,32,False
+region,Oceania,B,within1,MEX,29,False
+region,Oceania,B,within1,QAT,24,False
+region,Oceania,B,within1,SAU,29,False
+region,Oceania,B,within1,THA,34,False
+region,Oceania,B,within1,UAE,28,False
+region,Oceania,B,within1,USA,33,False
+region,South America,A,within1,ALG,36,False
+region,South America,A,within1,AUS,26,False
+region,South America,A,within1,CHN,29,False
+region,South America,A,within1,IND,15,False
+region,South America,A,within1,J2,37,False
+region,South America,A,within1,JPN,34,False
+region,South America,A,within1,K1,37,False
+region,South America,A,within1,K2,36,False
+region,South America,A,within1,MAR,32,False
+region,South America,A,within1,MEX,29,False
+region,South America,A,within1,QAT,24,False
+region,South America,A,within1,SAU,29,False
+region,South America,A,within1,THA,34,False
+region,South America,A,within1,UAE,28,False
+region,South America,A,within1,USA,33,False
+region,South America,B,within1,ALG,36,False
+region,South America,B,within1,AUS,26,False
+region,South America,B,within1,CHN,29,False
+region,South America,B,within1,IND,15,False
+region,South America,B,within1,J2,37,False
+region,South America,B,within1,JPN,34,False
+region,South America,B,within1,K1,37,False
+region,South America,B,within1,K2,36,False
+region,South America,B,within1,MAR,32,False
+region,South America,B,within1,MEX,29,False
+region,South America,B,within1,QAT,24,False
+region,South America,B,within1,SAU,29,False
+region,South America,B,within1,THA,34,False
+region,South America,B,within1,UAE,28,False
+region,South America,B,within1,USA,33,False
+three,,A,within1,ALG,36,False
+three,,A,within1,AUS,26,False
+three,,A,within1,BRA,37,False
+three,,A,within1,BRB,34,False
+three,,A,within1,CHL,36,False
+three,,A,within1,CHN,29,False
+three,,A,within1,ECU,44,False
+three,,A,within1,IND,15,False
+three,,A,within1,J2,37,False
+three,,A,within1,JPN,34,False
+three,,A,within1,K1,37,False
+three,,A,within1,K2,36,False
+three,,A,within1,MAR,32,False
+three,,A,within1,MEX,29,False
+three,,A,within1,QAT,24,False
+three,,A,within1,SAU,29,False
+three,,A,within1,THA,34,False
+three,,A,within1,UAE,28,False
+three,,A,within1,USA,33,False
+three,,B,within1,ALG,36,False
+three,,B,within1,AUS,26,False
+three,,B,within1,BRA,37,False
+three,,B,within1,BRB,34,False
+three,,B,within1,CHL,36,False
+three,,B,within1,CHN,29,False
+three,,B,within1,ECU,44,False
+three,,B,within1,IND,15,False
+three,,B,within1,J2,37,False
+three,,B,within1,JPN,34,False
+three,,B,within1,K1,37,False
+three,,B,within1,K2,36,False
+three,,B,within1,MAR,32,False
+three,,B,within1,MEX,29,False
+three,,B,within1,QAT,24,False
+three,,B,within1,SAU,29,False
+three,,B,within1,THA,34,False
+three,,B,within1,UAE,28,False
+three,,B,within1,USA,33,False
+top,,A,within1,ALG,36,False
+top,,A,within1,AUS,26,False
+top,,A,within1,BRA,37,False
+top,,A,within1,CHL,36,False
+top,,A,within1,CHN,29,False
+top,,A,within1,ECU,44,False
+top,,A,within1,IND,15,False
+top,,A,within1,JPN,34,False
+top,,A,within1,K1,37,False
+top,,A,within1,MAR,32,False
+top,,A,within1,MEX,29,False
+top,,A,within1,QAT,24,False
+top,,A,within1,SAU,29,False
+top,,A,within1,THA,34,False
+top,,A,within1,UAE,28,False
+top,,A,within1,USA,33,False
+top,,B,within1,ALG,36,False
+top,,B,within1,AUS,26,False
+top,,B,within1,BRA,37,False
+top,,B,within1,CHL,36,False
+top,,B,within1,CHN,29,False
+top,,B,within1,ECU,44,False
+top,,B,within1,IND,15,False
+top,,B,within1,JPN,34,False
+top,,B,within1,K1,37,False
+top,,B,within1,MAR,32,False
+top,,B,within1,MEX,29,False
+top,,B,within1,QAT,24,False
+top,,B,within1,SAU,29,False
+top,,B,within1,THA,34,False
+top,,B,within1,UAE,28,False
+top,,B,within1,USA,33,False
+volume,,A,within1,ALG,36,False
+volume,,A,within1,BRA,37,False
+volume,,A,within1,BRB,34,False
+volume,,A,within1,CHL,36,False
+volume,,A,within1,CHN,29,False
+volume,,A,within1,ECU,44,False
+volume,,A,within1,J2,37,False
+volume,,A,within1,JPN,34,False
+volume,,A,within1,K1,37,False
+volume,,A,within1,MAR,32,False
+volume,,A,within1,MEX,29,False
+volume,,A,within1,SAU,29,False
+volume,,A,within1,THA,34,False
+volume,,A,within1,USA,33,False
+volume,,B,within1,ALG,36,False
+volume,,B,within1,BRA,37,False
+volume,,B,within1,BRB,34,False
+volume,,B,within1,CHL,36,False
+volume,,B,within1,CHN,29,False
+volume,,B,within1,ECU,44,False
+volume,,B,within1,J2,37,False
+volume,,B,within1,JPN,34,False
+volume,,B,within1,K1,37,False
+volume,,B,within1,MAR,32,False
+volume,,B,within1,MEX,29,False
+volume,,B,within1,SAU,29,False
+volume,,B,within1,THA,34,False
+volume,,B,within1,USA,33,False
+long_blocks,,A,within2,ALG,22,False
+long_blocks,,A,within2,AUS,15,False
+long_blocks,,A,within2,BRA,20,False
+long_blocks,,A,within2,BRB,18,False
+long_blocks,,A,within2,CHL,22,False
+long_blocks,,A,within2,CHN,17,False
+long_blocks,,A,within2,ECU,23,False
+long_blocks,,A,within2,IND,8,True
+long_blocks,,A,within2,J2,20,False
+long_blocks,,A,within2,JPN,22,False
+long_blocks,,A,within2,K1,21,False
+long_blocks,,A,within2,K2,21,False
+long_blocks,,A,within2,MAR,18,False
+long_blocks,,A,within2,MEX,19,False
+long_blocks,,A,within2,QAT,17,False
+long_blocks,,A,within2,SAU,19,False
+long_blocks,,A,within2,THA,20,False
+long_blocks,,A,within2,UAE,17,False
+long_blocks,,A,within2,USA,18,False
+long_blocks,,A,within4,ALG,12,False
+long_blocks,,A,within4,AUS,8,True
+long_blocks,,A,within4,BRA,11,False
+long_blocks,,A,within4,BRB,10,False
+long_blocks,,A,within4,CHL,11,False
+long_blocks,,A,within4,CHN,10,False
+long_blocks,,A,within4,ECU,12,False
+long_blocks,,A,within4,IND,4,True
+long_blocks,,A,within4,J2,11,False
+long_blocks,,A,within4,JPN,11,False
+long_blocks,,A,within4,K1,11,False
+long_blocks,,A,within4,K2,11,False
+long_blocks,,A,within4,MAR,10,False
+long_blocks,,A,within4,MEX,10,False
+long_blocks,,A,within4,QAT,10,False
+long_blocks,,A,within4,SAU,10,False
+long_blocks,,A,within4,THA,11,False
+long_blocks,,A,within4,UAE,11,False
+long_blocks,,A,within4,USA,9,True
+synchronized,,A,sync1,ALG,36,False
+synchronized,,A,sync1,AUS,26,False
+synchronized,,A,sync1,BRA,37,False
+synchronized,,A,sync1,BRB,34,False
+synchronized,,A,sync1,CHL,36,False
+synchronized,,A,sync1,CHN,29,False
+synchronized,,A,sync1,ECU,44,False
+synchronized,,A,sync1,IND,15,False
+synchronized,,A,sync1,J2,37,False
+synchronized,,A,sync1,JPN,34,False
+synchronized,,A,sync1,K1,37,False
+synchronized,,A,sync1,K2,36,False
+synchronized,,A,sync1,MAR,32,False
+synchronized,,A,sync1,MEX,29,False
+synchronized,,A,sync1,QAT,24,False
+synchronized,,A,sync1,SAU,29,False
+synchronized,,A,sync1,THA,34,False
+synchronized,,A,sync1,UAE,28,False
+synchronized,,A,sync1,USA,33,False
+synchronized,,A,sync2,ALG,22,False
+synchronized,,A,sync2,AUS,15,False
+synchronized,,A,sync2,BRA,20,False
+synchronized,,A,sync2,BRB,18,False
+synchronized,,A,sync2,CHL,22,False
+synchronized,,A,sync2,CHN,17,False
+synchronized,,A,sync2,ECU,23,False
+synchronized,,A,sync2,IND,8,True
+synchronized,,A,sync2,J2,20,False
+synchronized,,A,sync2,JPN,22,False
+synchronized,,A,sync2,K1,21,False
+synchronized,,A,sync2,K2,21,False
+synchronized,,A,sync2,MAR,18,False
+synchronized,,A,sync2,MEX,19,False
+synchronized,,A,sync2,QAT,17,False
+synchronized,,A,sync2,SAU,19,False
+synchronized,,A,sync2,THA,20,False
+synchronized,,A,sync2,UAE,17,False
+synchronized,,A,sync2,USA,18,False
+synchronized,,A,sync4,ALG,12,False
+synchronized,,A,sync4,AUS,8,True
+synchronized,,A,sync4,BRA,11,False
+synchronized,,A,sync4,BRB,10,False
+synchronized,,A,sync4,CHL,11,False
+synchronized,,A,sync4,CHN,10,False
+synchronized,,A,sync4,ECU,12,False
+synchronized,,A,sync4,IND,4,True
+synchronized,,A,sync4,J2,11,False
+synchronized,,A,sync4,JPN,11,False
+synchronized,,A,sync4,K1,11,False
+synchronized,,A,sync4,K2,11,False
+synchronized,,A,sync4,MAR,10,False
+synchronized,,A,sync4,MEX,10,False
+synchronized,,A,sync4,QAT,10,False
+synchronized,,A,sync4,SAU,10,False
+synchronized,,A,sync4,THA,11,False
+synchronized,,A,sync4,UAE,11,False
+synchronized,,A,sync4,USA,9,True
+long_blocks,,B,within2,ALG,22,False
+long_blocks,,B,within2,AUS,15,False
+long_blocks,,B,within2,BRA,20,False
+long_blocks,,B,within2,BRB,18,False
+long_blocks,,B,within2,CHL,22,False
+long_blocks,,B,within2,CHN,17,False
+long_blocks,,B,within2,ECU,23,False
+long_blocks,,B,within2,IND,8,True
+long_blocks,,B,within2,J2,20,False
+long_blocks,,B,within2,JPN,22,False
+long_blocks,,B,within2,K1,21,False
+long_blocks,,B,within2,K2,21,False
+long_blocks,,B,within2,MAR,18,False
+long_blocks,,B,within2,MEX,19,False
+long_blocks,,B,within2,QAT,17,False
+long_blocks,,B,within2,SAU,19,False
+long_blocks,,B,within2,THA,20,False
+long_blocks,,B,within2,UAE,17,False
+long_blocks,,B,within2,USA,18,False
+long_blocks,,B,within4,ALG,12,False
+long_blocks,,B,within4,AUS,8,True
+long_blocks,,B,within4,BRA,11,False
+long_blocks,,B,within4,BRB,10,False
+long_blocks,,B,within4,CHL,11,False
+long_blocks,,B,within4,CHN,10,False
+long_blocks,,B,within4,ECU,12,False
+long_blocks,,B,within4,IND,4,True
+long_blocks,,B,within4,J2,11,False
+long_blocks,,B,within4,JPN,11,False
+long_blocks,,B,within4,K1,11,False
+long_blocks,,B,within4,K2,11,False
+long_blocks,,B,within4,MAR,10,False
+long_blocks,,B,within4,MEX,10,False
+long_blocks,,B,within4,QAT,10,False
+long_blocks,,B,within4,SAU,10,False
+long_blocks,,B,within4,THA,11,False
+long_blocks,,B,within4,UAE,11,False
+long_blocks,,B,within4,USA,9,True
+synchronized,,B,sync1,ALG,36,False
+synchronized,,B,sync1,AUS,26,False
+synchronized,,B,sync1,BRA,37,False
+synchronized,,B,sync1,BRB,34,False
+synchronized,,B,sync1,CHL,36,False
+synchronized,,B,sync1,CHN,29,False
+synchronized,,B,sync1,ECU,44,False
+synchronized,,B,sync1,IND,15,False
+synchronized,,B,sync1,J2,37,False
+synchronized,,B,sync1,JPN,34,False
+synchronized,,B,sync1,K1,37,False
+synchronized,,B,sync1,K2,36,False
+synchronized,,B,sync1,MAR,32,False
+synchronized,,B,sync1,MEX,29,False
+synchronized,,B,sync1,QAT,24,False
+synchronized,,B,sync1,SAU,29,False
+synchronized,,B,sync1,THA,34,False
+synchronized,,B,sync1,UAE,28,False
+synchronized,,B,sync1,USA,33,False
+synchronized,,B,sync2,ALG,22,False
+synchronized,,B,sync2,AUS,15,False
+synchronized,,B,sync2,BRA,20,False
+synchronized,,B,sync2,BRB,18,False
+synchronized,,B,sync2,CHL,22,False
+synchronized,,B,sync2,CHN,17,False
+synchronized,,B,sync2,ECU,23,False
+synchronized,,B,sync2,IND,8,True
+synchronized,,B,sync2,J2,20,False
+synchronized,,B,sync2,JPN,22,False
+synchronized,,B,sync2,K1,21,False
+synchronized,,B,sync2,K2,21,False
+synchronized,,B,sync2,MAR,18,False
+synchronized,,B,sync2,MEX,19,False
+synchronized,,B,sync2,QAT,17,False
+synchronized,,B,sync2,SAU,19,False
+synchronized,,B,sync2,THA,20,False
+synchronized,,B,sync2,UAE,17,False
+synchronized,,B,sync2,USA,18,False
+synchronized,,B,sync4,ALG,12,False
+synchronized,,B,sync4,AUS,8,True
+synchronized,,B,sync4,BRA,11,False
+synchronized,,B,sync4,BRB,10,False
+synchronized,,B,sync4,CHL,11,False
+synchronized,,B,sync4,CHN,10,False
+synchronized,,B,sync4,ECU,12,False
+synchronized,,B,sync4,IND,4,True
+synchronized,,B,sync4,J2,11,False
+synchronized,,B,sync4,JPN,11,False
+synchronized,,B,sync4,K1,11,False
+synchronized,,B,sync4,K2,11,False
+synchronized,,B,sync4,MAR,10,False
+synchronized,,B,sync4,MEX,10,False
+synchronized,,B,sync4,QAT,10,False
+synchronized,,B,sync4,SAU,10,False
+synchronized,,B,sync4,THA,11,False
+synchronized,,B,sync4,UAE,11,False
+synchronized,,B,sync4,USA,9,True
