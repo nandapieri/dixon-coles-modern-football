@@ -19,6 +19,20 @@ def sha256(path: Path) -> str:
     return h.hexdigest()
 
 
+def repair_r_unicode(value):
+    """Decode R's escaped native-encoding markers in a converted CSV export."""
+    import re
+    if not isinstance(value, str):
+        return value
+    value = re.sub(r"<U\+([0-9A-Fa-f]{4,8})>", lambda m: chr(int(m.group(1), 16)), value)
+    if "Ã" in value or "Â" in value:
+        try:
+            value = value.encode("latin-1").decode("utf-8")
+        except (UnicodeEncodeError, UnicodeDecodeError):
+            pass
+    return value
+
+
 def audit_frame(df: pd.DataFrame) -> pd.DataFrame:
     """One-row quality summary per source competition and reported cycle."""
     rows = []
@@ -96,6 +110,8 @@ def build() -> None:
     wfr_path = ROOT / "data/raw/womens/worldfootballR_women_first_tier.csv"
     if wfr_path.is_file():
         wfr = pd.read_csv(wfr_path, dtype={"Season_End_Year": "string"}, keep_default_na=False)
+        for column in wfr.select_dtypes(include=["object", "str"]).columns:
+            wfr[column] = wfr[column].map(repair_r_unicode)
         aliases = {
             "ENG": "WSL", "USA": "NWSL", "SWE": "Damallsvenskan",
             "AUS": "A-League Women", "BRA": "Brasileirão Feminino A1",
