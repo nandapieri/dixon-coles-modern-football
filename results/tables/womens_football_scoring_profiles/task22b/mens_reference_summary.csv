@@ -1,0 +1,10 @@
+metric,competitions,mean,median,minimum,maximum,male_period
+avg_total_goals,19,2.6776045272342106,2.62422839506,2.12842105263,3.22121212121,Study 3 pretest profile; 2020–2024 five source cycles; development plus validation
+avg_home_goals,19,1.47616244437,1.48102094241,1.2125,1.6940804338,Study 3 pretest profile; 2020–2024 five source cycles; development plus validation
+avg_away_goals,19,1.2014420828649999,1.20572450805,0.851578947368,1.57727272727,Study 3 pretest profile; 2020–2024 five source cycles; development plus validation
+draw_pct,19,26.27184756693158,26.3117283951,20.0,32.6666666667,Study 3 pretest profile; 2020–2024 five source cycles; development plus validation
+score_0_0_pct,19,7.989418984590525,7.52617801047,4.26599749059,14.0,Study 3 pretest profile; 2020–2024 five source cycles; development plus validation
+score_1_0_pct,19,10.649164763378419,10.5935386927,6.21212121212,17.0470756063,Study 3 pretest profile; 2020–2024 five source cycles; development plus validation
+score_0_1_pct,19,7.93889409677842,7.45542949757,5.93538692712,11.1759425494,Study 3 pretest profile; 2020–2024 five source cycles; development plus validation
+score_1_1_pct,19,12.003013600023158,11.9260584377,9.39393939394,14.4166666667,Study 3 pretest profile; 2020–2024 five source cycles; development plus validation
+dc_low_score_pct,19,38.58049144477895,38.2853403141,28.4848484848,50.9473684211,Study 3 pretest profile; 2020–2024 five source cycles; development plus validation

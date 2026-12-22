@@ -1,0 +1,16 @@
+competition,eligibility,latest_usable_block,complete_cycles,reason
+Spain — Liga F,eligible,2020/21–2025/26,6,"Six complete double-round-robin cycles; 2020/21 expands to 18 teams/306 matches, a format flag rather than an incompleteness exclusion."
+England — WSL,eligible,2020/21–2024/25,5,Latest five cycles; one awarded 2020/21 score excluded. Older 2011–16 block also has six complete cycles.
+Sweden — Damallsvenskan,eligible,2020–2025,6,All six regular seasons are complete; 12-to-14-team expansion flagged.
+USA — NWSL,eligible,2021–2024,4,Latest four ordinary regular seasons; 2020 cup/fall series excluded. Older 2013–19 WFR block has seven complete seasons but remains an alternative.
+Brazil — Brasileirão Feminino A1,eligible,2019–2022,4,Complete 120-match single round-robin regular stages; knockout rounds excluded.
+Germany — Frauen-Bundesliga,eligible,2017–2022,6,Six complete 12-team double round robins; later incomplete 2022/23 does not erase this block.
+Norway — Toppserien,eligible,2017–2022,6,Six complete regular stages; field changes 12 to 10 teams. Promotion ties and 2022 split groups excluded.
+Australia — A-League Women,eligible,2019–2022,4,"All regular-stage rows scored, connected, and club workloads exactly 12/14; schedules are unbalanced, not incomplete."
+France — Première Ligue,excluded,2021–2022,2,Latest contiguous full-score run has two cycles; 2020 is COVID-incomplete and 2023 is 30/132 scored.
+Italy — Serie A Femminile,excluded,2021–2022,2,"2020 is incomplete; 2022/23 archive cycle is incomplete, so 2023/24 StatsBomb cannot form a four-cycle block."
+Netherlands — Eredivisie Vrouwen,excluded,2021–2022,2,"2020 interrupted, 2023 is 24/110 scored; split formats are separable but do not supply four cycles."
+Japan — WE League,excluded,2022,1,Only five of 110 listed rows have scores.
+Denmark — Kvindeligaen,excluded,2020–2021,2,Later cycles have missing scores and split-stage structure.
+Switzerland — Women's Super League,excluded,2022,1,2023 archive cycle is incomplete.
+Portugal / Finland / Iceland / Scotland,excluded,none,0,No women’s first-tier rows in the acquired archives.

@@ -1,0 +1,43 @@
+competition,cycle_count,available,cycles,development_cycles,validation_cycle,test_cycle,assessment,volume_screen
+Spain — Liga F,6,True,2020/21;2021/22;2022/23;2023/24;2024/25;2025/26,4,2024/25,2025/26,format sensitivity: 18-team 2020/21 precedes 12-team schedule,diagnostic only; no automatic exclusion
+Spain — Liga F,5,True,2021/22;2022/23;2023/24;2024/25;2025/26,3,2024/25,2025/26,stable 12-team double round robin,diagnostic only; no automatic exclusion
+Spain — Liga F,4,True,2022/23;2023/24;2024/25;2025/26,2,2024/25,2025/26,stable 12-team double round robin,diagnostic only; no automatic exclusion
+England — WSL,6,False,,0,,,not available: 2019/20 COVID-shortened,diagnostic only; no automatic exclusion
+England — WSL,5,True,2020/21;2021/22;2022/23;2023/24;2024/25,3,2023/24,2024/25,stable 12-team double round robin,diagnostic only; no automatic exclusion
+England — WSL,4,True,2021/22;2022/23;2023/24;2024/25,2,2023/24,2024/25,stable 12-team double round robin,diagnostic only; no automatic exclusion
+Sweden — Damallsvenskan,6,True,2020;2021;2022;2023;2024;2025,4,2024,2025,format sensitivity: 12-team then 14-team,diagnostic only; no automatic exclusion
+Sweden — Damallsvenskan,5,True,2021;2022;2023;2024;2025,3,2024,2025,format sensitivity: 12-team then 14-team,diagnostic only; no automatic exclusion
+Sweden — Damallsvenskan,4,True,2022;2023;2024;2025,2,2024,2025,stable 14-team double round robin,diagnostic only; no automatic exclusion
+USA — NWSL,6,False,,0,,,not available: 2020 cup/fall-series special formats,diagnostic only; no automatic exclusion
+USA — NWSL,5,False,,0,,,not available: 2020 cup/fall-series special formats,diagnostic only; no automatic exclusion
+USA — NWSL,4,True,2021;2022;2023;2024,2,2023,2024,regular seasons; field expands 10 to 14 teams,diagnostic only; no automatic exclusion
+Brazil — Brasileirão Feminino A1,6,False,,0,,,source history shorter than six cycles,diagnostic only; no automatic exclusion
+Brazil — Brasileirão Feminino A1,5,False,,0,,,source history shorter than five cycles,diagnostic only; no automatic exclusion
+Brazil — Brasileirão Feminino A1,4,True,2019;2020;2021;2022,2,2021,2022,stable 16-team single round robin regular stage,diagnostic only; no automatic exclusion
+Germany — Frauen-Bundesliga,6,False,,0,,,not a latest contiguous complete sequence: newer source cycle incomplete,diagnostic only; no automatic exclusion
+Germany — Frauen-Bundesliga,5,False,,0,,,not a latest contiguous complete sequence: newer source cycle incomplete,diagnostic only; no automatic exclusion
+Germany — Frauen-Bundesliga,4,False,,0,,,not a latest contiguous complete sequence: newer source cycle incomplete,diagnostic only; no automatic exclusion
+France — Première Ligue,6,False,,0,,,fewer than six contiguous complete latest cycles,diagnostic only; no automatic exclusion
+France — Première Ligue,5,False,,0,,,COVID and incomplete recent archive cycle,diagnostic only; no automatic exclusion
+France — Première Ligue,4,False,,0,,,COVID and incomplete recent archive cycle,diagnostic only; no automatic exclusion
+Italy — Serie A Femminile,6,False,,0,,,fewer than six source cycles,diagnostic only; no automatic exclusion
+Italy — Serie A Femminile,5,False,,0,,,COVID/incomplete recent cycles,diagnostic only; no automatic exclusion
+Italy — Serie A Femminile,4,False,,0,,,COVID/incomplete recent cycles,diagnostic only; no automatic exclusion
+Norway — Toppserien,6,False,,0,,,fewer than six recent completed comparable regular cycles,diagnostic only; no automatic exclusion
+Norway — Toppserien,5,False,,0,,,new split format; source ends 2022,diagnostic only; no automatic exclusion
+Norway — Toppserien,4,False,,0,,,new split format; source ends 2022,diagnostic only; no automatic exclusion
+Australia — A-League Women,6,False,,0,,,fewer than six cycles,diagnostic only; no automatic exclusion
+Australia — A-League Women,5,False,,0,,,fewer than five cycles,diagnostic only; no automatic exclusion
+Australia — A-League Women,4,True,2019;2020;2021;2022,2,2021,2022,listed and scored; nine-team format then unbalanced ten-team schedule; sensitivity only,diagnostic only; no automatic exclusion
+Japan — WE League,6,False,,0,,,one partial source label,diagnostic only; no automatic exclusion
+Japan — WE League,5,False,,0,,,one partial source label,diagnostic only; no automatic exclusion
+Japan — WE League,4,False,,0,,,one partial source label,diagnostic only; no automatic exclusion
+Netherlands — Eredivisie Vrouwen,6,False,,0,,,fewer than six recent complete cycles,diagnostic only; no automatic exclusion
+Netherlands — Eredivisie Vrouwen,5,False,,0,,,latest source label incomplete,diagnostic only; no automatic exclusion
+Netherlands — Eredivisie Vrouwen,4,False,,0,,,COVID and latest source label incomplete,diagnostic only; no automatic exclusion
+Denmark — Kvindeligaen,6,False,,0,,,fewer than six source cycles,diagnostic only; no automatic exclusion
+Denmark — Kvindeligaen,5,False,,0,,,recent source cycles incomplete,diagnostic only; no automatic exclusion
+Denmark — Kvindeligaen,4,False,,0,,,recent source cycles incomplete,diagnostic only; no automatic exclusion
+Switzerland — Women's Super League,6,False,,0,,,two source labels,diagnostic only; no automatic exclusion
+Switzerland — Women's Super League,5,False,,0,,,two source labels,diagnostic only; no automatic exclusion
+Switzerland — Women's Super League,4,False,,0,,,two source labels,diagnostic only; no automatic exclusion

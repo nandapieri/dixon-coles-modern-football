@@ -1,0 +1,25 @@
+competition,cycle_count,available,cycles,development_cycles,validation_cycle,test_cycle,assessment,volume_screen
+Spain — Liga F,6,True,2020/21;2021/22;2022/23;2023/24;2024/25;2025/26,4,2024/25,2025/26,complete; 18-team cycle then five 12-team cycles,diagnostic only; no automatic exclusion
+Spain — Liga F,5,True,2021/22;2022/23;2023/24;2024/25;2025/26,3,2024/25,2025/26,stable 12-team double round robin,diagnostic only; no automatic exclusion
+Spain — Liga F,4,True,2022/23;2023/24;2024/25;2025/26,2,2024/25,2025/26,stable 12-team double round robin,diagnostic only; no automatic exclusion
+England — WSL,6,False,,0,,,latest six blocked by COVID-shortened 2019/20; separate older 2011–16 block has six completed seasons,diagnostic only; no automatic exclusion
+England — WSL,5,True,2020/21;2021/22;2022/23;2023/24;2024/25,3,2023/24,2024/25,stable 12-team double round robin,diagnostic only; no automatic exclusion
+England — WSL,4,True,2021/22;2022/23;2023/24;2024/25,2,2023/24,2024/25,stable 12-team double round robin,diagnostic only; no automatic exclusion
+Sweden — Damallsvenskan,6,True,2020;2021;2022;2023;2024;2025,4,2024,2025,complete; 12-team then 14-team double round robin,diagnostic only; no automatic exclusion
+Sweden — Damallsvenskan,5,True,2021;2022;2023;2024;2025,3,2024,2025,complete; format expands 12 to 14 teams,diagnostic only; no automatic exclusion
+Sweden — Damallsvenskan,4,True,2022;2023;2024;2025,2,2024,2025,stable 14-team double round robin,diagnostic only; no automatic exclusion
+USA — NWSL,6,False,,0,,,no latest six: 2020 has cup/fall-series special formats; earlier 2013–19 block has seven completed WFR seasons,diagnostic only; no automatic exclusion
+USA — NWSL,5,False,,0,,,no latest five: 2020 special formats break the block,diagnostic only; no automatic exclusion
+USA — NWSL,4,True,2021;2022;2023;2024,2,2023,2024,complete regular seasons; field expands 10 to 14 teams,diagnostic only; no automatic exclusion
+Brazil — Brasileirão Feminino A1,6,False,,0,,,source history shorter than six cycles,diagnostic only; no automatic exclusion
+Brazil — Brasileirão Feminino A1,5,False,,0,,,source history shorter than five cycles,diagnostic only; no automatic exclusion
+Brazil — Brasileirão Feminino A1,4,True,2019;2020;2021;2022,2,2021,2022,stable 16-team single round robin regular stage,diagnostic only; no automatic exclusion
+Germany — Frauen-Bundesliga,6,True,2017;2018;2019;2020;2021;2022,4,2021,2022,six complete 12-team double round-robin seasons; later 2022/23 archive is incomplete,diagnostic only; no automatic exclusion
+Germany — Frauen-Bundesliga,5,True,2018;2019;2020;2021;2022,3,2021,2022,five complete seasons,diagnostic only; no automatic exclusion
+Germany — Frauen-Bundesliga,4,True,2019;2020;2021;2022,2,2021,2022,four complete seasons,diagnostic only; no automatic exclusion
+Norway — Toppserien,6,True,2017;2018;2019;2020;2021;2022,4,2021,2022,six complete regular stages; team count changes 12 to 10; 2022 later split stages excluded,diagnostic only; no automatic exclusion
+Norway — Toppserien,5,True,2018;2019;2020;2021;2022,3,2021,2022,five complete regular stages; team count change and 2022 split stages flagged,diagnostic only; no automatic exclusion
+Norway — Toppserien,4,True,2019;2020;2021;2022,2,2021,2022,four complete regular stages; split stages excluded,diagnostic only; no automatic exclusion
+Australia — A-League Women,6,False,,0,,,source history shorter than six cycles,diagnostic only; no automatic exclusion
+Australia — A-League Women,5,False,,0,,,source history shorter than five cycles,diagnostic only; no automatic exclusion
+Australia — A-League Women,4,True,2019;2020;2021;2022,2,2021,2022,"all listed regular matches scored and connected; unbalanced schedules, team count 9 then 10",diagnostic only; no automatic exclusion

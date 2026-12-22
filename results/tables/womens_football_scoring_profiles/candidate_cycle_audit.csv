@@ -1,0 +1,23 @@
+competition,cycle,period,source,expected_regular_fixtures,retained_matches,teams,directed_home_away_pairs,unique_undirected_pairs,pair_repetition_min,pair_repetition_max,connected_components,duplicate_fixtures,self_fixtures,invalid_dates,score_missing,appearances_min,appearances_max,first_date,last_date,distinct_home_teams,distinct_away_teams,slot_difference_after_documented_exclusions
+Brazil — Brasileirão Feminino A1,2019,development,worldfootballR,120,120,16,120,120,1,1,1,0,0,0,0,15,15,2019-03-16,2019-08-04,16,16,0
+Brazil — Brasileirão Feminino A1,2020,development,worldfootballR,120,120,16,120,120,1,1,1,0,0,0,0,15,15,2020-02-08,2020-10-14,16,16,0
+Brazil — Brasileirão Feminino A1,2021,validation,worldfootballR,120,120,16,120,120,1,1,1,0,0,0,0,15,15,2021-04-17,2021-06-24,16,16,0
+Brazil — Brasileirão Feminino A1,2022,test,worldfootballR,120,120,16,120,120,1,1,1,0,0,0,0,15,15,2022-03-04,2022-08-07,16,16,0
+England — WSL,2020-2021,development,EWF,132,131,12,131,66,1,2,1,0,0,0,0,21,22,2020-09-05,2021-05-09,12,12,1
+England — WSL,2021-2022,development,EWF,132,132,12,132,66,2,2,1,0,0,0,0,22,22,2021-09-03,2022-05-08,12,12,0
+England — WSL,2022-2023,development,EWF,132,132,12,132,66,2,2,1,0,0,0,0,22,22,2022-09-16,2023-05-27,12,12,0
+England — WSL,2023-2024,validation,EWF,132,132,12,132,66,2,2,1,0,0,0,0,22,22,2023-10-01,2024-05-18,12,12,0
+England — WSL,2024-2025,test,EWF,132,132,12,132,66,2,2,1,0,0,0,0,22,22,2024-09-20,2025-05-10,12,12,0
+Spain — Liga F,2021/22,development,HF,240,240,16,240,120,2,2,1,0,0,0,0,30,30,2021-09-04,2022-05-15,16,16,0
+Spain — Liga F,2022/23,development,HF,240,240,16,240,120,2,2,1,0,0,0,0,30,30,2022-09-17,2023-05-21,16,16,0
+Spain — Liga F,2023/24,development,HF,240,240,16,240,120,2,2,1,0,0,0,0,30,30,2023-09-15,2024-06-16,16,16,0
+Spain — Liga F,2024/25,validation,HF,240,240,16,240,120,2,2,1,0,0,0,0,30,30,2024-09-06,2025-05-18,16,16,0
+Spain — Liga F,2025/26,test,HF,240,240,16,240,120,2,2,1,0,0,0,0,30,30,2025-08-30,2026-05-31,16,16,0
+Sweden — Damallsvenskan,2022,development,HF,182,182,14,182,91,2,2,1,0,0,0,0,26,26,2022-03-26,2022-11-05,14,14,0
+Sweden — Damallsvenskan,2023,development,HF,182,182,14,182,91,2,2,1,0,0,0,0,26,26,2023-03-24,2023-11-11,14,14,0
+Sweden — Damallsvenskan,2024,validation,HF,182,182,14,182,91,2,2,1,0,0,0,0,26,26,2024-04-13,2024-11-09,14,14,0
+Sweden — Damallsvenskan,2025,test,HF,182,182,14,182,91,2,2,1,0,0,0,0,26,26,2025-03-22,2025-11-16,14,14,0
+USA — NWSL,2021,development,nwslR,120,120,10,90,45,2,3,1,0,0,0,0,24,24,2021-05-15,2021-10-31,10,10,0
+USA — NWSL,2022,development,nwslR,132,132,12,132,66,2,2,1,0,0,0,0,22,22,2022-04-29,2022-10-02,12,12,0
+USA — NWSL,2023,validation,nwslR,132,132,12,132,66,2,2,1,0,0,0,0,22,22,2023-03-25,2023-10-15,12,12,0
+USA — NWSL,2024,test,nwslR,182,182,14,182,91,2,2,1,0,0,0,0,26,26,2024-03-16,2024-11-03,14,14,0

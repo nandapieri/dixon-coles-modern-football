@@ -1,0 +1,7 @@
+comparison,source,source_rows,other_source_rows,matched_fixtures,score_agreements,source_date_offsets_days,comparison_scope,source_only_unmatched,other_only_unmatched,identity_date_score_conflicts
+WSL 2023/24,EWF,132,132,132,132,0,Task 21 independent match-index check; source rows not merged,,,
+NWSL 2023,nwslR,137,137,137,137,"0,+1 (local date vs StatsBomb date)",Task 21 independent match-index check; source rows not merged,,,
+Liga F 2023/24,HF,240,240,240,240,"0,+1 (local date vs StatsBomb date)",Task 21 independent match-index check; source rows not merged,,,
+Damallsvenskan HF vs worldfootballR,HF,446,432,283,283,±1 allowed; 0 matched by adjacent date,overlap diagnostic only; candidate source retained without row merging,163.0,149.0,0.0
+WSL EWF vs worldfootballR,EWF,683,577,366,366,±1 allowed; 0 matched by adjacent date,overlap diagnostic only; candidate source retained without row merging,317.0,211.0,0.0
+NWSL nwslR vs worldfootballR,nwslR,688,688,433,433,±1 allowed; 1 matched by adjacent date,overlap diagnostic only; candidate source retained without row merging,255.0,255.0,0.0
