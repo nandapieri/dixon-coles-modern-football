@@ -1,0 +1,36 @@
+{
+  "version": "1.0.0",
+  "status": "frozen after researcher approval and final integrity checks",
+  "as_of": "2026-12-22",
+  "inherits": "Study 3 protocol 1.0.0; retain its implementation/statistical conventions except adaptations below",
+  "data": "data/processed/womens_matches_candidates.csv",
+  "identity_map": "results/tables/study4_protocol/canonical_team_identity_map.csv",
+  "frozen_data_manifest": "results/tables/study4_protocol/frozen_data_manifest.csv",
+  "freeze_approval": "Researcher approval recorded in Task 23 instructions; freeze performed after final integrity validation.",
+  "integrity_dispositions": {
+    "canonical_identity": "Competition-specific canonical IDs are attached to every candidate team side. Provider IDs are used for HF, EWF, and nwslR; reviewed competition-scoped canonical-name mappings are used for worldfootballR where provider team IDs are absent. Alias table is hashed in the frozen manifest.",
+    "missing_status": "Accept scored rows from result-oriented source tables where the source has no event-status field, only when date, nonnegative regulation score, source fixture identity, regular-stage placement, schedule workload/count and connectivity checks pass. Preserve status_basis per fixture. This is not independent official fixture verification.",
+    "germany_home_rights_exception": "2019-10-20 and 2020-06-07 Freiburg–FF USV Jena both correctly list Freiburg at home. DFB records and the 2019/20 season report confirm an official home-rights exchange; both are retained."
+  },
+  "primary_cohort": [
+    {"competition":"Spain — Liga F","cycles":{"development":["2020/21","2021/22","2022/23","2023/24"],"validation":["2024/25"],"test":["2025/26"]},"matches":{"development":1026,"validation":240,"test":240},"flags":["18-to-16-team format change"]},
+    {"competition":"England — WSL","cycles":{"development":["2020-2021","2021-2022","2022-2023"],"validation":["2023-2024"],"test":["2024-2025"]},"matches":{"development":395,"validation":132,"test":132},"flags":["one awarded 2020/21 score excluded"]},
+    {"competition":"Sweden — Damallsvenskan","cycles":{"development":["2020","2021","2022","2023"],"validation":["2024"],"test":["2025"]},"matches":{"development":628,"validation":182,"test":182},"flags":["12-to-14-team expansion"]},
+    {"competition":"USA — NWSL","cycles":{"development":["2021","2022"],"validation":["2023"],"test":["2024"]},"matches":{"development":252,"validation":132,"test":182},"flags":["10-to-14-team growth; 2020 cup/fall series outside block"]},
+    {"competition":"Brazil — Brasileirão Feminino A1","cycles":{"development":["2019","2020"],"validation":["2021"],"test":["2022"]},"matches":{"development":240,"validation":120,"test":120},"flags":["2020 COVID disruption; regular fixtures complete; knockout stages excluded"]},
+    {"competition":"Germany — Frauen-Bundesliga","cycles":{"development":["2017","2018","2019","2020"],"validation":["2021"],"test":["2022"]},"matches":{"development":528,"validation":132,"test":132},"flags":["source season-end labels; 2016/17–2021/22"]},
+    {"competition":"Norway — Toppserien","cycles":{"development":["2017","2018","2019","2020"],"validation":["2021"],"test":["2022"]},"matches":{"development":486,"validation":90,"test":90},"flags":["12-to-10-team transition; 2022 post-regular split excluded"]},
+    {"competition":"Australia — A-League Women","cycles":{"development":["2019","2020"],"validation":["2021"],"test":["2022"]},"matches":{"development":108,"validation":54,"test":70},"flags":["season-end labels; unbalanced but workload-complete schedules"]}
+  ],
+  "integrity_gate": ["reconcile fixture counts and source conflicts", "verify provider and canonical team identities, renames and aliases", "verify domestic cycle boundaries and 90-minute score/status", "separate regular stage, playoffs, split groups and administrative results", "check duplicates, dates, scores, club workloads, schedule connectivity and source provenance", "resolve or explicitly disposition all material conflicts before freeze"],
+  "models": "Exactly the three Study 3 registered models and penaltyblog 1.13.1 settings; no changes without versioned amendment.",
+  "decay_grid": [0,0.0009,0.0018,0.0036,0.005,0.007],
+  "fit": "Expanding chronological training; date-level forecast before same-day results; validation-selected xi by identical successful validation IDs, full-precision log loss then smaller xi; freeze xi per competition before test; existing prediction failure handling.",
+  "comparisons": {"A":["Poisson","Dixon-Coles"],"B":["Dixon-Coles","temporal-weighted Dixon-Coles"]},
+  "metrics": {"primary":"log loss","secondary":"RPS","samples":"pairwise for primary estimates; three-model intersection secondary as Study 3"},
+  "inference": "Reuse Study 3 paired pooled and equal-competition estimates, weekly within-competition block bootstrap, permutation, and Holm families. Register alternative 1/2/4-week blocks as sensitivity; retain Study 3 seed/generator conventions but use a Study 4-specific registered seed namespace before execution.",
+  "features": "Harmonize definitions to Study 3 using development plus validation only; exclude all test observations from feature construction. Competition correlations exploratory (n=8).",
+  "comparison_design": {"descriptive":"Compare with archived 30 men's competition results, label different periods/depth/volumes and do not pool as matched effects.","matched":"Feasibility only now; Task 25 may need men's re-evaluation on equivalent calendar windows and comparable historical depth, identical model/version/grid/splits where feasible, and predeclared matched criteria. No causal gender interpretation."},
+  "sensitivities": ["four-cycle competitions excluded: NWSL, Brazil, Australia", "A-League Women excluded due to low sample", "leave one competition out", "pairwise versus three-model common sample", "forecast coverage and missingness", "alternative weekly bootstrap block lengths", "flagged format transitions and COVID context"],
+  "approval": "Researcher approved the methodological design and the stated identity/status dispositions. No model fitting or test-period analysis is part of this freeze."
+}
