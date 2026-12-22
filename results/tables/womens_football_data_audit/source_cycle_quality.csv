@@ -1,20 +1,187 @@
-source,competition,cycle,rows,valid_dates,invalid_dates,scored,missing_scores,invalid_goals,missing_teams,self_fixtures,exact_duplicate_rows,fixture_duplicate_excess,dates_after_audit_date,teams,first_date,last_date
-HF,Damallsvenskan,2020,132,132,0,132,0,0,0,0,0,0,0,12,2020-06-27,2020-11-15
-HF,Damallsvenskan,2021,132,132,0,132,0,0,0,0,0,0,0,12,2021-04-17,2021-11-06
-HF,Damallsvenskan,2022,182,182,0,182,0,0,0,0,0,0,0,14,2022-03-26,2022-11-05
-HF,Damallsvenskan,2023,184,184,0,184,0,0,0,0,0,0,0,15,2023-03-24,2023-11-25
-HF,Damallsvenskan,2024,184,184,0,184,0,0,0,0,0,0,0,15,2024-04-13,2024-11-23
-HF,Damallsvenskan,2025,184,184,0,184,0,0,0,0,0,0,0,15,2025-03-22,2025-11-23
-HF,Damallsvenskan,2026,182,182,0,77,105,0,0,0,0,0,0,14,2026-03-28,2026-11-15
-HF,Primera División Femenina,2016,112,112,0,112,0,0,0,0,0,0,0,16,2016-09-03,2016-12-15
-HF,Primera División Femenina,2017,240,240,0,240,0,0,0,0,0,0,0,18,2017-01-07,2017-12-17
-HF,Primera División Femenina,2018,248,248,0,248,0,0,0,0,0,0,0,18,2018-01-06,2018-12-23
-HF,Primera División Femenina,2019,231,231,0,223,8,0,0,0,0,0,0,18,2019-01-05,2019-12-22
-HF,Primera División Femenina,2020,240,240,0,176,64,0,0,0,0,0,0,19,2020-01-04,2020-12-22
-HF,Primera División Femenina,2021,313,313,0,313,0,0,0,0,0,0,0,20,2021-01-05,2021-12-22
-HF,Primera División Femenina,2022,223,223,0,223,0,0,0,0,0,0,0,18,2022-01-08,2022-12-18
-HF,Primera División Femenina,2023,235,235,0,235,0,0,0,0,0,0,0,18,2023-01-07,2023-12-17
-HF,Primera División Femenina,2024,245,245,0,245,0,0,0,0,0,0,0,18,2024-01-06,2024-12-18
-HF,Primera División Femenina,2025,251,251,0,251,0,0,0,0,0,0,0,18,2025-01-05,2025-12-14
-HF,Primera División Femenina,2026,240,240,0,128,112,0,0,0,0,0,0,18,2026-01-10,2026-12-13
-HF,Primera División Femenina,2027,128,128,0,0,128,0,0,0,0,0,128,16,2027-01-10,2027-05-23
+source,competition,cycle,competition_stage,rows,valid_dates,invalid_dates,scored,missing_scores,invalid_goals,missing_teams,self_fixtures,exact_duplicate_rows,fixture_duplicate_excess,dates_after_audit_date,teams,first_date,last_date
+EWF,Women's Super League,2011-2011,regular_candidate,56,56,0,56,0,0,0,0,0,0,0,8,2011-04-13,2011-08-28
+EWF,Women's Super League,2012-2012,regular_candidate,56,56,0,56,0,0,0,0,0,0,0,8,2012-04-08,2012-10-07
+EWF,Women's Super League,2013-2013,regular_candidate,56,56,0,56,0,0,0,0,0,0,0,8,2013-04-14,2013-09-29
+EWF,Women's Super League,2014-2014,regular_candidate,56,56,0,56,0,0,0,0,0,0,0,8,2014-04-16,2014-10-12
+EWF,Women's Super League,2015-2015,regular_candidate,56,56,0,56,0,0,0,0,0,0,0,8,2015-03-25,2015-10-04
+EWF,Women's Super League,2016-2016,regular_candidate,72,72,0,72,0,0,0,0,0,0,0,9,2016-03-23,2016-11-06
+EWF,Women's Super League,2017 Spring Series,regular_candidate,36,36,0,36,0,0,0,0,0,0,0,9,2017-04-22,2017-06-03
+EWF,Women's Super League,2017-2018,regular_candidate,90,90,0,90,0,0,0,0,0,0,0,10,2017-09-22,2018-05-20
+EWF,Women's Super League,2018-2019,regular_candidate,110,110,0,110,0,0,0,0,0,0,0,11,2018-09-09,2019-05-11
+EWF,Women's Super League,2019-2020,regular_candidate,87,87,0,87,0,0,0,0,0,0,0,12,2019-09-07,2020-02-23
+EWF,Women's Super League,2020-2021,regular_candidate,132,132,0,132,0,0,0,0,0,0,0,12,2020-09-05,2021-05-09
+EWF,Women's Super League,2021-2022,regular_candidate,132,132,0,132,0,0,0,0,0,0,0,12,2021-09-03,2022-05-08
+EWF,Women's Super League,2022-2023,regular_candidate,132,132,0,132,0,0,0,0,0,0,0,12,2022-09-16,2023-05-27
+EWF,Women's Super League,2023-2024,regular_candidate,132,132,0,132,0,0,0,0,0,0,0,12,2023-10-01,2024-05-18
+EWF,Women's Super League,2024-2025,regular_candidate,132,132,0,132,0,0,0,0,0,0,0,12,2024-09-20,2025-05-10
+HF,Damallsvenskan,2020,regular_candidate,132,132,0,132,0,0,0,0,0,0,0,12,2020-06-27,2020-11-15
+HF,Damallsvenskan,2021,regular_candidate,132,132,0,132,0,0,0,0,0,0,0,12,2021-04-17,2021-11-06
+HF,Damallsvenskan,2022,regular_candidate,182,182,0,182,0,0,0,0,0,0,0,14,2022-03-26,2022-11-05
+HF,Damallsvenskan,2023,promotion_relegation_playoff_candidate,2,2,0,2,0,0,0,0,0,0,0,2,2023-11-18,2023-11-25
+HF,Damallsvenskan,2023,regular_candidate,182,182,0,182,0,0,0,0,0,0,0,14,2023-03-24,2023-11-11
+HF,Damallsvenskan,2024,promotion_relegation_playoff_candidate,2,2,0,2,0,0,0,0,0,0,0,2,2024-11-16,2024-11-23
+HF,Damallsvenskan,2024,regular_candidate,182,182,0,182,0,0,0,0,0,0,0,14,2024-04-13,2024-11-09
+HF,Damallsvenskan,2025,promotion_relegation_playoff_candidate,2,2,0,2,0,0,0,0,0,0,0,2,2025-11-20,2025-11-23
+HF,Damallsvenskan,2025,regular_candidate,182,182,0,182,0,0,0,0,0,0,0,14,2025-03-22,2025-11-16
+HF,Damallsvenskan,2026,regular_candidate,182,182,0,77,105,0,0,0,0,0,0,14,2026-03-28,2026-11-15
+HF,Primera División Femenina,2016/17,regular_candidate,240,240,0,240,0,0,0,0,0,0,0,16,2016-09-03,2017-05-21
+HF,Primera División Femenina,2017/18,regular_candidate,240,240,0,240,0,0,0,0,0,0,0,16,2017-09-02,2018-05-13
+HF,Primera División Femenina,2018/19,regular_candidate,240,240,0,240,0,0,0,0,0,0,0,16,2018-09-08,2019-05-05
+HF,Primera División Femenina,2019/20,regular_candidate,240,240,0,168,72,0,0,0,0,0,0,16,2019-09-07,2020-05-16
+HF,Primera División Femenina,2020/21,regular_candidate,306,306,0,306,0,0,0,0,0,0,0,18,2020-10-03,2021-06-27
+HF,Primera División Femenina,2021/22,regular_candidate,240,240,0,240,0,0,0,0,0,0,0,16,2021-09-04,2022-05-15
+HF,Primera División Femenina,2022/23,regular_candidate,240,240,0,240,0,0,0,0,0,0,0,16,2022-09-17,2023-05-21
+HF,Primera División Femenina,2023/24,regular_candidate,240,240,0,240,0,0,0,0,0,0,0,16,2023-09-15,2024-06-16
+HF,Primera División Femenina,2024/25,regular_candidate,240,240,0,240,0,0,0,0,0,0,0,16,2024-09-06,2025-05-18
+HF,Primera División Femenina,2025/26,regular_candidate,240,240,0,240,0,0,0,0,0,0,0,16,2025-08-30,2026-05-31
+HF,Primera División Femenina,2026/27,future_schedule,128,128,0,0,128,0,0,0,0,0,128,16,2027-01-10,2027-05-23
+HF,Primera División Femenina,2026/27,regular_candidate,112,112,0,0,112,0,0,0,0,0,0,16,2026-08-30,2026-12-13
+StatsBomb,Frauen Bundesliga,2023/24,Regular Season,132,132,0,132,0,0,0,0,0,0,0,12,2023-09-15,2024-05-20
+StatsBomb,Liga F,2023/24,Regular Season,240,240,0,240,0,0,0,0,0,0,0,16,2023-09-15,2024-06-16
+StatsBomb,Serie A Women,2023/24,Championship Round,20,20,0,20,0,0,0,0,0,0,0,5,2024-03-16,2024-05-19
+StatsBomb,Serie A Women,2023/24,Regular Season,90,90,0,90,0,0,0,0,0,0,0,10,2023-09-16,2024-02-18
+StatsBomb,Serie A Women,2023/24,Relegation Play-offs,20,20,0,20,0,0,0,0,0,0,0,5,2024-03-16,2024-05-19
+nwslR,NWSL,2016,postseason_candidate,3,3,0,3,0,0,0,0,0,0,0,4,2016-09-30,2016-10-09
+nwslR,NWSL,2016,regular_candidate,100,100,0,100,0,0,0,0,0,0,0,10,2016-04-16,2016-09-25
+nwslR,NWSL,2017,postseason_candidate,3,3,0,3,0,0,0,0,0,0,0,4,2017-10-07,2017-10-14
+nwslR,NWSL,2017,regular_candidate,120,120,0,120,0,0,0,0,0,0,0,10,2017-04-15,2017-10-01
+nwslR,NWSL,2018,postseason_candidate,3,3,0,3,0,0,0,0,0,0,0,4,2018-09-15,2018-09-22
+nwslR,NWSL,2018,regular_candidate,108,108,0,108,0,0,0,0,0,0,0,9,2018-03-24,2018-09-08
+nwslR,NWSL,2019,postseason_candidate,3,3,0,3,0,0,0,0,0,0,0,4,2019-10-20,2019-10-27
+nwslR,NWSL,2019,regular_candidate,108,108,0,108,0,0,0,0,0,0,0,9,2019-04-13,2019-10-12
+nwslR,NWSL,2020,cup,23,23,0,23,0,0,0,0,0,0,0,8,2020-06-27,2020-07-26
+nwslR,NWSL,2020,pandemic_fall_series,18,18,0,18,0,0,0,0,0,0,0,9,2020-09-05,2020-10-17
+nwslR,NWSL,2021,cup,21,21,0,21,0,0,0,0,0,0,0,10,2021-04-09,2021-05-08
+nwslR,NWSL,2021,postseason_candidate,5,5,0,5,0,0,0,0,0,0,0,6,2021-11-07,2021-11-20
+nwslR,NWSL,2021,regular_candidate,120,120,0,120,0,0,0,0,0,0,0,10,2021-05-15,2021-10-31
+nwslR,NWSL,2022,cup,39,39,0,39,0,0,0,0,0,0,0,12,2022-03-18,2022-05-07
+nwslR,NWSL,2022,postseason_candidate,5,5,0,5,0,0,0,0,0,0,0,6,2022-10-16,2022-10-29
+nwslR,NWSL,2022,regular_candidate,132,132,0,132,0,0,0,0,0,0,0,12,2022-04-29,2022-10-02
+nwslR,NWSL,2023,cup,39,39,0,39,0,0,0,0,0,0,0,12,2023-04-19,2023-09-09
+nwslR,NWSL,2023,postseason_candidate,5,5,0,5,0,0,0,0,0,0,0,6,2023-10-20,2023-11-11
+nwslR,NWSL,2023,regular_candidate,132,132,0,132,0,0,0,0,0,0,0,12,2023-03-25,2023-10-15
+nwslR,NWSL,2024,cup,1,1,0,1,0,0,0,0,0,0,0,2,2024-03-15,2024-03-15
+nwslR,NWSL,2024,regular_candidate,182,182,0,182,0,0,0,0,0,0,0,14,2024-03-16,2024-11-03
+worldfootballR,A-League Women,2019,grand_final,1,1,0,1,0,0,0,0,0,0,0,2,2019-02-16,2019-02-16
+worldfootballR,A-League Women,2019,regular_season,54,54,0,54,0,0,0,0,0,0,0,9,2018-10-25,2019-02-05
+worldfootballR,A-League Women,2019,semi-finals,2,2,0,2,0,0,0,0,0,0,0,4,2019-02-10,2019-02-10
+worldfootballR,A-League Women,2020,grand_final,1,1,0,1,0,0,0,0,0,0,0,2,2020-03-21,2020-03-21
+worldfootballR,A-League Women,2020,regular_season,54,54,0,54,0,0,0,0,0,0,0,9,2019-11-14,2020-03-01
+worldfootballR,A-League Women,2020,semi-finals,2,2,0,2,0,0,0,0,0,0,0,4,2020-03-14,2020-03-15
+worldfootballR,A-League Women,2021,grand_final,1,1,0,1,0,0,0,0,0,0,0,2,2021-04-11,2021-04-11
+worldfootballR,A-League Women,2021,regular_season,54,54,0,54,0,0,0,0,0,0,0,9,2020-12-29,2021-03-31
+worldfootballR,A-League Women,2021,semi-finals,2,2,0,2,0,0,0,0,0,0,0,4,2021-04-04,2021-04-05
+worldfootballR,A-League Women,2022,grand_final,1,1,0,1,0,0,0,0,0,0,0,2,2022-03-27,2022-03-27
+worldfootballR,A-League Women,2022,preliminary_final,1,1,0,1,0,0,0,0,0,0,0,2,2022-03-20,2022-03-20
+worldfootballR,A-League Women,2022,regular_season,70,70,0,70,0,0,0,0,0,0,0,10,2021-12-03,2022-03-10
+worldfootballR,A-League Women,2022,semi-finals,2,2,0,2,0,0,0,0,0,0,0,4,2022-03-11,2022-03-13
+worldfootballR,A-League Women,2023,regular_candidate,99,99,0,0,99,0,0,0,0,0,0,11,2022-11-19,2023-04-02
+worldfootballR,Brasileirão Feminino A1,2019,final,2,2,0,2,0,0,0,0,0,0,0,2,2019-09-22,2019-09-29
+worldfootballR,Brasileirão Feminino A1,2019,quarter-finals,8,8,0,8,0,0,0,0,0,0,0,8,2019-08-14,2019-09-03
+worldfootballR,Brasileirão Feminino A1,2019,regular_season,120,120,0,120,0,0,0,0,0,0,0,16,2019-03-16,2019-08-04
+worldfootballR,Brasileirão Feminino A1,2019,semi-finals,4,4,0,4,0,0,0,0,0,0,0,4,2019-09-07,2019-09-15
+worldfootballR,Brasileirão Feminino A1,2020,final,2,2,0,2,0,0,0,0,0,0,0,2,2020-11-22,2020-12-06
+worldfootballR,Brasileirão Feminino A1,2020,quarter-finals,8,8,0,8,0,0,0,0,0,0,0,8,2020-10-25,2020-11-02
+worldfootballR,Brasileirão Feminino A1,2020,regular_season,120,120,0,120,0,0,0,0,0,0,0,16,2020-02-08,2020-10-14
+worldfootballR,Brasileirão Feminino A1,2020,semi-finals,4,4,0,4,0,0,0,0,0,0,0,4,2020-11-08,2020-11-16
+worldfootballR,Brasileirão Feminino A1,2021,final,2,2,0,2,0,0,0,0,0,0,0,2,2021-09-12,2021-09-26
+worldfootballR,Brasileirão Feminino A1,2021,quarter-finals,8,8,0,8,0,0,0,0,0,0,0,8,2021-08-14,2021-08-23
+worldfootballR,Brasileirão Feminino A1,2021,regular_season,120,120,0,120,0,0,0,0,0,0,0,16,2021-04-17,2021-06-24
+worldfootballR,Brasileirão Feminino A1,2021,semi-finals,4,4,0,4,0,0,0,0,0,0,0,4,2021-08-29,2021-09-05
+worldfootballR,Brasileirão Feminino A1,2022,final,2,2,0,2,0,0,0,0,0,0,0,2,2022-09-18,2022-09-24
+worldfootballR,Brasileirão Feminino A1,2022,quarter-finals,8,8,0,8,0,0,0,0,0,0,0,8,2022-08-14,2022-08-22
+worldfootballR,Brasileirão Feminino A1,2022,regular_season,120,120,0,120,0,0,0,0,0,0,0,16,2022-03-04,2022-08-07
+worldfootballR,Brasileirão Feminino A1,2022,semi-finals,4,4,0,4,0,0,0,0,0,0,0,4,2022-08-27,2022-09-12
+worldfootballR,Damallsvenskan,2017,regular_candidate,132,132,0,132,0,0,0,0,0,0,0,12,2017-04-16,2017-11-12
+worldfootballR,Damallsvenskan,2018,regular_candidate,132,132,0,132,0,0,0,0,0,0,0,12,2018-04-14,2018-10-27
+worldfootballR,Damallsvenskan,2019,regular_candidate,132,132,0,132,0,0,0,0,0,0,0,12,2019-04-13,2019-10-26
+worldfootballR,Damallsvenskan,2020,regular_candidate,132,132,0,132,0,0,0,0,0,0,0,12,2020-06-27,2020-11-15
+worldfootballR,Damallsvenskan,2021,regular_candidate,132,132,0,132,0,0,0,0,0,0,0,12,2021-04-17,2021-11-06
+worldfootballR,Damallsvenskan,2022,regular_candidate,182,182,0,168,14,0,0,0,0,0,0,14,2022-03-26,2022-11-06
+worldfootballR,Eredivisie Vrouwen,2019,championship_round,20,20,0,20,0,0,0,0,0,0,0,5,2019-02-15,2019-05-03
+worldfootballR,Eredivisie Vrouwen,2019,placement_round,18,18,0,18,0,0,0,0,0,0,0,4,2019-02-15,2019-05-03
+worldfootballR,Eredivisie Vrouwen,2019,regular_season,72,72,0,72,0,0,0,0,0,0,0,9,2018-09-07,2019-02-08
+worldfootballR,Eredivisie Vrouwen,2020,regular_candidate,56,56,0,48,8,0,0,0,0,0,0,8,2019-08-23,2020-03-27
+worldfootballR,Eredivisie Vrouwen,2021,championship_round,12,12,0,12,0,0,0,0,0,0,0,4,2021-04-23,2021-05-30
+worldfootballR,Eredivisie Vrouwen,2021,placement_round,12,12,0,12,0,0,0,0,0,0,0,4,2021-04-23,2021-05-28
+worldfootballR,Eredivisie Vrouwen,2021,regular_season,56,56,0,56,0,0,0,0,0,0,0,8,2020-09-06,2021-03-30
+worldfootballR,Eredivisie Vrouwen,2022,regular_candidate,108,108,0,108,0,0,0,0,0,0,0,9,2021-08-27,2022-05-20
+worldfootballR,Eredivisie Vrouwen,2023,regular_candidate,110,110,0,24,86,0,0,0,0,0,0,11,2022-09-16,2023-05-05
+worldfootballR,Frauen-Bundesliga,2017,regular_candidate,132,132,0,132,0,0,0,0,0,0,0,12,2016-09-03,2017-05-21
+worldfootballR,Frauen-Bundesliga,2018,regular_candidate,132,132,0,132,0,0,0,0,0,0,0,12,2017-09-02,2018-06-03
+worldfootballR,Frauen-Bundesliga,2019,regular_candidate,132,132,0,132,0,0,0,0,0,0,0,12,2018-09-15,2019-05-12
+worldfootballR,Frauen-Bundesliga,2020,regular_candidate,132,132,0,132,0,0,0,0,0,0,0,12,2019-08-16,2020-06-28
+worldfootballR,Frauen-Bundesliga,2021,regular_candidate,132,132,0,132,0,0,0,0,0,0,0,12,2020-09-04,2021-06-06
+worldfootballR,Frauen-Bundesliga,2022,regular_candidate,132,132,0,132,0,0,0,0,0,0,0,12,2021-08-27,2022-05-15
+worldfootballR,Frauen-Bundesliga,2023,regular_candidate,132,132,0,30,102,0,0,0,0,0,0,12,2022-09-16,2023-05-28
+worldfootballR,Kvindeligaen,2020,championship_round,15,15,0,15,0,0,0,0,0,0,0,6,2020-06-06,2020-06-27
+worldfootballR,Kvindeligaen,2020,preliminary_round,56,56,0,56,0,0,0,0,0,0,0,8,2019-08-03,2019-11-16
+worldfootballR,Kvindeligaen,2021,championship_round,30,30,0,30,0,0,0,0,0,0,0,6,2021-04-03,2021-06-05
+worldfootballR,Kvindeligaen,2021,preliminary_round,56,56,0,56,0,0,0,0,0,0,0,8,2020-08-08,2021-03-13
+worldfootballR,Kvindeligaen,2022,championship_round,30,30,0,27,3,0,0,0,0,0,0,6,2022-03-25,2022-06-04
+worldfootballR,Kvindeligaen,2022,preliminary_round,56,56,0,56,0,0,0,0,0,0,0,8,2021-08-06,2021-11-21
+worldfootballR,Kvindeligaen,2023,regular_candidate,56,56,0,36,20,0,0,0,0,0,0,8,2022-08-05,2022-12-03
+worldfootballR,NWSL,2013,final,1,1,0,1,0,0,0,0,0,0,0,2,2013-08-31,2013-08-31
+worldfootballR,NWSL,2013,regular_season,88,88,0,88,0,0,0,0,0,0,0,8,2013-04-13,2013-08-18
+worldfootballR,NWSL,2013,semi-finals,2,2,0,2,0,0,0,0,0,0,0,4,2013-08-24,2013-08-24
+worldfootballR,NWSL,2014,final,1,1,0,1,0,0,0,0,0,0,0,2,2014-08-31,2014-08-31
+worldfootballR,NWSL,2014,regular_season,108,108,0,108,0,0,0,0,0,0,0,9,2014-04-12,2014-08-20
+worldfootballR,NWSL,2014,semi-finals,2,2,0,2,0,0,0,0,0,0,0,4,2014-08-23,2014-08-24
+worldfootballR,NWSL,2015,final,1,1,0,1,0,0,0,0,0,0,0,2,2015-10-01,2015-10-01
+worldfootballR,NWSL,2015,regular_season,90,90,0,90,0,0,0,0,0,0,0,9,2015-04-10,2015-09-06
+worldfootballR,NWSL,2015,semi-finals,2,2,0,2,0,0,0,0,0,0,0,4,2015-09-13,2015-09-13
+worldfootballR,NWSL,2016,final,1,1,0,1,0,0,0,0,0,0,0,2,2016-10-09,2016-10-09
+worldfootballR,NWSL,2016,regular_season,100,100,0,100,0,0,0,0,0,0,0,10,2016-04-16,2016-09-25
+worldfootballR,NWSL,2016,semi-finals,2,2,0,2,0,0,0,0,0,0,0,4,2016-09-30,2016-10-02
+worldfootballR,NWSL,2017,final,1,1,0,1,0,0,0,0,0,0,0,2,2017-10-14,2017-10-14
+worldfootballR,NWSL,2017,regular_season,120,120,0,120,0,0,0,0,0,0,0,10,2017-04-15,2017-10-01
+worldfootballR,NWSL,2017,semi-finals,2,2,0,2,0,0,0,0,0,0,0,4,2017-10-07,2017-10-08
+worldfootballR,NWSL,2018,final,1,1,0,1,0,0,0,0,0,0,0,2,2018-09-22,2018-09-22
+worldfootballR,NWSL,2018,regular_season,108,108,0,108,0,0,0,0,0,0,0,9,2018-03-24,2018-09-08
+worldfootballR,NWSL,2018,semi-finals,2,2,0,2,0,0,0,0,0,0,0,4,2018-09-15,2018-09-18
+worldfootballR,NWSL,2019,final,1,1,0,1,0,0,0,0,0,0,0,2,2019-10-27,2019-10-27
+worldfootballR,NWSL,2019,regular_season,108,108,0,108,0,0,0,0,0,0,0,9,2019-04-13,2019-10-12
+worldfootballR,NWSL,2019,semi-finals,2,2,0,2,0,0,0,0,0,0,0,4,2019-10-20,2019-10-20
+worldfootballR,NWSL,2020,regular_candidate,108,108,0,0,108,0,0,0,0,0,0,9,2020-04-18,2020-10-22
+worldfootballR,NWSL,2021,final,1,1,0,1,0,0,0,0,0,0,0,2,2021-11-20,2021-11-20
+worldfootballR,NWSL,2021,first_round,2,2,0,2,0,0,0,0,0,0,0,4,2021-11-07,2021-11-07
+worldfootballR,NWSL,2021,regular_season,120,120,0,120,0,0,0,0,0,0,0,10,2021-05-15,2021-10-31
+worldfootballR,NWSL,2021,semi-finals,2,2,0,2,0,0,0,0,0,0,0,4,2021-11-14,2021-11-14
+worldfootballR,NWSL,2022,first_round,2,2,0,2,0,0,0,0,0,0,0,4,2022-10-16,2022-10-16
+worldfootballR,NWSL,2022,regular_season,132,132,0,132,0,0,0,0,0,0,0,12,2022-04-29,2022-10-02
+worldfootballR,NWSL,2022,semifinals,2,2,0,2,0,0,0,0,0,0,0,4,2022-10-23,2022-10-23
+worldfootballR,Première Ligue,2018,regular_candidate,132,132,0,132,0,0,0,0,0,0,0,12,2017-09-03,2018-05-27
+worldfootballR,Première Ligue,2019,regular_candidate,132,132,0,132,0,0,0,0,0,0,0,12,2018-08-25,2019-05-04
+worldfootballR,Première Ligue,2020,regular_candidate,132,132,0,96,36,0,0,0,0,0,0,12,2019-08-24,2020-05-30
+worldfootballR,Première Ligue,2021,regular_candidate,132,132,0,132,0,0,0,0,0,0,0,12,2020-09-05,2021-06-05
+worldfootballR,Première Ligue,2022,regular_candidate,132,132,0,132,0,0,0,0,0,0,0,12,2021-08-27,2022-06-01
+worldfootballR,Première Ligue,2023,regular_candidate,132,132,0,30,102,0,0,0,0,0,0,12,2022-09-09,2023-05-27
+worldfootballR,Serie A Femminile,2019,regular_candidate,132,132,0,132,0,0,0,0,0,0,0,12,2018-09-21,2019-04-20
+worldfootballR,Serie A Femminile,2020,regular_candidate,132,132,0,95,37,0,0,0,0,0,0,12,2019-09-14,2020-05-16
+worldfootballR,Serie A Femminile,2021,regular_candidate,132,132,0,132,0,0,0,0,0,0,0,12,2020-08-22,2021-05-23
+worldfootballR,Serie A Femminile,2022,regular_candidate,132,132,0,132,0,0,0,0,0,0,0,12,2021-08-28,2022-05-15
+worldfootballR,Serie A Femminile,2023,regular_candidate,90,90,0,35,55,0,0,0,0,0,0,10,2022-08-27,2023-02-25
+worldfootballR,Swiss Women's Super League,2022,final,1,1,0,0,1,0,0,0,0,0,0,2,2022-06-06,2022-06-06
+worldfootballR,Swiss Women's Super League,2022,quarter-finals,8,8,0,8,0,0,0,0,0,0,0,8,2022-05-07,2022-05-14
+worldfootballR,Swiss Women's Super League,2022,regular_season,90,90,0,90,0,0,0,0,0,0,0,10,2021-08-12,2022-04-27
+worldfootballR,Swiss Women's Super League,2022,semi-finals,4,4,0,4,0,0,0,0,0,0,0,4,2022-05-21,2022-05-28
+worldfootballR,Swiss Women's Super League,2023,regular_candidate,90,90,0,30,60,0,0,0,0,0,0,10,2022-08-20,2023-04-22
+worldfootballR,Toppserien,2017,regular_candidate,132,132,0,132,0,0,0,0,0,0,0,12,2017-04-17,2017-11-04
+worldfootballR,Toppserien,2018,regular_candidate,132,132,0,132,0,0,0,0,0,0,0,12,2018-03-24,2018-11-04
+worldfootballR,Toppserien,2019,norwegian_1/2_relegation/promotion_playoff_(w),2,2,0,2,0,0,0,0,0,0,0,2,2019-11-24,2019-12-01
+worldfootballR,Toppserien,2019,regular_season,132,132,0,132,0,0,0,0,0,0,0,12,2019-03-23,2019-11-16
+worldfootballR,Toppserien,2020,norwegian_1/2_relegation/promotion_playoff_(w),2,2,0,2,0,0,0,0,0,0,0,2,2020-11-22,2020-11-25
+worldfootballR,Toppserien,2020,regular_season,90,90,0,90,0,0,0,0,0,0,0,10,2020-07-03,2020-12-06
+worldfootballR,Toppserien,2021,norwegian_1/2_relegation/promotion_playoff_(w),2,2,0,2,0,0,0,0,0,0,0,2,2021-11-17,2021-11-21
+worldfootballR,Toppserien,2021,regular_season,90,90,0,90,0,0,0,0,0,0,0,10,2021-05-22,2021-11-13
+worldfootballR,Toppserien,2022,championship_round,12,12,0,10,2,0,0,0,0,0,0,4,2022-09-10,2022-10-30
+worldfootballR,Toppserien,2022,promotion/relegation_round,28,28,0,24,4,0,0,0,0,0,0,8,2022-09-10,2022-10-30
+worldfootballR,Toppserien,2022,regular_season,90,90,0,90,0,0,0,0,0,0,0,10,2022-03-20,2022-08-28
+worldfootballR,WE League,2022,regular_candidate,110,110,0,5,105,0,0,0,0,0,0,11,2022-10-22,2023-06-10
+worldfootballR,WSL,2017,regular_candidate,45,45,0,36,9,0,0,0,0,0,0,10,2017-04-22,2017-06-03
+worldfootballR,WSL,2018,regular_candidate,90,90,0,90,0,0,0,0,0,0,0,10,2017-09-22,2018-05-20
+worldfootballR,WSL,2019,regular_candidate,110,110,0,110,0,0,0,0,0,0,0,11,2018-09-09,2019-05-11
+worldfootballR,WSL,2020,regular_candidate,132,132,0,87,45,0,0,0,0,0,0,12,2019-09-07,2020-05-16
+worldfootballR,WSL,2021,regular_candidate,132,132,0,132,0,0,0,0,0,0,0,12,2020-09-05,2021-05-09
+worldfootballR,WSL,2022,regular_candidate,132,132,0,132,0,0,0,0,0,0,0,12,2021-09-03,2022-05-08
+worldfootballR,WSL,2023,regular_candidate,132,132,0,26,106,0,0,0,0,0,0,12,2022-09-10,2023-05-28

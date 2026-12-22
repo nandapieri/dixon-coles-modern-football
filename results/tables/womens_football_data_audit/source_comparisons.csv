@@ -1,0 +1,4 @@
+comparison,source,source_rows,statsbomb_rows,matched_fixtures,score_agreements,source_date_offsets_days,team_name_matching
+WSL 2023/24,EWF,132,132,132,132,0,conservative suffix cleanup plus documented aliases
+NWSL 2023,nwslR,137,137,137,137,"0,+1 (local date vs StatsBomb date)",conservative suffix cleanup plus documented aliases
+Liga F 2023/24,HF,240,240,240,240,"0,+1 (local date vs StatsBomb date)",conservative suffix cleanup plus documented aliases
