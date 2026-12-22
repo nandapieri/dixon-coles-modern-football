@@ -1,0 +1,4 @@
+source,path,retrieved,version,sha256,url
+HF,data/raw/international/eatpizzanot/leagues.parquet,2026-12-15,f0cbe86bee3f28cc4b803f735a5287968741c471,55c8e198650f5e2864fac85823196f6b5b45caf8342c1308e87e351098242c58,https://huggingface.co/datasets/eatpizzanot/soccer-dataset
+HF,data/raw/international/eatpizzanot/teams.parquet,2026-12-15,f0cbe86bee3f28cc4b803f735a5287968741c471,5529282b37ad51437142dd7c6d32fb60bbbdd56953dc432e3b9247dca17a2fa5,https://huggingface.co/datasets/eatpizzanot/soccer-dataset
+HF,data/raw/international/eatpizzanot/fixtures.parquet,2026-12-15,f0cbe86bee3f28cc4b803f735a5287968741c471,7ba90661dbed29eb940daf5ea385c7d76d5751d16be86bd9063293a982abc7b7,https://huggingface.co/datasets/eatpizzanot/soccer-dataset
