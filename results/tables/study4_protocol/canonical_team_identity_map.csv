@@ -1,0 +1,147 @@
+competition,source,source_team_name,canonical_team_name,canonical_team_id,provider_team_id,resolution
+Australia — A-League Women,worldfootballR,Adelaide Utd,Adelaide United,AUSW:adelaide-united,,reviewed alias
+Australia — A-League Women,worldfootballR,Brisbane,Brisbane,AUSW:brisbane,,competition-scoped source name; no provider ID
+Australia — A-League Women,worldfootballR,Canberra Utd,Canberra United,AUSW:canberra-united,,reviewed alias
+Australia — A-League Women,worldfootballR,Melb City,Melbourne City,AUSW:melbourne-city,,reviewed alias
+Australia — A-League Women,worldfootballR,Melb Victory,Melbourne Victory,AUSW:melbourne-victory,,reviewed alias
+Australia — A-League Women,worldfootballR,Newcastle,Newcastle,AUSW:newcastle,,competition-scoped source name; no provider ID
+Australia — A-League Women,worldfootballR,Perth,Perth,AUSW:perth,,competition-scoped source name; no provider ID
+Australia — A-League Women,worldfootballR,Sydney,Sydney,AUSW:sydney,,competition-scoped source name; no provider ID
+Australia — A-League Women,worldfootballR,W Sydney,Western Sydney Wanderers,AUSW:western-sydney-wanderers,,reviewed alias
+Australia — A-League Women,worldfootballR,Wellington Phoenix FC,Wellington Phoenix FC,AUSW:wellington-phoenix-fc,,competition-scoped source name; no provider ID
+Brazil — Brasileirão Feminino A1,worldfootballR,AA Esmac Ananindeua,AA Esmac Ananindeua,BRAW:aa-esmac-ananindeua,,competition-scoped source name; no provider ID
+Brazil — Brasileirão Feminino A1,worldfootballR,AAD Vitória,Vitória das Tabocas,BRAW:vitoria-das-tabocas,,reviewed alias
+Brazil — Brasileirão Feminino A1,worldfootballR,Audax,Audax,BRAW:audax,,competition-scoped source name; no provider ID
+Brazil — Brasileirão Feminino A1,worldfootballR,Avaí,Avaí Kindermann,BRAW:avai-kindermann,,reviewed alias
+Brazil — Brasileirão Feminino A1,worldfootballR,Botafogo FR,Botafogo,BRAW:botafogo,,reviewed alias
+Brazil — Brasileirão Feminino A1,worldfootballR,CA Mineiro,Atlético Mineiro,BRAW:atletico-mineiro,,reviewed alias
+Brazil — Brasileirão Feminino A1,worldfootballR,Corinthians,Corinthians,BRAW:corinthians,,competition-scoped source name; no provider ID
+Brazil — Brasileirão Feminino A1,worldfootballR,Cresspom,Cresspom,BRAW:cresspom,,competition-scoped source name; no provider ID
+Brazil — Brasileirão Feminino A1,worldfootballR,Cruzeiro EC,Cruzeiro EC,BRAW:cruzeiro-ec,,competition-scoped source name; no provider ID
+Brazil — Brasileirão Feminino A1,worldfootballR,EC Bahia,EC Bahia,BRAW:ec-bahia,,competition-scoped source name; no provider ID
+Brazil — Brasileirão Feminino A1,worldfootballR,EC Vitória,Vitória,BRAW:vitoria,,reviewed alias
+Brazil — Brasileirão Feminino A1,worldfootballR,Ferroviária,Ferroviária,BRAW:ferroviaria,,competition-scoped source name; no provider ID
+Brazil — Brasileirão Feminino A1,worldfootballR,Flamengo,Flamengo,BRAW:flamengo,,competition-scoped source name; no provider ID
+Brazil — Brasileirão Feminino A1,worldfootballR,Foz Cataratas,Foz Cataratas,BRAW:foz-cataratas,,competition-scoped source name; no provider ID
+Brazil — Brasileirão Feminino A1,worldfootballR,Grêmio FBPA,Grêmio,BRAW:gremio,,reviewed alias
+Brazil — Brasileirão Feminino A1,worldfootballR,Internacional,Internacional,BRAW:internacional,,competition-scoped source name; no provider ID
+Brazil — Brasileirão Feminino A1,worldfootballR,Iranduba,Iranduba,BRAW:iranduba,,competition-scoped source name; no provider ID
+Brazil — Brasileirão Feminino A1,worldfootballR,Kindermann/Avaí,Avaí Kindermann,BRAW:avai-kindermann,,reviewed alias
+Brazil — Brasileirão Feminino A1,worldfootballR,Minas,Minas,BRAW:minas,,competition-scoped source name; no provider ID
+Brazil — Brasileirão Feminino A1,worldfootballR,Napoli,Napoli,BRAW:napoli,,competition-scoped source name; no provider ID
+Brazil — Brasileirão Feminino A1,worldfootballR,Ponte Preta,Ponte Preta,BRAW:ponte-preta,,competition-scoped source name; no provider ID
+Brazil — Brasileirão Feminino A1,worldfootballR,Real Brasília FC,Real Brasília,BRAW:real-brasilia,,reviewed alias
+Brazil — Brasileirão Feminino A1,worldfootballR,Recife,Sport Recife,BRAW:sport-recife,,reviewed alias
+Brazil — Brasileirão Feminino A1,worldfootballR,Red Bull Bragantino,Red Bull Bragantino,BRAW:red-bull-bragantino,,competition-scoped source name; no provider ID
+Brazil — Brasileirão Feminino A1,worldfootballR,SE Palmeiras,Palmeiras,BRAW:palmeiras,,reviewed alias
+Brazil — Brasileirão Feminino A1,worldfootballR,Santos,Santos FC,BRAW:santos-fc,,reviewed alias
+Brazil — Brasileirão Feminino A1,worldfootballR,Santos FC,Santos FC,BRAW:santos-fc,,competition-scoped source name; no provider ID
+Brazil — Brasileirão Feminino A1,worldfootballR,São Francisco,São Francisco,BRAW:sao-francisco,,competition-scoped source name; no provider ID
+Brazil — Brasileirão Feminino A1,worldfootballR,São José,São José,BRAW:sao-jose,,competition-scoped source name; no provider ID
+Brazil — Brasileirão Feminino A1,worldfootballR,São Paulo FC,São Paulo,BRAW:sao-paulo,,reviewed alias
+England — WSL,EWF,Arsenal Women,Arsenal Women,WSL:provider:T-001-T,T-001-T,provider ID
+England — WSL,EWF,Aston Villa Women,Aston Villa Women,WSL:provider:T-002-T,T-002-T,provider ID
+England — WSL,EWF,Birmingham City Women,Birmingham City Women,WSL:provider:T-003-T,T-003-T,provider ID
+England — WSL,EWF,Brighton and Hove Albion Women,Brighton and Hove Albion Women,WSL:provider:T-005-T,T-005-T,provider ID
+England — WSL,EWF,Bristol City Women,Bristol City Women,WSL:provider:T-006-T,T-006-T,provider ID
+England — WSL,EWF,Chelsea Women,Chelsea Women,WSL:provider:T-008-T,T-008-T,provider ID
+England — WSL,EWF,Crystal Palace Women,Crystal Palace Women,WSL:provider:T-010-T,T-010-T,provider ID
+England — WSL,EWF,Everton Women,Everton Women,WSL:provider:T-013-T,T-013-T,provider ID
+England — WSL,EWF,Leicester City Women,Leicester City Women,WSL:provider:T-014-T,T-014-T,provider ID
+England — WSL,EWF,Liverpool Women,Liverpool Women,WSL:provider:T-017-T,T-017-T,provider ID
+England — WSL,EWF,Manchester City Women,Manchester City Women,WSL:provider:T-020-T,T-020-T,provider ID
+England — WSL,EWF,Manchester United Women,Manchester United Women,WSL:provider:T-021-T,T-021-T,provider ID
+England — WSL,EWF,Reading Women,Reading Women,WSL:provider:T-023-T,T-023-T,provider ID
+England — WSL,EWF,Tottenham Hotspur Women,Tottenham Hotspur Women,WSL:provider:T-028-T,T-028-T,provider ID
+England — WSL,EWF,West Ham United Women,West Ham United Women,WSL:provider:T-030-T,T-030-T,provider ID
+Germany — Frauen-Bundesliga,worldfootballR,Bayern Munich,Bayern Munich,GERW:bayern-munich,,competition-scoped source name; no provider ID
+Germany — Frauen-Bundesliga,worldfootballR,Carl-Zeiss Jena,Carl-Zeiss Jena,GERW:carl-zeiss-jena,,competition-scoped source name; no provider ID
+Germany — Frauen-Bundesliga,worldfootballR,E. Frankfurt,Eintracht Frankfurt,GERW:eintracht-frankfurt,,reviewed alias
+Germany — Frauen-Bundesliga,worldfootballR,Essen,Essen,GERW:essen,,competition-scoped source name; no provider ID
+Germany — Frauen-Bundesliga,worldfootballR,FFC Frankfurt,Eintracht Frankfurt,GERW:eintracht-frankfurt,,reviewed alias
+Germany — Frauen-Bundesliga,worldfootballR,Freiburg,Freiburg,GERW:freiburg,,competition-scoped source name; no provider ID
+Germany — Frauen-Bundesliga,worldfootballR,Hoffenheim,Hoffenheim,GERW:hoffenheim,,competition-scoped source name; no provider ID
+Germany — Frauen-Bundesliga,worldfootballR,Köln,Köln,GERW:koln,,competition-scoped source name; no provider ID
+Germany — Frauen-Bundesliga,worldfootballR,Leverkusen,Leverkusen,GERW:leverkusen,,competition-scoped source name; no provider ID
+Germany — Frauen-Bundesliga,worldfootballR,M'gladbach,M'gladbach,GERW:m-gladbach,,competition-scoped source name; no provider ID
+Germany — Frauen-Bundesliga,worldfootballR,MSV Duisburg,MSV Duisburg,GERW:msv-duisburg,,competition-scoped source name; no provider ID
+Germany — Frauen-Bundesliga,worldfootballR,SV Meppen,SV Meppen,GERW:sv-meppen,,competition-scoped source name; no provider ID
+Germany — Frauen-Bundesliga,worldfootballR,Sand,Sand,GERW:sand,,competition-scoped source name; no provider ID
+Germany — Frauen-Bundesliga,worldfootballR,Turbine Potsdam,Turbine Potsdam,GERW:turbine-potsdam,,competition-scoped source name; no provider ID
+Germany — Frauen-Bundesliga,worldfootballR,USV Jena,Carl-Zeiss Jena,GERW:carl-zeiss-jena,,reviewed alias
+Germany — Frauen-Bundesliga,worldfootballR,Werder Bremen,Werder Bremen,GERW:werder-bremen,,competition-scoped source name; no provider ID
+Germany — Frauen-Bundesliga,worldfootballR,Wolfsburg,Wolfsburg,GERW:wolfsburg,,competition-scoped source name; no provider ID
+Norway — Toppserien,worldfootballR,Arna-Bjørnar,Arna-Bjørnar,NORW:arna-bjrnar,,competition-scoped source name; no provider ID
+Norway — Toppserien,worldfootballR,Avaldsnes,Avaldsnes,NORW:avaldsnes,,competition-scoped source name; no provider ID
+Norway — Toppserien,worldfootballR,Brann,Brann,NORW:brann,,competition-scoped source name; no provider ID
+Norway — Toppserien,worldfootballR,Fart,Fart,NORW:fart,,competition-scoped source name; no provider ID
+Norway — Toppserien,worldfootballR,Grand Bodø,Grand Bodø,NORW:grand-bod,,competition-scoped source name; no provider ID
+Norway — Toppserien,worldfootballR,Klepp,Klepp,NORW:klepp,,competition-scoped source name; no provider ID
+Norway — Toppserien,worldfootballR,Kolbotn,Kolbotn,NORW:kolbotn,,competition-scoped source name; no provider ID
+Norway — Toppserien,worldfootballR,LSK Kvinner,LSK Kvinner,NORW:lsk-kvinner,,competition-scoped source name; no provider ID
+Norway — Toppserien,worldfootballR,Lyn,Lyn,NORW:lyn,,competition-scoped source name; no provider ID
+Norway — Toppserien,worldfootballR,Medkila,Medkila,NORW:medkila,,competition-scoped source name; no provider ID
+Norway — Toppserien,worldfootballR,Rosenborg,Rosenborg,NORW:rosenborg,,competition-scoped source name; no provider ID
+Norway — Toppserien,worldfootballR,Røa,Røa,NORW:ra,,competition-scoped source name; no provider ID
+Norway — Toppserien,worldfootballR,Sandviken,Sandviken,NORW:sandviken,,competition-scoped source name; no provider ID
+Norway — Toppserien,worldfootballR,Stabæk,Stabæk,NORW:stabk,,competition-scoped source name; no provider ID
+Norway — Toppserien,worldfootballR,Trondheims-Ørn,Rosenborg,NORW:rosenborg,,reviewed alias
+Norway — Toppserien,worldfootballR,Vålerenga,Vålerenga,NORW:valerenga,,competition-scoped source name; no provider ID
+Spain — Liga F,HF,Alhama W,Alhama W,ESP:provider:100019895,100019895,provider ID
+Spain — Liga F,HF,Athletic Club W,Athletic Club W,ESP:provider:100001905,100001905,provider ID
+Spain — Liga F,HF,Atletico Madrid W,Atletico Madrid W,ESP:provider:100001910,100001910,provider ID
+Spain — Liga F,HF,Barcelona W,Barcelona W,ESP:provider:100001918,100001918,provider ID
+Spain — Liga F,HF,Deportivo Alavés,Deportivo Alavés,ESP:provider:100017168,100017168,provider ID
+Spain — Liga F,HF,Deportivo de La Coruña W,Deportivo de La Coruña W,ESP:provider:100006376,100006376,provider ID
+Spain — Liga F,HF,Edf Logrono W,Edf Logrono W,ESP:provider:100001923,100001923,provider ID
+Spain — Liga F,HF,Eibar W,Eibar W,ESP:provider:100015225,100015225,provider ID
+Spain — Liga F,HF,Espanyol W,Espanyol W,ESP:provider:100001919,100001919,provider ID
+Spain — Liga F,HF,FC Levante Badalona,FC Levante Badalona,ESP:provider:100019896,100019896,provider ID
+Spain — Liga F,HF,Granad. Tenerife W,Granad. Tenerife W,ESP:provider:100001913,100001913,provider ID
+Spain — Liga F,HF,Granada,Granada,ESP:provider:100022018,100022018,provider ID
+Spain — Liga F,HF,Levante W,Levante W,ESP:provider:100001911,100001911,provider ID
+Spain — Liga F,HF,Madrid CFF W,Madrid CFF W,ESP:provider:100001921,100001921,provider ID
+Spain — Liga F,HF,Rayo Vallecano W,Rayo Vallecano W,ESP:provider:100001914,100001914,provider ID
+Spain — Liga F,HF,Real Betis W,Real Betis W,ESP:provider:100001907,100001907,provider ID
+Spain — Liga F,HF,Real Madrid W,Real Madrid W,ESP:provider:100015224,100015224,provider ID
+Spain — Liga F,HF,Real Sociedad W,Real Sociedad W,ESP:provider:100001912,100001912,provider ID
+Spain — Liga F,HF,Santa Teresa,Santa Teresa,ESP:provider:100015223,100015223,provider ID
+Spain — Liga F,HF,Sevilla W,Sevilla W,ESP:provider:100001920,100001920,provider ID
+Spain — Liga F,HF,Sporting Huelva W,Sporting Huelva W,ESP:provider:100001916,100001916,provider ID
+Spain — Liga F,HF,Valencia W,Valencia W,ESP:provider:100001909,100001909,provider ID
+Spain — Liga F,HF,Villarreal W,Villarreal W,ESP:provider:100017169,100017169,provider ID
+Sweden — Damallsvenskan,HF,AIK W,AIK W,SWE:provider:100015629,100015629,provider ID
+Sweden — Damallsvenskan,HF,Alingsås W,Alingsås W,SWE:provider:100016001,100016001,provider ID
+Sweden — Damallsvenskan,HF,Brommapojkarna W,Brommapojkarna W,SWE:provider:100016004,100016004,provider ID
+Sweden — Damallsvenskan,HF,Djurgården W,Djurgården W,SWE:provider:100011076,100011076,provider ID
+Sweden — Damallsvenskan,HF,Eskilstuna United W,Eskilstuna United W,SWE:provider:100011077,100011077,provider ID
+Sweden — Damallsvenskan,HF,Göteborg W,Göteborg W,SWE:provider:100010893,100010893,provider ID
+Sweden — Damallsvenskan,HF,Hammarby W,Hammarby W,SWE:provider:100015630,100015630,provider ID
+Sweden — Damallsvenskan,HF,Häcken W,Häcken W,SWE:provider:100016483,100016483,provider ID
+Sweden — Damallsvenskan,HF,KIF Örebro W,KIF Örebro W,SWE:provider:100011078,100011078,provider ID
+Sweden — Damallsvenskan,HF,Kalmar W,Kalmar W,SWE:provider:100016006,100016006,provider ID
+Sweden — Damallsvenskan,HF,Kristianstad W,Kristianstad W,SWE:provider:100011079,100011079,provider ID
+Sweden — Damallsvenskan,HF,Linköping W,Linköping W,SWE:provider:100011080,100011080,provider ID
+Sweden — Damallsvenskan,HF,Malmö FF W,Malmö FF W,SWE:provider:100021698,100021698,provider ID
+Sweden — Damallsvenskan,HF,Norrköping W,Norrköping W,SWE:provider:100016008,100016008,provider ID
+Sweden — Damallsvenskan,HF,Piteå W,Piteå W,SWE:provider:100010900,100010900,provider ID
+Sweden — Damallsvenskan,HF,Rosengård W,Rosengård W,SWE:provider:100011075,100011075,provider ID
+Sweden — Damallsvenskan,HF,Trelleborg W,Trelleborg W,SWE:provider:100017639,100017639,provider ID
+Sweden — Damallsvenskan,HF,Umeå W,Umeå W,SWE:provider:100011081,100011081,provider ID
+Sweden — Damallsvenskan,HF,Uppsala W,Uppsala W,SWE:provider:100011082,100011082,provider ID
+Sweden — Damallsvenskan,HF,Vittsjö W,Vittsjö W,SWE:provider:100011083,100011083,provider ID
+Sweden — Damallsvenskan,HF,Växjö W,Växjö W,SWE:provider:100011084,100011084,provider ID
+USA — NWSL,nwslR,17,Bay FC,NWSL:provider:17,17,provider ID
+USA — NWSL,nwslR,Angel City FC,Angel City FC,NWSL:provider:15,15,provider ID
+USA — NWSL,nwslR,Chicago Red Stars,Chicago Red Stars,NWSL:provider:2,2,provider ID
+USA — NWSL,nwslR,Houston Dash,Houston Dash,NWSL:provider:4,4,provider ID
+USA — NWSL,nwslR,Kansas City Current,Kansas City Current,NWSL:provider:13,13,provider ID
+USA — NWSL,nwslR,NJ/NY Gotham FC,NJ/NY Gotham FC,NWSL:provider:5,5,provider ID
+USA — NWSL,nwslR,North Carolina Courage,North Carolina Courage,NWSL:provider:11,11,provider ID
+USA — NWSL,nwslR,OL Reign,OL Reign,NWSL:provider:6,6,provider ID
+USA — NWSL,nwslR,Orlando Pride,Orlando Pride,NWSL:provider:7,7,provider ID
+USA — NWSL,nwslR,Portland Thorns FC,Portland Thorns FC,NWSL:provider:8,8,provider ID
+USA — NWSL,nwslR,Racing Louisville FC,Racing Louisville FC,NWSL:provider:14,14,provider ID
+USA — NWSL,nwslR,San Diego Wave FC,San Diego Wave FC,NWSL:provider:16,16,provider ID
+USA — NWSL,nwslR,Utah Royals FC,Utah Royals FC,NWSL:provider:12,12,provider ID
+USA — NWSL,nwslR,Washington Spirit,Washington Spirit,NWSL:provider:9,9,provider ID
