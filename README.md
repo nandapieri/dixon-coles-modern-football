@@ -12,6 +12,7 @@ help explain the size of those gains.
 | 1 | Five major European leagues | [Model evaluation](docs/multi_league_results.md) · [Inference](docs/statistical_inference_results.md) |
 | 2 | Expanded European sample of 11 competitions in seven countries | [Cross-league analysis](docs/european_cross_league_analysis.md) · [Inference](docs/european_statistical_inference.md) |
 | 3 | External validation in 19 previously unexamined competitions across 16 jurisdictions | [Findings](docs/study3_final_scientific_findings.md) · [Executed notebook](notebooks/16_international_statistical_inference.ipynb) |
+| 4 | Women's football evaluation in eight domestic competitions | [Final findings](docs/study4_final_scientific_findings.md) · [Inference](docs/womens_football_statistical_inference.md) · [Publication handover](docs/study4_publication_handover.md) |
 
 ## Results at a glance
 
@@ -45,6 +46,20 @@ The international 95% competition-pairs interval [−0.509, +0.468] leaves
 substantial associations in either direction plausible. The five secondary
 associations also remained uncertain after multiplicity adjustment.
 [External validation assessment](docs/study3_external_validation.md)
+
+### Study 4 · Women's football
+
+Across eight competitions, the primary paired estimates favored both Dixon-Coles
+over independent Poisson and temporal weighting over unweighted Dixon-Coles.
+The inference report gives log-loss and RPS estimates, bootstrap intervals,
+multiplicity-adjusted tests, coverage diagnostics and sensitivity analyses.
+Results are descriptive: prediction coverage varies by competition, some
+post-hoc exclusions attenuate the weighted-model gain, and men's/women's
+differences do not identify causal gender effects.
+[Final findings](docs/study4_final_scientific_findings.md) ·
+[Tables](results/tables/womens_football_statistical_inference/) ·
+[Figures](results/figures/womens_football_statistical_inference/) ·
+[Executed notebook](notebooks/21_womens_football_statistical_inference.ipynb)
 
 ### Study 1 · Initial five-league evaluation
 
@@ -313,6 +328,7 @@ leave the environment. All installations should remain inside `.venv`.
 - [x] Study 2 — European scoring profiles, extended evaluation and inference
 - [x] Study 3 — International audit, frozen protocol, evaluation and external validation
 - [x] Task 19 — All feasible sensitivity analyses and [publication handover](docs/study3_publication_handover.md)
+- [x] Study 4 — Women's football audit, protocol, evaluation, comparative analysis and statistical inference
 - [ ] Task 20 — Scientific manuscript
 
 Of 29 registered sensitivity entries, 27 ran in full. The competitions shared
