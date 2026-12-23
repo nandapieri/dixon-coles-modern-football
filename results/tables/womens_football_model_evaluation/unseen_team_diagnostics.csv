@@ -1,0 +1,74 @@
+league,period,date,configuration,match_id,home_source_name,away_source_name,home_prior,away_prior,error
+Brazil — Brasileirão Feminino A1,validation,2021-04-17,poisson,worldfootballR|https://fbref.com/en/matches/e42a1cb5/Corinthians-Napoli-April-17-2021-Serie-A1,Corinthians,Napoli,30,0,BRAW:napoli
+Brazil — Brasileirão Feminino A1,validation,2021-04-17,dixon_coles,worldfootballR|https://fbref.com/en/matches/e42a1cb5/Corinthians-Napoli-April-17-2021-Serie-A1,Corinthians,Napoli,30,0,BRAW:napoli
+Brazil — Brasileirão Feminino A1,validation,2021-04-17,dixon_coles_weighted_xi_0,worldfootballR|https://fbref.com/en/matches/e42a1cb5/Corinthians-Napoli-April-17-2021-Serie-A1,Corinthians,Napoli,30,0,BRAW:napoli
+Brazil — Brasileirão Feminino A1,validation,2021-04-17,dixon_coles_weighted_xi_0.0009,worldfootballR|https://fbref.com/en/matches/e42a1cb5/Corinthians-Napoli-April-17-2021-Serie-A1,Corinthians,Napoli,30,0,BRAW:napoli
+Brazil — Brasileirão Feminino A1,validation,2021-04-17,dixon_coles_weighted_xi_0.0018,worldfootballR|https://fbref.com/en/matches/e42a1cb5/Corinthians-Napoli-April-17-2021-Serie-A1,Corinthians,Napoli,30,0,BRAW:napoli
+Brazil — Brasileirão Feminino A1,validation,2021-04-17,dixon_coles_weighted_xi_0.0036,worldfootballR|https://fbref.com/en/matches/e42a1cb5/Corinthians-Napoli-April-17-2021-Serie-A1,Corinthians,Napoli,30,0,BRAW:napoli
+Brazil — Brasileirão Feminino A1,validation,2021-04-17,dixon_coles_weighted_xi_0.005,worldfootballR|https://fbref.com/en/matches/e42a1cb5/Corinthians-Napoli-April-17-2021-Serie-A1,Corinthians,Napoli,30,0,BRAW:napoli
+Brazil — Brasileirão Feminino A1,validation,2021-04-17,dixon_coles_weighted_xi_0.007,worldfootballR|https://fbref.com/en/matches/e42a1cb5/Corinthians-Napoli-April-17-2021-Serie-A1,Corinthians,Napoli,30,0,BRAW:napoli
+Brazil — Brasileirão Feminino A1,validation,2021-04-18,poisson,worldfootballR|https://fbref.com/en/matches/0691bd1f/Cruzeiro-EC-Real-Brasilia-FC-April-18-2021-Serie-A1,Cruzeiro EC,Real Brasília FC,15,0,BRAW:real-brasilia
+Brazil — Brasileirão Feminino A1,validation,2021-04-18,poisson,worldfootballR|https://fbref.com/en/matches/d9361d45/Botafogo-FR-EC-Bahia-April-18-2021-Serie-A1,Botafogo FR,EC Bahia,0,0,BRAW:botafogo | BRAW:ec-bahia
+Brazil — Brasileirão Feminino A1,validation,2021-04-18,dixon_coles,worldfootballR|https://fbref.com/en/matches/0691bd1f/Cruzeiro-EC-Real-Brasilia-FC-April-18-2021-Serie-A1,Cruzeiro EC,Real Brasília FC,15,0,BRAW:real-brasilia
+Brazil — Brasileirão Feminino A1,validation,2021-04-18,dixon_coles,worldfootballR|https://fbref.com/en/matches/d9361d45/Botafogo-FR-EC-Bahia-April-18-2021-Serie-A1,Botafogo FR,EC Bahia,0,0,BRAW:botafogo | BRAW:ec-bahia
+Brazil — Brasileirão Feminino A1,validation,2021-04-18,dixon_coles_weighted_xi_0,worldfootballR|https://fbref.com/en/matches/0691bd1f/Cruzeiro-EC-Real-Brasilia-FC-April-18-2021-Serie-A1,Cruzeiro EC,Real Brasília FC,15,0,BRAW:real-brasilia
+Brazil — Brasileirão Feminino A1,validation,2021-04-18,dixon_coles_weighted_xi_0,worldfootballR|https://fbref.com/en/matches/d9361d45/Botafogo-FR-EC-Bahia-April-18-2021-Serie-A1,Botafogo FR,EC Bahia,0,0,BRAW:botafogo | BRAW:ec-bahia
+Brazil — Brasileirão Feminino A1,validation,2021-04-18,dixon_coles_weighted_xi_0.0009,worldfootballR|https://fbref.com/en/matches/0691bd1f/Cruzeiro-EC-Real-Brasilia-FC-April-18-2021-Serie-A1,Cruzeiro EC,Real Brasília FC,15,0,BRAW:real-brasilia
+Brazil — Brasileirão Feminino A1,validation,2021-04-18,dixon_coles_weighted_xi_0.0009,worldfootballR|https://fbref.com/en/matches/d9361d45/Botafogo-FR-EC-Bahia-April-18-2021-Serie-A1,Botafogo FR,EC Bahia,0,0,BRAW:botafogo | BRAW:ec-bahia
+Brazil — Brasileirão Feminino A1,validation,2021-04-18,dixon_coles_weighted_xi_0.0018,worldfootballR|https://fbref.com/en/matches/0691bd1f/Cruzeiro-EC-Real-Brasilia-FC-April-18-2021-Serie-A1,Cruzeiro EC,Real Brasília FC,15,0,BRAW:real-brasilia
+Brazil — Brasileirão Feminino A1,validation,2021-04-18,dixon_coles_weighted_xi_0.0018,worldfootballR|https://fbref.com/en/matches/d9361d45/Botafogo-FR-EC-Bahia-April-18-2021-Serie-A1,Botafogo FR,EC Bahia,0,0,BRAW:botafogo | BRAW:ec-bahia
+Brazil — Brasileirão Feminino A1,validation,2021-04-18,dixon_coles_weighted_xi_0.0036,worldfootballR|https://fbref.com/en/matches/0691bd1f/Cruzeiro-EC-Real-Brasilia-FC-April-18-2021-Serie-A1,Cruzeiro EC,Real Brasília FC,15,0,BRAW:real-brasilia
+Brazil — Brasileirão Feminino A1,validation,2021-04-18,dixon_coles_weighted_xi_0.0036,worldfootballR|https://fbref.com/en/matches/d9361d45/Botafogo-FR-EC-Bahia-April-18-2021-Serie-A1,Botafogo FR,EC Bahia,0,0,BRAW:botafogo | BRAW:ec-bahia
+Brazil — Brasileirão Feminino A1,validation,2021-04-18,dixon_coles_weighted_xi_0.005,worldfootballR|https://fbref.com/en/matches/0691bd1f/Cruzeiro-EC-Real-Brasilia-FC-April-18-2021-Serie-A1,Cruzeiro EC,Real Brasília FC,15,0,BRAW:real-brasilia
+Brazil — Brasileirão Feminino A1,validation,2021-04-18,dixon_coles_weighted_xi_0.005,worldfootballR|https://fbref.com/en/matches/d9361d45/Botafogo-FR-EC-Bahia-April-18-2021-Serie-A1,Botafogo FR,EC Bahia,0,0,BRAW:botafogo | BRAW:ec-bahia
+Brazil — Brasileirão Feminino A1,validation,2021-04-18,dixon_coles_weighted_xi_0.007,worldfootballR|https://fbref.com/en/matches/0691bd1f/Cruzeiro-EC-Real-Brasilia-FC-April-18-2021-Serie-A1,Cruzeiro EC,Real Brasília FC,15,0,BRAW:real-brasilia
+Brazil — Brasileirão Feminino A1,validation,2021-04-18,dixon_coles_weighted_xi_0.007,worldfootballR|https://fbref.com/en/matches/d9361d45/Botafogo-FR-EC-Bahia-April-18-2021-Serie-A1,Botafogo FR,EC Bahia,0,0,BRAW:botafogo | BRAW:ec-bahia
+Germany — Frauen-Bundesliga,validation,2020-09-06,poisson,worldfootballR|https://fbref.com/en/matches/6a448a8a/MSV-Duisburg-SV-Meppen-September-6-2020-Frauen-Bundesliga,MSV Duisburg,SV Meppen,88,0,GERW:sv-meppen
+Germany — Frauen-Bundesliga,validation,2020-09-06,dixon_coles,worldfootballR|https://fbref.com/en/matches/6a448a8a/MSV-Duisburg-SV-Meppen-September-6-2020-Frauen-Bundesliga,MSV Duisburg,SV Meppen,88,0,GERW:sv-meppen
+Germany — Frauen-Bundesliga,validation,2020-09-06,dixon_coles_weighted_xi_0,worldfootballR|https://fbref.com/en/matches/6a448a8a/MSV-Duisburg-SV-Meppen-September-6-2020-Frauen-Bundesliga,MSV Duisburg,SV Meppen,88,0,GERW:sv-meppen
+Germany — Frauen-Bundesliga,validation,2020-09-06,dixon_coles_weighted_xi_0.0009,worldfootballR|https://fbref.com/en/matches/6a448a8a/MSV-Duisburg-SV-Meppen-September-6-2020-Frauen-Bundesliga,MSV Duisburg,SV Meppen,88,0,GERW:sv-meppen
+Germany — Frauen-Bundesliga,validation,2020-09-06,dixon_coles_weighted_xi_0.0018,worldfootballR|https://fbref.com/en/matches/6a448a8a/MSV-Duisburg-SV-Meppen-September-6-2020-Frauen-Bundesliga,MSV Duisburg,SV Meppen,88,0,GERW:sv-meppen
+Germany — Frauen-Bundesliga,validation,2020-09-06,dixon_coles_weighted_xi_0.0036,worldfootballR|https://fbref.com/en/matches/6a448a8a/MSV-Duisburg-SV-Meppen-September-6-2020-Frauen-Bundesliga,MSV Duisburg,SV Meppen,88,0,GERW:sv-meppen
+Germany — Frauen-Bundesliga,validation,2020-09-06,dixon_coles_weighted_xi_0.005,worldfootballR|https://fbref.com/en/matches/6a448a8a/MSV-Duisburg-SV-Meppen-September-6-2020-Frauen-Bundesliga,MSV Duisburg,SV Meppen,88,0,GERW:sv-meppen
+Germany — Frauen-Bundesliga,validation,2020-09-06,dixon_coles_weighted_xi_0.007,worldfootballR|https://fbref.com/en/matches/6a448a8a/MSV-Duisburg-SV-Meppen-September-6-2020-Frauen-Bundesliga,MSV Duisburg,SV Meppen,88,0,GERW:sv-meppen
+Sweden — Damallsvenskan,validation,2024-04-13,poisson,HF|101164695,Djurgården W,Trelleborg W,96,0,SWE:provider:100017639
+Sweden — Damallsvenskan,validation,2024-04-13,dixon_coles,HF|101164695,Djurgården W,Trelleborg W,96,0,SWE:provider:100017639
+Sweden — Damallsvenskan,validation,2024-04-13,dixon_coles_weighted_xi_0,HF|101164695,Djurgården W,Trelleborg W,96,0,SWE:provider:100017639
+Sweden — Damallsvenskan,validation,2024-04-13,dixon_coles_weighted_xi_0.0009,HF|101164695,Djurgården W,Trelleborg W,96,0,SWE:provider:100017639
+Sweden — Damallsvenskan,validation,2024-04-13,dixon_coles_weighted_xi_0.0018,HF|101164695,Djurgården W,Trelleborg W,96,0,SWE:provider:100017639
+Sweden — Damallsvenskan,validation,2024-04-13,dixon_coles_weighted_xi_0.0036,HF|101164695,Djurgården W,Trelleborg W,96,0,SWE:provider:100017639
+Sweden — Damallsvenskan,validation,2024-04-13,dixon_coles_weighted_xi_0.005,HF|101164695,Djurgården W,Trelleborg W,96,0,SWE:provider:100017639
+Sweden — Damallsvenskan,validation,2024-04-13,dixon_coles_weighted_xi_0.007,HF|101164695,Djurgården W,Trelleborg W,96,0,SWE:provider:100017639
+Australia — A-League Women,test,2021-12-03,dixon_coles_weighted_xi_0.005,worldfootballR|https://fbref.com/en/matches/b1bf8d3b/Wellington-Phoenix-FC-Western-Sydney-Wanderers-December-3-2021-A-League-Women,Wellington Phoenix FC,W Sydney,0,36,AUSW:wellington-phoenix-fc
+Australia — A-League Women,test,2021-12-03,dixon_coles,worldfootballR|https://fbref.com/en/matches/b1bf8d3b/Wellington-Phoenix-FC-Western-Sydney-Wanderers-December-3-2021-A-League-Women,Wellington Phoenix FC,W Sydney,0,36,AUSW:wellington-phoenix-fc
+Australia — A-League Women,test,2021-12-03,poisson,worldfootballR|https://fbref.com/en/matches/b1bf8d3b/Wellington-Phoenix-FC-Western-Sydney-Wanderers-December-3-2021-A-League-Women,Wellington Phoenix FC,W Sydney,0,36,AUSW:wellington-phoenix-fc
+Brazil — Brasileirão Feminino A1,test,2022-03-04,poisson,worldfootballR|https://fbref.com/en/matches/8fba6260/SE-Palmeiras-CA-Mineiro-March-4-2022-Serie-A1,SE Palmeiras,CA Mineiro,30,0,BRAW:atletico-mineiro
+Brazil — Brasileirão Feminino A1,test,2022-03-04,dixon_coles,worldfootballR|https://fbref.com/en/matches/8fba6260/SE-Palmeiras-CA-Mineiro-March-4-2022-Serie-A1,SE Palmeiras,CA Mineiro,30,0,BRAW:atletico-mineiro
+Brazil — Brasileirão Feminino A1,test,2022-03-04,dixon_coles_weighted_xi_0.0036,worldfootballR|https://fbref.com/en/matches/8fba6260/SE-Palmeiras-CA-Mineiro-March-4-2022-Serie-A1,SE Palmeiras,CA Mineiro,30,0,BRAW:atletico-mineiro
+Brazil — Brasileirão Feminino A1,test,2022-03-05,poisson,worldfootballR|https://fbref.com/en/matches/57a11e33/Internacional-Cresspom-March-5-2022-Serie-A1,Internacional,Cresspom,45,0,BRAW:cresspom
+Brazil — Brasileirão Feminino A1,test,2022-03-05,poisson,worldfootballR|https://fbref.com/en/matches/fe26e734/Corinthians-Red-Bull-Bragantino-March-5-2022-Serie-A1,Corinthians,Red Bull Bragantino,45,0,BRAW:red-bull-bragantino
+Brazil — Brasileirão Feminino A1,test,2022-03-05,dixon_coles,worldfootballR|https://fbref.com/en/matches/57a11e33/Internacional-Cresspom-March-5-2022-Serie-A1,Internacional,Cresspom,45,0,BRAW:cresspom
+Brazil — Brasileirão Feminino A1,test,2022-03-05,dixon_coles,worldfootballR|https://fbref.com/en/matches/fe26e734/Corinthians-Red-Bull-Bragantino-March-5-2022-Serie-A1,Corinthians,Red Bull Bragantino,45,0,BRAW:red-bull-bragantino
+Brazil — Brasileirão Feminino A1,test,2022-03-05,dixon_coles_weighted_xi_0.0036,worldfootballR|https://fbref.com/en/matches/57a11e33/Internacional-Cresspom-March-5-2022-Serie-A1,Internacional,Cresspom,45,0,BRAW:cresspom
+Brazil — Brasileirão Feminino A1,test,2022-03-05,dixon_coles_weighted_xi_0.0036,worldfootballR|https://fbref.com/en/matches/fe26e734/Corinthians-Red-Bull-Bragantino-March-5-2022-Serie-A1,Corinthians,Red Bull Bragantino,45,0,BRAW:red-bull-bragantino
+Brazil — Brasileirão Feminino A1,test,2022-03-06,poisson,worldfootballR|https://fbref.com/en/matches/ebf94eb3/Ferroviaria-AA-Esmac-Ananindeua-March-6-2022-Serie-A1,Ferroviária,AA Esmac Ananindeua,45,0,BRAW:aa-esmac-ananindeua
+Brazil — Brasileirão Feminino A1,test,2022-03-06,dixon_coles,worldfootballR|https://fbref.com/en/matches/ebf94eb3/Ferroviaria-AA-Esmac-Ananindeua-March-6-2022-Serie-A1,Ferroviária,AA Esmac Ananindeua,45,0,BRAW:aa-esmac-ananindeua
+Brazil — Brasileirão Feminino A1,test,2022-03-06,dixon_coles_weighted_xi_0.0036,worldfootballR|https://fbref.com/en/matches/ebf94eb3/Ferroviaria-AA-Esmac-Ananindeua-March-6-2022-Serie-A1,Ferroviária,AA Esmac Ananindeua,45,0,BRAW:aa-esmac-ananindeua
+England — WSL,test,2024-09-22,poisson,EWF|M-2024-2025-1-006-M,Tottenham Hotspur Women,Crystal Palace Women,87,0,WSL:provider:T-010-T
+England — WSL,test,2024-09-22,dixon_coles,EWF|M-2024-2025-1-006-M,Tottenham Hotspur Women,Crystal Palace Women,87,0,WSL:provider:T-010-T
+England — WSL,test,2024-09-22,dixon_coles_weighted_xi_0,EWF|M-2024-2025-1-006-M,Tottenham Hotspur Women,Crystal Palace Women,87,0,WSL:provider:T-010-T
+Norway — Toppserien,test,2022-03-20,dixon_coles,worldfootballR|https://fbref.com/en/matches/179394a8/Roa-Brann-March-20-2022-Toppserien,Røa,Brann,84,0,NORW:brann
+Norway — Toppserien,test,2022-03-20,poisson,worldfootballR|https://fbref.com/en/matches/179394a8/Roa-Brann-March-20-2022-Toppserien,Røa,Brann,84,0,NORW:brann
+Norway — Toppserien,test,2022-03-20,dixon_coles_weighted_xi_0.007,worldfootballR|https://fbref.com/en/matches/179394a8/Roa-Brann-March-20-2022-Toppserien,Røa,Brann,84,0,NORW:brann
+Sweden — Damallsvenskan,test,2025-03-22,poisson,HF|101341500,Brommapojkarna W,Alingsås W,78,0,SWE:provider:100016001
+Sweden — Damallsvenskan,test,2025-03-22,dixon_coles,HF|101341500,Brommapojkarna W,Alingsås W,78,0,SWE:provider:100016001
+Sweden — Damallsvenskan,test,2025-03-22,dixon_coles_weighted_xi_0.007,HF|101341500,Brommapojkarna W,Alingsås W,78,0,SWE:provider:100016001
+Sweden — Damallsvenskan,test,2025-03-23,poisson,HF|101341502,Häcken W,Malmö FF W,78,0,SWE:provider:100021698
+Sweden — Damallsvenskan,test,2025-03-23,dixon_coles,HF|101341502,Häcken W,Malmö FF W,78,0,SWE:provider:100021698
+Sweden — Damallsvenskan,test,2025-03-23,dixon_coles_weighted_xi_0.007,HF|101341502,Häcken W,Malmö FF W,78,0,SWE:provider:100021698
+USA — NWSL,test,2024-03-16,poisson,nwslR|utah-royals-fc-vs-chicago-red-stars-2024-03-16,Utah Royals FC,Chicago Red Stars,0,68,NWSL:provider:12
+USA — NWSL,test,2024-03-16,dixon_coles,nwslR|utah-royals-fc-vs-chicago-red-stars-2024-03-16,Utah Royals FC,Chicago Red Stars,0,68,NWSL:provider:12
+USA — NWSL,test,2024-03-16,dixon_coles_weighted_xi_0,nwslR|utah-royals-fc-vs-chicago-red-stars-2024-03-16,Utah Royals FC,Chicago Red Stars,0,68,NWSL:provider:12
+USA — NWSL,test,2024-03-17,poisson,nwslR|angel-city-fc-vs-bay-fc-2024-03-17,Angel City FC,17,44,0,NWSL:provider:17
+USA — NWSL,test,2024-03-17,dixon_coles,nwslR|angel-city-fc-vs-bay-fc-2024-03-17,Angel City FC,17,44,0,NWSL:provider:17
+USA — NWSL,test,2024-03-17,dixon_coles_weighted_xi_0,nwslR|angel-city-fc-vs-bay-fc-2024-03-17,Angel City FC,17,44,0,NWSL:provider:17

@@ -1,0 +1,38 @@
+{
+  "candidate_sha256": "c92bd62c56bd6d1cfa7124097354b34b410908cae0bbf61bfcf249dd50541250",
+  "checkpoint_policy": "per competition, period, configuration and date; payload SHA-256 verified",
+  "config_sha256": "3988fd8a802b2abdc4fc9e9656cdeb59c191a1111d7d472b43839142d1a49fce",
+  "decay_grid": [
+    0.0,
+    0.0009,
+    0.0018,
+    0.0036,
+    0.005,
+    0.007
+  ],
+  "fit_options": {
+    "ftol": 1e-08,
+    "maxiter": 1000
+  },
+  "max_goals": 20,
+  "packages": {
+    "numpy": "2.5.4",
+    "pandas": "3.1.1",
+    "penaltyblog": "1.13.1",
+    "scipy": "1.18.1"
+  },
+  "protocol": "Study 4 v1.0.0",
+  "run_completed_local": "2026-12-22T21:12:39.186168+01:00",
+  "selected_xi": {
+    "Australia \u2014 A-League Women": 0.005,
+    "Brazil \u2014 Brasileir\u00e3o Feminino A1": 0.0036,
+    "England \u2014 WSL": 0.0,
+    "Germany \u2014 Frauen-Bundesliga": 0.0009,
+    "Norway \u2014 Toppserien": 0.007,
+    "Spain \u2014 Liga F": 0.005,
+    "Sweden \u2014 Damallsvenskan": 0.007,
+    "USA \u2014 NWSL": 0.0
+  },
+  "test_fixtures": 1148,
+  "validation_lock_sha256": "fdf003e6da54e298275f3d5cc3c14c20b9d0bd0d2297aff6de9272b05c04e6a4"
+}
