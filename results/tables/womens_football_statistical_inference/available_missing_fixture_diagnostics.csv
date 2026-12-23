@@ -1,0 +1,33 @@
+league,comparison,availability,n,mean_total_goals,draw_pct,source_counts,cycle_counts,stage_counts,status_unreported_n
+Australia — A-League Women,A,paired_available,58,3.3448275862068964,15.517241379310345,worldfootballR:58,2022:58,regular_season:58,58
+Australia — A-League Women,A,pair_missing,12,3.1666666666666665,33.33333333333333,worldfootballR:12,2022:12,regular_season:12,12
+Australia — A-League Women,B,paired_available,53,3.2641509433962264,13.20754716981132,worldfootballR:53,2022:53,regular_season:53,53
+Australia — A-League Women,B,pair_missing,17,3.4705882352941178,35.294117647058826,worldfootballR:17,2022:17,regular_season:17,17
+Brazil — Brasileirão Feminino A1,A,paired_available,116,2.9741379310344827,21.551724137931032,worldfootballR:116,2022:116,regular_season:116,116
+Brazil — Brasileirão Feminino A1,A,pair_missing,4,2.75,0.0,worldfootballR:4,2022:4,regular_season:4,4
+Brazil — Brasileirão Feminino A1,B,paired_available,116,2.9741379310344827,21.551724137931032,worldfootballR:116,2022:116,regular_season:116,116
+Brazil — Brasileirão Feminino A1,B,pair_missing,4,2.75,0.0,worldfootballR:4,2022:4,regular_season:4,4
+England — WSL,A,paired_available,104,3.1923076923076925,20.192307692307693,EWF:104,2024-2025:104,regular_candidate:104,0
+England — WSL,A,pair_missing,28,3.2857142857142856,17.857142857142858,EWF:28,2024-2025:28,regular_candidate:28,0
+England — WSL,B,paired_available,104,3.1923076923076925,20.192307692307693,EWF:104,2024-2025:104,regular_candidate:104,0
+England — WSL,B,pair_missing,28,3.2857142857142856,17.857142857142858,EWF:28,2024-2025:28,regular_candidate:28,0
+Germany — Frauen-Bundesliga,A,paired_available,128,3.484375,17.96875,worldfootballR:128,2022:128,regular_candidate:128,128
+Germany — Frauen-Bundesliga,A,pair_missing,4,5.25,0.0,worldfootballR:4,2022:4,regular_candidate:4,4
+Germany — Frauen-Bundesliga,B,paired_available,126,3.5238095238095237,16.666666666666664,worldfootballR:126,2022:126,regular_candidate:126,126
+Germany — Frauen-Bundesliga,B,pair_missing,6,3.8333333333333335,33.33333333333333,worldfootballR:6,2022:6,regular_candidate:6,6
+Norway — Toppserien,A,paired_available,63,3.2857142857142856,12.698412698412698,worldfootballR:63,2022:63,regular_season:63,62
+Norway — Toppserien,A,pair_missing,27,2.6296296296296298,25.925925925925924,worldfootballR:27,2022:27,regular_season:27,27
+Norway — Toppserien,B,paired_available,58,3.2758620689655173,13.793103448275861,worldfootballR:58,2022:58,regular_season:58,57
+Norway — Toppserien,B,pair_missing,32,2.75,21.875,worldfootballR:32,2022:32,regular_season:32,32
+Spain — Liga F,A,paired_available,240,2.879166666666667,20.833333333333336,HF:240,2025/26:240,regular_candidate:240,0
+Spain — Liga F,A,pair_missing,0,,,,,,0
+Spain — Liga F,B,paired_available,238,2.8865546218487395,21.008403361344538,HF:238,2025/26:238,regular_candidate:238,0
+Spain — Liga F,B,pair_missing,2,2.0,0.0,HF:2,2025/26:2,regular_candidate:2,0
+Sweden — Damallsvenskan,A,paired_available,167,3.269461077844311,13.77245508982036,HF:167,2025:167,regular_candidate:167,0
+Sweden — Damallsvenskan,A,pair_missing,15,4.0,13.333333333333334,HF:15,2025:15,regular_candidate:15,0
+Sweden — Damallsvenskan,B,paired_available,167,3.269461077844311,13.77245508982036,HF:167,2025:167,regular_candidate:167,0
+Sweden — Damallsvenskan,B,pair_missing,15,4.0,13.333333333333334,HF:15,2025:15,regular_candidate:15,0
+USA — NWSL,A,paired_available,112,0.5089285714285714,88.39285714285714,nwslR:112,2024:112,regular_candidate:112,0
+USA — NWSL,A,pair_missing,70,0.04285714285714286,97.14285714285714,nwslR:70,2024:70,regular_candidate:70,0
+USA — NWSL,B,paired_available,112,0.5089285714285714,88.39285714285714,nwslR:112,2024:112,regular_candidate:112,0
+USA — NWSL,B,pair_missing,70,0.04285714285714286,97.14285714285714,nwslR:70,2024:70,regular_candidate:70,0

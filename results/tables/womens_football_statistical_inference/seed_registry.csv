@@ -1,0 +1,5 @@
+protocol_version,procedure,seed,generator,registration_basis
+1.0.0,weekly_block_bootstrap,20261222,NumPy default_rng PCG64,Study 4 frozen snapshot date
+1.0.0,alternative_block_bootstrap,20261222,NumPy default_rng PCG64,Study 4 frozen snapshot date
+1.0.0,competition_pair_bootstrap,20261222,NumPy default_rng PCG64,Study 4 frozen snapshot date
+1.0.0,permutation,20261223,NumPy default_rng PCG64,Study 4 frozen snapshot date plus one

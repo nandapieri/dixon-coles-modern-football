@@ -1,0 +1,25 @@
+league,period,configuration,model,decay_xi,eligible,available,failed,coverage_pct
+Australia — A-League Women,test,dixon_coles,dixon_coles,0.0,70,58,12,82.85714285714286
+Australia — A-League Women,test,dixon_coles_weighted_xi_0.005,dixon_coles_weighted,0.005,70,62,8,88.57142857142857
+Australia — A-League Women,test,poisson,poisson,0.0,70,69,1,98.57142857142857
+Brazil — Brasileirão Feminino A1,test,dixon_coles,dixon_coles,0.0,120,116,4,96.66666666666667
+Brazil — Brasileirão Feminino A1,test,dixon_coles_weighted_xi_0.0036,dixon_coles_weighted,0.0036,120,116,4,96.66666666666667
+Brazil — Brasileirão Feminino A1,test,poisson,poisson,0.0,120,116,4,96.66666666666667
+England — WSL,test,dixon_coles,dixon_coles,0.0,132,104,28,78.78787878787878
+England — WSL,test,dixon_coles_weighted_xi_0,dixon_coles_weighted,0.0,132,104,28,78.78787878787878
+England — WSL,test,poisson,poisson,0.0,132,131,1,99.24242424242425
+Germany — Frauen-Bundesliga,test,dixon_coles,dixon_coles,0.0,132,128,4,96.96969696969697
+Germany — Frauen-Bundesliga,test,dixon_coles_weighted_xi_0.0009,dixon_coles_weighted,0.0009,132,130,2,98.48484848484848
+Germany — Frauen-Bundesliga,test,poisson,poisson,0.0,132,132,0,100.0
+Norway — Toppserien,test,dixon_coles,dixon_coles,0.0,90,63,27,70.0
+Norway — Toppserien,test,dixon_coles_weighted_xi_0.007,dixon_coles_weighted,0.007,90,84,6,93.33333333333333
+Norway — Toppserien,test,poisson,poisson,0.0,90,89,1,98.88888888888889
+Spain — Liga F,test,dixon_coles,dixon_coles,0.0,240,240,0,100.0
+Spain — Liga F,test,dixon_coles_weighted_xi_0.005,dixon_coles_weighted,0.005,240,238,2,99.16666666666667
+Spain — Liga F,test,poisson,poisson,0.0,240,240,0,100.0
+Sweden — Damallsvenskan,test,dixon_coles,dixon_coles,0.0,182,167,15,91.75824175824175
+Sweden — Damallsvenskan,test,dixon_coles_weighted_xi_0.007,dixon_coles_weighted,0.007,182,176,6,96.7032967032967
+Sweden — Damallsvenskan,test,poisson,poisson,0.0,182,180,2,98.9010989010989
+USA — NWSL,test,dixon_coles,dixon_coles,0.0,182,112,70,61.53846153846154
+USA — NWSL,test,dixon_coles_weighted_xi_0,dixon_coles_weighted,0.0,182,112,70,61.53846153846154
+USA — NWSL,test,poisson,poisson,0.0,182,180,2,98.9010989010989

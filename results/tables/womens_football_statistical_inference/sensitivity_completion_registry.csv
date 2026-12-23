@@ -1,0 +1,18 @@
+variant,scope,status,confirmatory,post_hoc,reason
+primary,Frozen primary eight-competition pairwise inference,completed,True,False,Prespecified Study 4 v1.0.0 analysis.
+four_cycle_joint,"Jointly exclude NWSL, Brazil A1 and A-League Women.",completed,False,False,Frozen predictions only; no refits.
+four_cycle_omit_NWSL,Exclude NWSL.,completed,False,False,Frozen predictions only; no refits.
+four_cycle_omit_Brazil,Exclude Brazil A1.,completed,False,False,Frozen predictions only; no refits.
+four_cycle_omit_Australia,Exclude A-League Women.,completed,False,False,Frozen predictions only; no refits.
+A_League_excluded,Explicit A-League Women small-sample check.,completed,False,False,Frozen predictions only; no refits.
+leave_one_out,Omit each of eight competitions in turn.,completed,False,False,Frozen predictions only; no refits.
+common_sample,Pairwise versus three-model common sample.,completed,False,False,Frozen predictions only; no refits.
+2_week_blocks,Two-week independent within-competition blocks.,completed,False,False,Frozen predictions only; no refits.
+4_week_blocks,Four-week independent within-competition blocks.,completed,False,False,Frozen predictions only; no refits.
+posthoc_omit_Damallsvenskan_Toppserien_LigaF,Joint B exclusion; explicitly post-hoc and descriptive.,completed,False,True,Frozen predictions only; no refits.
+posthoc_rosengard_fixtures_removed,Remove Rosengård fixtures only from Swedish rows; post-hoc descriptive.,completed,False,True,Frozen predictions only; no refits.
+flagged_context:team_count/format transitions,"Spain, Sweden, NWSL; historical training schedule changes",infeasible,False,False,Would alter training sample or require a predeclared test exposure marker and possibly refit; frozen predictions only.
+flagged_context:Brazil COVID interruption,2020 development cycle,infeasible,False,False,Excluding or reshaping this training cycle requires refitting and validation reselection; no such variant was predeclared before Task 25.
+flagged_context:Norway post-regular split,2022 split phase,infeasible,False,False,The candidate cohort contains only 90 regular-season matches; split-stage fixtures and predictions are absent.
+flagged_context:WSL awarded result,2020/21 administrative slot,infeasible,False,False,No played score is present in the frozen candidates and no forecast was generated for the excluded slot.
+coverage_and_missingness,Model/pair coverage and available versus missing fixture characteristics,completed,False,False,Missing forecasts were not recovered.

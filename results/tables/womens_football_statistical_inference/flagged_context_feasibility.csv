@@ -1,0 +1,5 @@
+context,flagged_scope,existing_predictions_support_sensitivity,status,reason,retained_candidate_rows
+team_count/format transitions,"Spain, Sweden, NWSL; historical training schedule changes",False,infeasible without refitting or excluded fixture forecasts,Would alter training sample or require a predeclared test exposure marker and possibly refit; frozen predictions only.,1148
+Brazil COVID interruption,2020 development cycle,False,infeasible without refitting or excluded fixture forecasts,Excluding or reshaping this training cycle requires refitting and validation reselection; no such variant was predeclared before Task 25.,1148
+Norway post-regular split,2022 split phase,False,infeasible without refitting or excluded fixture forecasts,The candidate cohort contains only 90 regular-season matches; split-stage fixtures and predictions are absent.,1148
+WSL awarded result,2020/21 administrative slot,False,infeasible without refitting or excluded fixture forecasts,No played score is present in the frozen candidates and no forecast was generated for the excluded slot.,1148
