@@ -1,0 +1,903 @@
+scope_gender,competition_code,competition,intersection_type,window_a,window_b,fixtures,universe_fixtures,shared_pct_of_union
+all,all,all,pairwise,3_months,6_months,60634,60897,99.56812322446098
+all,all,all,pairwise,3_months,12_months,60634,60918,99.53379953379954
+all,all,all,pairwise,3_months,18_months,60634,60918,99.53379953379954
+all,all,all,pairwise,3_months,24_months,60634,60918,99.53379953379954
+all,all,all,pairwise,3_months,36_months,60634,60918,99.53379953379954
+all,all,all,pairwise,3_months,expanding,60634,60918,99.53379953379954
+all,all,all,pairwise,6_months,12_months,60897,60918,99.96552743031616
+all,all,all,pairwise,6_months,18_months,60897,60918,99.96552743031616
+all,all,all,pairwise,6_months,24_months,60897,60918,99.96552743031616
+all,all,all,pairwise,6_months,36_months,60897,60918,99.96552743031616
+all,all,all,pairwise,6_months,expanding,60897,60918,99.96552743031616
+all,all,all,pairwise,12_months,18_months,60918,60918,100.0
+all,all,all,pairwise,12_months,24_months,60918,60918,100.0
+all,all,all,pairwise,12_months,36_months,60918,60918,100.0
+all,all,all,pairwise,12_months,expanding,60918,60918,100.0
+all,all,all,pairwise,18_months,24_months,60918,60918,100.0
+all,all,all,pairwise,18_months,36_months,60918,60918,100.0
+all,all,all,pairwise,18_months,expanding,60918,60918,100.0
+all,all,all,pairwise,24_months,36_months,60918,60918,100.0
+all,all,all,pairwise,24_months,expanding,60918,60918,100.0
+all,all,all,pairwise,36_months,expanding,60918,60918,100.0
+all,all,all,all_windows,3_months;6_months;12_months;18_months;24_months;36_months;expanding,,60634,60918,99.53379953379954
+men,all,all,pairwise,3_months,6_months,54839,55041,99.63300085390891
+men,all,all,pairwise,3_months,12_months,54839,55049,99.61852168068448
+men,all,all,pairwise,3_months,18_months,54839,55049,99.61852168068448
+men,all,all,pairwise,3_months,24_months,54839,55049,99.61852168068448
+men,all,all,pairwise,3_months,36_months,54839,55049,99.61852168068448
+men,all,all,pairwise,3_months,expanding,54839,55049,99.61852168068448
+men,all,all,pairwise,6_months,12_months,55041,55049,99.98546749259751
+men,all,all,pairwise,6_months,18_months,55041,55049,99.98546749259751
+men,all,all,pairwise,6_months,24_months,55041,55049,99.98546749259751
+men,all,all,pairwise,6_months,36_months,55041,55049,99.98546749259751
+men,all,all,pairwise,6_months,expanding,55041,55049,99.98546749259751
+men,all,all,pairwise,12_months,18_months,55049,55049,100.0
+men,all,all,pairwise,12_months,24_months,55049,55049,100.0
+men,all,all,pairwise,12_months,36_months,55049,55049,100.0
+men,all,all,pairwise,12_months,expanding,55049,55049,100.0
+men,all,all,pairwise,18_months,24_months,55049,55049,100.0
+men,all,all,pairwise,18_months,36_months,55049,55049,100.0
+men,all,all,pairwise,18_months,expanding,55049,55049,100.0
+men,all,all,pairwise,24_months,36_months,55049,55049,100.0
+men,all,all,pairwise,24_months,expanding,55049,55049,100.0
+men,all,all,pairwise,36_months,expanding,55049,55049,100.0
+men,all,all,all_windows,3_months;6_months;12_months;18_months;24_months;36_months;expanding,,54839,55049,99.61852168068448
+women,all,all,pairwise,3_months,6_months,5795,5856,98.95833333333333
+women,all,all,pairwise,3_months,12_months,5795,5869,98.73913784290339
+women,all,all,pairwise,3_months,18_months,5795,5869,98.73913784290339
+women,all,all,pairwise,3_months,24_months,5795,5869,98.73913784290339
+women,all,all,pairwise,3_months,36_months,5795,5869,98.73913784290339
+women,all,all,pairwise,3_months,expanding,5795,5869,98.73913784290339
+women,all,all,pairwise,6_months,12_months,5856,5869,99.77849718861816
+women,all,all,pairwise,6_months,18_months,5856,5869,99.77849718861816
+women,all,all,pairwise,6_months,24_months,5856,5869,99.77849718861816
+women,all,all,pairwise,6_months,36_months,5856,5869,99.77849718861816
+women,all,all,pairwise,6_months,expanding,5856,5869,99.77849718861816
+women,all,all,pairwise,12_months,18_months,5869,5869,100.0
+women,all,all,pairwise,12_months,24_months,5869,5869,100.0
+women,all,all,pairwise,12_months,36_months,5869,5869,100.0
+women,all,all,pairwise,12_months,expanding,5869,5869,100.0
+women,all,all,pairwise,18_months,24_months,5869,5869,100.0
+women,all,all,pairwise,18_months,36_months,5869,5869,100.0
+women,all,all,pairwise,18_months,expanding,5869,5869,100.0
+women,all,all,pairwise,24_months,36_months,5869,5869,100.0
+women,all,all,pairwise,24_months,expanding,5869,5869,100.0
+women,all,all,pairwise,36_months,expanding,5869,5869,100.0
+women,all,all,all_windows,3_months;6_months;12_months;18_months;24_months;36_months;expanding,,5795,5869,98.73913784290339
+men,ALG,Ligue Professionnelle 1,pairwise,3_months,6_months,1637,1638,99.93894993894993
+men,ALG,Ligue Professionnelle 1,pairwise,3_months,12_months,1637,1638,99.93894993894993
+men,ALG,Ligue Professionnelle 1,pairwise,3_months,18_months,1637,1638,99.93894993894993
+men,ALG,Ligue Professionnelle 1,pairwise,3_months,24_months,1637,1638,99.93894993894993
+men,ALG,Ligue Professionnelle 1,pairwise,3_months,36_months,1637,1638,99.93894993894993
+men,ALG,Ligue Professionnelle 1,pairwise,3_months,expanding,1637,1638,99.93894993894993
+men,ALG,Ligue Professionnelle 1,pairwise,6_months,12_months,1638,1638,100.0
+men,ALG,Ligue Professionnelle 1,pairwise,6_months,18_months,1638,1638,100.0
+men,ALG,Ligue Professionnelle 1,pairwise,6_months,24_months,1638,1638,100.0
+men,ALG,Ligue Professionnelle 1,pairwise,6_months,36_months,1638,1638,100.0
+men,ALG,Ligue Professionnelle 1,pairwise,6_months,expanding,1638,1638,100.0
+men,ALG,Ligue Professionnelle 1,pairwise,12_months,18_months,1638,1638,100.0
+men,ALG,Ligue Professionnelle 1,pairwise,12_months,24_months,1638,1638,100.0
+men,ALG,Ligue Professionnelle 1,pairwise,12_months,36_months,1638,1638,100.0
+men,ALG,Ligue Professionnelle 1,pairwise,12_months,expanding,1638,1638,100.0
+men,ALG,Ligue Professionnelle 1,pairwise,18_months,24_months,1638,1638,100.0
+men,ALG,Ligue Professionnelle 1,pairwise,18_months,36_months,1638,1638,100.0
+men,ALG,Ligue Professionnelle 1,pairwise,18_months,expanding,1638,1638,100.0
+men,ALG,Ligue Professionnelle 1,pairwise,24_months,36_months,1638,1638,100.0
+men,ALG,Ligue Professionnelle 1,pairwise,24_months,expanding,1638,1638,100.0
+men,ALG,Ligue Professionnelle 1,pairwise,36_months,expanding,1638,1638,100.0
+men,ALG,Ligue Professionnelle 1,all_windows,3_months;6_months;12_months;18_months;24_months;36_months;expanding,,1637,1638,99.93894993894993
+men,AUS,A-League Men,pairwise,3_months,6_months,946,952,99.36974789915966
+men,AUS,A-League Men,pairwise,3_months,12_months,946,952,99.36974789915966
+men,AUS,A-League Men,pairwise,3_months,18_months,946,952,99.36974789915966
+men,AUS,A-League Men,pairwise,3_months,24_months,946,952,99.36974789915966
+men,AUS,A-League Men,pairwise,3_months,36_months,946,952,99.36974789915966
+men,AUS,A-League Men,pairwise,3_months,expanding,946,952,99.36974789915966
+men,AUS,A-League Men,pairwise,6_months,12_months,952,952,100.0
+men,AUS,A-League Men,pairwise,6_months,18_months,952,952,100.0
+men,AUS,A-League Men,pairwise,6_months,24_months,952,952,100.0
+men,AUS,A-League Men,pairwise,6_months,36_months,952,952,100.0
+men,AUS,A-League Men,pairwise,6_months,expanding,952,952,100.0
+men,AUS,A-League Men,pairwise,12_months,18_months,952,952,100.0
+men,AUS,A-League Men,pairwise,12_months,24_months,952,952,100.0
+men,AUS,A-League Men,pairwise,12_months,36_months,952,952,100.0
+men,AUS,A-League Men,pairwise,12_months,expanding,952,952,100.0
+men,AUS,A-League Men,pairwise,18_months,24_months,952,952,100.0
+men,AUS,A-League Men,pairwise,18_months,36_months,952,952,100.0
+men,AUS,A-League Men,pairwise,18_months,expanding,952,952,100.0
+men,AUS,A-League Men,pairwise,24_months,36_months,952,952,100.0
+men,AUS,A-League Men,pairwise,24_months,expanding,952,952,100.0
+men,AUS,A-League Men,pairwise,36_months,expanding,952,952,100.0
+men,AUS,A-League Men,all_windows,3_months;6_months;12_months;18_months;24_months;36_months;expanding,,946,952,99.36974789915966
+men,BRA,Série A,pairwise,3_months,6_months,2257,2277,99.12165129556433
+men,BRA,Série A,pairwise,3_months,12_months,2257,2277,99.12165129556433
+men,BRA,Série A,pairwise,3_months,18_months,2257,2277,99.12165129556433
+men,BRA,Série A,pairwise,3_months,24_months,2257,2277,99.12165129556433
+men,BRA,Série A,pairwise,3_months,36_months,2257,2277,99.12165129556433
+men,BRA,Série A,pairwise,3_months,expanding,2257,2277,99.12165129556433
+men,BRA,Série A,pairwise,6_months,12_months,2277,2277,100.0
+men,BRA,Série A,pairwise,6_months,18_months,2277,2277,100.0
+men,BRA,Série A,pairwise,6_months,24_months,2277,2277,100.0
+men,BRA,Série A,pairwise,6_months,36_months,2277,2277,100.0
+men,BRA,Série A,pairwise,6_months,expanding,2277,2277,100.0
+men,BRA,Série A,pairwise,12_months,18_months,2277,2277,100.0
+men,BRA,Série A,pairwise,12_months,24_months,2277,2277,100.0
+men,BRA,Série A,pairwise,12_months,36_months,2277,2277,100.0
+men,BRA,Série A,pairwise,12_months,expanding,2277,2277,100.0
+men,BRA,Série A,pairwise,18_months,24_months,2277,2277,100.0
+men,BRA,Série A,pairwise,18_months,36_months,2277,2277,100.0
+men,BRA,Série A,pairwise,18_months,expanding,2277,2277,100.0
+men,BRA,Série A,pairwise,24_months,36_months,2277,2277,100.0
+men,BRA,Série A,pairwise,24_months,expanding,2277,2277,100.0
+men,BRA,Série A,pairwise,36_months,expanding,2277,2277,100.0
+men,BRA,Série A,all_windows,3_months;6_months;12_months;18_months;24_months;36_months;expanding,,2257,2277,99.12165129556433
+men,BRB,Série B,pairwise,3_months,6_months,2263,2278,99.34152765583845
+men,BRB,Série B,pairwise,3_months,12_months,2263,2278,99.34152765583845
+men,BRB,Série B,pairwise,3_months,18_months,2263,2278,99.34152765583845
+men,BRB,Série B,pairwise,3_months,24_months,2263,2278,99.34152765583845
+men,BRB,Série B,pairwise,3_months,36_months,2263,2278,99.34152765583845
+men,BRB,Série B,pairwise,3_months,expanding,2263,2278,99.34152765583845
+men,BRB,Série B,pairwise,6_months,12_months,2278,2278,100.0
+men,BRB,Série B,pairwise,6_months,18_months,2278,2278,100.0
+men,BRB,Série B,pairwise,6_months,24_months,2278,2278,100.0
+men,BRB,Série B,pairwise,6_months,36_months,2278,2278,100.0
+men,BRB,Série B,pairwise,6_months,expanding,2278,2278,100.0
+men,BRB,Série B,pairwise,12_months,18_months,2278,2278,100.0
+men,BRB,Série B,pairwise,12_months,24_months,2278,2278,100.0
+men,BRB,Série B,pairwise,12_months,36_months,2278,2278,100.0
+men,BRB,Série B,pairwise,12_months,expanding,2278,2278,100.0
+men,BRB,Série B,pairwise,18_months,24_months,2278,2278,100.0
+men,BRB,Série B,pairwise,18_months,36_months,2278,2278,100.0
+men,BRB,Série B,pairwise,18_months,expanding,2278,2278,100.0
+men,BRB,Série B,pairwise,24_months,36_months,2278,2278,100.0
+men,BRB,Série B,pairwise,24_months,expanding,2278,2278,100.0
+men,BRB,Série B,pairwise,36_months,expanding,2278,2278,100.0
+men,BRB,Série B,all_windows,3_months;6_months;12_months;18_months;24_months;36_months;expanding,,2263,2278,99.34152765583845
+men,CHL,Primera División,pairwise,3_months,6_months,1530,1534,99.73924380704042
+men,CHL,Primera División,pairwise,3_months,12_months,1530,1534,99.73924380704042
+men,CHL,Primera División,pairwise,3_months,18_months,1530,1534,99.73924380704042
+men,CHL,Primera División,pairwise,3_months,24_months,1530,1534,99.73924380704042
+men,CHL,Primera División,pairwise,3_months,36_months,1530,1534,99.73924380704042
+men,CHL,Primera División,pairwise,3_months,expanding,1530,1534,99.73924380704042
+men,CHL,Primera División,pairwise,6_months,12_months,1534,1534,100.0
+men,CHL,Primera División,pairwise,6_months,18_months,1534,1534,100.0
+men,CHL,Primera División,pairwise,6_months,24_months,1534,1534,100.0
+men,CHL,Primera División,pairwise,6_months,36_months,1534,1534,100.0
+men,CHL,Primera División,pairwise,6_months,expanding,1534,1534,100.0
+men,CHL,Primera División,pairwise,12_months,18_months,1534,1534,100.0
+men,CHL,Primera División,pairwise,12_months,24_months,1534,1534,100.0
+men,CHL,Primera División,pairwise,12_months,36_months,1534,1534,100.0
+men,CHL,Primera División,pairwise,12_months,expanding,1534,1534,100.0
+men,CHL,Primera División,pairwise,18_months,24_months,1534,1534,100.0
+men,CHL,Primera División,pairwise,18_months,36_months,1534,1534,100.0
+men,CHL,Primera División,pairwise,18_months,expanding,1534,1534,100.0
+men,CHL,Primera División,pairwise,24_months,36_months,1534,1534,100.0
+men,CHL,Primera División,pairwise,24_months,expanding,1534,1534,100.0
+men,CHL,Primera División,pairwise,36_months,expanding,1534,1534,100.0
+men,CHL,Primera División,all_windows,3_months;6_months;12_months;18_months;24_months;36_months;expanding,,1530,1534,99.73924380704042
+men,CHN,Super League,pairwise,3_months,6_months,1413,1431,98.74213836477988
+men,CHN,Super League,pairwise,3_months,12_months,1413,1431,98.74213836477988
+men,CHN,Super League,pairwise,3_months,18_months,1413,1431,98.74213836477988
+men,CHN,Super League,pairwise,3_months,24_months,1413,1431,98.74213836477988
+men,CHN,Super League,pairwise,3_months,36_months,1413,1431,98.74213836477988
+men,CHN,Super League,pairwise,3_months,expanding,1413,1431,98.74213836477988
+men,CHN,Super League,pairwise,6_months,12_months,1431,1431,100.0
+men,CHN,Super League,pairwise,6_months,18_months,1431,1431,100.0
+men,CHN,Super League,pairwise,6_months,24_months,1431,1431,100.0
+men,CHN,Super League,pairwise,6_months,36_months,1431,1431,100.0
+men,CHN,Super League,pairwise,6_months,expanding,1431,1431,100.0
+men,CHN,Super League,pairwise,12_months,18_months,1431,1431,100.0
+men,CHN,Super League,pairwise,12_months,24_months,1431,1431,100.0
+men,CHN,Super League,pairwise,12_months,36_months,1431,1431,100.0
+men,CHN,Super League,pairwise,12_months,expanding,1431,1431,100.0
+men,CHN,Super League,pairwise,18_months,24_months,1431,1431,100.0
+men,CHN,Super League,pairwise,18_months,36_months,1431,1431,100.0
+men,CHN,Super League,pairwise,18_months,expanding,1431,1431,100.0
+men,CHN,Super League,pairwise,24_months,36_months,1431,1431,100.0
+men,CHN,Super League,pairwise,24_months,expanding,1431,1431,100.0
+men,CHN,Super League,pairwise,36_months,expanding,1431,1431,100.0
+men,CHN,Super League,all_windows,3_months;6_months;12_months;18_months;24_months;36_months;expanding,,1413,1431,98.74213836477988
+men,D1,Bundesliga,pairwise,3_months,6_months,1833,1835,99.89100817438693
+men,D1,Bundesliga,pairwise,3_months,12_months,1833,1835,99.89100817438693
+men,D1,Bundesliga,pairwise,3_months,18_months,1833,1835,99.89100817438693
+men,D1,Bundesliga,pairwise,3_months,24_months,1833,1835,99.89100817438693
+men,D1,Bundesliga,pairwise,3_months,36_months,1833,1835,99.89100817438693
+men,D1,Bundesliga,pairwise,3_months,expanding,1833,1835,99.89100817438693
+men,D1,Bundesliga,pairwise,6_months,12_months,1835,1835,100.0
+men,D1,Bundesliga,pairwise,6_months,18_months,1835,1835,100.0
+men,D1,Bundesliga,pairwise,6_months,24_months,1835,1835,100.0
+men,D1,Bundesliga,pairwise,6_months,36_months,1835,1835,100.0
+men,D1,Bundesliga,pairwise,6_months,expanding,1835,1835,100.0
+men,D1,Bundesliga,pairwise,12_months,18_months,1835,1835,100.0
+men,D1,Bundesliga,pairwise,12_months,24_months,1835,1835,100.0
+men,D1,Bundesliga,pairwise,12_months,36_months,1835,1835,100.0
+men,D1,Bundesliga,pairwise,12_months,expanding,1835,1835,100.0
+men,D1,Bundesliga,pairwise,18_months,24_months,1835,1835,100.0
+men,D1,Bundesliga,pairwise,18_months,36_months,1835,1835,100.0
+men,D1,Bundesliga,pairwise,18_months,expanding,1835,1835,100.0
+men,D1,Bundesliga,pairwise,24_months,36_months,1835,1835,100.0
+men,D1,Bundesliga,pairwise,24_months,expanding,1835,1835,100.0
+men,D1,Bundesliga,pairwise,36_months,expanding,1835,1835,100.0
+men,D1,Bundesliga,all_windows,3_months;6_months;12_months;18_months;24_months;36_months;expanding,,1833,1835,99.89100817438693
+men,D2,2. Bundesliga,pairwise,3_months,6_months,1834,1834,100.0
+men,D2,2. Bundesliga,pairwise,3_months,12_months,1834,1834,100.0
+men,D2,2. Bundesliga,pairwise,3_months,18_months,1834,1834,100.0
+men,D2,2. Bundesliga,pairwise,3_months,24_months,1834,1834,100.0
+men,D2,2. Bundesliga,pairwise,3_months,36_months,1834,1834,100.0
+men,D2,2. Bundesliga,pairwise,3_months,expanding,1834,1834,100.0
+men,D2,2. Bundesliga,pairwise,6_months,12_months,1834,1834,100.0
+men,D2,2. Bundesliga,pairwise,6_months,18_months,1834,1834,100.0
+men,D2,2. Bundesliga,pairwise,6_months,24_months,1834,1834,100.0
+men,D2,2. Bundesliga,pairwise,6_months,36_months,1834,1834,100.0
+men,D2,2. Bundesliga,pairwise,6_months,expanding,1834,1834,100.0
+men,D2,2. Bundesliga,pairwise,12_months,18_months,1834,1834,100.0
+men,D2,2. Bundesliga,pairwise,12_months,24_months,1834,1834,100.0
+men,D2,2. Bundesliga,pairwise,12_months,36_months,1834,1834,100.0
+men,D2,2. Bundesliga,pairwise,12_months,expanding,1834,1834,100.0
+men,D2,2. Bundesliga,pairwise,18_months,24_months,1834,1834,100.0
+men,D2,2. Bundesliga,pairwise,18_months,36_months,1834,1834,100.0
+men,D2,2. Bundesliga,pairwise,18_months,expanding,1834,1834,100.0
+men,D2,2. Bundesliga,pairwise,24_months,36_months,1834,1834,100.0
+men,D2,2. Bundesliga,pairwise,24_months,expanding,1834,1834,100.0
+men,D2,2. Bundesliga,pairwise,36_months,expanding,1834,1834,100.0
+men,D2,2. Bundesliga,all_windows,3_months;6_months;12_months;18_months;24_months;36_months;expanding,,1834,1834,100.0
+men,E0,Premier League,pairwise,3_months,6_months,2276,2276,100.0
+men,E0,Premier League,pairwise,3_months,12_months,2276,2276,100.0
+men,E0,Premier League,pairwise,3_months,18_months,2276,2276,100.0
+men,E0,Premier League,pairwise,3_months,24_months,2276,2276,100.0
+men,E0,Premier League,pairwise,3_months,36_months,2276,2276,100.0
+men,E0,Premier League,pairwise,3_months,expanding,2276,2276,100.0
+men,E0,Premier League,pairwise,6_months,12_months,2276,2276,100.0
+men,E0,Premier League,pairwise,6_months,18_months,2276,2276,100.0
+men,E0,Premier League,pairwise,6_months,24_months,2276,2276,100.0
+men,E0,Premier League,pairwise,6_months,36_months,2276,2276,100.0
+men,E0,Premier League,pairwise,6_months,expanding,2276,2276,100.0
+men,E0,Premier League,pairwise,12_months,18_months,2276,2276,100.0
+men,E0,Premier League,pairwise,12_months,24_months,2276,2276,100.0
+men,E0,Premier League,pairwise,12_months,36_months,2276,2276,100.0
+men,E0,Premier League,pairwise,12_months,expanding,2276,2276,100.0
+men,E0,Premier League,pairwise,18_months,24_months,2276,2276,100.0
+men,E0,Premier League,pairwise,18_months,36_months,2276,2276,100.0
+men,E0,Premier League,pairwise,18_months,expanding,2276,2276,100.0
+men,E0,Premier League,pairwise,24_months,36_months,2276,2276,100.0
+men,E0,Premier League,pairwise,24_months,expanding,2276,2276,100.0
+men,E0,Premier League,pairwise,36_months,expanding,2276,2276,100.0
+men,E0,Premier League,all_windows,3_months;6_months;12_months;18_months;24_months;36_months;expanding,,2276,2276,100.0
+men,E2,League One,pairwise,3_months,6_months,3300,3301,99.96970614965161
+men,E2,League One,pairwise,3_months,12_months,3300,3301,99.96970614965161
+men,E2,League One,pairwise,3_months,18_months,3300,3301,99.96970614965161
+men,E2,League One,pairwise,3_months,24_months,3300,3301,99.96970614965161
+men,E2,League One,pairwise,3_months,36_months,3300,3301,99.96970614965161
+men,E2,League One,pairwise,3_months,expanding,3300,3301,99.96970614965161
+men,E2,League One,pairwise,6_months,12_months,3301,3301,100.0
+men,E2,League One,pairwise,6_months,18_months,3301,3301,100.0
+men,E2,League One,pairwise,6_months,24_months,3301,3301,100.0
+men,E2,League One,pairwise,6_months,36_months,3301,3301,100.0
+men,E2,League One,pairwise,6_months,expanding,3301,3301,100.0
+men,E2,League One,pairwise,12_months,18_months,3301,3301,100.0
+men,E2,League One,pairwise,12_months,24_months,3301,3301,100.0
+men,E2,League One,pairwise,12_months,36_months,3301,3301,100.0
+men,E2,League One,pairwise,12_months,expanding,3301,3301,100.0
+men,E2,League One,pairwise,18_months,24_months,3301,3301,100.0
+men,E2,League One,pairwise,18_months,36_months,3301,3301,100.0
+men,E2,League One,pairwise,18_months,expanding,3301,3301,100.0
+men,E2,League One,pairwise,24_months,36_months,3301,3301,100.0
+men,E2,League One,pairwise,24_months,expanding,3301,3301,100.0
+men,E2,League One,pairwise,36_months,expanding,3301,3301,100.0
+men,E2,League One,all_windows,3_months;6_months;12_months;18_months;24_months;36_months;expanding,,3300,3301,99.96970614965161
+men,ECU,Serie A,pairwise,3_months,6_months,1501,1504,99.80053191489361
+men,ECU,Serie A,pairwise,3_months,12_months,1501,1504,99.80053191489361
+men,ECU,Serie A,pairwise,3_months,18_months,1501,1504,99.80053191489361
+men,ECU,Serie A,pairwise,3_months,24_months,1501,1504,99.80053191489361
+men,ECU,Serie A,pairwise,3_months,36_months,1501,1504,99.80053191489361
+men,ECU,Serie A,pairwise,3_months,expanding,1501,1504,99.80053191489361
+men,ECU,Serie A,pairwise,6_months,12_months,1504,1504,100.0
+men,ECU,Serie A,pairwise,6_months,18_months,1504,1504,100.0
+men,ECU,Serie A,pairwise,6_months,24_months,1504,1504,100.0
+men,ECU,Serie A,pairwise,6_months,36_months,1504,1504,100.0
+men,ECU,Serie A,pairwise,6_months,expanding,1504,1504,100.0
+men,ECU,Serie A,pairwise,12_months,18_months,1504,1504,100.0
+men,ECU,Serie A,pairwise,12_months,24_months,1504,1504,100.0
+men,ECU,Serie A,pairwise,12_months,36_months,1504,1504,100.0
+men,ECU,Serie A,pairwise,12_months,expanding,1504,1504,100.0
+men,ECU,Serie A,pairwise,18_months,24_months,1504,1504,100.0
+men,ECU,Serie A,pairwise,18_months,36_months,1504,1504,100.0
+men,ECU,Serie A,pairwise,18_months,expanding,1504,1504,100.0
+men,ECU,Serie A,pairwise,24_months,36_months,1504,1504,100.0
+men,ECU,Serie A,pairwise,24_months,expanding,1504,1504,100.0
+men,ECU,Serie A,pairwise,36_months,expanding,1504,1504,100.0
+men,ECU,Serie A,all_windows,3_months;6_months;12_months;18_months;24_months;36_months;expanding,,1501,1504,99.80053191489361
+men,F1,Ligue 1,pairwise,3_months,6_months,2057,2057,100.0
+men,F1,Ligue 1,pairwise,3_months,12_months,2057,2057,100.0
+men,F1,Ligue 1,pairwise,3_months,18_months,2057,2057,100.0
+men,F1,Ligue 1,pairwise,3_months,24_months,2057,2057,100.0
+men,F1,Ligue 1,pairwise,3_months,36_months,2057,2057,100.0
+men,F1,Ligue 1,pairwise,3_months,expanding,2057,2057,100.0
+men,F1,Ligue 1,pairwise,6_months,12_months,2057,2057,100.0
+men,F1,Ligue 1,pairwise,6_months,18_months,2057,2057,100.0
+men,F1,Ligue 1,pairwise,6_months,24_months,2057,2057,100.0
+men,F1,Ligue 1,pairwise,6_months,36_months,2057,2057,100.0
+men,F1,Ligue 1,pairwise,6_months,expanding,2057,2057,100.0
+men,F1,Ligue 1,pairwise,12_months,18_months,2057,2057,100.0
+men,F1,Ligue 1,pairwise,12_months,24_months,2057,2057,100.0
+men,F1,Ligue 1,pairwise,12_months,36_months,2057,2057,100.0
+men,F1,Ligue 1,pairwise,12_months,expanding,2057,2057,100.0
+men,F1,Ligue 1,pairwise,18_months,24_months,2057,2057,100.0
+men,F1,Ligue 1,pairwise,18_months,36_months,2057,2057,100.0
+men,F1,Ligue 1,pairwise,18_months,expanding,2057,2057,100.0
+men,F1,Ligue 1,pairwise,24_months,36_months,2057,2057,100.0
+men,F1,Ligue 1,pairwise,24_months,expanding,2057,2057,100.0
+men,F1,Ligue 1,pairwise,36_months,expanding,2057,2057,100.0
+men,F1,Ligue 1,all_windows,3_months;6_months;12_months;18_months;24_months;36_months;expanding,,2057,2057,100.0
+men,I1,Serie A,pairwise,3_months,6_months,2278,2278,100.0
+men,I1,Serie A,pairwise,3_months,12_months,2278,2278,100.0
+men,I1,Serie A,pairwise,3_months,18_months,2278,2278,100.0
+men,I1,Serie A,pairwise,3_months,24_months,2278,2278,100.0
+men,I1,Serie A,pairwise,3_months,36_months,2278,2278,100.0
+men,I1,Serie A,pairwise,3_months,expanding,2278,2278,100.0
+men,I1,Serie A,pairwise,6_months,12_months,2278,2278,100.0
+men,I1,Serie A,pairwise,6_months,18_months,2278,2278,100.0
+men,I1,Serie A,pairwise,6_months,24_months,2278,2278,100.0
+men,I1,Serie A,pairwise,6_months,36_months,2278,2278,100.0
+men,I1,Serie A,pairwise,6_months,expanding,2278,2278,100.0
+men,I1,Serie A,pairwise,12_months,18_months,2278,2278,100.0
+men,I1,Serie A,pairwise,12_months,24_months,2278,2278,100.0
+men,I1,Serie A,pairwise,12_months,36_months,2278,2278,100.0
+men,I1,Serie A,pairwise,12_months,expanding,2278,2278,100.0
+men,I1,Serie A,pairwise,18_months,24_months,2278,2278,100.0
+men,I1,Serie A,pairwise,18_months,36_months,2278,2278,100.0
+men,I1,Serie A,pairwise,18_months,expanding,2278,2278,100.0
+men,I1,Serie A,pairwise,24_months,36_months,2278,2278,100.0
+men,I1,Serie A,pairwise,24_months,expanding,2278,2278,100.0
+men,I1,Serie A,pairwise,36_months,expanding,2278,2278,100.0
+men,I1,Serie A,all_windows,3_months;6_months;12_months;18_months;24_months;36_months;expanding,,2278,2278,100.0
+men,I2,Serie B,pairwise,3_months,6_months,2275,2279,99.82448442299254
+men,I2,Serie B,pairwise,3_months,12_months,2275,2279,99.82448442299254
+men,I2,Serie B,pairwise,3_months,18_months,2275,2279,99.82448442299254
+men,I2,Serie B,pairwise,3_months,24_months,2275,2279,99.82448442299254
+men,I2,Serie B,pairwise,3_months,36_months,2275,2279,99.82448442299254
+men,I2,Serie B,pairwise,3_months,expanding,2275,2279,99.82448442299254
+men,I2,Serie B,pairwise,6_months,12_months,2279,2279,100.0
+men,I2,Serie B,pairwise,6_months,18_months,2279,2279,100.0
+men,I2,Serie B,pairwise,6_months,24_months,2279,2279,100.0
+men,I2,Serie B,pairwise,6_months,36_months,2279,2279,100.0
+men,I2,Serie B,pairwise,6_months,expanding,2279,2279,100.0
+men,I2,Serie B,pairwise,12_months,18_months,2279,2279,100.0
+men,I2,Serie B,pairwise,12_months,24_months,2279,2279,100.0
+men,I2,Serie B,pairwise,12_months,36_months,2279,2279,100.0
+men,I2,Serie B,pairwise,12_months,expanding,2279,2279,100.0
+men,I2,Serie B,pairwise,18_months,24_months,2279,2279,100.0
+men,I2,Serie B,pairwise,18_months,36_months,2279,2279,100.0
+men,I2,Serie B,pairwise,18_months,expanding,2279,2279,100.0
+men,I2,Serie B,pairwise,24_months,36_months,2279,2279,100.0
+men,I2,Serie B,pairwise,24_months,expanding,2279,2279,100.0
+men,I2,Serie B,pairwise,36_months,expanding,2279,2279,100.0
+men,I2,Serie B,all_windows,3_months;6_months;12_months;18_months;24_months;36_months;expanding,,2275,2279,99.82448442299254
+men,IND,Indian Super League,pairwise,3_months,6_months,701,702,99.85754985754986
+men,IND,Indian Super League,pairwise,3_months,12_months,701,707,99.15134370579915
+men,IND,Indian Super League,pairwise,3_months,18_months,701,707,99.15134370579915
+men,IND,Indian Super League,pairwise,3_months,24_months,701,707,99.15134370579915
+men,IND,Indian Super League,pairwise,3_months,36_months,701,707,99.15134370579915
+men,IND,Indian Super League,pairwise,3_months,expanding,701,707,99.15134370579915
+men,IND,Indian Super League,pairwise,6_months,12_months,702,707,99.29278642149929
+men,IND,Indian Super League,pairwise,6_months,18_months,702,707,99.29278642149929
+men,IND,Indian Super League,pairwise,6_months,24_months,702,707,99.29278642149929
+men,IND,Indian Super League,pairwise,6_months,36_months,702,707,99.29278642149929
+men,IND,Indian Super League,pairwise,6_months,expanding,702,707,99.29278642149929
+men,IND,Indian Super League,pairwise,12_months,18_months,707,707,100.0
+men,IND,Indian Super League,pairwise,12_months,24_months,707,707,100.0
+men,IND,Indian Super League,pairwise,12_months,36_months,707,707,100.0
+men,IND,Indian Super League,pairwise,12_months,expanding,707,707,100.0
+men,IND,Indian Super League,pairwise,18_months,24_months,707,707,100.0
+men,IND,Indian Super League,pairwise,18_months,36_months,707,707,100.0
+men,IND,Indian Super League,pairwise,18_months,expanding,707,707,100.0
+men,IND,Indian Super League,pairwise,24_months,36_months,707,707,100.0
+men,IND,Indian Super League,pairwise,24_months,expanding,707,707,100.0
+men,IND,Indian Super League,pairwise,36_months,expanding,707,707,100.0
+men,IND,Indian Super League,all_windows,3_months;6_months;12_months;18_months;24_months;36_months;expanding,,701,707,99.15134370579915
+men,J2,J2 League,pairwise,3_months,6_months,2571,2597,98.99884482094724
+men,J2,J2 League,pairwise,3_months,12_months,2571,2597,98.99884482094724
+men,J2,J2 League,pairwise,3_months,18_months,2571,2597,98.99884482094724
+men,J2,J2 League,pairwise,3_months,24_months,2571,2597,98.99884482094724
+men,J2,J2 League,pairwise,3_months,36_months,2571,2597,98.99884482094724
+men,J2,J2 League,pairwise,3_months,expanding,2571,2597,98.99884482094724
+men,J2,J2 League,pairwise,6_months,12_months,2597,2597,100.0
+men,J2,J2 League,pairwise,6_months,18_months,2597,2597,100.0
+men,J2,J2 League,pairwise,6_months,24_months,2597,2597,100.0
+men,J2,J2 League,pairwise,6_months,36_months,2597,2597,100.0
+men,J2,J2 League,pairwise,6_months,expanding,2597,2597,100.0
+men,J2,J2 League,pairwise,12_months,18_months,2597,2597,100.0
+men,J2,J2 League,pairwise,12_months,24_months,2597,2597,100.0
+men,J2,J2 League,pairwise,12_months,36_months,2597,2597,100.0
+men,J2,J2 League,pairwise,12_months,expanding,2597,2597,100.0
+men,J2,J2 League,pairwise,18_months,24_months,2597,2597,100.0
+men,J2,J2 League,pairwise,18_months,36_months,2597,2597,100.0
+men,J2,J2 League,pairwise,18_months,expanding,2597,2597,100.0
+men,J2,J2 League,pairwise,24_months,36_months,2597,2597,100.0
+men,J2,J2 League,pairwise,24_months,expanding,2597,2597,100.0
+men,J2,J2 League,pairwise,36_months,expanding,2597,2597,100.0
+men,J2,J2 League,all_windows,3_months;6_months;12_months;18_months;24_months;36_months;expanding,,2571,2597,98.99884482094724
+men,JPN,J1 League,pairwise,3_months,6_months,2046,2056,99.5136186770428
+men,JPN,J1 League,pairwise,3_months,12_months,2046,2056,99.5136186770428
+men,JPN,J1 League,pairwise,3_months,18_months,2046,2056,99.5136186770428
+men,JPN,J1 League,pairwise,3_months,24_months,2046,2056,99.5136186770428
+men,JPN,J1 League,pairwise,3_months,36_months,2046,2056,99.5136186770428
+men,JPN,J1 League,pairwise,3_months,expanding,2046,2056,99.5136186770428
+men,JPN,J1 League,pairwise,6_months,12_months,2056,2056,100.0
+men,JPN,J1 League,pairwise,6_months,18_months,2056,2056,100.0
+men,JPN,J1 League,pairwise,6_months,24_months,2056,2056,100.0
+men,JPN,J1 League,pairwise,6_months,36_months,2056,2056,100.0
+men,JPN,J1 League,pairwise,6_months,expanding,2056,2056,100.0
+men,JPN,J1 League,pairwise,12_months,18_months,2056,2056,100.0
+men,JPN,J1 League,pairwise,12_months,24_months,2056,2056,100.0
+men,JPN,J1 League,pairwise,12_months,36_months,2056,2056,100.0
+men,JPN,J1 League,pairwise,12_months,expanding,2056,2056,100.0
+men,JPN,J1 League,pairwise,18_months,24_months,2056,2056,100.0
+men,JPN,J1 League,pairwise,18_months,36_months,2056,2056,100.0
+men,JPN,J1 League,pairwise,18_months,expanding,2056,2056,100.0
+men,JPN,J1 League,pairwise,24_months,36_months,2056,2056,100.0
+men,JPN,J1 League,pairwise,24_months,expanding,2056,2056,100.0
+men,JPN,J1 League,pairwise,36_months,expanding,2056,2056,100.0
+men,JPN,J1 League,all_windows,3_months;6_months;12_months;18_months;24_months;36_months;expanding,,2046,2056,99.5136186770428
+men,K1,K League 1,pairwise,3_months,6_months,1295,1300,99.61538461538461
+men,K1,K League 1,pairwise,3_months,12_months,1295,1300,99.61538461538461
+men,K1,K League 1,pairwise,3_months,18_months,1295,1300,99.61538461538461
+men,K1,K League 1,pairwise,3_months,24_months,1295,1300,99.61538461538461
+men,K1,K League 1,pairwise,3_months,36_months,1295,1300,99.61538461538461
+men,K1,K League 1,pairwise,3_months,expanding,1295,1300,99.61538461538461
+men,K1,K League 1,pairwise,6_months,12_months,1300,1300,100.0
+men,K1,K League 1,pairwise,6_months,18_months,1300,1300,100.0
+men,K1,K League 1,pairwise,6_months,24_months,1300,1300,100.0
+men,K1,K League 1,pairwise,6_months,36_months,1300,1300,100.0
+men,K1,K League 1,pairwise,6_months,expanding,1300,1300,100.0
+men,K1,K League 1,pairwise,12_months,18_months,1300,1300,100.0
+men,K1,K League 1,pairwise,12_months,24_months,1300,1300,100.0
+men,K1,K League 1,pairwise,12_months,36_months,1300,1300,100.0
+men,K1,K League 1,pairwise,12_months,expanding,1300,1300,100.0
+men,K1,K League 1,pairwise,18_months,24_months,1300,1300,100.0
+men,K1,K League 1,pairwise,18_months,36_months,1300,1300,100.0
+men,K1,K League 1,pairwise,18_months,expanding,1300,1300,100.0
+men,K1,K League 1,pairwise,24_months,36_months,1300,1300,100.0
+men,K1,K League 1,pairwise,24_months,expanding,1300,1300,100.0
+men,K1,K League 1,pairwise,36_months,expanding,1300,1300,100.0
+men,K1,K League 1,all_windows,3_months;6_months;12_months;18_months;24_months;36_months;expanding,,1295,1300,99.61538461538461
+men,K2,K League 2,pairwise,3_months,6_months,1257,1274,98.66562009419152
+men,K2,K League 2,pairwise,3_months,12_months,1257,1274,98.66562009419152
+men,K2,K League 2,pairwise,3_months,18_months,1257,1274,98.66562009419152
+men,K2,K League 2,pairwise,3_months,24_months,1257,1274,98.66562009419152
+men,K2,K League 2,pairwise,3_months,36_months,1257,1274,98.66562009419152
+men,K2,K League 2,pairwise,3_months,expanding,1257,1274,98.66562009419152
+men,K2,K League 2,pairwise,6_months,12_months,1274,1274,100.0
+men,K2,K League 2,pairwise,6_months,18_months,1274,1274,100.0
+men,K2,K League 2,pairwise,6_months,24_months,1274,1274,100.0
+men,K2,K League 2,pairwise,6_months,36_months,1274,1274,100.0
+men,K2,K League 2,pairwise,6_months,expanding,1274,1274,100.0
+men,K2,K League 2,pairwise,12_months,18_months,1274,1274,100.0
+men,K2,K League 2,pairwise,12_months,24_months,1274,1274,100.0
+men,K2,K League 2,pairwise,12_months,36_months,1274,1274,100.0
+men,K2,K League 2,pairwise,12_months,expanding,1274,1274,100.0
+men,K2,K League 2,pairwise,18_months,24_months,1274,1274,100.0
+men,K2,K League 2,pairwise,18_months,36_months,1274,1274,100.0
+men,K2,K League 2,pairwise,18_months,expanding,1274,1274,100.0
+men,K2,K League 2,pairwise,24_months,36_months,1274,1274,100.0
+men,K2,K League 2,pairwise,24_months,expanding,1274,1274,100.0
+men,K2,K League 2,pairwise,36_months,expanding,1274,1274,100.0
+men,K2,K League 2,all_windows,3_months;6_months;12_months;18_months;24_months;36_months;expanding,,1257,1274,98.66562009419152
+men,MAR,Botola Pro,pairwise,3_months,6_months,1435,1437,99.86082115518441
+men,MAR,Botola Pro,pairwise,3_months,12_months,1435,1437,99.86082115518441
+men,MAR,Botola Pro,pairwise,3_months,18_months,1435,1437,99.86082115518441
+men,MAR,Botola Pro,pairwise,3_months,24_months,1435,1437,99.86082115518441
+men,MAR,Botola Pro,pairwise,3_months,36_months,1435,1437,99.86082115518441
+men,MAR,Botola Pro,pairwise,3_months,expanding,1435,1437,99.86082115518441
+men,MAR,Botola Pro,pairwise,6_months,12_months,1437,1437,100.0
+men,MAR,Botola Pro,pairwise,6_months,18_months,1437,1437,100.0
+men,MAR,Botola Pro,pairwise,6_months,24_months,1437,1437,100.0
+men,MAR,Botola Pro,pairwise,6_months,36_months,1437,1437,100.0
+men,MAR,Botola Pro,pairwise,6_months,expanding,1437,1437,100.0
+men,MAR,Botola Pro,pairwise,12_months,18_months,1437,1437,100.0
+men,MAR,Botola Pro,pairwise,12_months,24_months,1437,1437,100.0
+men,MAR,Botola Pro,pairwise,12_months,36_months,1437,1437,100.0
+men,MAR,Botola Pro,pairwise,12_months,expanding,1437,1437,100.0
+men,MAR,Botola Pro,pairwise,18_months,24_months,1437,1437,100.0
+men,MAR,Botola Pro,pairwise,18_months,36_months,1437,1437,100.0
+men,MAR,Botola Pro,pairwise,18_months,expanding,1437,1437,100.0
+men,MAR,Botola Pro,pairwise,24_months,36_months,1437,1437,100.0
+men,MAR,Botola Pro,pairwise,24_months,expanding,1437,1437,100.0
+men,MAR,Botola Pro,pairwise,36_months,expanding,1437,1437,100.0
+men,MAR,Botola Pro,all_windows,3_months;6_months;12_months;18_months;24_months;36_months;expanding,,1435,1437,99.86082115518441
+men,MEX,Liga MX,pairwise,3_months,6_months,1832,1833,99.9454446262957
+men,MEX,Liga MX,pairwise,3_months,12_months,1832,1833,99.9454446262957
+men,MEX,Liga MX,pairwise,3_months,18_months,1832,1833,99.9454446262957
+men,MEX,Liga MX,pairwise,3_months,24_months,1832,1833,99.9454446262957
+men,MEX,Liga MX,pairwise,3_months,36_months,1832,1833,99.9454446262957
+men,MEX,Liga MX,pairwise,3_months,expanding,1832,1833,99.9454446262957
+men,MEX,Liga MX,pairwise,6_months,12_months,1833,1833,100.0
+men,MEX,Liga MX,pairwise,6_months,18_months,1833,1833,100.0
+men,MEX,Liga MX,pairwise,6_months,24_months,1833,1833,100.0
+men,MEX,Liga MX,pairwise,6_months,36_months,1833,1833,100.0
+men,MEX,Liga MX,pairwise,6_months,expanding,1833,1833,100.0
+men,MEX,Liga MX,pairwise,12_months,18_months,1833,1833,100.0
+men,MEX,Liga MX,pairwise,12_months,24_months,1833,1833,100.0
+men,MEX,Liga MX,pairwise,12_months,36_months,1833,1833,100.0
+men,MEX,Liga MX,pairwise,12_months,expanding,1833,1833,100.0
+men,MEX,Liga MX,pairwise,18_months,24_months,1833,1833,100.0
+men,MEX,Liga MX,pairwise,18_months,36_months,1833,1833,100.0
+men,MEX,Liga MX,pairwise,18_months,expanding,1833,1833,100.0
+men,MEX,Liga MX,pairwise,24_months,36_months,1833,1833,100.0
+men,MEX,Liga MX,pairwise,24_months,expanding,1833,1833,100.0
+men,MEX,Liga MX,pairwise,36_months,expanding,1833,1833,100.0
+men,MEX,Liga MX,all_windows,3_months;6_months;12_months;18_months;24_months;36_months;expanding,,1832,1833,99.9454446262957
+men,N1,Eredivisie,pairwise,3_months,6_months,1833,1833,100.0
+men,N1,Eredivisie,pairwise,3_months,12_months,1833,1833,100.0
+men,N1,Eredivisie,pairwise,3_months,18_months,1833,1833,100.0
+men,N1,Eredivisie,pairwise,3_months,24_months,1833,1833,100.0
+men,N1,Eredivisie,pairwise,3_months,36_months,1833,1833,100.0
+men,N1,Eredivisie,pairwise,3_months,expanding,1833,1833,100.0
+men,N1,Eredivisie,pairwise,6_months,12_months,1833,1833,100.0
+men,N1,Eredivisie,pairwise,6_months,18_months,1833,1833,100.0
+men,N1,Eredivisie,pairwise,6_months,24_months,1833,1833,100.0
+men,N1,Eredivisie,pairwise,6_months,36_months,1833,1833,100.0
+men,N1,Eredivisie,pairwise,6_months,expanding,1833,1833,100.0
+men,N1,Eredivisie,pairwise,12_months,18_months,1833,1833,100.0
+men,N1,Eredivisie,pairwise,12_months,24_months,1833,1833,100.0
+men,N1,Eredivisie,pairwise,12_months,36_months,1833,1833,100.0
+men,N1,Eredivisie,pairwise,12_months,expanding,1833,1833,100.0
+men,N1,Eredivisie,pairwise,18_months,24_months,1833,1833,100.0
+men,N1,Eredivisie,pairwise,18_months,36_months,1833,1833,100.0
+men,N1,Eredivisie,pairwise,18_months,expanding,1833,1833,100.0
+men,N1,Eredivisie,pairwise,24_months,36_months,1833,1833,100.0
+men,N1,Eredivisie,pairwise,24_months,expanding,1833,1833,100.0
+men,N1,Eredivisie,pairwise,36_months,expanding,1833,1833,100.0
+men,N1,Eredivisie,all_windows,3_months;6_months;12_months;18_months;24_months;36_months;expanding,,1833,1833,100.0
+men,P1,Primeira Liga,pairwise,3_months,6_months,1834,1834,100.0
+men,P1,Primeira Liga,pairwise,3_months,12_months,1834,1834,100.0
+men,P1,Primeira Liga,pairwise,3_months,18_months,1834,1834,100.0
+men,P1,Primeira Liga,pairwise,3_months,24_months,1834,1834,100.0
+men,P1,Primeira Liga,pairwise,3_months,36_months,1834,1834,100.0
+men,P1,Primeira Liga,pairwise,3_months,expanding,1834,1834,100.0
+men,P1,Primeira Liga,pairwise,6_months,12_months,1834,1834,100.0
+men,P1,Primeira Liga,pairwise,6_months,18_months,1834,1834,100.0
+men,P1,Primeira Liga,pairwise,6_months,24_months,1834,1834,100.0
+men,P1,Primeira Liga,pairwise,6_months,36_months,1834,1834,100.0
+men,P1,Primeira Liga,pairwise,6_months,expanding,1834,1834,100.0
+men,P1,Primeira Liga,pairwise,12_months,18_months,1834,1834,100.0
+men,P1,Primeira Liga,pairwise,12_months,24_months,1834,1834,100.0
+men,P1,Primeira Liga,pairwise,12_months,36_months,1834,1834,100.0
+men,P1,Primeira Liga,pairwise,12_months,expanding,1834,1834,100.0
+men,P1,Primeira Liga,pairwise,18_months,24_months,1834,1834,100.0
+men,P1,Primeira Liga,pairwise,18_months,36_months,1834,1834,100.0
+men,P1,Primeira Liga,pairwise,18_months,expanding,1834,1834,100.0
+men,P1,Primeira Liga,pairwise,24_months,36_months,1834,1834,100.0
+men,P1,Primeira Liga,pairwise,24_months,expanding,1834,1834,100.0
+men,P1,Primeira Liga,pairwise,36_months,expanding,1834,1834,100.0
+men,P1,Primeira Liga,all_windows,3_months;6_months;12_months;18_months;24_months;36_months;expanding,,1834,1834,100.0
+men,QAT,Stars League,pairwise,3_months,6_months,777,789,98.47908745247149
+men,QAT,Stars League,pairwise,3_months,12_months,777,789,98.47908745247149
+men,QAT,Stars League,pairwise,3_months,18_months,777,789,98.47908745247149
+men,QAT,Stars League,pairwise,3_months,24_months,777,789,98.47908745247149
+men,QAT,Stars League,pairwise,3_months,36_months,777,789,98.47908745247149
+men,QAT,Stars League,pairwise,3_months,expanding,777,789,98.47908745247149
+men,QAT,Stars League,pairwise,6_months,12_months,789,789,100.0
+men,QAT,Stars League,pairwise,6_months,18_months,789,789,100.0
+men,QAT,Stars League,pairwise,6_months,24_months,789,789,100.0
+men,QAT,Stars League,pairwise,6_months,36_months,789,789,100.0
+men,QAT,Stars League,pairwise,6_months,expanding,789,789,100.0
+men,QAT,Stars League,pairwise,12_months,18_months,789,789,100.0
+men,QAT,Stars League,pairwise,12_months,24_months,789,789,100.0
+men,QAT,Stars League,pairwise,12_months,36_months,789,789,100.0
+men,QAT,Stars League,pairwise,12_months,expanding,789,789,100.0
+men,QAT,Stars League,pairwise,18_months,24_months,789,789,100.0
+men,QAT,Stars League,pairwise,18_months,36_months,789,789,100.0
+men,QAT,Stars League,pairwise,18_months,expanding,789,789,100.0
+men,QAT,Stars League,pairwise,24_months,36_months,789,789,100.0
+men,QAT,Stars League,pairwise,24_months,expanding,789,789,100.0
+men,QAT,Stars League,pairwise,36_months,expanding,789,789,100.0
+men,QAT,Stars League,all_windows,3_months;6_months;12_months;18_months;24_months;36_months;expanding,,777,789,98.47908745247149
+men,SAU,Saudi Pro League,pairwise,3_months,6_months,1630,1633,99.8162890385793
+men,SAU,Saudi Pro League,pairwise,3_months,12_months,1630,1633,99.8162890385793
+men,SAU,Saudi Pro League,pairwise,3_months,18_months,1630,1633,99.8162890385793
+men,SAU,Saudi Pro League,pairwise,3_months,24_months,1630,1633,99.8162890385793
+men,SAU,Saudi Pro League,pairwise,3_months,36_months,1630,1633,99.8162890385793
+men,SAU,Saudi Pro League,pairwise,3_months,expanding,1630,1633,99.8162890385793
+men,SAU,Saudi Pro League,pairwise,6_months,12_months,1633,1633,100.0
+men,SAU,Saudi Pro League,pairwise,6_months,18_months,1633,1633,100.0
+men,SAU,Saudi Pro League,pairwise,6_months,24_months,1633,1633,100.0
+men,SAU,Saudi Pro League,pairwise,6_months,36_months,1633,1633,100.0
+men,SAU,Saudi Pro League,pairwise,6_months,expanding,1633,1633,100.0
+men,SAU,Saudi Pro League,pairwise,12_months,18_months,1633,1633,100.0
+men,SAU,Saudi Pro League,pairwise,12_months,24_months,1633,1633,100.0
+men,SAU,Saudi Pro League,pairwise,12_months,36_months,1633,1633,100.0
+men,SAU,Saudi Pro League,pairwise,12_months,expanding,1633,1633,100.0
+men,SAU,Saudi Pro League,pairwise,18_months,24_months,1633,1633,100.0
+men,SAU,Saudi Pro League,pairwise,18_months,36_months,1633,1633,100.0
+men,SAU,Saudi Pro League,pairwise,18_months,expanding,1633,1633,100.0
+men,SAU,Saudi Pro League,pairwise,24_months,36_months,1633,1633,100.0
+men,SAU,Saudi Pro League,pairwise,24_months,expanding,1633,1633,100.0
+men,SAU,Saudi Pro League,pairwise,36_months,expanding,1633,1633,100.0
+men,SAU,Saudi Pro League,all_windows,3_months;6_months;12_months;18_months;24_months;36_months;expanding,,1630,1633,99.8162890385793
+men,SP1,La Liga,pairwise,3_months,6_months,2277,2277,100.0
+men,SP1,La Liga,pairwise,3_months,12_months,2277,2277,100.0
+men,SP1,La Liga,pairwise,3_months,18_months,2277,2277,100.0
+men,SP1,La Liga,pairwise,3_months,24_months,2277,2277,100.0
+men,SP1,La Liga,pairwise,3_months,36_months,2277,2277,100.0
+men,SP1,La Liga,pairwise,3_months,expanding,2277,2277,100.0
+men,SP1,La Liga,pairwise,6_months,12_months,2277,2277,100.0
+men,SP1,La Liga,pairwise,6_months,18_months,2277,2277,100.0
+men,SP1,La Liga,pairwise,6_months,24_months,2277,2277,100.0
+men,SP1,La Liga,pairwise,6_months,36_months,2277,2277,100.0
+men,SP1,La Liga,pairwise,6_months,expanding,2277,2277,100.0
+men,SP1,La Liga,pairwise,12_months,18_months,2277,2277,100.0
+men,SP1,La Liga,pairwise,12_months,24_months,2277,2277,100.0
+men,SP1,La Liga,pairwise,12_months,36_months,2277,2277,100.0
+men,SP1,La Liga,pairwise,12_months,expanding,2277,2277,100.0
+men,SP1,La Liga,pairwise,18_months,24_months,2277,2277,100.0
+men,SP1,La Liga,pairwise,18_months,36_months,2277,2277,100.0
+men,SP1,La Liga,pairwise,18_months,expanding,2277,2277,100.0
+men,SP1,La Liga,pairwise,24_months,36_months,2277,2277,100.0
+men,SP1,La Liga,pairwise,24_months,expanding,2277,2277,100.0
+men,SP1,La Liga,pairwise,36_months,expanding,2277,2277,100.0
+men,SP1,La Liga,all_windows,3_months;6_months;12_months;18_months;24_months;36_months;expanding,,2277,2277,100.0
+men,SP2,Segunda División,pairwise,3_months,6_months,2768,2768,100.0
+men,SP2,Segunda División,pairwise,3_months,12_months,2768,2768,100.0
+men,SP2,Segunda División,pairwise,3_months,18_months,2768,2768,100.0
+men,SP2,Segunda División,pairwise,3_months,24_months,2768,2768,100.0
+men,SP2,Segunda División,pairwise,3_months,36_months,2768,2768,100.0
+men,SP2,Segunda División,pairwise,3_months,expanding,2768,2768,100.0
+men,SP2,Segunda División,pairwise,6_months,12_months,2768,2768,100.0
+men,SP2,Segunda División,pairwise,6_months,18_months,2768,2768,100.0
+men,SP2,Segunda División,pairwise,6_months,24_months,2768,2768,100.0
+men,SP2,Segunda División,pairwise,6_months,36_months,2768,2768,100.0
+men,SP2,Segunda División,pairwise,6_months,expanding,2768,2768,100.0
+men,SP2,Segunda División,pairwise,12_months,18_months,2768,2768,100.0
+men,SP2,Segunda División,pairwise,12_months,24_months,2768,2768,100.0
+men,SP2,Segunda División,pairwise,12_months,36_months,2768,2768,100.0
+men,SP2,Segunda División,pairwise,12_months,expanding,2768,2768,100.0
+men,SP2,Segunda División,pairwise,18_months,24_months,2768,2768,100.0
+men,SP2,Segunda División,pairwise,18_months,36_months,2768,2768,100.0
+men,SP2,Segunda División,pairwise,18_months,expanding,2768,2768,100.0
+men,SP2,Segunda División,pairwise,24_months,36_months,2768,2768,100.0
+men,SP2,Segunda División,pairwise,24_months,expanding,2768,2768,100.0
+men,SP2,Segunda División,pairwise,36_months,expanding,2768,2768,100.0
+men,SP2,Segunda División,all_windows,3_months;6_months;12_months;18_months;24_months;36_months;expanding,,2768,2768,100.0
+men,THA,Thai League 1,pairwise,3_months,6_months,1432,1435,99.79094076655052
+men,THA,Thai League 1,pairwise,3_months,12_months,1432,1438,99.58275382475661
+men,THA,Thai League 1,pairwise,3_months,18_months,1432,1438,99.58275382475661
+men,THA,Thai League 1,pairwise,3_months,24_months,1432,1438,99.58275382475661
+men,THA,Thai League 1,pairwise,3_months,36_months,1432,1438,99.58275382475661
+men,THA,Thai League 1,pairwise,3_months,expanding,1432,1438,99.58275382475661
+men,THA,Thai League 1,pairwise,6_months,12_months,1435,1438,99.7913769123783
+men,THA,Thai League 1,pairwise,6_months,18_months,1435,1438,99.7913769123783
+men,THA,Thai League 1,pairwise,6_months,24_months,1435,1438,99.7913769123783
+men,THA,Thai League 1,pairwise,6_months,36_months,1435,1438,99.7913769123783
+men,THA,Thai League 1,pairwise,6_months,expanding,1435,1438,99.7913769123783
+men,THA,Thai League 1,pairwise,12_months,18_months,1438,1438,100.0
+men,THA,Thai League 1,pairwise,12_months,24_months,1438,1438,100.0
+men,THA,Thai League 1,pairwise,12_months,36_months,1438,1438,100.0
+men,THA,Thai League 1,pairwise,12_months,expanding,1438,1438,100.0
+men,THA,Thai League 1,pairwise,18_months,24_months,1438,1438,100.0
+men,THA,Thai League 1,pairwise,18_months,36_months,1438,1438,100.0
+men,THA,Thai League 1,pairwise,18_months,expanding,1438,1438,100.0
+men,THA,Thai League 1,pairwise,24_months,36_months,1438,1438,100.0
+men,THA,Thai League 1,pairwise,24_months,expanding,1438,1438,100.0
+men,THA,Thai League 1,pairwise,36_months,expanding,1438,1438,100.0
+men,THA,Thai League 1,all_windows,3_months;6_months;12_months;18_months;24_months;36_months;expanding,,1432,1438,99.58275382475661
+men,UAE,Pro League,pairwise,3_months,6_months,1073,1084,98.98523985239852
+men,UAE,Pro League,pairwise,3_months,12_months,1073,1084,98.98523985239852
+men,UAE,Pro League,pairwise,3_months,18_months,1073,1084,98.98523985239852
+men,UAE,Pro League,pairwise,3_months,24_months,1073,1084,98.98523985239852
+men,UAE,Pro League,pairwise,3_months,36_months,1073,1084,98.98523985239852
+men,UAE,Pro League,pairwise,3_months,expanding,1073,1084,98.98523985239852
+men,UAE,Pro League,pairwise,6_months,12_months,1084,1084,100.0
+men,UAE,Pro League,pairwise,6_months,18_months,1084,1084,100.0
+men,UAE,Pro League,pairwise,6_months,24_months,1084,1084,100.0
+men,UAE,Pro League,pairwise,6_months,36_months,1084,1084,100.0
+men,UAE,Pro League,pairwise,6_months,expanding,1084,1084,100.0
+men,UAE,Pro League,pairwise,12_months,18_months,1084,1084,100.0
+men,UAE,Pro League,pairwise,12_months,24_months,1084,1084,100.0
+men,UAE,Pro League,pairwise,12_months,36_months,1084,1084,100.0
+men,UAE,Pro League,pairwise,12_months,expanding,1084,1084,100.0
+men,UAE,Pro League,pairwise,18_months,24_months,1084,1084,100.0
+men,UAE,Pro League,pairwise,18_months,36_months,1084,1084,100.0
+men,UAE,Pro League,pairwise,18_months,expanding,1084,1084,100.0
+men,UAE,Pro League,pairwise,24_months,36_months,1084,1084,100.0
+men,UAE,Pro League,pairwise,24_months,expanding,1084,1084,100.0
+men,UAE,Pro League,pairwise,36_months,expanding,1084,1084,100.0
+men,UAE,Pro League,all_windows,3_months;6_months;12_months;18_months;24_months;36_months;expanding,,1073,1084,98.98523985239852
+men,USA,MLS,pairwise,3_months,6_months,2678,2715,98.63720073664825
+men,USA,MLS,pairwise,3_months,12_months,2678,2715,98.63720073664825
+men,USA,MLS,pairwise,3_months,18_months,2678,2715,98.63720073664825
+men,USA,MLS,pairwise,3_months,24_months,2678,2715,98.63720073664825
+men,USA,MLS,pairwise,3_months,36_months,2678,2715,98.63720073664825
+men,USA,MLS,pairwise,3_months,expanding,2678,2715,98.63720073664825
+men,USA,MLS,pairwise,6_months,12_months,2715,2715,100.0
+men,USA,MLS,pairwise,6_months,18_months,2715,2715,100.0
+men,USA,MLS,pairwise,6_months,24_months,2715,2715,100.0
+men,USA,MLS,pairwise,6_months,36_months,2715,2715,100.0
+men,USA,MLS,pairwise,6_months,expanding,2715,2715,100.0
+men,USA,MLS,pairwise,12_months,18_months,2715,2715,100.0
+men,USA,MLS,pairwise,12_months,24_months,2715,2715,100.0
+men,USA,MLS,pairwise,12_months,36_months,2715,2715,100.0
+men,USA,MLS,pairwise,12_months,expanding,2715,2715,100.0
+men,USA,MLS,pairwise,18_months,24_months,2715,2715,100.0
+men,USA,MLS,pairwise,18_months,36_months,2715,2715,100.0
+men,USA,MLS,pairwise,18_months,expanding,2715,2715,100.0
+men,USA,MLS,pairwise,24_months,36_months,2715,2715,100.0
+men,USA,MLS,pairwise,24_months,expanding,2715,2715,100.0
+men,USA,MLS,pairwise,36_months,expanding,2715,2715,100.0
+men,USA,MLS,all_windows,3_months;6_months;12_months;18_months;24_months;36_months;expanding,,2678,2715,98.63720073664825
+women,AUSW,Australia — A-League Women,pairwise,3_months,6_months,227,227,100.0
+women,AUSW,Australia — A-League Women,pairwise,3_months,12_months,227,231,98.26839826839827
+women,AUSW,Australia — A-League Women,pairwise,3_months,18_months,227,231,98.26839826839827
+women,AUSW,Australia — A-League Women,pairwise,3_months,24_months,227,231,98.26839826839827
+women,AUSW,Australia — A-League Women,pairwise,3_months,36_months,227,231,98.26839826839827
+women,AUSW,Australia — A-League Women,pairwise,3_months,expanding,227,231,98.26839826839827
+women,AUSW,Australia — A-League Women,pairwise,6_months,12_months,227,231,98.26839826839827
+women,AUSW,Australia — A-League Women,pairwise,6_months,18_months,227,231,98.26839826839827
+women,AUSW,Australia — A-League Women,pairwise,6_months,24_months,227,231,98.26839826839827
+women,AUSW,Australia — A-League Women,pairwise,6_months,36_months,227,231,98.26839826839827
+women,AUSW,Australia — A-League Women,pairwise,6_months,expanding,227,231,98.26839826839827
+women,AUSW,Australia — A-League Women,pairwise,12_months,18_months,231,231,100.0
+women,AUSW,Australia — A-League Women,pairwise,12_months,24_months,231,231,100.0
+women,AUSW,Australia — A-League Women,pairwise,12_months,36_months,231,231,100.0
+women,AUSW,Australia — A-League Women,pairwise,12_months,expanding,231,231,100.0
+women,AUSW,Australia — A-League Women,pairwise,18_months,24_months,231,231,100.0
+women,AUSW,Australia — A-League Women,pairwise,18_months,36_months,231,231,100.0
+women,AUSW,Australia — A-League Women,pairwise,18_months,expanding,231,231,100.0
+women,AUSW,Australia — A-League Women,pairwise,24_months,36_months,231,231,100.0
+women,AUSW,Australia — A-League Women,pairwise,24_months,expanding,231,231,100.0
+women,AUSW,Australia — A-League Women,pairwise,36_months,expanding,231,231,100.0
+women,AUSW,Australia — A-League Women,all_windows,3_months;6_months;12_months;18_months;24_months;36_months;expanding,,227,231,98.26839826839827
+women,BRAW,Brazil — Brasileirão Feminino A1,pairwise,3_months,6_months,466,469,99.36034115138592
+women,BRAW,Brazil — Brasileirão Feminino A1,pairwise,3_months,12_months,466,477,97.69392033542977
+women,BRAW,Brazil — Brasileirão Feminino A1,pairwise,3_months,18_months,466,477,97.69392033542977
+women,BRAW,Brazil — Brasileirão Feminino A1,pairwise,3_months,24_months,466,477,97.69392033542977
+women,BRAW,Brazil — Brasileirão Feminino A1,pairwise,3_months,36_months,466,477,97.69392033542977
+women,BRAW,Brazil — Brasileirão Feminino A1,pairwise,3_months,expanding,466,477,97.69392033542977
+women,BRAW,Brazil — Brasileirão Feminino A1,pairwise,6_months,12_months,469,477,98.32285115303984
+women,BRAW,Brazil — Brasileirão Feminino A1,pairwise,6_months,18_months,469,477,98.32285115303984
+women,BRAW,Brazil — Brasileirão Feminino A1,pairwise,6_months,24_months,469,477,98.32285115303984
+women,BRAW,Brazil — Brasileirão Feminino A1,pairwise,6_months,36_months,469,477,98.32285115303984
+women,BRAW,Brazil — Brasileirão Feminino A1,pairwise,6_months,expanding,469,477,98.32285115303984
+women,BRAW,Brazil — Brasileirão Feminino A1,pairwise,12_months,18_months,477,477,100.0
+women,BRAW,Brazil — Brasileirão Feminino A1,pairwise,12_months,24_months,477,477,100.0
+women,BRAW,Brazil — Brasileirão Feminino A1,pairwise,12_months,36_months,477,477,100.0
+women,BRAW,Brazil — Brasileirão Feminino A1,pairwise,12_months,expanding,477,477,100.0
+women,BRAW,Brazil — Brasileirão Feminino A1,pairwise,18_months,24_months,477,477,100.0
+women,BRAW,Brazil — Brasileirão Feminino A1,pairwise,18_months,36_months,477,477,100.0
+women,BRAW,Brazil — Brasileirão Feminino A1,pairwise,18_months,expanding,477,477,100.0
+women,BRAW,Brazil — Brasileirão Feminino A1,pairwise,24_months,36_months,477,477,100.0
+women,BRAW,Brazil — Brasileirão Feminino A1,pairwise,24_months,expanding,477,477,100.0
+women,BRAW,Brazil — Brasileirão Feminino A1,pairwise,36_months,expanding,477,477,100.0
+women,BRAW,Brazil — Brasileirão Feminino A1,all_windows,3_months;6_months;12_months;18_months;24_months;36_months;expanding,,466,477,97.69392033542977
+women,ESP,Spain — Liga F,pairwise,3_months,6_months,1493,1503,99.3346640053227
+women,ESP,Spain — Liga F,pairwise,3_months,12_months,1493,1503,99.3346640053227
+women,ESP,Spain — Liga F,pairwise,3_months,18_months,1493,1503,99.3346640053227
+women,ESP,Spain — Liga F,pairwise,3_months,24_months,1493,1503,99.3346640053227
+women,ESP,Spain — Liga F,pairwise,3_months,36_months,1493,1503,99.3346640053227
+women,ESP,Spain — Liga F,pairwise,3_months,expanding,1493,1503,99.3346640053227
+women,ESP,Spain — Liga F,pairwise,6_months,12_months,1503,1503,100.0
+women,ESP,Spain — Liga F,pairwise,6_months,18_months,1503,1503,100.0
+women,ESP,Spain — Liga F,pairwise,6_months,24_months,1503,1503,100.0
+women,ESP,Spain — Liga F,pairwise,6_months,36_months,1503,1503,100.0
+women,ESP,Spain — Liga F,pairwise,6_months,expanding,1503,1503,100.0
+women,ESP,Spain — Liga F,pairwise,12_months,18_months,1503,1503,100.0
+women,ESP,Spain — Liga F,pairwise,12_months,24_months,1503,1503,100.0
+women,ESP,Spain — Liga F,pairwise,12_months,36_months,1503,1503,100.0
+women,ESP,Spain — Liga F,pairwise,12_months,expanding,1503,1503,100.0
+women,ESP,Spain — Liga F,pairwise,18_months,24_months,1503,1503,100.0
+women,ESP,Spain — Liga F,pairwise,18_months,36_months,1503,1503,100.0
+women,ESP,Spain — Liga F,pairwise,18_months,expanding,1503,1503,100.0
+women,ESP,Spain — Liga F,pairwise,24_months,36_months,1503,1503,100.0
+women,ESP,Spain — Liga F,pairwise,24_months,expanding,1503,1503,100.0
+women,ESP,Spain — Liga F,pairwise,36_months,expanding,1503,1503,100.0
+women,ESP,Spain — Liga F,all_windows,3_months;6_months;12_months;18_months;24_months;36_months;expanding,,1493,1503,99.3346640053227
+women,GERW,Germany — Frauen-Bundesliga,pairwise,3_months,6_months,786,790,99.49367088607595
+women,GERW,Germany — Frauen-Bundesliga,pairwise,3_months,12_months,786,790,99.49367088607595
+women,GERW,Germany — Frauen-Bundesliga,pairwise,3_months,18_months,786,790,99.49367088607595
+women,GERW,Germany — Frauen-Bundesliga,pairwise,3_months,24_months,786,790,99.49367088607595
+women,GERW,Germany — Frauen-Bundesliga,pairwise,3_months,36_months,786,790,99.49367088607595
+women,GERW,Germany — Frauen-Bundesliga,pairwise,3_months,expanding,786,790,99.49367088607595
+women,GERW,Germany — Frauen-Bundesliga,pairwise,6_months,12_months,790,790,100.0
+women,GERW,Germany — Frauen-Bundesliga,pairwise,6_months,18_months,790,790,100.0
+women,GERW,Germany — Frauen-Bundesliga,pairwise,6_months,24_months,790,790,100.0
+women,GERW,Germany — Frauen-Bundesliga,pairwise,6_months,36_months,790,790,100.0
+women,GERW,Germany — Frauen-Bundesliga,pairwise,6_months,expanding,790,790,100.0
+women,GERW,Germany — Frauen-Bundesliga,pairwise,12_months,18_months,790,790,100.0
+women,GERW,Germany — Frauen-Bundesliga,pairwise,12_months,24_months,790,790,100.0
+women,GERW,Germany — Frauen-Bundesliga,pairwise,12_months,36_months,790,790,100.0
+women,GERW,Germany — Frauen-Bundesliga,pairwise,12_months,expanding,790,790,100.0
+women,GERW,Germany — Frauen-Bundesliga,pairwise,18_months,24_months,790,790,100.0
+women,GERW,Germany — Frauen-Bundesliga,pairwise,18_months,36_months,790,790,100.0
+women,GERW,Germany — Frauen-Bundesliga,pairwise,18_months,expanding,790,790,100.0
+women,GERW,Germany — Frauen-Bundesliga,pairwise,24_months,36_months,790,790,100.0
+women,GERW,Germany — Frauen-Bundesliga,pairwise,24_months,expanding,790,790,100.0
+women,GERW,Germany — Frauen-Bundesliga,pairwise,36_months,expanding,790,790,100.0
+women,GERW,Germany — Frauen-Bundesliga,all_windows,3_months;6_months;12_months;18_months;24_months;36_months;expanding,,786,790,99.49367088607595
+women,NORW,Norway — Toppserien,pairwise,3_months,6_months,642,659,97.42033383915023
+women,NORW,Norway — Toppserien,pairwise,3_months,12_months,642,660,97.27272727272727
+women,NORW,Norway — Toppserien,pairwise,3_months,18_months,642,660,97.27272727272727
+women,NORW,Norway — Toppserien,pairwise,3_months,24_months,642,660,97.27272727272727
+women,NORW,Norway — Toppserien,pairwise,3_months,36_months,642,660,97.27272727272727
+women,NORW,Norway — Toppserien,pairwise,3_months,expanding,642,660,97.27272727272727
+women,NORW,Norway — Toppserien,pairwise,6_months,12_months,659,660,99.84848484848484
+women,NORW,Norway — Toppserien,pairwise,6_months,18_months,659,660,99.84848484848484
+women,NORW,Norway — Toppserien,pairwise,6_months,24_months,659,660,99.84848484848484
+women,NORW,Norway — Toppserien,pairwise,6_months,36_months,659,660,99.84848484848484
+women,NORW,Norway — Toppserien,pairwise,6_months,expanding,659,660,99.84848484848484
+women,NORW,Norway — Toppserien,pairwise,12_months,18_months,660,660,100.0
+women,NORW,Norway — Toppserien,pairwise,12_months,24_months,660,660,100.0
+women,NORW,Norway — Toppserien,pairwise,12_months,36_months,660,660,100.0
+women,NORW,Norway — Toppserien,pairwise,12_months,expanding,660,660,100.0
+women,NORW,Norway — Toppserien,pairwise,18_months,24_months,660,660,100.0
+women,NORW,Norway — Toppserien,pairwise,18_months,36_months,660,660,100.0
+women,NORW,Norway — Toppserien,pairwise,18_months,expanding,660,660,100.0
+women,NORW,Norway — Toppserien,pairwise,24_months,36_months,660,660,100.0
+women,NORW,Norway — Toppserien,pairwise,24_months,expanding,660,660,100.0
+women,NORW,Norway — Toppserien,pairwise,36_months,expanding,660,660,100.0
+women,NORW,Norway — Toppserien,all_windows,3_months;6_months;12_months;18_months;24_months;36_months;expanding,,642,660,97.27272727272727
+women,NWSL,USA — NWSL,pairwise,3_months,6_months,556,563,98.75666074600355
+women,NWSL,USA — NWSL,pairwise,3_months,12_months,556,563,98.75666074600355
+women,NWSL,USA — NWSL,pairwise,3_months,18_months,556,563,98.75666074600355
+women,NWSL,USA — NWSL,pairwise,3_months,24_months,556,563,98.75666074600355
+women,NWSL,USA — NWSL,pairwise,3_months,36_months,556,563,98.75666074600355
+women,NWSL,USA — NWSL,pairwise,3_months,expanding,556,563,98.75666074600355
+women,NWSL,USA — NWSL,pairwise,6_months,12_months,563,563,100.0
+women,NWSL,USA — NWSL,pairwise,6_months,18_months,563,563,100.0
+women,NWSL,USA — NWSL,pairwise,6_months,24_months,563,563,100.0
+women,NWSL,USA — NWSL,pairwise,6_months,36_months,563,563,100.0
+women,NWSL,USA — NWSL,pairwise,6_months,expanding,563,563,100.0
+women,NWSL,USA — NWSL,pairwise,12_months,18_months,563,563,100.0
+women,NWSL,USA — NWSL,pairwise,12_months,24_months,563,563,100.0
+women,NWSL,USA — NWSL,pairwise,12_months,36_months,563,563,100.0
+women,NWSL,USA — NWSL,pairwise,12_months,expanding,563,563,100.0
+women,NWSL,USA — NWSL,pairwise,18_months,24_months,563,563,100.0
+women,NWSL,USA — NWSL,pairwise,18_months,36_months,563,563,100.0
+women,NWSL,USA — NWSL,pairwise,18_months,expanding,563,563,100.0
+women,NWSL,USA — NWSL,pairwise,24_months,36_months,563,563,100.0
+women,NWSL,USA — NWSL,pairwise,24_months,expanding,563,563,100.0
+women,NWSL,USA — NWSL,pairwise,36_months,expanding,563,563,100.0
+women,NWSL,USA — NWSL,all_windows,3_months;6_months;12_months;18_months;24_months;36_months;expanding,,556,563,98.75666074600355
+women,SWE,Sweden — Damallsvenskan,pairwise,3_months,6_months,976,987,98.8855116514691
+women,SWE,Sweden — Damallsvenskan,pairwise,3_months,12_months,976,987,98.8855116514691
+women,SWE,Sweden — Damallsvenskan,pairwise,3_months,18_months,976,987,98.8855116514691
+women,SWE,Sweden — Damallsvenskan,pairwise,3_months,24_months,976,987,98.8855116514691
+women,SWE,Sweden — Damallsvenskan,pairwise,3_months,36_months,976,987,98.8855116514691
+women,SWE,Sweden — Damallsvenskan,pairwise,3_months,expanding,976,987,98.8855116514691
+women,SWE,Sweden — Damallsvenskan,pairwise,6_months,12_months,987,987,100.0
+women,SWE,Sweden — Damallsvenskan,pairwise,6_months,18_months,987,987,100.0
+women,SWE,Sweden — Damallsvenskan,pairwise,6_months,24_months,987,987,100.0
+women,SWE,Sweden — Damallsvenskan,pairwise,6_months,36_months,987,987,100.0
+women,SWE,Sweden — Damallsvenskan,pairwise,6_months,expanding,987,987,100.0
+women,SWE,Sweden — Damallsvenskan,pairwise,12_months,18_months,987,987,100.0
+women,SWE,Sweden — Damallsvenskan,pairwise,12_months,24_months,987,987,100.0
+women,SWE,Sweden — Damallsvenskan,pairwise,12_months,36_months,987,987,100.0
+women,SWE,Sweden — Damallsvenskan,pairwise,12_months,expanding,987,987,100.0
+women,SWE,Sweden — Damallsvenskan,pairwise,18_months,24_months,987,987,100.0
+women,SWE,Sweden — Damallsvenskan,pairwise,18_months,36_months,987,987,100.0
+women,SWE,Sweden — Damallsvenskan,pairwise,18_months,expanding,987,987,100.0
+women,SWE,Sweden — Damallsvenskan,pairwise,24_months,36_months,987,987,100.0
+women,SWE,Sweden — Damallsvenskan,pairwise,24_months,expanding,987,987,100.0
+women,SWE,Sweden — Damallsvenskan,pairwise,36_months,expanding,987,987,100.0
+women,SWE,Sweden — Damallsvenskan,all_windows,3_months;6_months;12_months;18_months;24_months;36_months;expanding,,976,987,98.8855116514691
+women,WSL,England — WSL,pairwise,3_months,6_months,649,658,98.6322188449848
+women,WSL,England — WSL,pairwise,3_months,12_months,649,658,98.6322188449848
+women,WSL,England — WSL,pairwise,3_months,18_months,649,658,98.6322188449848
+women,WSL,England — WSL,pairwise,3_months,24_months,649,658,98.6322188449848
+women,WSL,England — WSL,pairwise,3_months,36_months,649,658,98.6322188449848
+women,WSL,England — WSL,pairwise,3_months,expanding,649,658,98.6322188449848
+women,WSL,England — WSL,pairwise,6_months,12_months,658,658,100.0
+women,WSL,England — WSL,pairwise,6_months,18_months,658,658,100.0
+women,WSL,England — WSL,pairwise,6_months,24_months,658,658,100.0
+women,WSL,England — WSL,pairwise,6_months,36_months,658,658,100.0
+women,WSL,England — WSL,pairwise,6_months,expanding,658,658,100.0
+women,WSL,England — WSL,pairwise,12_months,18_months,658,658,100.0
+women,WSL,England — WSL,pairwise,12_months,24_months,658,658,100.0
+women,WSL,England — WSL,pairwise,12_months,36_months,658,658,100.0
+women,WSL,England — WSL,pairwise,12_months,expanding,658,658,100.0
+women,WSL,England — WSL,pairwise,18_months,24_months,658,658,100.0
+women,WSL,England — WSL,pairwise,18_months,36_months,658,658,100.0
+women,WSL,England — WSL,pairwise,18_months,expanding,658,658,100.0
+women,WSL,England — WSL,pairwise,24_months,36_months,658,658,100.0
+women,WSL,England — WSL,pairwise,24_months,expanding,658,658,100.0
+women,WSL,England — WSL,pairwise,36_months,expanding,658,658,100.0
+women,WSL,England — WSL,all_windows,3_months;6_months;12_months;18_months;24_months;36_months;expanding,,649,658,98.6322188449848
