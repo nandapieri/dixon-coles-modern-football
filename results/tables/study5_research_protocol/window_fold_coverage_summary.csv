@@ -1,0 +1,15 @@
+gender,window,candidate_oos_folds,candidate_test_fixtures,fixtures_with_nonempty_competition_history,fixtures_with_empty_competition_history,percent_fixtures_with_nonempty_history,cold_start_team_fixture_slots,total_team_fixture_slots,cold_start_team_slot_pct,folds_with_empty_history_at_first_fixture,interpretation
+men,3_months,120,36864,36714,150,99.593,1123,73728,1.523,50,data availability before fit only; team cold starts and convergence are reported separately
+men,6_months,120,36864,36860,4,99.989,391,73728,0.53,3,data availability before fit only; team cold starts and convergence are reported separately
+men,12_months,120,36864,36864,0,100.0,356,73728,0.483,0,data availability before fit only; team cold starts and convergence are reported separately
+men,18_months,120,36864,36864,0,100.0,264,73728,0.358,0,data availability before fit only; team cold starts and convergence are reported separately
+men,24_months,120,36864,36864,0,100.0,264,73728,0.358,0,data availability before fit only; team cold starts and convergence are reported separately
+men,36_months,120,36864,36864,0,100.0,228,73728,0.309,0,data availability before fit only; team cold starts and convergence are reported separately
+men,expanding,120,36864,36864,0,100.0,204,73728,0.277,0,data availability before fit only; team cold starts and convergence are reported separately
+women,3_months,24,3560,3506,54,98.483,280,7120,3.933,21,data availability before fit only; team cold starts and convergence are reported separately
+women,6_months,24,3560,3552,8,99.775,97,7120,1.362,5,data availability before fit only; team cold starts and convergence are reported separately
+women,12_months,24,3560,3560,0,100.0,44,7120,0.618,0,data availability before fit only; team cold starts and convergence are reported separately
+women,18_months,24,3560,3560,0,100.0,32,7120,0.449,0,data availability before fit only; team cold starts and convergence are reported separately
+women,24_months,24,3560,3560,0,100.0,31,7120,0.435,0,data availability before fit only; team cold starts and convergence are reported separately
+women,36_months,24,3560,3560,0,100.0,28,7120,0.393,0,data availability before fit only; team cold starts and convergence are reported separately
+women,expanding,24,3560,3560,0,100.0,25,7120,0.351,0,data availability before fit only; team cold starts and convergence are reported separately

@@ -1,0 +1,21 @@
+experiment,configuration_id,window,weight_family,parameter,parameter_value,reference_grid,role,shared_history_support
+A_historical_depth,uniform_3_months,3_months,uniform,none,1,none,primary depth comparison,window-specific
+A_historical_depth,uniform_6_months,6_months,uniform,none,1,none,primary depth comparison,window-specific
+A_historical_depth,uniform_12_months,12_months,uniform,none,1,none,primary depth comparison,window-specific
+A_historical_depth,uniform_18_months,18_months,uniform,none,1,none,primary depth comparison,window-specific
+A_historical_depth,uniform_24_months,24_months,uniform,none,1,none,primary depth comparison,window-specific
+A_historical_depth,uniform_36_months,36_months,uniform,none,1,none,primary depth comparison,window-specific
+A_historical_depth,uniform_expanding,expanding,uniform,none,1,none,primary depth comparison,window-specific
+B_temporal_weighting,expanding_exponential_xi_0.0009,expanding,exponential,xi_per_day,0.0009,Study 3/4 refined decay grid; xi=0 is shared expanding uniform baseline,primary weighting candidate,identical expanding history
+B_temporal_weighting,expanding_exponential_xi_0.0018,expanding,exponential,xi_per_day,0.0018,Study 3/4 refined decay grid; xi=0 is shared expanding uniform baseline,primary weighting candidate,identical expanding history
+B_temporal_weighting,expanding_exponential_xi_0.0036,expanding,exponential,xi_per_day,0.0036,Study 3/4 refined decay grid; xi=0 is shared expanding uniform baseline,primary weighting candidate,identical expanding history
+B_temporal_weighting,expanding_exponential_xi_0.005,expanding,exponential,xi_per_day,0.005,Study 3/4 refined decay grid; xi=0 is shared expanding uniform baseline,primary weighting candidate,identical expanding history
+B_temporal_weighting,expanding_exponential_xi_0.007,expanding,exponential,xi_per_day,0.007,Study 3/4 refined decay grid; xi=0 is shared expanding uniform baseline,primary weighting candidate,identical expanding history
+B_temporal_weighting,expanding_linear_eta_0.25,expanding,linear_age_taper,eta,0.25,"eta in {0.25,0.50,0.75,1.00}; eta=0 is shared uniform baseline",primary weighting candidate,identical expanding history
+B_temporal_weighting,expanding_linear_eta_0.5,expanding,linear_age_taper,eta,0.5,"eta in {0.25,0.50,0.75,1.00}; eta=0 is shared uniform baseline",primary weighting candidate,identical expanding history
+B_temporal_weighting,expanding_linear_eta_0.75,expanding,linear_age_taper,eta,0.75,"eta in {0.25,0.50,0.75,1.00}; eta=0 is shared uniform baseline",primary weighting candidate,identical expanding history
+B_temporal_weighting,expanding_linear_eta_1,expanding,linear_age_taper,eta,1.0,"eta in {0.25,0.50,0.75,1.00}; eta=0 is shared uniform baseline",primary weighting candidate,identical expanding history
+B_temporal_weighting,expanding_season_gamma_0.25,expanding,season_geometric,gamma_per_completed_cycle,0.25,"gamma in {0.25,0.50,0.75,0.90}; gamma=1 is shared uniform baseline",primary weighting candidate,identical expanding history
+B_temporal_weighting,expanding_season_gamma_0.5,expanding,season_geometric,gamma_per_completed_cycle,0.5,"gamma in {0.25,0.50,0.75,0.90}; gamma=1 is shared uniform baseline",primary weighting candidate,identical expanding history
+B_temporal_weighting,expanding_season_gamma_0.75,expanding,season_geometric,gamma_per_completed_cycle,0.75,"gamma in {0.25,0.50,0.75,0.90}; gamma=1 is shared uniform baseline",primary weighting candidate,identical expanding history
+B_temporal_weighting,expanding_season_gamma_0.9,expanding,season_geometric,gamma_per_completed_cycle,0.9,"gamma in {0.25,0.50,0.75,0.90}; gamma=1 is shared uniform baseline",primary weighting candidate,identical expanding history

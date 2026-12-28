@@ -1,0 +1,222 @@
+gender,competition_code,competition,cycle,cycle_status,proposed_role,first_fixture_date,last_fixture_date,candidate_result_fixtures,complete_cycle_rank,note
+men,D1,Bundesliga,2020/21,complete in Task 28 availability ledger,warmup,2020-09-18,2021-05-22,306,1,Role assignment is a draft split for review; no fitting or test inspection.
+men,D1,Bundesliga,2021/22,complete in Task 28 availability ledger,validation,2021-08-13,2022-05-14,306,2,Role assignment is a draft split for review; no fitting or test inspection.
+men,D1,Bundesliga,2022/23,complete in Task 28 availability ledger,out_of_sample,2022-08-05,2023-05-27,306,3,Role assignment is a draft split for review; no fitting or test inspection.
+men,D1,Bundesliga,2023/24,complete in Task 28 availability ledger,out_of_sample,2023-08-18,2024-05-18,306,4,Role assignment is a draft split for review; no fitting or test inspection.
+men,D1,Bundesliga,2024/25,complete in Task 28 availability ledger,out_of_sample,2024-08-23,2025-05-17,306,5,Role assignment is a draft split for review; no fitting or test inspection.
+men,D1,Bundesliga,2025/26,complete in Task 28 availability ledger,out_of_sample,2025-08-22,2026-05-16,306,6,Role assignment is a draft split for review; no fitting or test inspection.
+men,D2,2. Bundesliga,2020/21,complete in Task 28 availability ledger,warmup,2020-09-18,2021-05-23,306,1,Role assignment is a draft split for review; no fitting or test inspection.
+men,D2,2. Bundesliga,2021/22,complete in Task 28 availability ledger,validation,2021-07-23,2022-05-15,306,2,Role assignment is a draft split for review; no fitting or test inspection.
+men,D2,2. Bundesliga,2022/23,complete in Task 28 availability ledger,out_of_sample,2022-07-15,2023-05-28,306,3,Role assignment is a draft split for review; no fitting or test inspection.
+men,D2,2. Bundesliga,2023/24,complete in Task 28 availability ledger,out_of_sample,2023-07-28,2024-05-19,306,4,Role assignment is a draft split for review; no fitting or test inspection.
+men,D2,2. Bundesliga,2024/25,complete in Task 28 availability ledger,out_of_sample,2024-08-02,2025-05-18,306,5,Role assignment is a draft split for review; no fitting or test inspection.
+men,D2,2. Bundesliga,2025/26,complete in Task 28 availability ledger,out_of_sample,2025-08-01,2026-05-17,306,6,Role assignment is a draft split for review; no fitting or test inspection.
+men,E0,Premier League,2020/21,complete in Task 28 availability ledger,warmup,2020-09-12,2021-05-23,380,1,Role assignment is a draft split for review; no fitting or test inspection.
+men,E0,Premier League,2021/22,complete in Task 28 availability ledger,validation,2021-08-13,2022-05-22,380,2,Role assignment is a draft split for review; no fitting or test inspection.
+men,E0,Premier League,2022/23,complete in Task 28 availability ledger,out_of_sample,2022-08-05,2023-05-28,380,3,Role assignment is a draft split for review; no fitting or test inspection.
+men,E0,Premier League,2023/24,complete in Task 28 availability ledger,out_of_sample,2023-08-11,2024-05-19,380,4,Role assignment is a draft split for review; no fitting or test inspection.
+men,E0,Premier League,2024/25,complete in Task 28 availability ledger,out_of_sample,2024-08-16,2025-05-25,380,5,Role assignment is a draft split for review; no fitting or test inspection.
+men,E0,Premier League,2025/26,complete in Task 28 availability ledger,out_of_sample,2025-08-15,2026-05-24,380,6,Role assignment is a draft split for review; no fitting or test inspection.
+men,E2,League One,2020/21,complete in Task 28 availability ledger,warmup,2020-09-12,2021-05-09,552,1,Role assignment is a draft split for review; no fitting or test inspection.
+men,E2,League One,2021/22,complete in Task 28 availability ledger,validation,2021-08-07,2022-04-30,552,2,Role assignment is a draft split for review; no fitting or test inspection.
+men,E2,League One,2022/23,complete in Task 28 availability ledger,out_of_sample,2022-07-30,2023-05-07,552,3,Role assignment is a draft split for review; no fitting or test inspection.
+men,E2,League One,2023/24,complete in Task 28 availability ledger,out_of_sample,2023-08-05,2024-04-27,552,4,Role assignment is a draft split for review; no fitting or test inspection.
+men,E2,League One,2024/25,complete in Task 28 availability ledger,out_of_sample,2024-08-09,2025-05-03,552,5,Role assignment is a draft split for review; no fitting or test inspection.
+men,E2,League One,2025/26,complete in Task 28 availability ledger,out_of_sample,2025-08-01,2026-05-02,552,6,Role assignment is a draft split for review; no fitting or test inspection.
+men,F1,Ligue 1,2020/21,complete in Task 28 availability ledger,warmup,2020-08-21,2021-05-23,380,1,Role assignment is a draft split for review; no fitting or test inspection.
+men,F1,Ligue 1,2021/22,complete in Task 28 availability ledger,validation,2021-08-06,2022-05-21,380,2,Role assignment is a draft split for review; no fitting or test inspection.
+men,F1,Ligue 1,2022/23,complete in Task 28 availability ledger,out_of_sample,2022-08-05,2023-06-03,380,3,Role assignment is a draft split for review; no fitting or test inspection.
+men,F1,Ligue 1,2023/24,complete in Task 28 availability ledger,out_of_sample,2023-08-11,2024-05-19,306,4,Role assignment is a draft split for review; no fitting or test inspection.
+men,F1,Ligue 1,2024/25,complete in Task 28 availability ledger,out_of_sample,2024-08-16,2025-05-17,306,5,Role assignment is a draft split for review; no fitting or test inspection.
+men,F1,Ligue 1,2025/26,complete in Task 28 availability ledger,out_of_sample,2025-08-15,2026-05-17,306,6,Role assignment is a draft split for review; no fitting or test inspection.
+men,I1,Serie A,2020/21,complete in Task 28 availability ledger,warmup,2020-09-19,2021-05-23,380,1,Role assignment is a draft split for review; no fitting or test inspection.
+men,I1,Serie A,2021/22,complete in Task 28 availability ledger,validation,2021-08-21,2022-05-22,380,2,Role assignment is a draft split for review; no fitting or test inspection.
+men,I1,Serie A,2022/23,complete in Task 28 availability ledger,out_of_sample,2022-08-13,2023-06-04,380,3,Role assignment is a draft split for review; no fitting or test inspection.
+men,I1,Serie A,2023/24,complete in Task 28 availability ledger,out_of_sample,2023-08-19,2024-06-02,380,4,Role assignment is a draft split for review; no fitting or test inspection.
+men,I1,Serie A,2024/25,complete in Task 28 availability ledger,out_of_sample,2024-08-17,2025-05-25,380,5,Role assignment is a draft split for review; no fitting or test inspection.
+men,I1,Serie A,2025/26,complete in Task 28 availability ledger,out_of_sample,2025-08-23,2026-05-24,380,6,Role assignment is a draft split for review; no fitting or test inspection.
+men,I2,Serie B,2020/21,complete in Task 28 availability ledger,warmup,2020-09-25,2021-05-10,380,1,Role assignment is a draft split for review; no fitting or test inspection.
+men,I2,Serie B,2021/22,complete in Task 28 availability ledger,validation,2021-08-20,2022-05-06,380,2,Role assignment is a draft split for review; no fitting or test inspection.
+men,I2,Serie B,2022/23,complete in Task 28 availability ledger,out_of_sample,2022-08-12,2023-05-19,380,3,Role assignment is a draft split for review; no fitting or test inspection.
+men,I2,Serie B,2023/24,complete in Task 28 availability ledger,out_of_sample,2023-08-18,2024-05-10,380,4,Role assignment is a draft split for review; no fitting or test inspection.
+men,I2,Serie B,2024/25,complete in Task 28 availability ledger,out_of_sample,2024-08-16,2025-05-13,380,5,Role assignment is a draft split for review; no fitting or test inspection.
+men,I2,Serie B,2025/26,complete in Task 28 availability ledger,out_of_sample,2025-08-22,2026-05-08,380,6,Role assignment is a draft split for review; no fitting or test inspection.
+men,N1,Eredivisie,2020/21,complete in Task 28 availability ledger,warmup,2020-09-12,2021-05-16,306,1,Role assignment is a draft split for review; no fitting or test inspection.
+men,N1,Eredivisie,2021/22,complete in Task 28 availability ledger,validation,2021-08-13,2022-05-15,306,2,Role assignment is a draft split for review; no fitting or test inspection.
+men,N1,Eredivisie,2022/23,complete in Task 28 availability ledger,out_of_sample,2022-08-05,2023-05-28,306,3,Role assignment is a draft split for review; no fitting or test inspection.
+men,N1,Eredivisie,2023/24,complete in Task 28 availability ledger,out_of_sample,2023-08-11,2024-05-19,306,4,Role assignment is a draft split for review; no fitting or test inspection.
+men,N1,Eredivisie,2024/25,complete in Task 28 availability ledger,out_of_sample,2024-08-09,2025-05-18,306,5,Role assignment is a draft split for review; no fitting or test inspection.
+men,N1,Eredivisie,2025/26,complete in Task 28 availability ledger,out_of_sample,2025-08-08,2026-05-17,306,6,Role assignment is a draft split for review; no fitting or test inspection.
+men,P1,Primeira Liga,2020/21,complete in Task 28 availability ledger,warmup,2020-09-18,2021-05-19,306,1,Role assignment is a draft split for review; no fitting or test inspection.
+men,P1,Primeira Liga,2021/22,complete in Task 28 availability ledger,validation,2021-08-06,2022-05-15,306,2,Role assignment is a draft split for review; no fitting or test inspection.
+men,P1,Primeira Liga,2022/23,complete in Task 28 availability ledger,out_of_sample,2022-08-05,2023-05-27,306,3,Role assignment is a draft split for review; no fitting or test inspection.
+men,P1,Primeira Liga,2023/24,complete in Task 28 availability ledger,out_of_sample,2023-08-11,2024-05-18,306,4,Role assignment is a draft split for review; no fitting or test inspection.
+men,P1,Primeira Liga,2024/25,complete in Task 28 availability ledger,out_of_sample,2024-08-09,2025-05-17,306,5,Role assignment is a draft split for review; no fitting or test inspection.
+men,P1,Primeira Liga,2025/26,complete in Task 28 availability ledger,out_of_sample,2025-08-08,2026-05-16,306,6,Role assignment is a draft split for review; no fitting or test inspection.
+men,SP1,La Liga,2020/21,complete in Task 28 availability ledger,warmup,2020-09-12,2021-05-23,380,1,Role assignment is a draft split for review; no fitting or test inspection.
+men,SP1,La Liga,2021/22,complete in Task 28 availability ledger,validation,2021-08-13,2022-05-22,380,2,Role assignment is a draft split for review; no fitting or test inspection.
+men,SP1,La Liga,2022/23,complete in Task 28 availability ledger,out_of_sample,2022-08-12,2023-06-04,380,3,Role assignment is a draft split for review; no fitting or test inspection.
+men,SP1,La Liga,2023/24,complete in Task 28 availability ledger,out_of_sample,2023-08-11,2024-05-26,380,4,Role assignment is a draft split for review; no fitting or test inspection.
+men,SP1,La Liga,2024/25,complete in Task 28 availability ledger,out_of_sample,2024-08-15,2025-05-25,380,5,Role assignment is a draft split for review; no fitting or test inspection.
+men,SP1,La Liga,2025/26,complete in Task 28 availability ledger,out_of_sample,2025-08-15,2026-05-24,380,6,Role assignment is a draft split for review; no fitting or test inspection.
+men,SP2,Segunda División,2020/21,complete in Task 28 availability ledger,warmup,2020-09-12,2021-05-30,462,1,Role assignment is a draft split for review; no fitting or test inspection.
+men,SP2,Segunda División,2021/22,complete in Task 28 availability ledger,validation,2021-08-13,2022-05-29,462,2,Role assignment is a draft split for review; no fitting or test inspection.
+men,SP2,Segunda División,2022/23,complete in Task 28 availability ledger,out_of_sample,2022-08-12,2023-05-28,462,3,Role assignment is a draft split for review; no fitting or test inspection.
+men,SP2,Segunda División,2023/24,complete in Task 28 availability ledger,out_of_sample,2023-08-11,2024-06-02,462,4,Role assignment is a draft split for review; no fitting or test inspection.
+men,SP2,Segunda División,2024/25,complete in Task 28 availability ledger,out_of_sample,2024-08-15,2025-06-01,462,5,Role assignment is a draft split for review; no fitting or test inspection.
+men,SP2,Segunda División,2025/26,complete in Task 28 availability ledger,out_of_sample,2025-08-15,2026-05-31,462,6,Role assignment is a draft split for review; no fitting or test inspection.
+men,BRA,Série A,2021,complete in Task 28 availability ledger,warmup,2021-05-29,2021-12-09,380,1,Role assignment is a draft split for review; no fitting or test inspection.
+men,BRA,Série A,2022,complete in Task 28 availability ledger,validation,2022-04-09,2022-11-13,380,2,Role assignment is a draft split for review; no fitting or test inspection.
+men,BRA,Série A,2023,complete in Task 28 availability ledger,out_of_sample,2023-04-15,2023-12-06,380,3,Role assignment is a draft split for review; no fitting or test inspection.
+men,BRA,Série A,2024,complete in Task 28 availability ledger,out_of_sample,2024-04-13,2024-12-08,380,4,Role assignment is a draft split for review; no fitting or test inspection.
+men,BRA,Série A,2025,complete in Task 28 availability ledger,out_of_sample,2025-03-29,2025-12-07,380,5,Role assignment is a draft split for review; no fitting or test inspection.
+men,BRA,Série A,2026,complete in Task 28 availability ledger,out_of_sample,2026-01-28,2026-12-02,380,6,Role assignment is a draft split for review; no fitting or test inspection.
+men,CHN,Super League,2021,complete in Task 28 availability ledger,warmup,2021-04-20,2022-01-04,176,1,Role assignment is a draft split for review; no fitting or test inspection.
+men,CHN,Super League,2022,complete in Task 28 availability ledger,validation,2022-06-03,2022-12-31,297,2,Role assignment is a draft split for review; no fitting or test inspection.
+men,CHN,Super League,2023,complete in Task 28 availability ledger,out_of_sample,2023-04-15,2023-11-04,240,3,Role assignment is a draft split for review; no fitting or test inspection.
+men,CHN,Super League,2024,complete in Task 28 availability ledger,out_of_sample,2024-03-01,2024-11-02,240,4,Role assignment is a draft split for review; no fitting or test inspection.
+men,CHN,Super League,2025,complete in Task 28 availability ledger,out_of_sample,2025-02-22,2025-11-22,240,5,Role assignment is a draft split for review; no fitting or test inspection.
+men,CHN,Super League,2026,complete in Task 28 availability ledger,out_of_sample,2026-03-06,2026-11-08,240,6,Role assignment is a draft split for review; no fitting or test inspection.
+men,JPN,J1 League,2020,complete in Task 28 availability ledger,warmup,2020-02-21,2020-12-19,306,1,Role assignment is a draft split for review; no fitting or test inspection.
+men,JPN,J1 League,2021,complete in Task 28 availability ledger,validation,2021-02-26,2021-12-04,379,2,Role assignment is a draft split for review; no fitting or test inspection.
+men,JPN,J1 League,2022,complete in Task 28 availability ledger,out_of_sample,2022-02-18,2022-11-05,306,3,Role assignment is a draft split for review; no fitting or test inspection.
+men,JPN,J1 League,2023,complete in Task 28 availability ledger,out_of_sample,2023-02-17,2023-12-03,306,4,Role assignment is a draft split for review; no fitting or test inspection.
+men,JPN,J1 League,2024,complete in Task 28 availability ledger,out_of_sample,2024-02-23,2024-12-08,380,5,Role assignment is a draft split for review; no fitting or test inspection.
+men,JPN,J1 League,2025,complete in Task 28 availability ledger,out_of_sample,2025-02-14,2025-12-06,380,6,Role assignment is a draft split for review; no fitting or test inspection.
+men,MEX,Liga MX,2020/21,complete in Task 28 availability ledger,warmup,2020-07-24,2021-05-02,305,1,Role assignment is a draft split for review; no fitting or test inspection.
+men,MEX,Liga MX,2021/22,complete in Task 28 availability ledger,validation,2021-07-22,2022-05-01,305,2,Role assignment is a draft split for review; no fitting or test inspection.
+men,MEX,Liga MX,2022/23,complete in Task 28 availability ledger,out_of_sample,2022-07-01,2023-04-30,306,3,Role assignment is a draft split for review; no fitting or test inspection.
+men,MEX,Liga MX,2023/24,complete in Task 28 availability ledger,out_of_sample,2023-06-30,2024-04-28,306,4,Role assignment is a draft split for review; no fitting or test inspection.
+men,MEX,Liga MX,2024/25,complete in Task 28 availability ledger,out_of_sample,2024-07-05,2025-04-20,306,5,Role assignment is a draft split for review; no fitting or test inspection.
+men,MEX,Liga MX,2025/26,complete in Task 28 availability ledger,out_of_sample,2025-07-11,2026-04-26,306,6,Role assignment is a draft split for review; no fitting or test inspection.
+men,USA,MLS,2020,complete in Task 28 availability ledger,warmup,2020-02-29,2020-11-08,292,1,Role assignment is a draft split for review; no fitting or test inspection.
+men,USA,MLS,2021,complete in Task 28 availability ledger,validation,2021-04-16,2021-11-07,459,2,Role assignment is a draft split for review; no fitting or test inspection.
+men,USA,MLS,2022,complete in Task 28 availability ledger,out_of_sample,2022-02-26,2022-10-09,476,3,Role assignment is a draft split for review; no fitting or test inspection.
+men,USA,MLS,2023,complete in Task 28 availability ledger,out_of_sample,2023-02-25,2023-10-21,493,4,Role assignment is a draft split for review; no fitting or test inspection.
+men,USA,MLS,2024,complete in Task 28 availability ledger,out_of_sample,2024-02-21,2024-10-19,493,5,Role assignment is a draft split for review; no fitting or test inspection.
+men,USA,MLS,2025,complete in Task 28 availability ledger,out_of_sample,2025-02-22,2025-10-18,510,6,Role assignment is a draft split for review; no fitting or test inspection.
+men,BRB,Série B,2020,complete in Task 28 availability ledger,warmup,2020-08-07,2021-01-29,380,1,Role assignment is a draft split for review; no fitting or test inspection.
+men,BRB,Série B,2021,complete in Task 28 availability ledger,validation,2021-05-28,2021-11-28,380,2,Role assignment is a draft split for review; no fitting or test inspection.
+men,BRB,Série B,2022,complete in Task 28 availability ledger,out_of_sample,2022-04-08,2022-11-06,380,3,Role assignment is a draft split for review; no fitting or test inspection.
+men,BRB,Série B,2023,complete in Task 28 availability ledger,out_of_sample,2023-04-14,2023-11-25,380,4,Role assignment is a draft split for review; no fitting or test inspection.
+men,BRB,Série B,2024,complete in Task 28 availability ledger,out_of_sample,2024-04-19,2024-11-24,380,5,Role assignment is a draft split for review; no fitting or test inspection.
+men,BRB,Série B,2025,complete in Task 28 availability ledger,out_of_sample,2025-04-04,2025-11-23,380,6,Role assignment is a draft split for review; no fitting or test inspection.
+men,CHL,Primera División,2020,complete in Task 28 availability ledger,warmup,2020-01-24,2021-02-15,306,1,Role assignment is a draft split for review; no fitting or test inspection.
+men,CHL,Primera División,2021,complete in Task 28 availability ledger,validation,2021-03-27,2021-12-05,272,2,Role assignment is a draft split for review; no fitting or test inspection.
+men,CHL,Primera División,2022,complete in Task 28 availability ledger,out_of_sample,2022-02-04,2022-11-06,239,3,Role assignment is a draft split for review; no fitting or test inspection.
+men,CHL,Primera División,2023,complete in Task 28 availability ledger,out_of_sample,2023-01-20,2023-12-09,239,4,Role assignment is a draft split for review; no fitting or test inspection.
+men,CHL,Primera División,2024,complete in Task 28 availability ledger,out_of_sample,2024-02-16,2024-11-10,240,5,Role assignment is a draft split for review; no fitting or test inspection.
+men,CHL,Primera División,2025,complete in Task 28 availability ledger,out_of_sample,2025-02-14,2025-12-07,240,6,Role assignment is a draft split for review; no fitting or test inspection.
+men,ECU,Serie A,2020,complete in Task 28 availability ledger,warmup,2020-02-14,2020-12-20,238,1,Role assignment is a draft split for review; no fitting or test inspection.
+men,ECU,Serie A,2021,complete in Task 28 availability ledger,validation,2021-02-19,2021-11-28,238,2,Role assignment is a draft split for review; no fitting or test inspection.
+men,ECU,Serie A,2022,complete in Task 28 availability ledger,out_of_sample,2022-02-18,2022-10-23,239,3,Role assignment is a draft split for review; no fitting or test inspection.
+men,ECU,Serie A,2023,complete in Task 28 availability ledger,out_of_sample,2023-02-24,2023-12-03,240,4,Role assignment is a draft split for review; no fitting or test inspection.
+men,ECU,Serie A,2024,complete in Task 28 availability ledger,out_of_sample,2024-03-01,2024-12-01,240,5,Role assignment is a draft split for review; no fitting or test inspection.
+men,ECU,Serie A,2025,complete in Task 28 availability ledger,out_of_sample,2025-02-14,2025-12-21,311,6,Role assignment is a draft split for review; no fitting or test inspection.
+men,J2,J2 League,2020,complete in Task 28 availability ledger,warmup,2020-02-23,2020-12-20,462,1,Role assignment is a draft split for review; no fitting or test inspection.
+men,J2,J2 League,2021,complete in Task 28 availability ledger,validation,2021-02-27,2021-12-05,462,2,Role assignment is a draft split for review; no fitting or test inspection.
+men,J2,J2 League,2022,complete in Task 28 availability ledger,out_of_sample,2022-02-19,2022-10-23,462,3,Role assignment is a draft split for review; no fitting or test inspection.
+men,J2,J2 League,2023,complete in Task 28 availability ledger,out_of_sample,2023-02-18,2023-11-12,462,4,Role assignment is a draft split for review; no fitting or test inspection.
+men,J2,J2 League,2024,complete in Task 28 availability ledger,out_of_sample,2024-02-24,2024-11-10,380,5,Role assignment is a draft split for review; no fitting or test inspection.
+men,J2,J2 League,2025,complete in Task 28 availability ledger,out_of_sample,2025-02-15,2025-11-29,380,6,Role assignment is a draft split for review; no fitting or test inspection.
+men,K1,K League 1,2020,complete in Task 28 availability ledger,warmup,2020-05-08,2020-11-01,162,1,Role assignment is a draft split for review; no fitting or test inspection.
+men,K1,K League 1,2021,complete in Task 28 availability ledger,validation,2021-02-27,2021-12-05,227,2,Role assignment is a draft split for review; no fitting or test inspection.
+men,K1,K League 1,2022,complete in Task 28 availability ledger,out_of_sample,2022-02-19,2022-10-23,228,3,Role assignment is a draft split for review; no fitting or test inspection.
+men,K1,K League 1,2023,complete in Task 28 availability ledger,out_of_sample,2023-02-25,2023-12-03,228,4,Role assignment is a draft split for review; no fitting or test inspection.
+men,K1,K League 1,2024,complete in Task 28 availability ledger,out_of_sample,2024-03-01,2024-11-24,228,5,Role assignment is a draft split for review; no fitting or test inspection.
+men,K1,K League 1,2025,complete in Task 28 availability ledger,out_of_sample,2025-02-15,2025-11-30,228,6,Role assignment is a draft split for review; no fitting or test inspection.
+men,K2,K League 2,2020,complete in Task 28 availability ledger,warmup,2020-05-09,2020-11-21,135,1,Role assignment is a draft split for review; no fitting or test inspection.
+men,K2,K League 2,2021,complete in Task 28 availability ledger,validation,2021-02-27,2021-10-31,180,2,Role assignment is a draft split for review; no fitting or test inspection.
+men,K2,K League 2,2022,complete in Task 28 availability ledger,out_of_sample,2022-02-19,2022-10-15,220,3,Role assignment is a draft split for review; no fitting or test inspection.
+men,K2,K League 2,2023,complete in Task 28 availability ledger,out_of_sample,2023-03-01,2023-11-26,234,4,Role assignment is a draft split for review; no fitting or test inspection.
+men,K2,K League 2,2024,complete in Task 28 availability ledger,out_of_sample,2024-03-01,2024-11-09,234,5,Role assignment is a draft split for review; no fitting or test inspection.
+men,K2,K League 2,2025,complete in Task 28 availability ledger,out_of_sample,2025-02-22,2025-11-23,273,6,Role assignment is a draft split for review; no fitting or test inspection.
+men,SAU,Saudi Pro League,2020/21,complete in Task 28 availability ledger,warmup,2020-10-17,2021-05-30,240,1,Role assignment is a draft split for review; no fitting or test inspection.
+men,SAU,Saudi Pro League,2021/22,complete in Task 28 availability ledger,validation,2021-08-11,2022-06-27,240,2,Role assignment is a draft split for review; no fitting or test inspection.
+men,SAU,Saudi Pro League,2022/23,complete in Task 28 availability ledger,out_of_sample,2022-08-25,2023-05-31,240,3,Role assignment is a draft split for review; no fitting or test inspection.
+men,SAU,Saudi Pro League,2023/24,complete in Task 28 availability ledger,out_of_sample,2023-08-11,2024-05-27,306,4,Role assignment is a draft split for review; no fitting or test inspection.
+men,SAU,Saudi Pro League,2024/25,complete in Task 28 availability ledger,out_of_sample,2024-08-22,2025-05-26,305,5,Role assignment is a draft split for review; no fitting or test inspection.
+men,SAU,Saudi Pro League,2025/26,complete in Task 28 availability ledger,out_of_sample,2025-08-28,2026-05-21,306,6,Role assignment is a draft split for review; no fitting or test inspection.
+men,QAT,Stars League,2020/21,complete in Task 28 availability ledger,warmup,2020-09-03,2021-04-10,132,1,Role assignment is a draft split for review; no fitting or test inspection.
+men,QAT,Stars League,2021/22,complete in Task 28 availability ledger,validation,2021-09-11,2022-03-11,132,2,Role assignment is a draft split for review; no fitting or test inspection.
+men,QAT,Stars League,2022/23,complete in Task 28 availability ledger,out_of_sample,2022-08-01,2023-05-09,132,3,Role assignment is a draft split for review; no fitting or test inspection.
+men,QAT,Stars League,2023/24,complete in Task 28 availability ledger,out_of_sample,2023-08-16,2024-04-28,132,4,Role assignment is a draft split for review; no fitting or test inspection.
+men,QAT,Stars League,2024/25,complete in Task 28 availability ledger,out_of_sample,2024-08-09,2025-04-18,132,5,Role assignment is a draft split for review; no fitting or test inspection.
+men,QAT,Stars League,2025/26,complete in Task 28 availability ledger,out_of_sample,2025-08-14,2026-04-27,132,6,Role assignment is a draft split for review; no fitting or test inspection.
+men,UAE,Pro League,2020/21,complete in Task 28 availability ledger,warmup,2020-10-16,2021-05-15,181,1,Role assignment is a draft split for review; no fitting or test inspection.
+men,UAE,Pro League,2021/22,complete in Task 28 availability ledger,validation,2021-08-19,2022-05-26,181,2,Role assignment is a draft split for review; no fitting or test inspection.
+men,UAE,Pro League,2022/23,complete in Task 28 availability ledger,out_of_sample,2022-09-02,2023-05-13,181,3,Role assignment is a draft split for review; no fitting or test inspection.
+men,UAE,Pro League,2023/24,complete in Task 28 availability ledger,out_of_sample,2023-08-18,2024-06-07,181,4,Role assignment is a draft split for review; no fitting or test inspection.
+men,UAE,Pro League,2024/25,complete in Task 28 availability ledger,out_of_sample,2024-08-23,2025-05-25,182,5,Role assignment is a draft split for review; no fitting or test inspection.
+men,UAE,Pro League,2025/26,complete in Task 28 availability ledger,out_of_sample,2025-08-16,2026-05-16,182,6,Role assignment is a draft split for review; no fitting or test inspection.
+men,THA,Thai League 1,2020/21,complete in Task 28 availability ledger,warmup,2020-02-14,2021-03-28,239,1,Role assignment is a draft split for review; no fitting or test inspection.
+men,THA,Thai League 1,2021/22,complete in Task 28 availability ledger,validation,2021-09-03,2022-05-04,240,2,Role assignment is a draft split for review; no fitting or test inspection.
+men,THA,Thai League 1,2022/23,complete in Task 28 availability ledger,out_of_sample,2022-08-12,2023-05-12,240,3,Role assignment is a draft split for review; no fitting or test inspection.
+men,THA,Thai League 1,2023/24,complete in Task 28 availability ledger,out_of_sample,2023-08-11,2024-05-26,240,4,Role assignment is a draft split for review; no fitting or test inspection.
+men,THA,Thai League 1,2024/25,complete in Task 28 availability ledger,out_of_sample,2024-08-09,2025-04-30,240,5,Role assignment is a draft split for review; no fitting or test inspection.
+men,THA,Thai League 1,2025/26,complete in Task 28 availability ledger,out_of_sample,2025-08-15,2026-05-10,240,6,Role assignment is a draft split for review; no fitting or test inspection.
+men,IND,Indian Super League,2020/21,complete in Task 28 availability ledger,warmup,2020-11-20,2021-02-28,110,1,Role assignment is a draft split for review; no fitting or test inspection.
+men,IND,Indian Super League,2021/22,complete in Task 28 availability ledger,validation,2021-11-19,2022-03-07,110,2,Role assignment is a draft split for review; no fitting or test inspection.
+men,IND,Indian Super League,2022/23,complete in Task 28 availability ledger,out_of_sample,2022-10-07,2023-02-26,110,3,Role assignment is a draft split for review; no fitting or test inspection.
+men,IND,Indian Super League,2023/24,complete in Task 28 availability ledger,out_of_sample,2023-09-21,2024-04-15,131,4,Role assignment is a draft split for review; no fitting or test inspection.
+men,IND,Indian Super League,2024/25,complete in Task 28 availability ledger,out_of_sample,2024-09-13,2025-03-12,156,5,Role assignment is a draft split for review; no fitting or test inspection.
+men,IND,Indian Super League,2025/26,complete in Task 28 availability ledger,out_of_sample,2026-02-14,2026-05-21,91,6,Role assignment is a draft split for review; no fitting or test inspection.
+men,MAR,Botola Pro,2019/20,complete in Task 28 availability ledger,warmup,2019-09-14,2020-10-11,240,1,Role assignment is a draft split for review; no fitting or test inspection.
+men,MAR,Botola Pro,2020/21,complete in Task 28 availability ledger,validation,2020-12-04,2021-07-28,240,2,Role assignment is a draft split for review; no fitting or test inspection.
+men,MAR,Botola Pro,2021/22,complete in Task 28 availability ledger,out_of_sample,2021-09-10,2022-07-05,240,3,Role assignment is a draft split for review; no fitting or test inspection.
+men,MAR,Botola Pro,2022/23,complete in Task 28 availability ledger,out_of_sample,2022-09-01,2023-06-23,240,4,Role assignment is a draft split for review; no fitting or test inspection.
+men,MAR,Botola Pro,2023/24,complete in Task 28 availability ledger,out_of_sample,2023-08-25,2024-06-14,240,5,Role assignment is a draft split for review; no fitting or test inspection.
+men,MAR,Botola Pro,2024/25,complete in Task 28 availability ledger,out_of_sample,2024-08-30,2025-05-12,240,6,Role assignment is a draft split for review; no fitting or test inspection.
+men,ALG,Ligue Professionnelle 1,2020/21,complete in Task 28 availability ledger,warmup,2020-11-27,2021-08-28,377,1,Role assignment is a draft split for review; no fitting or test inspection.
+men,ALG,Ligue Professionnelle 1,2021/22,complete in Task 28 availability ledger,validation,2021-10-22,2022-06-17,306,2,Role assignment is a draft split for review; no fitting or test inspection.
+men,ALG,Ligue Professionnelle 1,2022/23,complete in Task 28 availability ledger,out_of_sample,2022-08-26,2023-07-15,240,3,Role assignment is a draft split for review; no fitting or test inspection.
+men,ALG,Ligue Professionnelle 1,2023/24,complete in Task 28 availability ledger,out_of_sample,2023-09-15,2024-06-14,239,4,Role assignment is a draft split for review; no fitting or test inspection.
+men,ALG,Ligue Professionnelle 1,2024/25,complete in Task 28 availability ledger,out_of_sample,2024-09-19,2025-06-21,240,5,Role assignment is a draft split for review; no fitting or test inspection.
+men,ALG,Ligue Professionnelle 1,2025/26,complete in Task 28 availability ledger,out_of_sample,2025-08-21,2026-06-06,240,6,Role assignment is a draft split for review; no fitting or test inspection.
+men,AUS,A-League Men,2020/21,complete in Task 28 availability ledger,warmup,2020-12-28,2021-06-10,156,1,Role assignment is a draft split for review; no fitting or test inspection.
+men,AUS,A-League Men,2021/22,complete in Task 28 availability ledger,validation,2021-11-19,2022-05-10,154,2,Role assignment is a draft split for review; no fitting or test inspection.
+men,AUS,A-League Men,2022/23,complete in Task 28 availability ledger,out_of_sample,2022-10-07,2023-04-29,156,3,Role assignment is a draft split for review; no fitting or test inspection.
+men,AUS,A-League Men,2023/24,complete in Task 28 availability ledger,out_of_sample,2023-10-20,2024-05-01,162,4,Role assignment is a draft split for review; no fitting or test inspection.
+men,AUS,A-League Men,2024/25,complete in Task 28 availability ledger,out_of_sample,2024-10-18,2025-05-04,169,5,Role assignment is a draft split for review; no fitting or test inspection.
+men,AUS,A-League Men,2025/26,complete in Task 28 availability ledger,out_of_sample,2025-10-17,2026-04-26,156,6,Role assignment is a draft split for review; no fitting or test inspection.
+women,AUSW,Australia — A-League Women,2019,complete in Task 28 availability ledger,warmup,2018-10-25,2019-02-05,54,1,Role assignment is a draft split for review; no fitting or test inspection.
+women,AUSW,Australia — A-League Women,2020,complete in Task 28 availability ledger,validation,2019-11-14,2020-03-01,54,2,Role assignment is a draft split for review; no fitting or test inspection.
+women,AUSW,Australia — A-League Women,2021,complete in Task 28 availability ledger,out_of_sample,2020-12-29,2021-03-31,54,3,Role assignment is a draft split for review; no fitting or test inspection.
+women,AUSW,Australia — A-League Women,2022,complete in Task 28 availability ledger,out_of_sample,2021-12-03,2022-03-10,70,4,Role assignment is a draft split for review; no fitting or test inspection.
+women,BRAW,Brazil — Brasileirão Feminino A1,2019,complete in Task 28 availability ledger,warmup,2019-03-16,2019-08-04,120,1,Role assignment is a draft split for review; no fitting or test inspection.
+women,BRAW,Brazil — Brasileirão Feminino A1,2020,complete in Task 28 availability ledger,validation,2020-02-08,2020-10-14,120,2,Role assignment is a draft split for review; no fitting or test inspection.
+women,BRAW,Brazil — Brasileirão Feminino A1,2021,complete in Task 28 availability ledger,out_of_sample,2021-04-17,2021-06-24,120,3,Role assignment is a draft split for review; no fitting or test inspection.
+women,BRAW,Brazil — Brasileirão Feminino A1,2022,complete in Task 28 availability ledger,out_of_sample,2022-03-04,2022-08-07,120,4,Role assignment is a draft split for review; no fitting or test inspection.
+women,WSL,England — WSL,2020/21,incomplete/unverified in Task 28 availability ledger,not a fold; flagged historical rows only,2020-09-05,2021-05-09,131,,Role assignment is a draft split for review; no fitting or test inspection.
+women,WSL,England — WSL,2021/22,complete in Task 28 availability ledger,warmup,2021-09-03,2022-05-08,132,1,Role assignment is a draft split for review; no fitting or test inspection.
+women,WSL,England — WSL,2022/23,complete in Task 28 availability ledger,validation,2022-09-16,2023-05-27,132,2,Role assignment is a draft split for review; no fitting or test inspection.
+women,WSL,England — WSL,2023/24,complete in Task 28 availability ledger,out_of_sample,2023-10-01,2024-05-18,132,3,Role assignment is a draft split for review; no fitting or test inspection.
+women,WSL,England — WSL,2024/25,complete in Task 28 availability ledger,out_of_sample,2024-09-20,2025-05-10,132,4,Role assignment is a draft split for review; no fitting or test inspection.
+women,GERW,Germany — Frauen-Bundesliga,2017,complete in Task 28 availability ledger,warmup,2016-09-03,2017-05-21,132,1,Role assignment is a draft split for review; no fitting or test inspection.
+women,GERW,Germany — Frauen-Bundesliga,2018,complete in Task 28 availability ledger,validation,2017-09-02,2018-06-03,132,2,Role assignment is a draft split for review; no fitting or test inspection.
+women,GERW,Germany — Frauen-Bundesliga,2019,complete in Task 28 availability ledger,out_of_sample,2018-09-15,2019-05-12,132,3,Role assignment is a draft split for review; no fitting or test inspection.
+women,GERW,Germany — Frauen-Bundesliga,2020,complete in Task 28 availability ledger,out_of_sample,2019-08-16,2020-06-28,132,4,Role assignment is a draft split for review; no fitting or test inspection.
+women,GERW,Germany — Frauen-Bundesliga,2021,complete in Task 28 availability ledger,out_of_sample,2020-09-04,2021-06-06,132,5,Role assignment is a draft split for review; no fitting or test inspection.
+women,GERW,Germany — Frauen-Bundesliga,2022,complete in Task 28 availability ledger,out_of_sample,2021-08-27,2022-05-15,132,6,Role assignment is a draft split for review; no fitting or test inspection.
+women,NORW,Norway — Toppserien,2017,complete in Task 28 availability ledger,warmup,2017-04-17,2017-11-04,132,1,Role assignment is a draft split for review; no fitting or test inspection.
+women,NORW,Norway — Toppserien,2018,complete in Task 28 availability ledger,validation,2018-03-24,2018-11-04,132,2,Role assignment is a draft split for review; no fitting or test inspection.
+women,NORW,Norway — Toppserien,2019,complete in Task 28 availability ledger,out_of_sample,2019-03-23,2019-11-16,132,3,Role assignment is a draft split for review; no fitting or test inspection.
+women,NORW,Norway — Toppserien,2020,complete in Task 28 availability ledger,out_of_sample,2020-07-03,2020-12-06,90,4,Role assignment is a draft split for review; no fitting or test inspection.
+women,NORW,Norway — Toppserien,2021,complete in Task 28 availability ledger,out_of_sample,2021-05-22,2021-11-13,90,5,Role assignment is a draft split for review; no fitting or test inspection.
+women,NORW,Norway — Toppserien,2022,complete in Task 28 availability ledger,out_of_sample,2022-03-20,2022-08-28,90,6,Role assignment is a draft split for review; no fitting or test inspection.
+women,ESP,Spain — Liga F,2020/21,complete in Task 28 availability ledger,warmup,2020-10-03,2021-06-27,306,1,Role assignment is a draft split for review; no fitting or test inspection.
+women,ESP,Spain — Liga F,2021/22,complete in Task 28 availability ledger,validation,2021-09-04,2022-05-15,240,2,Role assignment is a draft split for review; no fitting or test inspection.
+women,ESP,Spain — Liga F,2022/23,complete in Task 28 availability ledger,out_of_sample,2022-09-17,2023-05-21,240,3,Role assignment is a draft split for review; no fitting or test inspection.
+women,ESP,Spain — Liga F,2023/24,complete in Task 28 availability ledger,out_of_sample,2023-09-15,2024-06-16,240,4,Role assignment is a draft split for review; no fitting or test inspection.
+women,ESP,Spain — Liga F,2024/25,complete in Task 28 availability ledger,out_of_sample,2024-09-06,2025-05-18,240,5,Role assignment is a draft split for review; no fitting or test inspection.
+women,ESP,Spain — Liga F,2025/26,complete in Task 28 availability ledger,out_of_sample,2025-08-30,2026-05-31,240,6,Role assignment is a draft split for review; no fitting or test inspection.
+women,SWE,Sweden — Damallsvenskan,2020,complete in Task 28 availability ledger,warmup,2020-06-27,2020-11-15,132,1,Role assignment is a draft split for review; no fitting or test inspection.
+women,SWE,Sweden — Damallsvenskan,2021,complete in Task 28 availability ledger,validation,2021-04-17,2021-11-06,132,2,Role assignment is a draft split for review; no fitting or test inspection.
+women,SWE,Sweden — Damallsvenskan,2022,complete in Task 28 availability ledger,out_of_sample,2022-03-26,2022-11-05,182,3,Role assignment is a draft split for review; no fitting or test inspection.
+women,SWE,Sweden — Damallsvenskan,2023,complete in Task 28 availability ledger,out_of_sample,2023-03-24,2023-11-11,182,4,Role assignment is a draft split for review; no fitting or test inspection.
+women,SWE,Sweden — Damallsvenskan,2024,complete in Task 28 availability ledger,out_of_sample,2024-04-13,2024-11-09,182,5,Role assignment is a draft split for review; no fitting or test inspection.
+women,SWE,Sweden — Damallsvenskan,2025,complete in Task 28 availability ledger,out_of_sample,2025-03-22,2025-11-16,182,6,Role assignment is a draft split for review; no fitting or test inspection.
+women,NWSL,USA — NWSL,2021,complete in Task 28 availability ledger,warmup,2021-05-15,2021-10-31,120,1,Role assignment is a draft split for review; no fitting or test inspection.
+women,NWSL,USA — NWSL,2022,complete in Task 28 availability ledger,validation,2022-04-29,2022-10-02,132,2,Role assignment is a draft split for review; no fitting or test inspection.
+women,NWSL,USA — NWSL,2023,complete in Task 28 availability ledger,out_of_sample,2023-03-25,2023-10-15,132,3,Role assignment is a draft split for review; no fitting or test inspection.
+women,NWSL,USA — NWSL,2024,complete in Task 28 availability ledger,out_of_sample,2024-03-16,2024-11-03,182,4,Role assignment is a draft split for review; no fitting or test inspection.
