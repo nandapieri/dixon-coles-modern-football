@@ -1,0 +1,7 @@
+gender,stage,prediction_configuration_rows,positive_support_fit_requests,unique_mathematical_fit_fingerprints,cache_reuse_opportunities,note,candidate_fixture_denominator,expected_forecast_output_rows_20_configs
+men,initial_validation,60780,60766,51811,8955,Pre-fit fingerprint count; no convergence or runtime measured.,9320,186400
+men,out_of_sample,242180,242122,237293,4829,Pre-fit fingerprint count; no convergence or runtime measured.,36864,737280
+men,all_unique,302960,302888,289104,13784,"OOS folds=120; rolling reselection events=450; reselection uses stored candidate predictions, zero added model fits if cache is complete.",46184,923680
+women,initial_validation,8120,8107,6829,1278,Pre-fit fingerprint count; no convergence or runtime measured.,1074,21480
+women,out_of_sample,26700,26669,25704,965,Pre-fit fingerprint count; no convergence or runtime measured.,3560,71200
+women,all_unique,34820,34776,32533,2243,"OOS folds=24; rolling reselection events=80; reselection uses stored candidate predictions, zero added model fits if cache is complete.",4634,92680
