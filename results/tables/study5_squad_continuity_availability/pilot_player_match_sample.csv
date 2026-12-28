@@ -1,0 +1,40 @@
+match_id,competition,season,match_date,team_id,team_name,player_id,player_name,listed_in_lineup,appeared,started,minutes_played
+3881512,NWSL,2023,2023-04-30,763,NJ/NY Gotham FC,4941,Taylor Smith,True,True,True,64.07
+3881512,NWSL,2023,2023-04-30,763,NJ/NY Gotham FC,4974,Mandy Freeman,True,False,False,0.0
+3881512,NWSL,2023,2023-04-30,763,NJ/NY Gotham FC,5001,Allie Long,True,True,True,93.13
+3881512,NWSL,2023,2023-04-30,763,NJ/NY Gotham FC,5021,Kelley Maureen O'Hara,True,True,False,29.68
+3881512,NWSL,2023,2023-04-30,763,NJ/NY Gotham FC,5031,Abby Smith,True,True,True,93.13
+3881512,NWSL,2023,2023-04-30,763,NJ/NY Gotham FC,5055,Lynn Williams Biyendolo,True,True,True,93.13
+3881512,NWSL,2023,2023-04-30,763,NJ/NY Gotham FC,5068,Kristen Edmonds,True,True,True,93.13
+3881512,NWSL,2023,2023-04-30,763,NJ/NY Gotham FC,5089,Ali Krieger,True,True,True,93.13
+3881512,NWSL,2023,2023-04-30,763,NJ/NY Gotham FC,5091,McCall Zerboni,True,True,True,85.57
+3881512,NWSL,2023,2023-04-30,763,NJ/NY Gotham FC,5094,Ifeoma Onumonu,True,True,False,29.07
+3881512,NWSL,2023,2023-04-30,763,NJ/NY Gotham FC,31936,Kristie Mewis,True,True,True,93.13
+3881512,NWSL,2023,2023-04-30,763,NJ/NY Gotham FC,41953,Amanda Kathleen McGlynn,True,False,False,0.0
+3881512,NWSL,2023,2023-04-30,763,NJ/NY Gotham FC,62960,Ellie Charlotte Jean,True,True,True,63.47
+3881512,NWSL,2023,2023-04-30,763,NJ/NY Gotham FC,80693,Svava Rós Guðmundsdóttir,True,True,False,18.23
+3881512,NWSL,2023,2023-04-30,763,NJ/NY Gotham FC,107494,Nealy Martin,True,False,False,0.0
+3881512,NWSL,2023,2023-04-30,763,NJ/NY Gotham FC,123476,Yazmeen Ryan,True,True,True,74.9
+3881512,NWSL,2023,2023-04-30,763,NJ/NY Gotham FC,130020,Delanie Sheehan,True,False,False,0.0
+3881512,NWSL,2023,2023-04-30,763,NJ/NY Gotham FC,328259,Bruna Santos Nhaia,True,True,True,63.45
+3881512,NWSL,2023,2023-04-30,763,NJ/NY Gotham FC,389494,Sinead Farrelly,True,True,False,7.57
+3881512,NWSL,2023,2023-04-30,763,NJ/NY Gotham FC,389497,Jenna Nighswonger,True,True,False,29.67
+3881512,NWSL,2023,2023-04-30,5106,KC Current,4976,Lo’eau LaBonta,True,True,True,93.13
+3881512,NWSL,2023,2023-04-30,5106,KC Current,5044,Débora Cristiane de Oliveira,True,True,True,92.58
+3881512,NWSL,2023,2023-04-30,5106,KC Current,6812,Vanessa DiBernardo,True,True,True,93.13
+3881512,NWSL,2023,2023-04-30,5106,KC Current,6819,Adrianna Nichole Franch,True,False,False,0.0
+3881512,NWSL,2023,2023-04-30,5106,KC Current,10665,Mimmi Wahlström,True,True,True,45.0
+3881512,NWSL,2023,2023-04-30,5106,KC Current,31934,Cecelia Kizer,True,True,True,76.42
+3881512,NWSL,2023,2023-04-30,5106,KC Current,42201,Kate Del Fava,True,True,True,93.13
+3881512,NWSL,2023,2023-04-30,5106,KC Current,42245,Hailie Mace,True,True,True,93.13
+3881512,NWSL,2023,2023-04-30,5106,KC Current,42248,Addisyn Merrick,True,True,True,92.53
+3881512,NWSL,2023,2023-04-30,5106,KC Current,42259,Carissa Miller,True,True,True,93.13
+3881512,NWSL,2023,2023-04-30,5106,KC Current,218509,Jenna Winebrenner,True,False,False,0.0
+3881512,NWSL,2023,2023-04-30,5106,KC Current,218510,Chardonnay Curran,True,True,False,0.55
+3881512,NWSL,2023,2023-04-30,5106,KC Current,218511,Isabel Denise Rodriguez,True,True,False,16.72
+3881512,NWSL,2023,2023-04-30,5106,KC Current,270224,Michelle Ivory Cooper,True,True,False,48.13
+3881512,NWSL,2023,2023-04-30,5106,KC Current,389302,Gabrielle Robinson,True,True,True,93.13
+3881512,NWSL,2023,2023-04-30,5106,KC Current,389303,Jordan Silkowitz,True,False,False,0.0
+3881512,NWSL,2023,2023-04-30,5106,KC Current,389304,Ryan Childers,True,False,False,0.0
+3881512,NWSL,2023,2023-04-30,5106,KC Current,389305,Alexa Christine Spaanstra,True,False,False,0.0
+3881512,NWSL,2023,2023-04-30,5106,KC Current,392243,Croix Soto,True,True,True,93.13
