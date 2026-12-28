@@ -1,0 +1,4 @@
+workers,wall_seconds,fit_seconds_sum,aggregate_peak_rss_mb,checkpoint_initial_jobs,checkpoint_resumed_jobs,recovered_without_refit,recovery_verified,unique_model_fit_jobs,unique_tasks_including_empty_support
+1,17.78101170808077,4.726528869,0,101,202,101,True,298,303
+2,3.764879541937262,4.842416667,0,0,0,0,True,298,303
+4,2.680258500156924,5.527715718,0,0,0,0,True,298,303
