@@ -2,14 +2,14 @@
   "artifact_count": 27,
   "artifacts": [
     {
-      "bytes": 9052,
+      "bytes": 9570,
       "path": "docs/study5_historical_window_evaluation_v1.0.0.md",
-      "sha256": "1b9f09c98ad0568efed6f19bd46895fb016212d8b6aac6c08174f36d7f9644eb"
+      "sha256": "22ec561c84042f056fb15242784faa7e45de3f990fd77dd9569096634befa744"
     },
     {
-      "bytes": 4346,
+      "bytes": 4489,
       "path": "notebooks/24_study5_historical_window_evaluation.ipynb",
-      "sha256": "72b6c9e5ead3cab482185a435348a84b09b040451ce1fec3e8c710bdc1e53119"
+      "sha256": "c24aa45d77b5d20d6a58ea800a5b274cb9a09dd9a751379181f577ca9fdafd24"
     },
     {
       "bytes": 47208,
@@ -127,9 +127,9 @@
       "sha256": "c7d1b7bf633903142a5fc3f2cf80a2b324e79a6cddb72f7539dcda279eb4d3b6"
     },
     {
-      "bytes": 19189,
+      "bytes": 19869,
       "path": "scripts/study5_finalize_historical_window_evaluation_v1_0_0.py",
-      "sha256": "7832eb2b46b749d13f958eacefa675db40ac59e0bc58d2326fc338c167935a4c"
+      "sha256": "3a2b8ebe3c38fb8bdedb3b4ad86120664f23a0084e329b871f1b439f486434fc"
     },
     {
       "bytes": 51433,
@@ -143,7 +143,7 @@
   },
   "execution_model_spec_fingerprint": "8f5e4a4a6a75c6320f445b2609876f505bf9de565bb63e5750ce35de66bf0842",
   "hash_algorithm": "SHA-256",
-  "manifest_generated_utc": "2026-12-28T22:21:53Z",
+  "manifest_generated_utc": "2026-12-28T22:27:41Z",
   "protocol_version": "1.0.0",
   "source_manifests": [
     {

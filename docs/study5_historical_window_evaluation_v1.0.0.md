@@ -52,11 +52,11 @@ The common sample is the successful fixture intersection across all seven window
 | Women | 36 months | 1767 | 8 | 0.913729 | 0.189826 | 0.932387 | 0.195551 |
 | Women | Expanding | 1767 | 8 | 0.919492 | 0.191627 | 0.937417 | 0.196555 |
 
-The seven-window common sample contains **31,209 men’s fixtures across 30 competitions** and **1,767 women’s fixtures across 8 competitions**. Pairwise intersections are calculated independently for each of the 21 contrasts.
+The seven-window common sample contains **31,209 men’s fixtures across 30 competitions** and **1,767 women’s fixtures across 8 competitions**. For women, the equal-competition Log Loss minimum is 24 months (0.930549); the match-weighted minimum is 12 months (0.899125). These minima differ because the aggregations weight competitions and fixtures differently. Pairwise intersections are calculated independently for each of the 21 contrasts.
 
 ## Fixed windows versus uniform expanding
 
-The signed contrast is reference loss minus candidate loss; positive values favor expanding history. Pairwise comparisons use their own common successful fixtures.
+All contrast tables use **reference/baseline loss minus candidate loss; positive values favor the named candidate**. Here each fixed window is the reference and uniform expanding is the candidate, so positive values favor expanding history. Pairwise comparisons use their own common successful fixtures.
 
 | Gender | Fixed window | Common fixtures | Competitions | LL match-weighted | LL equal-comp | RPS match-weighted | RPS equal-comp |
 |---|---|---|---|---|---|---|---|
@@ -76,6 +76,8 @@ The signed contrast is reference loss minus candidate loss; positive values favo
 All 21 pairwise window contrasts and six fixed-window-versus-expanding contrasts are retained in the pairwise CSVs, including competition-level results. Season-level successful-sample and seven-window common-sample results are in `oos_season_level_performance.csv`.
 
 ## Fixed validation-selected window versus expanding
+
+For this contrast, uniform expanding is the reference/baseline and the validation-selected window is the candidate; positive values favor the selected window.
 
 | Gender | Eligible competitions | Paired OOS fixtures | LL expanding − selected (equal-comp) | RPS expanding − selected (equal-comp) | LL expanding − selected (match-weighted) | RPS expanding − selected (match-weighted) |
 |---|---|---|---|---|---|---|
