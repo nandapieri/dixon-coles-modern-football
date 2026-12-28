@@ -1,0 +1,3 @@
+gender,eligible_competitions,common_fixtures,log_loss_expanding_minus_selected_equal_competition,rps_expanding_minus_selected_equal_competition,log_loss_expanding_minus_selected_match_weighted,rps_expanding_minus_selected_match_weighted
+men,23,30561,-0.003991544224281773,-0.000566628901002784,-0.004367937278982327,-0.0005397830985781984
+women,1,891,0.014937705290873285,0.005110496816898797,0.014937705290873285,0.005110496816898797

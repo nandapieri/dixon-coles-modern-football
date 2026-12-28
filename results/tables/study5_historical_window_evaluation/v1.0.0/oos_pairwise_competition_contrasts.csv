@@ -1,0 +1,799 @@
+gender,reference_configuration,candidate_configuration,competition_code,competition,fixtures,log_loss_reference_minus_candidate,rps_reference_minus_candidate,is_fixed_vs_expanding
+men,uniform_3_months,uniform_6_months,ALG,Ligue Professionnelle 1,818,0.064144489249795,0.011553814622077257,False
+men,uniform_3_months,uniform_6_months,AUS,A-League Men,513,0.008608353117442936,0.0025165435069874394,False
+men,uniform_3_months,uniform_6_months,BRA,Série A,1377,0.03873869763006635,0.007624920512025876,False
+men,uniform_3_months,uniform_6_months,BRB,Série B,1377,0.00974099396443805,0.0010694315540356082,False
+men,uniform_3_months,uniform_6_months,CHL,Primera División,831,0.0762355518950951,0.01432776167660356,False
+men,uniform_3_months,uniform_6_months,CHN,Super League,789,0.017256974572970176,0.0029028941879463924,False
+men,uniform_3_months,uniform_6_months,D1,Bundesliga,1005,0.05937598943934818,0.011926747009044733,False
+men,uniform_3_months,uniform_6_months,D2,2. Bundesliga,1134,0.09794247701223346,0.019866965333105734,False
+men,uniform_3_months,uniform_6_months,E0,Premier League,1345,0.056776629744492796,0.010243378396212604,False
+men,uniform_3_months,uniform_6_months,E2,League One,2076,0.04969527394820241,0.009350304199567476,False
+men,uniform_3_months,uniform_6_months,ECU,Serie A,885,0.0705149490346301,0.011318845137774937,False
+men,uniform_3_months,uniform_6_months,F1,Ligue 1,1109,0.03843122071040902,0.00895329162541715,False
+men,uniform_3_months,uniform_6_months,I1,Serie A,1365,0.05080035652155552,0.01157739697888234,False
+men,uniform_3_months,uniform_6_months,I2,Serie B,1351,0.026817273314244914,0.005283086950014749,False
+men,uniform_3_months,uniform_6_months,IND,Indian Super League,340,0.03773052166334525,0.009014829450804996,False
+men,uniform_3_months,uniform_6_months,J2,J2 League,1547,0.03504613062605532,0.005863230792299565,False
+men,uniform_3_months,uniform_6_months,JPN,J1 League,1288,0.05494239373412373,0.011029808560025688,False
+men,uniform_3_months,uniform_6_months,K1,K League 1,820,0.04640126228848914,0.010123491571727733,False
+men,uniform_3_months,uniform_6_months,K2,K League 2,883,0.10318333877538757,0.011553342563188419,False
+men,uniform_3_months,uniform_6_months,MAR,Botola Pro,866,0.07059950287326126,0.011348879799126054,False
+men,uniform_3_months,uniform_6_months,MEX,Liga MX,1133,0.06405654004596903,0.01470189118598196,False
+men,uniform_3_months,uniform_6_months,N1,Eredivisie,959,0.07112544479895132,0.013298462220491263,False
+men,uniform_3_months,uniform_6_months,P1,Primeira Liga,1093,0.06287257463834495,0.014073216375773785,False
+men,uniform_3_months,uniform_6_months,QAT,Stars League,309,0.07102582968471874,0.008236904494920783,False
+men,uniform_3_months,uniform_6_months,SAU,Saudi Pro League,1057,0.061114477958003996,0.010752573810831752,False
+men,uniform_3_months,uniform_6_months,SP1,La Liga,1375,0.059550260458045456,0.013124592229485902,False
+men,uniform_3_months,uniform_6_months,SP2,Segunda División,1778,0.051641735917662135,0.010301666987483391,False
+men,uniform_3_months,uniform_6_months,THA,Thai League 1,793,0.03922310513397438,0.007179453721709933,False
+men,uniform_3_months,uniform_6_months,UAE,Pro League,527,0.059928683151022115,0.009042819303500553,False
+men,uniform_3_months,uniform_6_months,USA,MLS,1724,0.0441448952825797,0.00826272370847369,False
+men,uniform_3_months,uniform_12_months,ALG,Ligue Professionnelle 1,825,0.08154127208626465,0.014049548038103946,False
+men,uniform_3_months,uniform_12_months,AUS,A-League Men,515,0.057023409648704976,0.01012391823041857,False
+men,uniform_3_months,uniform_12_months,BRA,Série A,1378,0.05330115623043464,0.009766162118387094,False
+men,uniform_3_months,uniform_12_months,BRB,Série B,1381,0.03560415265050875,0.005870248031042148,False
+men,uniform_3_months,uniform_12_months,CHL,Primera División,834,0.08679495659700061,0.017181794304486454,False
+men,uniform_3_months,uniform_12_months,CHN,Super League,800,0.039936838645661034,0.00922652373542573,False
+men,uniform_3_months,uniform_12_months,D1,Bundesliga,1000,0.07923100987346049,0.0153677141301065,False
+men,uniform_3_months,uniform_12_months,D2,2. Bundesliga,1135,0.11595800210547076,0.024393435074668637,False
+men,uniform_3_months,uniform_12_months,E0,Premier League,1343,0.0684608376877329,0.013580095797149676,False
+men,uniform_3_months,uniform_12_months,E2,League One,2076,0.0637542433584846,0.012817616767561523,False
+men,uniform_3_months,uniform_12_months,ECU,Serie A,886,0.09824156136193793,0.01706527469548708,False
+men,uniform_3_months,uniform_12_months,F1,Ligue 1,1113,0.05260313222740208,0.011081793627718594,False
+men,uniform_3_months,uniform_12_months,I1,Serie A,1371,0.05856534880257006,0.01353963568722019,False
+men,uniform_3_months,uniform_12_months,I2,Serie B,1357,0.03567313715855925,0.007023100392548691,False
+men,uniform_3_months,uniform_12_months,IND,Indian Super League,332,0.04780232536146404,0.008384894414291745,False
+men,uniform_3_months,uniform_12_months,J2,J2 League,1548,0.05232391760021753,0.009188833305614626,False
+men,uniform_3_months,uniform_12_months,JPN,J1 League,1288,0.08849874379969735,0.019699771236057137,False
+men,uniform_3_months,uniform_12_months,K1,K League 1,818,0.056866657494970614,0.012571042806604505,False
+men,uniform_3_months,uniform_12_months,K2,K League 2,859,0.1438020359653237,0.016749957783303928,False
+men,uniform_3_months,uniform_12_months,MAR,Botola Pro,867,0.08871807463713567,0.015202775650229544,False
+men,uniform_3_months,uniform_12_months,MEX,Liga MX,1134,0.07753220634411338,0.017660553847049267,False
+men,uniform_3_months,uniform_12_months,N1,Eredivisie,973,0.07936462221262548,0.013724129118635905,False
+men,uniform_3_months,uniform_12_months,P1,Primeira Liga,1092,0.0751346915065228,0.0183094246518237,False
+men,uniform_3_months,uniform_12_months,QAT,Stars League,303,0.11625074228398145,0.017203595404681426,False
+men,uniform_3_months,uniform_12_months,SAU,Saudi Pro League,1059,0.06988506233625803,0.014259998600255607,False
+men,uniform_3_months,uniform_12_months,SP1,La Liga,1378,0.07539183396955537,0.01731936189607583,False
+men,uniform_3_months,uniform_12_months,SP2,Segunda División,1778,0.06525350298869628,0.013863920363711934,False
+men,uniform_3_months,uniform_12_months,THA,Thai League 1,795,0.06438680866692433,0.011032877669145517,False
+men,uniform_3_months,uniform_12_months,UAE,Pro League,516,0.09093914833951895,0.015757640318468484,False
+men,uniform_3_months,uniform_12_months,USA,MLS,1725,0.0716297608115263,0.01467355591052053,False
+men,uniform_3_months,uniform_18_months,ALG,Ligue Professionnelle 1,822,0.09173784812737656,0.016784699678834298,False
+men,uniform_3_months,uniform_18_months,AUS,A-League Men,512,0.062424563735194415,0.011318574302855336,False
+men,uniform_3_months,uniform_18_months,BRA,Série A,1378,0.06807032010653645,0.01432605552874626,False
+men,uniform_3_months,uniform_18_months,BRB,Série B,1377,0.04075663007971131,0.006521910342032314,False
+men,uniform_3_months,uniform_18_months,CHL,Primera División,830,0.08554411948330937,0.01684072635474036,False
+men,uniform_3_months,uniform_18_months,CHN,Super League,786,0.029184682933941213,0.006808836193530783,False
+men,uniform_3_months,uniform_18_months,D1,Bundesliga,993,0.07625787457417287,0.014192273856172064,False
+men,uniform_3_months,uniform_18_months,D2,2. Bundesliga,1141,0.12367580436839716,0.02647451146643658,False
+men,uniform_3_months,uniform_18_months,E0,Premier League,1354,0.06523612065464558,0.01242387768940902,False
+men,uniform_3_months,uniform_18_months,E2,League One,2076,0.06295333376053365,0.012207860304762957,False
+men,uniform_3_months,uniform_18_months,ECU,Serie A,884,0.10443793833089338,0.01815029654906021,False
+men,uniform_3_months,uniform_18_months,F1,Ligue 1,1106,0.05407697803088785,0.011875876598790422,False
+men,uniform_3_months,uniform_18_months,I1,Serie A,1371,0.06396502585593182,0.014766455853706438,False
+men,uniform_3_months,uniform_18_months,I2,Serie B,1357,0.03755547687138725,0.00622247828299204,False
+men,uniform_3_months,uniform_18_months,IND,Indian Super League,330,0.05903491181332275,0.01038468200954667,False
+men,uniform_3_months,uniform_18_months,J2,J2 League,1548,0.060882684559234006,0.011274968225675785,False
+men,uniform_3_months,uniform_18_months,JPN,J1 League,1288,0.09424350525933957,0.020317750464642775,False
+men,uniform_3_months,uniform_18_months,K1,K League 1,807,0.06554249772738305,0.015043371059681933,False
+men,uniform_3_months,uniform_18_months,K2,K League 2,840,0.13743457688320873,0.013680867711177479,False
+men,uniform_3_months,uniform_18_months,MAR,Botola Pro,867,0.08993163824654087,0.015293039736642419,False
+men,uniform_3_months,uniform_18_months,MEX,Liga MX,1134,0.08782412663331117,0.020851409589590815,False
+men,uniform_3_months,uniform_18_months,N1,Eredivisie,962,0.08642722778936425,0.015243738717453173,False
+men,uniform_3_months,uniform_18_months,P1,Primeira Liga,1082,0.08141063436366099,0.019547877785884873,False
+men,uniform_3_months,uniform_18_months,QAT,Stars League,266,0.12123879326004315,0.02014084671639614,False
+men,uniform_3_months,uniform_18_months,SAU,Saudi Pro League,1064,0.08143175564159431,0.016858432465275824,False
+men,uniform_3_months,uniform_18_months,SP1,La Liga,1383,0.09215505200847306,0.020542145637622456,False
+men,uniform_3_months,uniform_18_months,SP2,Segunda División,1768,0.06890764551257049,0.01470651760532778,False
+men,uniform_3_months,uniform_18_months,THA,Thai League 1,794,0.0676313038411635,0.012075732704615084,False
+men,uniform_3_months,uniform_18_months,UAE,Pro League,517,0.09676595953053929,0.0170958817823028,False
+men,uniform_3_months,uniform_18_months,USA,MLS,1725,0.06674432062739401,0.01303766762462954,False
+men,uniform_3_months,uniform_24_months,ALG,Ligue Professionnelle 1,825,0.09209872415319834,0.016758995357142526,False
+men,uniform_3_months,uniform_24_months,AUS,A-League Men,506,0.0628313240154723,0.012396096293084195,False
+men,uniform_3_months,uniform_24_months,BRA,Série A,1378,0.07091585010721224,0.014893624409147427,False
+men,uniform_3_months,uniform_24_months,BRB,Série B,1382,0.042113860355848444,0.006139511291083502,False
+men,uniform_3_months,uniform_24_months,CHL,Primera División,832,0.08362461754242813,0.015955307292604245,False
+men,uniform_3_months,uniform_24_months,CHN,Super League,789,0.030695279472929538,0.006927084450999094,False
+men,uniform_3_months,uniform_24_months,D1,Bundesliga,978,0.08673856670051174,0.01812393155308891,False
+men,uniform_3_months,uniform_24_months,D2,2. Bundesliga,1137,0.12509304765326518,0.026176434802148495,False
+men,uniform_3_months,uniform_24_months,E0,Premier League,1354,0.06476079068373373,0.011959784706430105,False
+men,uniform_3_months,uniform_24_months,E2,League One,2076,0.06624046924101566,0.013213690745159006,False
+men,uniform_3_months,uniform_24_months,ECU,Serie A,888,0.10567297036381117,0.01874401757471483,False
+men,uniform_3_months,uniform_24_months,F1,Ligue 1,1108,0.0570630502492151,0.01246921106193166,False
+men,uniform_3_months,uniform_24_months,I1,Serie A,1362,0.061677248875843686,0.014209160660222113,False
+men,uniform_3_months,uniform_24_months,I2,Serie B,1356,0.03612478316860752,0.005981574606064335,False
+men,uniform_3_months,uniform_24_months,IND,Indian Super League,321,0.06355958027939353,0.009730551089578965,False
+men,uniform_3_months,uniform_24_months,J2,J2 League,1548,0.06381796797024226,0.012106457169007627,False
+men,uniform_3_months,uniform_24_months,JPN,J1 League,1288,0.09625871718014958,0.020664493757268042,False
+men,uniform_3_months,uniform_24_months,K1,K League 1,822,0.06877247239026645,0.016275945295381063,False
+men,uniform_3_months,uniform_24_months,K2,K League 2,800,0.14180343753720767,0.014199065771260105,False
+men,uniform_3_months,uniform_24_months,MAR,Botola Pro,842,0.08630482084961336,0.014842030683599112,False
+men,uniform_3_months,uniform_24_months,MEX,Liga MX,1134,0.08689587727889767,0.020883741106649336,False
+men,uniform_3_months,uniform_24_months,N1,Eredivisie,971,0.08909360540430743,0.01572966622148271,False
+men,uniform_3_months,uniform_24_months,P1,Primeira Liga,1092,0.06789923017091422,0.015756779133396962,False
+men,uniform_3_months,uniform_24_months,QAT,Stars League,291,0.13852190583482224,0.02360844055381056,False
+men,uniform_3_months,uniform_24_months,SAU,Saudi Pro League,1061,0.08938250775684876,0.01865662579648481,False
+men,uniform_3_months,uniform_24_months,SP1,La Liga,1382,0.09565096112887272,0.02126309501902858,False
+men,uniform_3_months,uniform_24_months,SP2,Segunda División,1778,0.07123755060349138,0.014992305289154666,False
+men,uniform_3_months,uniform_24_months,THA,Thai League 1,794,0.07128227275160949,0.012477015602024804,False
+men,uniform_3_months,uniform_24_months,UAE,Pro League,509,0.09467078201029472,0.016908033596126644,False
+men,uniform_3_months,uniform_24_months,USA,MLS,1725,0.0700929872206393,0.013840537607663527,False
+men,uniform_3_months,uniform_36_months,ALG,Ligue Professionnelle 1,825,0.0857164946119818,0.014148304891035047,False
+men,uniform_3_months,uniform_36_months,AUS,A-League Men,505,0.06971054576514742,0.014186900945938444,False
+men,uniform_3_months,uniform_36_months,BRA,Série A,1378,0.07299853726953066,0.015426975441359465,False
+men,uniform_3_months,uniform_36_months,BRB,Série B,1382,0.04834648918557745,0.008020149483755198,False
+men,uniform_3_months,uniform_36_months,CHL,Primera División,833,0.08424479444283185,0.016887839526241885,False
+men,uniform_3_months,uniform_36_months,CHN,Super League,779,0.014986737820512122,0.0025757604319176057,False
+men,uniform_3_months,uniform_36_months,D1,Bundesliga,948,0.09066233674755031,0.01846025223073914,False
+men,uniform_3_months,uniform_36_months,D2,2. Bundesliga,1139,0.13134810267493596,0.026358114416596957,False
+men,uniform_3_months,uniform_36_months,E0,Premier League,1354,0.06226949459858264,0.011148708524793044,False
+men,uniform_3_months,uniform_36_months,E2,League One,2076,0.06866418913195721,0.013456127640280533,False
+men,uniform_3_months,uniform_36_months,ECU,Serie A,883,0.10367937212407678,0.01819994508141409,False
+men,uniform_3_months,uniform_36_months,F1,Ligue 1,1113,0.058580022773791596,0.012950848561677848,False
+men,uniform_3_months,uniform_36_months,I1,Serie A,1341,0.06471637144415013,0.014828526794569964,False
+men,uniform_3_months,uniform_36_months,I2,Serie B,1355,0.039257879306675264,0.007006325143723228,False
+men,uniform_3_months,uniform_36_months,IND,Indian Super League,308,0.02897828975348404,-0.0004261114652815526,False
+men,uniform_3_months,uniform_36_months,J2,J2 League,1548,0.06169585699697789,0.011545118471337924,False
+men,uniform_3_months,uniform_36_months,JPN,J1 League,1288,0.09431498839692046,0.02007870352162933,False
+men,uniform_3_months,uniform_36_months,K1,K League 1,813,0.07353794167694948,0.017204825778090384,False
+men,uniform_3_months,uniform_36_months,K2,K League 2,633,0.17905597381988902,0.018391399855326302,False
+men,uniform_3_months,uniform_36_months,MAR,Botola Pro,866,0.08806150283964675,0.0147558364440569,False
+men,uniform_3_months,uniform_36_months,MEX,Liga MX,1129,0.0793395472915223,0.018396001357152345,False
+men,uniform_3_months,uniform_36_months,N1,Eredivisie,974,0.0861994509822469,0.01548792598452555,False
+men,uniform_3_months,uniform_36_months,P1,Primeira Liga,1092,0.0719880824144339,0.01674609111033003,False
+men,uniform_3_months,uniform_36_months,QAT,Stars League,288,0.11184693861715782,0.022757853898438866,False
+men,uniform_3_months,uniform_36_months,SAU,Saudi Pro League,1061,0.08952796479120594,0.01846321737243631,False
+men,uniform_3_months,uniform_36_months,SP1,La Liga,1378,0.09828518104779146,0.022051835765141938,False
+men,uniform_3_months,uniform_36_months,SP2,Segunda División,1777,0.07027637457471578,0.014519194330655247,False
+men,uniform_3_months,uniform_36_months,THA,Thai League 1,791,0.07426353413984423,0.012961504270512627,False
+men,uniform_3_months,uniform_36_months,UAE,Pro League,532,0.09823724507507782,0.017782940278171174,False
+men,uniform_3_months,uniform_36_months,USA,MLS,1725,0.06763621506255112,0.012326211539226691,False
+men,uniform_3_months,uniform_expanding,ALG,Ligue Professionnelle 1,825,0.08890751835579998,0.015167711945711614,True
+men,uniform_3_months,uniform_expanding,AUS,A-League Men,512,0.07296839415325114,0.014722784233602269,True
+men,uniform_3_months,uniform_expanding,BRA,Série A,1378,0.0751736929616503,0.015843344059728023,True
+men,uniform_3_months,uniform_expanding,BRB,Série B,1382,0.04807628080065445,0.007744802369925634,True
+men,uniform_3_months,uniform_expanding,CHL,Primera División,833,0.07876976402316624,0.015028218640353856,True
+men,uniform_3_months,uniform_expanding,CHN,Super League,782,0.009635702893610827,0.0009151330513369164,True
+men,uniform_3_months,uniform_expanding,D1,Bundesliga,975,0.08825025074087782,0.017793860288551233,True
+men,uniform_3_months,uniform_expanding,D2,2. Bundesliga,1141,0.1341540629651254,0.027412740728951963,True
+men,uniform_3_months,uniform_expanding,E0,Premier League,1350,0.05594558986759185,0.00900135249832804,True
+men,uniform_3_months,uniform_expanding,E2,League One,2076,0.06688765892143929,0.012665355724616155,True
+men,uniform_3_months,uniform_expanding,ECU,Serie A,888,0.10257935323874597,0.01760941684470813,True
+men,uniform_3_months,uniform_expanding,F1,Ligue 1,1114,0.06275815157136996,0.014274989976407089,True
+men,uniform_3_months,uniform_expanding,I1,Serie A,1334,0.06312024641021279,0.01454180576616421,True
+men,uniform_3_months,uniform_expanding,I2,Serie B,1355,0.03727822287900769,0.0061153229950273984,True
+men,uniform_3_months,uniform_expanding,IND,Indian Super League,329,0.045484146917354626,0.003552085603924143,True
+men,uniform_3_months,uniform_expanding,J2,J2 League,1548,0.06290916858573559,0.011821629398468403,True
+men,uniform_3_months,uniform_expanding,JPN,J1 League,1288,0.09180038703074243,0.019304460341533543,True
+men,uniform_3_months,uniform_expanding,K1,K League 1,794,0.06940001668693285,0.015920129343685002,True
+men,uniform_3_months,uniform_expanding,K2,K League 2,631,0.1524822786177946,0.01163153969605691,True
+men,uniform_3_months,uniform_expanding,MAR,Botola Pro,866,0.08053208203693715,0.012391066296511008,True
+men,uniform_3_months,uniform_expanding,MEX,Liga MX,1134,0.07175538303940172,0.015991543476051383,True
+men,uniform_3_months,uniform_expanding,N1,Eredivisie,968,0.09081919433968,0.017164136705874505,True
+men,uniform_3_months,uniform_expanding,P1,Primeira Liga,1096,0.07965832488061712,0.01863599153460465,True
+men,uniform_3_months,uniform_expanding,QAT,Stars League,292,0.12353254835064556,0.021568696721229255,True
+men,uniform_3_months,uniform_expanding,SAU,Saudi Pro League,1064,0.08082557282449156,0.015288690800564726,True
+men,uniform_3_months,uniform_expanding,SP1,La Liga,1358,0.09797996334732073,0.022093758791644505,True
+men,uniform_3_months,uniform_expanding,SP2,Segunda División,1775,0.06896707384668088,0.013693188759271132,True
+men,uniform_3_months,uniform_expanding,THA,Thai League 1,795,0.0676757263918091,0.011329748921799382,True
+men,uniform_3_months,uniform_expanding,UAE,Pro League,510,0.08929492053945395,0.014135068456443705,True
+men,uniform_3_months,uniform_expanding,USA,MLS,1725,0.06374353094291535,0.010887710942004684,True
+men,uniform_6_months,uniform_12_months,ALG,Ligue Professionnelle 1,936,0.02012426813711522,0.003857980962331149,False
+men,uniform_6_months,uniform_12_months,AUS,A-League Men,546,0.06305082266560029,0.010219530965226221,False
+men,uniform_6_months,uniform_12_months,BRA,Série A,1495,0.019863199626019155,0.0034366016581545986,False
+men,uniform_6_months,uniform_12_months,BRB,Série B,1461,0.029657379829713212,0.0044516766757179815,False
+men,uniform_6_months,uniform_12_months,CHL,Primera División,939,0.01705487414587189,0.004780970508765059,False
+men,uniform_6_months,uniform_12_months,CHN,Super League,892,0.022821012261916386,0.006217891565764474,False
+men,uniform_6_months,uniform_12_months,D1,Bundesliga,1163,0.02373754515605599,0.00414705038685379,False
+men,uniform_6_months,uniform_12_months,D2,2. Bundesliga,1192,0.021804955525552817,0.005685830617959994,False
+men,uniform_6_months,uniform_12_months,E0,Premier League,1487,0.018783755177477088,0.004749851054529453,False
+men,uniform_6_months,uniform_12_months,E2,League One,2183,0.014822936540227375,0.0040639021004129205,False
+men,uniform_6_months,uniform_12_months,ECU,Serie A,1008,0.029402320195896146,0.006357941665380529,False
+men,uniform_6_months,uniform_12_months,F1,Ligue 1,1269,0.016482533559121586,0.0036856343520157387,False
+men,uniform_6_months,uniform_12_months,I1,Serie A,1495,0.00961704121821957,0.0022108937283061556,False
+men,uniform_6_months,uniform_12_months,I2,Serie B,1484,0.006829024479269846,0.0013463646420772933,False
+men,uniform_6_months,uniform_12_months,IND,Indian Super League,349,0.013970499136752702,0.000630000089762539,False
+men,uniform_6_months,uniform_12_months,J2,J2 League,1662,0.01885900047107553,0.004034207110981381,False
+men,uniform_6_months,uniform_12_months,JPN,J1 League,1362,0.0382283028922379,0.00975663182207307,False
+men,uniform_6_months,uniform_12_months,K1,K League 1,896,0.01702190834925981,0.0032829460343838756,False
+men,uniform_6_months,uniform_12_months,K2,K League 2,917,0.0216456095191447,0.004791244788784046,False
+men,uniform_6_months,uniform_12_months,MAR,Botola Pro,945,0.017533803765378643,0.003590428359879033,False
+men,uniform_6_months,uniform_12_months,MEX,Liga MX,1223,0.016666682485397405,0.0038186692849173755,False
+men,uniform_6_months,uniform_12_months,N1,Eredivisie,1184,0.01874830160850508,0.003038089740402847,False
+men,uniform_6_months,uniform_12_months,P1,Primeira Liga,1206,0.010952985626138405,0.004012202134328448,False
+men,uniform_6_months,uniform_12_months,QAT,Stars League,453,0.055926830200454976,0.00940073451750584,False
+men,uniform_6_months,uniform_12_months,SAU,Saudi Pro League,1130,0.02184518724285001,0.006727252960040533,False
+men,uniform_6_months,uniform_12_months,SP1,La Liga,1494,0.014103398570499295,0.003563951213201401,False
+men,uniform_6_months,uniform_12_months,SP2,Segunda División,1823,0.015759650270970933,0.00406197621893523,False
+men,uniform_6_months,uniform_12_months,THA,Thai League 1,934,0.023259332165497176,0.003852697281035831,False
+men,uniform_6_months,uniform_12_months,UAE,Pro League,687,0.02950058331622013,0.006382061979798738,False
+men,uniform_6_months,uniform_12_months,USA,MLS,1958,0.028980741926870245,0.0066050608523515915,False
+men,uniform_6_months,uniform_18_months,ALG,Ligue Professionnelle 1,933,0.028337295927222728,0.006032871360852157,False
+men,uniform_6_months,uniform_18_months,AUS,A-League Men,543,0.069564559927111,0.0119410162855348,False
+men,uniform_6_months,uniform_18_months,BRA,Série A,1495,0.03351723214132214,0.007325936456954838,False
+men,uniform_6_months,uniform_18_months,BRB,Série B,1459,0.03869707694445478,0.005873119218261089,False
+men,uniform_6_months,uniform_18_months,CHL,Primera División,935,0.018155122505706882,0.0052411260202599305,False
+men,uniform_6_months,uniform_18_months,CHN,Super League,885,0.015005430634023327,0.00466746200887019,False
+men,uniform_6_months,uniform_18_months,D1,Bundesliga,1153,0.023107762443304803,0.004028337083329514,False
+men,uniform_6_months,uniform_18_months,D2,2. Bundesliga,1198,0.026812227457724287,0.007107557406554942,False
+men,uniform_6_months,uniform_18_months,E0,Premier League,1498,0.020600711624998103,0.0041415445330791984,False
+men,uniform_6_months,uniform_18_months,E2,League One,2183,0.016106514509895028,0.003696011272897266,False
+men,uniform_6_months,uniform_18_months,ECU,Serie A,1007,0.029790297332949342,0.006785617078601734,False
+men,uniform_6_months,uniform_18_months,F1,Ligue 1,1261,0.02214017892037476,0.004943393039014916,False
+men,uniform_6_months,uniform_18_months,I1,Serie A,1495,0.015572930755088159,0.003432306383664855,False
+men,uniform_6_months,uniform_18_months,I2,Serie B,1483,0.007637172558815821,0.00042772435835779465,False
+men,uniform_6_months,uniform_18_months,IND,Indian Super League,346,0.02589461609959823,0.0026123343376063413,False
+men,uniform_6_months,uniform_18_months,J2,J2 League,1662,0.023805623087971822,0.005135145630864315,False
+men,uniform_6_months,uniform_18_months,JPN,J1 League,1362,0.045952017689048094,0.01124247456841532,False
+men,uniform_6_months,uniform_18_months,K1,K League 1,887,0.031935476336629756,0.0074926340122032165,False
+men,uniform_6_months,uniform_18_months,K2,K League 2,901,0.018498450330569665,0.003004797612037081,False
+men,uniform_6_months,uniform_18_months,MAR,Botola Pro,946,0.019238637258188147,0.003929478863307919,False
+men,uniform_6_months,uniform_18_months,MEX,Liga MX,1223,0.027096701068242066,0.006834031898598115,False
+men,uniform_6_months,uniform_18_months,N1,Eredivisie,1169,0.022553952921982933,0.004170055579118794,False
+men,uniform_6_months,uniform_18_months,P1,Primeira Liga,1194,0.01638735757531914,0.0049579508334601854,False
+men,uniform_6_months,uniform_18_months,QAT,Stars League,413,0.07965734565304965,0.016727567372478918,False
+men,uniform_6_months,uniform_18_months,SAU,Saudi Pro League,1135,0.028549142618805746,0.008793167804954176,False
+men,uniform_6_months,uniform_18_months,SP1,La Liga,1499,0.03051014037975256,0.0067866776808275155,False
+men,uniform_6_months,uniform_18_months,SP2,Segunda División,1813,0.024052767854562913,0.004947819891412405,False
+men,uniform_6_months,uniform_18_months,THA,Thai League 1,938,0.03379050771206943,0.0057645474205918965,False
+men,uniform_6_months,uniform_18_months,UAE,Pro League,677,0.03347754302723082,0.008175157315959171,False
+men,uniform_6_months,uniform_18_months,USA,MLS,1958,0.024423300100544006,0.005067179783734967,False
+men,uniform_6_months,uniform_24_months,ALG,Ligue Professionnelle 1,936,0.02890086940074403,0.005904142397869944,False
+men,uniform_6_months,uniform_24_months,AUS,A-League Men,534,0.07129189353322363,0.013262185734384029,False
+men,uniform_6_months,uniform_24_months,BRA,Série A,1495,0.03655154378206716,0.007887535972751061,False
+men,uniform_6_months,uniform_24_months,BRB,Série B,1464,0.04073485329420095,0.00585444162203124,False
+men,uniform_6_months,uniform_24_months,CHL,Primera División,937,0.016688132942926242,0.004492285324488828,False
+men,uniform_6_months,uniform_24_months,CHN,Super League,881,0.010127479091288331,0.003660433480547899,False
+men,uniform_6_months,uniform_24_months,D1,Bundesliga,1138,0.03482102307818185,0.007228850420427281,False
+men,uniform_6_months,uniform_24_months,D2,2. Bundesliga,1194,0.026498951156368362,0.00631620538606088,False
+men,uniform_6_months,uniform_24_months,E0,Premier League,1498,0.019775858177955432,0.0035171009412533604,False
+men,uniform_6_months,uniform_24_months,E2,League One,2183,0.01996877716691109,0.004902700029631889,False
+men,uniform_6_months,uniform_24_months,ECU,Serie A,1013,0.034032144125991655,0.007595151701146609,False
+men,uniform_6_months,uniform_24_months,F1,Ligue 1,1261,0.02699916559215461,0.006290676042871312,False
+men,uniform_6_months,uniform_24_months,I1,Serie A,1476,0.01587001445652565,0.0034391136667499826,False
+men,uniform_6_months,uniform_24_months,I2,Serie B,1483,0.0070665815750984295,0.0005525453631737719,False
+men,uniform_6_months,uniform_24_months,IND,Indian Super League,338,0.025044774130386558,0.0008080548102628943,False
+men,uniform_6_months,uniform_24_months,J2,J2 League,1662,0.026490307741989336,0.005916360527545523,False
+men,uniform_6_months,uniform_24_months,JPN,J1 League,1362,0.048548831035467324,0.011769942349441922,False
+men,uniform_6_months,uniform_24_months,K1,K League 1,902,0.03319954576237636,0.00798678120314234,False
+men,uniform_6_months,uniform_24_months,K2,K League 2,855,0.01947217904499931,0.003637531870383481,False
+men,uniform_6_months,uniform_24_months,MAR,Botola Pro,919,0.016128452679875397,0.0036017555074464363,False
+men,uniform_6_months,uniform_24_months,MEX,Liga MX,1223,0.02621598672541582,0.006796442887757843,False
+men,uniform_6_months,uniform_24_months,N1,Eredivisie,1181,0.025949934665871595,0.004816993784858717,False
+men,uniform_6_months,uniform_24_months,P1,Primeira Liga,1206,0.007215004054232391,0.002249075696642349,False
+men,uniform_6_months,uniform_24_months,QAT,Stars League,435,0.08326455920756354,0.01820127255586423,False
+men,uniform_6_months,uniform_24_months,SAU,Saudi Pro League,1132,0.03547148794654157,0.010428590281013431,False
+men,uniform_6_months,uniform_24_months,SP1,La Liga,1495,0.03271038732292577,0.007129751860456146,False
+men,uniform_6_months,uniform_24_months,SP2,Segunda División,1823,0.022955375259010535,0.00478866302859537,False
+men,uniform_6_months,uniform_24_months,THA,Thai League 1,937,0.03715297507392214,0.006083221446963274,False
+men,uniform_6_months,uniform_24_months,UAE,Pro League,673,0.0350907145718752,0.008148493068137802,False
+men,uniform_6_months,uniform_24_months,USA,MLS,1958,0.027035627104313464,0.0056747904756238214,False
+men,uniform_6_months,uniform_36_months,ALG,Ligue Professionnelle 1,936,0.02338718213890417,0.0035729887768623713,False
+men,uniform_6_months,uniform_36_months,AUS,A-League Men,533,0.07764136277084521,0.015733829912078237,False
+men,uniform_6_months,uniform_36_months,BRA,Série A,1495,0.03816151574331803,0.008286969881644185,False
+men,uniform_6_months,uniform_36_months,BRB,Série B,1464,0.045860102688509624,0.00734807978565955,False
+men,uniform_6_months,uniform_36_months,CHL,Primera División,936,0.018084152435486726,0.005018845025647941,False
+men,uniform_6_months,uniform_36_months,CHN,Super League,874,0.0020922738508953693,0.0009178345406828868,False
+men,uniform_6_months,uniform_36_months,D1,Bundesliga,1100,0.03190340487318162,0.006017820160297481,False
+men,uniform_6_months,uniform_36_months,D2,2. Bundesliga,1196,0.03507753008230591,0.00715000562125742,False
+men,uniform_6_months,uniform_36_months,E0,Premier League,1498,0.016791199206594356,0.0023956500284628467,False
+men,uniform_6_months,uniform_36_months,E2,League One,2183,0.01968241074228739,0.004388953128097648,False
+men,uniform_6_months,uniform_36_months,ECU,Serie A,1003,0.03577925236881081,0.007917782925251695,False
+men,uniform_6_months,uniform_36_months,F1,Ligue 1,1269,0.03366152730740698,0.007539089184781418,False
+men,uniform_6_months,uniform_36_months,I1,Serie A,1455,0.021005397572317556,0.004510777473980092,False
+men,uniform_6_months,uniform_36_months,I2,Serie B,1479,0.011762318337619558,0.0019456409460329453,False
+men,uniform_6_months,uniform_36_months,IND,Indian Super League,321,-0.008662077052310918,-0.009123530202741646,False
+men,uniform_6_months,uniform_36_months,J2,J2 League,1662,0.025135823083468765,0.005556845993624574,False
+men,uniform_6_months,uniform_36_months,JPN,J1 League,1362,0.04554644847598096,0.010828304776096323,False
+men,uniform_6_months,uniform_36_months,K1,K League 1,893,0.03785006206151132,0.008999727266183716,False
+men,uniform_6_months,uniform_36_months,K2,K League 2,682,0.02266156141610961,0.004542152185742231,False
+men,uniform_6_months,uniform_36_months,MAR,Botola Pro,945,0.01580058110205001,0.002918987089828493,False
+men,uniform_6_months,uniform_36_months,MEX,Liga MX,1218,0.018905089271289244,0.004303732219163825,False
+men,uniform_6_months,uniform_36_months,N1,Eredivisie,1184,0.02310711569100456,0.004319872849790949,False
+men,uniform_6_months,uniform_36_months,P1,Primeira Liga,1202,0.010433982475543597,0.0034362319424684146,False
+men,uniform_6_months,uniform_36_months,QAT,Stars League,433,0.08123688685757215,0.019232257166731468,False
+men,uniform_6_months,uniform_36_months,SAU,Saudi Pro League,1131,0.035776765739424926,0.010263401185691048,False
+men,uniform_6_months,uniform_36_months,SP1,La Liga,1486,0.03432226885742267,0.00757186341577759,False
+men,uniform_6_months,uniform_36_months,SP2,Segunda División,1822,0.022861125447931122,0.0046127507234313804,False
+men,uniform_6_months,uniform_36_months,THA,Thai League 1,935,0.04027934792510314,0.0068910115707416664,False
+men,uniform_6_months,uniform_36_months,UAE,Pro League,705,0.034263044908724595,0.007354004079699321,False
+men,uniform_6_months,uniform_36_months,USA,MLS,1958,0.025186773805301255,0.004443275924154492,False
+men,uniform_6_months,uniform_expanding,ALG,Ligue Professionnelle 1,936,0.025687437846455753,0.00436777724027355,True
+men,uniform_6_months,uniform_expanding,AUS,A-League Men,542,0.079496294311526,0.015330726028613477,True
+men,uniform_6_months,uniform_expanding,BRA,Série A,1495,0.04034968799516029,0.008765531079338779,True
+men,uniform_6_months,uniform_expanding,BRB,Série B,1464,0.04743774596113671,0.0075713507196231945,True
+men,uniform_6_months,uniform_expanding,CHL,Primera División,936,0.014082595202863571,0.003493708393559871,True
+men,uniform_6_months,uniform_expanding,CHN,Super League,881,-0.004084074338440595,-0.0007830020879622296,True
+men,uniform_6_months,uniform_expanding,D1,Bundesliga,1125,0.03402711994162845,0.007404824647108408,True
+men,uniform_6_months,uniform_expanding,D2,2. Bundesliga,1198,0.03795999292387713,0.008224208903290163,True
+men,uniform_6_months,uniform_expanding,E0,Premier League,1494,0.011629658866138698,0.0005922660081955123,True
+men,uniform_6_months,uniform_expanding,E2,League One,2183,0.018071770886884376,0.0033947080446710787,True
+men,uniform_6_months,uniform_expanding,ECU,Serie A,1009,0.03561739475885972,0.007613931424316605,True
+men,uniform_6_months,uniform_expanding,F1,Ligue 1,1270,0.036788620575162724,0.008553562945546071,True
+men,uniform_6_months,uniform_expanding,I1,Serie A,1448,0.021213547176120284,0.004609291003826374,True
+men,uniform_6_months,uniform_expanding,I2,Serie B,1479,0.010742893228740252,0.0009208705018569353,True
+men,uniform_6_months,uniform_expanding,IND,Indian Super League,345,0.009752585161187405,-0.004504349960628506,True
+men,uniform_6_months,uniform_expanding,J2,J2 League,1662,0.025565786896226458,0.005612886633803084,True
+men,uniform_6_months,uniform_expanding,JPN,J1 League,1362,0.04342921924281919,0.010179496663279034,True
+men,uniform_6_months,uniform_expanding,K1,K League 1,870,0.033619187893930605,0.008052294836364547,True
+men,uniform_6_months,uniform_expanding,K2,K League 2,679,0.014696200472252825,0.0015926279963828778,True
+men,uniform_6_months,uniform_expanding,MAR,Botola Pro,945,0.009013331770553301,0.0007828752061350686,True
+men,uniform_6_months,uniform_expanding,MEX,Liga MX,1223,0.011948661381961491,0.002085178785347656,True
+men,uniform_6_months,uniform_expanding,N1,Eredivisie,1179,0.027186027356482,0.0056583560560119145,True
+men,uniform_6_months,uniform_expanding,P1,Primeira Liga,1210,0.01879743943391697,0.005633221584259346,True
+men,uniform_6_months,uniform_expanding,QAT,Stars League,432,0.08522503648834621,0.019964510031817102,True
+men,uniform_6_months,uniform_expanding,SAU,Saudi Pro League,1135,0.027476319442080715,0.007266938541579029,True
+men,uniform_6_months,uniform_expanding,SP1,La Liga,1472,0.033653667597107154,0.007481738099608744,True
+men,uniform_6_months,uniform_expanding,SP2,Segunda División,1820,0.024101976734589258,0.004349438906613704,True
+men,uniform_6_months,uniform_expanding,THA,Thai League 1,939,0.034556474738595515,0.005662628852546753,True
+men,uniform_6_months,uniform_expanding,UAE,Pro League,664,0.03322609598346424,0.005928202180083437,True
+men,uniform_6_months,uniform_expanding,USA,MLS,1958,0.020953937765118565,0.0029073712997825683,True
+men,uniform_12_months,uniform_18_months,ALG,Ligue Professionnelle 1,948,0.0072394043524432695,0.0019081063194556175,False
+men,uniform_12_months,uniform_18_months,AUS,A-League Men,637,0.00605522436014178,0.0014505274516864383,False
+men,uniform_12_months,uniform_18_months,BRA,Série A,1505,0.013536671655258308,0.0038771484920068185,False
+men,uniform_12_months,uniform_18_months,BRB,Série B,1485,0.006460915761308519,0.0006183677735178948,False
+men,uniform_12_months,uniform_18_months,CHL,Primera División,947,0.0010903361654492519,0.0005025704819820766,False
+men,uniform_12_months,uniform_18_months,CHN,Super League,929,-0.001147709428785439,0.00029147748417605315,False
+men,uniform_12_months,uniform_18_months,D1,Bundesliga,1181,0.0006975532018301674,3.3432654189419565e-06,False
+men,uniform_12_months,uniform_18_months,D2,2. Bundesliga,1199,0.005252527707482846,0.0014779750664927192,False
+men,uniform_12_months,uniform_18_months,E0,Premier League,1497,0.0031485415390493363,-0.00016710956145319142,False
+men,uniform_12_months,uniform_18_months,E2,League One,2183,0.0012835779696676556,-0.00036789082751565306,False
+men,uniform_12_months,uniform_18_months,ECU,Serie A,1007,0.00028305489798493053,0.00026227116079635524,False
+men,uniform_12_months,uniform_18_months,F1,Ligue 1,1277,0.0063606316156767555,0.0013149324317829221,False
+men,uniform_12_months,uniform_18_months,I1,Serie A,1508,0.006197799095025955,0.0012935841203918648,False
+men,uniform_12_months,uniform_18_months,I2,Serie B,1494,0.0017373507919713834,-0.0007706121585962336,False
+men,uniform_12_months,uniform_18_months,IND,Indian Super League,406,0.021589279294388124,0.00341195212968298,False
+men,uniform_12_months,uniform_18_months,J2,J2 League,1666,0.005177716322874815,0.0011486275481811389,False
+men,uniform_12_months,uniform_18_months,JPN,J1 League,1362,0.007723714796810188,0.0014858427463422517,False
+men,uniform_12_months,uniform_18_months,K1,K League 1,886,0.014797143793590812,0.004020696408052356,False
+men,uniform_12_months,uniform_18_months,K2,K League 2,878,-0.005049699743872956,-0.0023717666128112197,False
+men,uniform_12_months,uniform_18_months,MAR,Botola Pro,948,0.0017808922514329735,0.0003297620750199403,False
+men,uniform_12_months,uniform_18_months,MEX,Liga MX,1224,0.01031540531534556,0.002990557418539543,False
+men,uniform_12_months,uniform_18_months,N1,Eredivisie,1194,0.003547038912623695,0.0009779580868175706,False
+men,uniform_12_months,uniform_18_months,P1,Primeira Liga,1194,0.004769978311294147,0.0007517932622069047,False
+men,uniform_12_months,uniform_18_months,QAT,Stars League,411,0.009309268747270276,0.0035760896198007595,False
+men,uniform_12_months,uniform_18_months,SAU,Saudi Pro League,1140,0.007026315395258904,0.0021493465649680965,False
+men,uniform_12_months,uniform_18_months,SP1,La Liga,1504,0.016177702666040197,0.0031380437886353754,False
+men,uniform_12_months,uniform_18_months,SP2,Segunda División,1814,0.008464308712840495,0.0009876990947546456,False
+men,uniform_12_months,uniform_18_months,THA,Thai League 1,942,0.011719758559465733,0.0023404500172005058,False
+men,uniform_12_months,uniform_18_months,UAE,Pro League,670,0.0009009377233065633,0.0009677296001135144,False
+men,uniform_12_months,uniform_18_months,USA,MLS,1969,-0.004744350758590393,-0.0015944185052989477,False
+men,uniform_12_months,uniform_24_months,ALG,Ligue Professionnelle 1,951,0.007423583741403088,0.001735830879377269,False
+men,uniform_12_months,uniform_24_months,AUS,A-League Men,627,0.01350931197966138,0.004227459011998954,False
+men,uniform_12_months,uniform_24_months,BRA,Série A,1505,0.016803291670365456,0.004459389959654443,False
+men,uniform_12_months,uniform_24_months,BRB,Série B,1490,0.00801176907613242,0.0006103166859893046,False
+men,uniform_12_months,uniform_24_months,CHL,Primera División,949,-0.000256094465174099,-0.00019750695694072123,False
+men,uniform_12_months,uniform_24_months,CHN,Super League,925,-0.012551046500459531,-0.0030282338285591657,False
+men,uniform_12_months,uniform_24_months,D1,Bundesliga,1165,0.009393314888122622,0.0025203717917399206,False
+men,uniform_12_months,uniform_24_months,D2,2. Bundesliga,1195,0.004876898903004202,0.0006908276614308792,False
+men,uniform_12_months,uniform_24_months,E0,Premier League,1497,0.0024239780964952903,-0.0007998442252317537,False
+men,uniform_12_months,uniform_24_months,E2,League One,2183,0.005145840626683715,0.0008387979292189691,False
+men,uniform_12_months,uniform_24_months,ECU,Serie A,1012,0.004783010588761806,0.0012299403689414671,False
+men,uniform_12_months,uniform_24_months,F1,Ligue 1,1277,0.011016934534790544,0.002700178805219182,False
+men,uniform_12_months,uniform_24_months,I1,Serie A,1489,0.0058364949104031455,0.0010843227006378593,False
+men,uniform_12_months,uniform_24_months,I2,Serie B,1494,0.0017067462513349974,-0.0005303812008636231,False
+men,uniform_12_months,uniform_24_months,IND,Indian Super League,395,0.014310043320574232,3.794578709919931e-06,False
+men,uniform_12_months,uniform_24_months,J2,J2 League,1666,0.007743138909995291,0.0018737742421845237,False
+men,uniform_12_months,uniform_24_months,JPN,J1 League,1362,0.010320528143229413,0.0020133105273688542,False
+men,uniform_12_months,uniform_24_months,K1,K League 1,901,0.01729770661314802,0.004866741151417983,False
+men,uniform_12_months,uniform_24_months,K2,K League 2,831,-0.0025632247342852223,-0.001419554953281751,False
+men,uniform_12_months,uniform_24_months,MAR,Botola Pro,922,-0.0002155688879503373,0.0002925353584536653,False
+men,uniform_12_months,uniform_24_months,MEX,Liga MX,1224,0.009361258285725291,0.0029332662513387587,False
+men,uniform_12_months,uniform_24_months,N1,Eredivisie,1208,0.00560289405567159,0.0013525478945163334,False
+men,uniform_12_months,uniform_24_months,P1,Primeira Liga,1206,-0.0036546968148338218,-0.0017959564681118503,False
+men,uniform_12_months,uniform_24_months,QAT,Stars League,423,0.017551809201717023,0.005623773601094486,False
+men,uniform_12_months,uniform_24_months,SAU,Saudi Pro League,1137,0.013319158161094727,0.003643956687640253,False
+men,uniform_12_months,uniform_24_months,SP1,La Liga,1500,0.018267824769073807,0.003494950555889773,False
+men,uniform_12_months,uniform_24_months,SP2,Segunda División,1824,0.007175314067800917,0.0007251227234132061,False
+men,uniform_12_months,uniform_24_months,THA,Thai League 1,941,0.013795366565408898,0.0023385076394240333,False
+men,uniform_12_months,uniform_24_months,UAE,Pro League,662,0.005566436748123896,0.0017992244244281015,False
+men,uniform_12_months,uniform_24_months,USA,MLS,1969,-0.0020681973699170097,-0.001032718157930453,False
+men,uniform_12_months,uniform_36_months,ALG,Ligue Professionnelle 1,951,0.0019503029480494932,-0.0005905961243757839,False
+men,uniform_12_months,uniform_36_months,AUS,A-League Men,624,0.01633247247456762,0.005344235288851535,False
+men,uniform_12_months,uniform_36_months,BRA,Série A,1505,0.01835818658921769,0.00484095301641238,False
+men,uniform_12_months,uniform_36_months,BRB,Série B,1490,0.012551224743924602,0.0019053677767580939,False
+men,uniform_12_months,uniform_36_months,CHL,Primera División,948,0.0018404026007480068,0.0005991065857167894,False
+men,uniform_12_months,uniform_36_months,CHN,Super League,922,-0.021430405215921485,-0.005897881825489661,False
+men,uniform_12_months,uniform_36_months,D1,Bundesliga,1121,0.010858583035201458,0.002778842454392006,False
+men,uniform_12_months,uniform_36_months,D2,2. Bundesliga,1197,0.013662078843819888,0.0016057993905582131,False
+men,uniform_12_months,uniform_36_months,E0,Premier League,1497,-0.0004352751428075902,-0.0019197403540020153,False
+men,uniform_12_months,uniform_36_months,E2,League One,2183,0.0048594742020600145,0.00032505102768472943,False
+men,uniform_12_months,uniform_36_months,ECU,Serie A,1003,0.007967213027445786,0.002058535626990714,False
+men,uniform_12_months,uniform_36_months,F1,Ligue 1,1285,0.017129458139794485,0.003827604805724417,False
+men,uniform_12_months,uniform_36_months,I1,Serie A,1468,0.010816495679974645,0.002127307725572063,False
+men,uniform_12_months,uniform_36_months,I2,Serie B,1490,0.006263740905483238,0.000838174978340725,False
+men,uniform_12_months,uniform_36_months,IND,Indian Super League,379,0.0007703129888247257,-0.004650269936470095,False
+men,uniform_12_months,uniform_36_months,J2,J2 League,1666,0.006149470053487149,0.0014462060954567753,False
+men,uniform_12_months,uniform_36_months,JPN,J1 League,1362,0.007318145583743063,0.0010716729540232537,False
+men,uniform_12_months,uniform_36_months,K1,K League 1,892,0.020300965303797245,0.005424933565881195,False
+men,uniform_12_months,uniform_36_months,K2,K League 2,657,-0.001909849240933763,-0.0013755958550818361,False
+men,uniform_12_months,uniform_36_months,MAR,Botola Pro,947,-0.0016463394239686381,-0.0006774975569888199,False
+men,uniform_12_months,uniform_36_months,MEX,Liga MX,1219,0.0020269217284155385,0.0004728189517224489,False
+men,uniform_12_months,uniform_36_months,N1,Eredivisie,1211,0.0022598261693136602,0.0008065324531930762,False
+men,uniform_12_months,uniform_36_months,P1,Primeira Liga,1202,0.00023300657551062119,-0.0004621040911664775,False
+men,uniform_12_months,uniform_36_months,QAT,Stars League,424,0.01236305272382863,0.004717671659845282,False
+men,uniform_12_months,uniform_36_months,SAU,Saudi Pro League,1136,0.015086184358387954,0.003848411320159101,False
+men,uniform_12_months,uniform_36_months,SP1,La Liga,1490,0.0195187603432037,0.003867566746089546,False
+men,uniform_12_months,uniform_36_months,SP2,Segunda División,1823,0.007184316668446306,0.0005681166379998154,False
+men,uniform_12_months,uniform_36_months,THA,Thai League 1,939,0.016165741016629476,0.003005279741019117,False
+men,uniform_12_months,uniform_36_months,UAE,Pro League,694,0.005997745577966147,0.001230192425966782,False
+men,uniform_12_months,uniform_36_months,USA,MLS,1969,-0.004327703364498328,-0.0024052995869845765,False
+men,uniform_12_months,uniform_expanding,ALG,Ligue Professionnelle 1,951,0.0043398014778309076,0.00023742777943467388,True
+men,uniform_12_months,uniform_expanding,AUS,A-League Men,636,0.018830228405461998,0.0057818158956103516,True
+men,uniform_12_months,uniform_expanding,BRA,Série A,1505,0.020584068008357506,0.005264912998086288,True
+men,uniform_12_months,uniform_expanding,BRB,Série B,1490,0.0147279984865781,0.0022715348342774292,True
+men,uniform_12_months,uniform_expanding,CHL,Primera División,948,-0.0017243457197037829,-0.0007630858851035736,True
+men,uniform_12_months,uniform_expanding,CHN,Super League,923,-0.028762113599433006,-0.008041878603959851,True
+men,uniform_12_months,uniform_expanding,D1,Bundesliga,1146,0.011877071533414076,0.0031491966996273764,True
+men,uniform_12_months,uniform_expanding,D2,2. Bundesliga,1199,0.015815787359685363,0.002408285551658357,True
+men,uniform_12_months,uniform_expanding,E0,Premier League,1493,-0.00504815561137816,-0.0035568145915855724,True
+men,uniform_12_months,uniform_expanding,E2,League One,2183,0.003248834346657005,-0.0006691940557418412,True
+men,uniform_12_months,uniform_expanding,ECU,Serie A,1009,0.006504327658795161,0.0015127104770255313,True
+men,uniform_12_months,uniform_expanding,F1,Ligue 1,1286,0.020892522401481258,0.005027780689277427,True
+men,uniform_12_months,uniform_expanding,I1,Serie A,1461,0.011203731581369518,0.002236203306591461,True
+men,uniform_12_months,uniform_expanding,I2,Serie B,1490,0.0060385140426440975,9.193863422091771e-05,True
+men,uniform_12_months,uniform_expanding,IND,Indian Super League,403,0.011358477436167696,-0.001083084868179606,True
+men,uniform_12_months,uniform_expanding,J2,J2 League,1666,0.006594083418451191,0.001509399265141815,True
+men,uniform_12_months,uniform_expanding,JPN,J1 League,1362,0.005200916350581291,0.0004228648412059657,True
+men,uniform_12_months,uniform_expanding,K1,K League 1,869,0.01750481035915915,0.0048412518251442285,True
+men,uniform_12_months,uniform_expanding,K2,K League 2,657,-0.004573008895001587,-0.002512227706071203,True
+men,uniform_12_months,uniform_expanding,MAR,Botola Pro,947,-0.008419254543572008,-0.0028090981167462493,True
+men,uniform_12_months,uniform_expanding,MEX,Liga MX,1224,-0.004960060797515015,-0.0017920732014146182,True
+men,uniform_12_months,uniform_expanding,N1,Eredivisie,1206,0.005215242063159858,0.0019002105569465863,True
+men,uniform_12_months,uniform_expanding,P1,Primeira Liga,1210,0.007886983261499676,0.0015760473434035577,True
+men,uniform_12_months,uniform_expanding,QAT,Stars League,425,0.022616514059910782,0.007820178550041088,True
+men,uniform_12_months,uniform_expanding,SAU,Saudi Pro League,1140,0.005526306133323571,0.0005005598486929113,True
+men,uniform_12_months,uniform_expanding,SP1,La Liga,1476,0.018241423779972354,0.003586679691529087,True
+men,uniform_12_months,uniform_expanding,SP2,Segunda División,1821,0.007860321402273326,0.0001490059681840484,True
+men,uniform_12_months,uniform_expanding,THA,Thai League 1,943,0.010946242021981332,0.0019039358976469575,True
+men,uniform_12_months,uniform_expanding,UAE,Pro League,653,0.004058521222838611,5.3671564626572813e-05,True
+men,uniform_12_months,uniform_expanding,USA,MLS,1969,-0.008366361695801206,-0.003890989732862247,True
+men,uniform_18_months,uniform_24_months,ALG,Ligue Professionnelle 1,949,0.0006118999207554701,-7.387662089878971e-05,False
+men,uniform_18_months,uniform_24_months,AUS,A-League Men,627,0.008344251878651643,0.0030206018998561192,False
+men,uniform_18_months,uniform_24_months,BRA,Série A,1510,0.003585412799563384,0.0007003266790367641,False
+men,uniform_18_months,uniform_24_months,BRB,Série B,1493,0.003735668292363363,0.00017562569330034812,False
+men,uniform_18_months,uniform_24_months,CHL,Primera División,946,-0.0009650468864078298,-0.0005738723863010485,False
+men,uniform_18_months,uniform_24_months,CHN,Super League,918,-0.012710903285603354,-0.0036710889597697115,False
+men,uniform_18_months,uniform_24_months,D1,Bundesliga,1161,0.00789980988928741,0.002392527807599923,False
+men,uniform_18_months,uniform_24_months,D2,2. Bundesliga,1207,-6.596342733539735e-05,-0.000723878491091032,False
+men,uniform_18_months,uniform_24_months,E0,Premier League,1513,-0.0009111794067757477,-0.0006459859419669337,False
+men,uniform_18_months,uniform_24_months,E2,League One,2186,0.0038250275331516382,0.0011961552156794838,False
+men,uniform_18_months,uniform_24_months,ECU,Serie A,1012,0.003437003148710806,0.0006921783928788284,False
+men,uniform_18_months,uniform_24_months,F1,Ligue 1,1272,0.004795657178759356,0.001488898005307718,False
+men,uniform_18_months,uniform_24_months,I1,Serie A,1492,-0.0008149197557732636,-0.0003138802764061312,False
+men,uniform_18_months,uniform_24_months,I2,Serie B,1496,-0.00047401647482074176,8.70334164834534e-05,False
+men,uniform_18_months,uniform_24_months,IND,Indian Super League,425,-0.007109741882351136,-0.0033693870230854937,False
+men,uniform_18_months,uniform_24_months,J2,J2 League,1671,0.0027100629491811352,0.0007627116801600061,False
+men,uniform_18_months,uniform_24_months,JPN,J1 League,1365,0.0028391720521903836,0.0006215789122866619,False
+men,uniform_18_months,uniform_24_months,K1,K League 1,894,0.002413497375701761,0.0007742138740456772,False
+men,uniform_18_months,uniform_24_months,K2,K League 2,817,0.004978417326367422,0.0016194136366048432,False
+men,uniform_18_months,uniform_24_months,MAR,Botola Pro,927,0.0007076695166182227,0.0002567966799336583,False
+men,uniform_18_months,uniform_24_months,MEX,Liga MX,1224,-0.0009541470296202648,-5.7291167200784384e-05,False
+men,uniform_18_months,uniform_24_months,N1,Eredivisie,1197,0.0006289100254447319,-0.00017052331224412062,False
+men,uniform_18_months,uniform_24_months,P1,Primeira Liga,1197,-0.007512833811277689,-0.002280604555508796,False
+men,uniform_18_months,uniform_24_months,QAT,Stars League,391,0.01160442280151546,0.00340012401251225,False
+men,uniform_18_months,uniform_24_months,SAU,Saudi Pro League,1145,0.005760584501066413,0.0013782790726498836,False
+men,uniform_18_months,uniform_24_months,SP1,La Liga,1509,0.002146491367614665,0.0003793572285354775,False
+men,uniform_18_months,uniform_24_months,SP2,Segunda División,1821,-0.0009210586324026771,-0.00017600877015262945,False
+men,uniform_18_months,uniform_24_months,THA,Thai League 1,949,0.0016448447654823415,-0.00016303110798159586,False
+men,uniform_18_months,uniform_24_months,UAE,Pro League,660,0.0027117622671391775,0.0004185387665468348,False
+men,uniform_18_months,uniform_24_months,USA,MLS,1969,0.0026761533886733835,0.0005617003473684948,False
+men,uniform_18_months,uniform_36_months,ALG,Ligue Professionnelle 1,949,-0.005008553189644764,-0.002436825373914134,False
+men,uniform_18_months,uniform_36_months,AUS,A-League Men,621,0.012092662648002636,0.004454651760359914,False
+men,uniform_18_months,uniform_36_months,BRA,Série A,1510,0.005126013184554509,0.0010761621596992528,False
+men,uniform_18_months,uniform_36_months,BRB,Série B,1493,0.007824100250212013,0.0013013491474055958,False
+men,uniform_18_months,uniform_36_months,CHL,Primera División,945,0.001682103689757533,0.0004325587583126226,False
+men,uniform_18_months,uniform_36_months,CHN,Super League,911,-0.020697541266987515,-0.006352362413919736,False
+men,uniform_18_months,uniform_36_months,D1,Bundesliga,1118,0.010572011562053427,0.002889016151400927,False
+men,uniform_18_months,uniform_36_months,D2,2. Bundesliga,1209,0.008771082757430645,0.00022646900801258924,False
+men,uniform_18_months,uniform_36_months,E0,Premier League,1513,-0.003729774609508544,-0.0017370432393785124,False
+men,uniform_18_months,uniform_36_months,E2,League One,2186,0.0033622530797064462,0.0006164288244903435,False
+men,uniform_18_months,uniform_36_months,ECU,Serie A,1003,0.0048358783477375385,0.0008921451440888821,False
+men,uniform_18_months,uniform_36_months,F1,Ligue 1,1282,0.010044725690435472,0.0023279781622629926,False
+men,uniform_18_months,uniform_36_months,I1,Serie A,1471,0.003988502632446379,0.0007296652827187538,False
+men,uniform_18_months,uniform_36_months,I2,Serie B,1492,0.00390872918174898,0.0015029065083379464,False
+men,uniform_18_months,uniform_36_months,IND,Indian Super League,410,-0.01130625830704276,-0.006315125906064869,False
+men,uniform_18_months,uniform_36_months,J2,J2 League,1671,0.0011448305422053137,0.0003397763162517487,False
+men,uniform_18_months,uniform_36_months,JPN,J1 League,1365,-0.00015410112186384458,-0.0003180586405070599,False
+men,uniform_18_months,uniform_36_months,K1,K League 1,886,0.005272592365672209,0.0013164121031776256,False
+men,uniform_18_months,uniform_36_months,K2,K League 2,661,0.0006720956108696446,0.00017151364082429034,False
+men,uniform_18_months,uniform_36_months,MAR,Botola Pro,951,-0.004010537988026609,-0.001148794511340763,False
+men,uniform_18_months,uniform_36_months,MEX,Liga MX,1219,-0.007968906503239013,-0.00239054995795864,False
+men,uniform_18_months,uniform_36_months,N1,Eredivisie,1199,0.0008132813770009531,-0.00044052095793497084,False
+men,uniform_18_months,uniform_36_months,P1,Primeira Liga,1193,-0.0038144551666350387,-0.0009684590969476209,False
+men,uniform_18_months,uniform_36_months,QAT,Stars League,394,0.01602074376753499,0.005202768753451786,False
+men,uniform_18_months,uniform_36_months,SAU,Saudi Pro League,1144,0.007257604540100285,0.0014966070363118243,False
+men,uniform_18_months,uniform_36_months,SP1,La Liga,1499,0.002750624195756219,0.0005725697321229475,False
+men,uniform_18_months,uniform_36_months,SP2,Segunda División,1820,-0.0010084658489287128,-0.00035122423786493627,False
+men,uniform_18_months,uniform_36_months,THA,Thai League 1,947,0.003387372539158691,0.00033402433025120994,False
+men,uniform_18_months,uniform_36_months,UAE,Pro League,685,0.0023719678693268375,-0.00042497567207175276,False
+men,uniform_18_months,uniform_36_months,USA,MLS,1969,0.00041664739409206706,-0.0008108810816856286,False
+men,uniform_18_months,uniform_expanding,ALG,Ligue Professionnelle 1,949,-0.002566463049752788,-0.0016121665919569936,True
+men,uniform_18_months,uniform_expanding,AUS,A-League Men,633,0.013290106154495043,0.004539186089946304,True
+men,uniform_18_months,uniform_expanding,BRA,Série A,1510,0.007232915909400912,0.0014602368973889827,True
+men,uniform_18_months,uniform_expanding,BRB,Série B,1493,0.010186626219345688,0.0017166622167969342,True
+men,uniform_18_months,uniform_expanding,CHL,Primera División,945,-0.0022212012403559343,-0.0010420244283998587,True
+men,uniform_18_months,uniform_expanding,CHN,Super League,916,-0.02811812617397778,-0.008552910817590513,True
+men,uniform_18_months,uniform_expanding,D1,Bundesliga,1143,0.011166733174813329,0.0029632533406410196,True
+men,uniform_18_months,uniform_expanding,D2,2. Bundesliga,1211,0.011248112917955097,0.0011731246241286372,True
+men,uniform_18_months,uniform_expanding,E0,Premier League,1509,-0.0088373238871059,-0.0035508931469856344,True
+men,uniform_18_months,uniform_expanding,E2,League One,2186,0.0018136372253979413,-0.0003584350876212345,True
+men,uniform_18_months,uniform_expanding,ECU,Serie A,1009,0.004158418336191947,0.00047647595646200115,True
+men,uniform_18_months,uniform_expanding,F1,Ligue 1,1283,0.013700510994585238,0.0034917704207426403,True
+men,uniform_18_months,uniform_expanding,I1,Serie A,1464,0.0044802091913833065,0.0008397504798816633,True
+men,uniform_18_months,uniform_expanding,I2,Serie B,1492,0.003773576880148013,0.0007941977819799581,True
+men,uniform_18_months,uniform_expanding,IND,Indian Super League,434,-0.006743879816177675,-0.004340824602457735,True
+men,uniform_18_months,uniform_expanding,J2,J2 League,1671,0.0015796236295604513,0.00040467796894658046,True
+men,uniform_18_months,uniform_expanding,JPN,J1 League,1365,-0.002254415874717989,-0.0009644030917711575,True
+men,uniform_18_months,uniform_expanding,K1,K League 1,862,0.0005463567345194244,6.598371171900655e-05,True
+men,uniform_18_months,uniform_expanding,K2,K League 2,652,0.005651397610452688,0.0014417704765163765,True
+men,uniform_18_months,uniform_expanding,MAR,Botola Pro,951,-0.010698824881897431,-0.0032638718233858107,True
+men,uniform_18_months,uniform_expanding,MEX,Liga MX,1224,-0.01527546611286057,-0.004782630619954162,True
+men,uniform_18_months,uniform_expanding,N1,Eredivisie,1194,0.004313003757744134,0.0007612812397651608,True
+men,uniform_18_months,uniform_expanding,P1,Primeira Liga,1201,0.004339572485193796,0.0012187988851543488,True
+men,uniform_18_months,uniform_expanding,QAT,Stars League,393,0.02125056248263192,0.0071410432016074665,True
+men,uniform_18_months,uniform_expanding,SAU,Saudi Pro League,1148,-0.002061046381690475,-0.0017758439407555184,True
+men,uniform_18_months,uniform_expanding,SP1,La Liga,1485,0.001973905030473697,0.00045628528632060764,True
+men,uniform_18_months,uniform_expanding,SP2,Segunda División,1818,-0.0004956728190674651,-0.0008041969488399671,True
+men,uniform_18_months,uniform_expanding,THA,Thai League 1,951,-0.0014024891997837599,-0.0006407473413311564,True
+men,uniform_18_months,uniform_expanding,UAE,Pro League,647,0.0004935015648984427,-0.0017765196903428231,True
+men,uniform_18_months,uniform_expanding,USA,MLS,1969,-0.0036220109372108135,-0.0022965712275632992,True
+men,uniform_24_months,uniform_36_months,ALG,Ligue Professionnelle 1,952,-0.005458507534245985,-0.0023194419872933345,False
+men,uniform_24_months,uniform_36_months,AUS,A-League Men,613,0.005110932378614067,0.0016597523208949285,False
+men,uniform_24_months,uniform_36_months,BRA,Série A,1510,0.001540600384991126,0.00037583548066248863,False
+men,uniform_24_months,uniform_36_months,BRB,Série B,1498,0.00399770622326939,0.0011125887728041831,False
+men,uniform_24_months,uniform_36_months,CHL,Primera División,947,0.0026196296150730624,0.0010268284564995873,False
+men,uniform_24_months,uniform_36_months,CHN,Super League,907,-0.008909328584048243,-0.0028328061531891053,False
+men,uniform_24_months,uniform_36_months,D1,Bundesliga,1100,0.0037720254407025517,0.0008327576946790552,False
+men,uniform_24_months,uniform_36_months,D2,2. Bundesliga,1205,0.008908409444734113,0.0009584409881207581,False
+men,uniform_24_months,uniform_36_months,E0,Premier League,1513,-0.002818595202732796,-0.001091057297411579,False
+men,uniform_24_months,uniform_36_months,E2,League One,2186,-0.00046277445344519285,-0.0005797263911891405,False
+men,uniform_24_months,uniform_36_months,ECU,Serie A,1008,0.0017310531979893614,0.0002788810173959235,False
+men,uniform_24_months,uniform_36_months,F1,Ligue 1,1280,0.005879577836818275,0.001011818881345621,False
+men,uniform_24_months,uniform_36_months,I1,Serie A,1471,0.004605575284227352,0.0009888180567947128,False
+men,uniform_24_months,uniform_36_months,I2,Serie B,1492,0.004492455717520867,0.0014507359165672942,False
+men,uniform_24_months,uniform_36_months,IND,Indian Super League,413,-0.006961667713095112,-0.0031321528272289264,False
+men,uniform_24_months,uniform_36_months,J2,J2 League,1671,-0.00156523240697582,-0.00042293536390825763,False
+men,uniform_24_months,uniform_36_months,JPN,J1 League,1365,-0.0029932731740542297,-0.000939637552793722,False
+men,uniform_24_months,uniform_36_months,K1,K League 1,900,0.003291031721513864,0.0006237059052152371,False
+men,uniform_24_months,uniform_36_months,K2,K League 2,642,-0.000894348424076835,-0.0003423222018430745,False
+men,uniform_24_months,uniform_36_months,MAR,Botola Pro,924,-0.004908987280527555,-0.001418568396199691,False
+men,uniform_24_months,uniform_36_months,MEX,Liga MX,1219,-0.007253232046814856,-0.0024029525434102576,False
+men,uniform_24_months,uniform_36_months,N1,Eredivisie,1213,0.0011493391619384562,4.8233130331231956e-05,False
+men,uniform_24_months,uniform_36_months,P1,Primeira Liga,1205,0.0034803850452780464,0.001219450719178057,False
+men,uniform_24_months,uniform_36_months,QAT,Stars League,432,-0.0005248763112519071,2.273015754983069e-06,False
+men,uniform_24_months,uniform_36_months,SAU,Saudi Pro League,1141,0.0011747965754412648,3.907330067411035e-05,False
+men,uniform_24_months,uniform_36_months,SP1,La Liga,1498,0.0006156715498929007,0.00015242006834072257,False
+men,uniform_24_months,uniform_36_months,SP2,Segunda División,1830,-0.00011254842742018339,-0.00018341213979495045,False
+men,uniform_24_months,uniform_36_months,THA,Thai League 1,946,0.001716190131626171,0.0004845351012909871,False
+men,uniform_24_months,uniform_36_months,UAE,Pro League,681,0.002150005085693903,-3.3800992881775456e-05,False
+men,uniform_24_months,uniform_36_months,USA,MLS,1969,-0.002259505994581316,-0.0013725814290541235,False
+men,uniform_24_months,uniform_expanding,ALG,Ligue Professionnelle 1,952,-0.003061963662583837,-0.0014895868560083725,True
+men,uniform_24_months,uniform_expanding,AUS,A-League Men,624,0.0062661982382935634,0.0019431300996946544,True
+men,uniform_24_months,uniform_expanding,BRA,Série A,1510,0.0036475031098375287,0.0007599102183522186,True
+men,uniform_24_months,uniform_expanding,BRB,Série B,1498,0.006343563678576961,0.0015242750906645111,True
+men,uniform_24_months,uniform_expanding,CHL,Primera División,947,-0.0009503215097529291,-0.0003540311107366919,True
+men,uniform_24_months,uniform_expanding,CHN,Super League,912,-0.016549409780145255,-0.00516590703146939,True
+men,uniform_24_months,uniform_expanding,D1,Bundesliga,1124,0.004888845469143302,0.0009507683545898682,True
+men,uniform_24_months,uniform_expanding,D2,2. Bundesliga,1207,0.011480408462743365,0.0019372684101178926,True
+men,uniform_24_months,uniform_expanding,E0,Premier League,1509,-0.008037764864465204,-0.0029370647511147495,True
+men,uniform_24_months,uniform_expanding,E2,League One,2186,-0.002011390307753696,-0.0015545903033007185,True
+men,uniform_24_months,uniform_expanding,ECU,Serie A,1014,0.0014246315768190834,6.017550315953791e-05,True
+men,uniform_24_months,uniform_expanding,F1,Ligue 1,1281,0.009914618481942923,0.0022919032397607404,True
+men,uniform_24_months,uniform_expanding,I1,Serie A,1464,0.005161081835357423,0.0011359117411350167,True
+men,uniform_24_months,uniform_expanding,I2,Serie B,1492,0.004343911514710222,0.0007259075632259539,True
+men,uniform_24_months,uniform_expanding,IND,Indian Super League,435,-0.004890405607058413,-0.0020491118146449745,True
+men,uniform_24_months,uniform_expanding,J2,J2 League,1671,-0.001130439319620683,-0.0003580337112134259,True
+men,uniform_24_months,uniform_expanding,JPN,J1 League,1365,-0.005093587926908373,-0.0015859820040578193,True
+men,uniform_24_months,uniform_expanding,K1,K League 1,877,0.0007563187699299442,0.00011833118220197247,True
+men,uniform_24_months,uniform_expanding,K2,K League 2,640,0.0007057496459338582,7.211832520353273e-05,True
+men,uniform_24_months,uniform_expanding,MAR,Botola Pro,924,-0.011587299292317698,-0.003538100319276579,True
+men,uniform_24_months,uniform_expanding,MEX,Liga MX,1224,-0.01432131908324031,-0.004725339452753378,True
+men,uniform_24_months,uniform_expanding,N1,Eredivisie,1208,0.004211923012197347,0.0011266697302450182,True
+men,uniform_24_months,uniform_expanding,P1,Primeira Liga,1213,0.011491159939939813,0.003341747912759626,True
+men,uniform_24_months,uniform_expanding,QAT,Stars League,429,0.0039264472138199995,0.0018095296059066851,True
+men,uniform_24_months,uniform_expanding,SAU,Saudi Pro League,1145,-0.009867888327905291,-0.00363690685939675,True
+men,uniform_24_months,uniform_expanding,SP1,La Liga,1484,-0.0001166439899413107,9.239886252402519e-05,True
+men,uniform_24_months,uniform_expanding,SP2,Segunda División,1828,0.0004489831467846217,-0.0006134602855094181,True
+men,uniform_24_months,uniform_expanding,THA,Thai League 1,950,-0.0032191049813943824,-0.0004809068382703866,True
+men,uniform_24_months,uniform_expanding,UAE,Pro League,650,0.0019485236008339104,-0.0009200850568594611,True
+men,uniform_24_months,uniform_expanding,USA,MLS,1969,-0.006298164325884194,-0.0028582715749317943,True
+men,uniform_36_months,uniform_expanding,ALG,Ligue Professionnelle 1,952,0.0023965438716621475,0.0008298551312849622,True
+men,uniform_36_months,uniform_expanding,AUS,A-League Men,621,0.001034627976987543,0.00016045569208420166,True
+men,uniform_36_months,uniform_expanding,BRA,Série A,1512,0.002064262245187118,0.0003729677160785008,True
+men,uniform_36_months,uniform_expanding,BRB,Série B,1502,0.008099659593758872,0.0008241086734645148,True
+men,uniform_36_months,uniform_expanding,CHL,Primera División,950,-0.004123752875832116,-0.0015233264117017469,True
+men,uniform_36_months,uniform_expanding,CHN,Super League,910,-0.0071836154633665075,-0.0022101313016394627,True
+men,uniform_36_months,uniform_expanding,D1,Bundesliga,1089,0.0013350361477560383,0.0002289248559760064,True
+men,uniform_36_months,uniform_expanding,D2,2. Bundesliga,1211,0.002468144801097728,0.0009539498350978375,True
+men,uniform_36_months,uniform_expanding,E0,Premier League,1511,-0.004959226062414548,-0.0017690073236714776,True
+men,uniform_36_months,uniform_expanding,E2,League One,2189,-0.0013949970356575705,-0.0009166011213744884,True
+men,uniform_36_months,uniform_expanding,ECU,Serie A,1010,0.0004674781166867724,-6.965658415759626e-05,True
+men,uniform_36_months,uniform_expanding,F1,Ligue 1,1292,0.0035787862686589363,0.0011495288364250854,True
+men,uniform_36_months,uniform_expanding,I1,Serie A,1466,0.000633469473182731,0.00020093989116075345,True
+men,uniform_36_months,uniform_expanding,I2,Serie B,1494,-0.00014834534845614578,-0.0007238580342605618,True
+men,uniform_36_months,uniform_expanding,IND,Indian Super League,432,0.008337288741102518,0.0029185214239138262,True
+men,uniform_36_months,uniform_expanding,J2,J2 League,1672,0.0004567225898100398,7.200939418641019e-05,True
+men,uniform_36_months,uniform_expanding,JPN,J1 League,1366,-0.0022077984706930253,-0.0006867172711257485,True
+men,uniform_36_months,uniform_expanding,K1,K League 1,868,-0.0022722969965202735,-0.00052565917101989,True
+men,uniform_36_months,uniform_expanding,K2,K League 2,579,4.538137970143549e-05,-8.508810634655942e-05,True
+men,uniform_36_months,uniform_expanding,MAR,Botola Pro,954,-0.006694191016862584,-0.0021226868672196177,True
+men,uniform_36_months,uniform_expanding,MEX,Liga MX,1219,-0.006760749448710622,-0.002212340067881524,True
+men,uniform_36_months,uniform_expanding,N1,Eredivisie,1212,0.002610656514775662,0.0009787846675888105,True
+men,uniform_36_months,uniform_expanding,P1,Primeira Liga,1210,0.007727636921890604,0.0019260986453994494,True
+men,uniform_36_months,uniform_expanding,QAT,Stars League,442,0.0008946658652808547,0.0008192600691536584,True
+men,uniform_36_months,uniform_expanding,SAU,Saudi Pro League,1144,-0.00932641438741152,-0.003238722140447949,True
+men,uniform_36_months,uniform_expanding,SP1,La Liga,1475,-0.0007230852678859176,-7.115011076961315e-05,True
+men,uniform_36_months,uniform_expanding,SP2,Segunda División,1829,0.000574398754147812,-0.0004138268654264925,True
+men,uniform_36_months,uniform_expanding,THA,Thai League 1,949,-0.004326520958550031,-0.0008072875379110296,True
+men,uniform_36_months,uniform_expanding,UAE,Pro League,676,-0.0027053621828252005,-0.0015808575597705526,True
+men,uniform_36_months,uniform_expanding,USA,MLS,1969,-0.004038658331302878,-0.0014856901458776706,True
+women,uniform_3_months,uniform_6_months,AUSW,Australia — A-League Women,67,0.0016069377372032601,0.0005325724271188206,False
+women,uniform_3_months,uniform_6_months,BRAW,Brazil — Brasileirão Feminino A1,184,0.009653444108511829,0.0016572399248471071,False
+women,uniform_3_months,uniform_6_months,ESP,Spain — Liga F,757,0.06303267572981601,0.008543951002348907,False
+women,uniform_3_months,uniform_6_months,GERW,Germany — Frauen-Bundesliga,270,0.09493522863008046,0.018835613440846943,False
+women,uniform_3_months,uniform_6_months,NORW,Norway — Toppserien,264,0.031055237020600535,0.00498865980466138,False
+women,uniform_3_months,uniform_6_months,NWSL,USA — NWSL,180,0.055443606210956294,0.0105720946231487,False
+women,uniform_3_months,uniform_6_months,SWE,Sweden — Damallsvenskan,550,0.057274213643262836,0.013481651006302676,False
+women,uniform_3_months,uniform_6_months,WSL,England — WSL,177,0.04191800035620577,0.0025638698806308142,False
+women,uniform_3_months,uniform_12_months,AUSW,Australia — A-League Women,66,0.015309000571379247,-0.02044671255940983,False
+women,uniform_3_months,uniform_12_months,BRAW,Brazil — Brasileirão Feminino A1,181,0.09994586519461417,0.025311608784665478,False
+women,uniform_3_months,uniform_12_months,ESP,Spain — Liga F,760,0.08449889353125675,0.012586408379590859,False
+women,uniform_3_months,uniform_12_months,GERW,Germany — Frauen-Bundesliga,256,0.16109426833920718,0.03255692377019499,False
+women,uniform_3_months,uniform_12_months,NORW,Norway — Toppserien,241,0.039071403649293866,0.002368191134780246,False
+women,uniform_3_months,uniform_12_months,NWSL,USA — NWSL,159,-0.013492403765950995,0.003786071294714561,False
+women,uniform_3_months,uniform_12_months,SWE,Sweden — Damallsvenskan,546,0.03955944758135858,0.011284179184094871,False
+women,uniform_3_months,uniform_12_months,WSL,England — WSL,177,0.11883986875808666,0.019810845604260236,False
+women,uniform_3_months,uniform_18_months,AUSW,Australia — A-League Women,62,0.059374283868670816,-0.004659925690381375,False
+women,uniform_3_months,uniform_18_months,BRAW,Brazil — Brasileirão Feminino A1,182,0.08801339778201751,0.021617099792644406,False
+women,uniform_3_months,uniform_18_months,ESP,Spain — Liga F,751,0.07514843600281414,0.010186661089315176,False
+women,uniform_3_months,uniform_18_months,GERW,Germany — Frauen-Bundesliga,258,0.17072166710661826,0.03625560916809864,False
+women,uniform_3_months,uniform_18_months,NORW,Norway — Toppserien,249,0.03642602513679715,-0.0031637141057143285,False
+women,uniform_3_months,uniform_18_months,NWSL,USA — NWSL,161,-0.0689557257453252,0.0010175260111662066,False
+women,uniform_3_months,uniform_18_months,SWE,Sweden — Damallsvenskan,534,0.03366450766967915,0.008802707715333261,False
+women,uniform_3_months,uniform_18_months,WSL,England — WSL,155,0.15614010588671046,0.029302554229461514,False
+women,uniform_3_months,uniform_24_months,AUSW,Australia — A-League Women,57,0.08305082428986224,0.004806775849530322,False
+women,uniform_3_months,uniform_24_months,BRAW,Brazil — Brasileirão Feminino A1,184,0.10825853305300608,0.025762321579897343,False
+women,uniform_3_months,uniform_24_months,ESP,Spain — Liga F,706,0.07367209745139497,0.008781076948955281,False
+women,uniform_3_months,uniform_24_months,GERW,Germany — Frauen-Bundesliga,249,0.1706823395945228,0.034717864638563675,False
+women,uniform_3_months,uniform_24_months,NORW,Norway — Toppserien,273,-0.00513166431169233,-0.015755329156601168,False
+women,uniform_3_months,uniform_24_months,NWSL,USA — NWSL,175,-0.11328531171072669,-0.004234082885795362,False
+women,uniform_3_months,uniform_24_months,SWE,Sweden — Damallsvenskan,509,0.02173068687808583,0.005581830427036885,False
+women,uniform_3_months,uniform_24_months,WSL,England — WSL,136,0.1220663116338437,0.0192330220759436,False
+women,uniform_3_months,uniform_36_months,AUSW,Australia — A-League Women,62,0.12338377483052541,0.01301749130448701,False
+women,uniform_3_months,uniform_36_months,BRAW,Brazil — Brasileirão Feminino A1,184,0.10660802348391663,0.025546697397670574,False
+women,uniform_3_months,uniform_36_months,ESP,Spain — Liga F,740,0.06353159645008691,0.004788085563442239,False
+women,uniform_3_months,uniform_36_months,GERW,Germany — Frauen-Bundesliga,249,0.17864228152847123,0.036810207455321695,False
+women,uniform_3_months,uniform_36_months,NORW,Norway — Toppserien,253,-0.04468767114278565,-0.030288755888504975,False
+women,uniform_3_months,uniform_36_months,NWSL,USA — NWSL,167,-0.12490370796191924,-0.005125984302005768,False
+women,uniform_3_months,uniform_36_months,SWE,Sweden — Damallsvenskan,519,0.017387061456912357,0.003007548562345955,False
+women,uniform_3_months,uniform_36_months,WSL,England — WSL,146,0.14912975736672138,0.02994483479096794,False
+women,uniform_3_months,uniform_expanding,AUSW,Australia — A-League Women,60,0.08344434726380963,0.010146243757693463,True
+women,uniform_3_months,uniform_expanding,BRAW,Brazil — Brasileirão Feminino A1,184,0.10618495470880829,0.025507185988561856,True
+women,uniform_3_months,uniform_expanding,ESP,Spain — Liga F,747,0.06353507271684838,0.003925158268253001,True
+women,uniform_3_months,uniform_expanding,GERW,Germany — Frauen-Bundesliga,219,0.17751109211816576,0.03243270277923467,True
+women,uniform_3_months,uniform_expanding,NORW,Norway — Toppserien,245,-0.09431661213285293,-0.04576488630807788,True
+women,uniform_3_months,uniform_expanding,NWSL,USA — NWSL,161,-0.08700901844650026,0.0008042950732598065,True
+women,uniform_3_months,uniform_expanding,SWE,Sweden — Damallsvenskan,495,0.018475982897580952,0.004036077496594029,True
+women,uniform_3_months,uniform_expanding,WSL,England — WSL,161,0.12446208115837683,0.02130406317371746,True
+women,uniform_6_months,uniform_12_months,AUSW,Australia — A-League Women,63,0.016055671496203412,-0.02114291208467728,False
+women,uniform_6_months,uniform_12_months,BRAW,Brazil — Brasileirão Feminino A1,184,0.08866286893619016,0.02324167958615535,False
+women,uniform_6_months,uniform_12_months,ESP,Spain — Liga F,855,0.029572653543562376,0.005775872151143938,False
+women,uniform_6_months,uniform_12_months,GERW,Germany — Frauen-Bundesliga,416,0.04455494055828671,0.010205882061548457,False
+women,uniform_6_months,uniform_12_months,NORW,Norway — Toppserien,256,0.011915212002130903,-0.0028565118756040883,False
+women,uniform_6_months,uniform_12_months,NWSL,USA — NWSL,163,-0.04582765370551099,-0.004716904796953663,False
+women,uniform_6_months,uniform_12_months,SWE,Sweden — Damallsvenskan,652,0.004388600719957701,0.0007333375259606219,False
+women,uniform_6_months,uniform_12_months,WSL,England — WSL,198,0.031402145671820106,0.007196642725717701,False
+women,uniform_6_months,uniform_18_months,AUSW,Australia — A-League Women,59,0.06026674039026549,-0.005197030370353609,False
+women,uniform_6_months,uniform_18_months,BRAW,Brazil — Brasileirão Feminino A1,185,0.07477693284369581,0.01899203074492386,False
+women,uniform_6_months,uniform_18_months,ESP,Spain — Liga F,847,0.018873756756208823,0.002609923194787337,False
+women,uniform_6_months,uniform_18_months,GERW,Germany — Frauen-Bundesliga,388,0.07590566923325497,0.01590419019770028,False
+women,uniform_6_months,uniform_18_months,NORW,Norway — Toppserien,257,-0.01604195293780788,-0.012919924100528331,False
+women,uniform_6_months,uniform_18_months,NWSL,USA — NWSL,160,-0.08140617027678841,-0.006340071204641501,False
+women,uniform_6_months,uniform_18_months,SWE,Sweden — Damallsvenskan,630,-0.010542277902002866,-0.0035560785698617635,False
+women,uniform_6_months,uniform_18_months,WSL,England — WSL,176,0.017039380202870654,0.004311301082344488,False
+women,uniform_6_months,uniform_24_months,AUSW,Australia — A-League Women,54,0.08534127903130037,0.004745867118074281,False
+women,uniform_6_months,uniform_24_months,BRAW,Brazil — Brasileirão Feminino A1,187,0.0944072924158182,0.023056984835582908,False
+women,uniform_6_months,uniform_24_months,ESP,Spain — Liga F,800,0.012676484692191965,-8.28349004099493e-05,False
+women,uniform_6_months,uniform_24_months,GERW,Germany — Frauen-Bundesliga,388,0.06602344177821762,0.014892916534804145,False
+women,uniform_6_months,uniform_24_months,NORW,Norway — Toppserien,286,-0.03953834172167099,-0.019836986716219168,False
+women,uniform_6_months,uniform_24_months,NWSL,USA — NWSL,173,-0.12587606623614347,-0.01049772770141342,False
+women,uniform_6_months,uniform_24_months,SWE,Sweden — Damallsvenskan,612,-0.019253491580658918,-0.0080704749134388,False
+women,uniform_6_months,uniform_24_months,WSL,England — WSL,158,0.023124333401457697,0.0024449646872127103,False
+women,uniform_6_months,uniform_36_months,AUSW,Australia — A-League Women,59,0.12398314159077893,0.012257222548482358,False
+women,uniform_6_months,uniform_36_months,BRAW,Brazil — Brasileirão Feminino A1,187,0.09172772468780181,0.02256281577341439,False
+women,uniform_6_months,uniform_36_months,ESP,Spain — Liga F,831,0.0033982213034551146,-0.0029000288335479787,False
+women,uniform_6_months,uniform_36_months,GERW,Germany — Frauen-Bundesliga,384,0.0641470228953342,0.012480196037715689,False
+women,uniform_6_months,uniform_36_months,NORW,Norway — Toppserien,266,-0.07908089083313705,-0.03284859962030983,False
+women,uniform_6_months,uniform_36_months,NWSL,USA — NWSL,164,-0.11935962704430855,-0.00892733438727163,False
+women,uniform_6_months,uniform_36_months,SWE,Sweden — Damallsvenskan,621,-0.028650052133752504,-0.011465605453480151,False
+women,uniform_6_months,uniform_36_months,WSL,England — WSL,168,0.05326894958547185,0.013956158954419092,False
+women,uniform_6_months,uniform_expanding,AUSW,Australia — A-League Women,57,0.08095630667454182,0.009005033501022488,True
+women,uniform_6_months,uniform_expanding,BRAW,Brazil — Brasileirão Feminino A1,187,0.09038909853454716,0.022141397837177498,True
+women,uniform_6_months,uniform_expanding,ESP,Spain — Liga F,843,0.007832218065844776,-0.00195585519728052,True
+women,uniform_6_months,uniform_expanding,GERW,Germany — Frauen-Bundesliga,340,0.041456476659872205,0.0061850323256950725,True
+women,uniform_6_months,uniform_expanding,NORW,Norway — Toppserien,260,-0.10444317558568239,-0.04267206147418543,True
+women,uniform_6_months,uniform_expanding,NWSL,USA — NWSL,162,-0.09767298908499097,-0.0053474128604983065,True
+women,uniform_6_months,uniform_expanding,SWE,Sweden — Damallsvenskan,593,-0.029971808383875476,-0.011008864897074071,True
+women,uniform_6_months,uniform_expanding,WSL,England — WSL,185,0.05364998390923268,0.014225395759625038,True
+women,uniform_12_months,uniform_18_months,AUSW,Australia — A-League Women,89,0.01614249883494765,0.007147456687718628,False
+women,uniform_12_months,uniform_18_months,BRAW,Brazil — Brasileirão Feminino A1,221,-0.006843138845763856,-0.0027587298752760818,False
+women,uniform_12_months,uniform_18_months,ESP,Spain — Liga F,902,-0.004471480775183917,-0.00237829245339317,False
+women,uniform_12_months,uniform_18_months,GERW,Germany — Frauen-Bundesliga,393,0.0130015308465808,0.002676643543873953,False
+women,uniform_12_months,uniform_18_months,NORW,Norway — Toppserien,322,-0.019449375468640697,-0.007830496981901056,False
+women,uniform_12_months,uniform_18_months,NWSL,USA — NWSL,210,-0.017366088546228384,0.0011824641090175236,False
+women,uniform_12_months,uniform_18_months,SWE,Sweden — Damallsvenskan,670,-0.012854686427110018,-0.004067673251077075,False
+women,uniform_12_months,uniform_18_months,WSL,England — WSL,198,-0.0014027184516209005,3.568560503715192e-05,False
+women,uniform_12_months,uniform_24_months,AUSW,Australia — A-League Women,84,0.0735863360832928,0.020557788384931393,False
+women,uniform_12_months,uniform_24_months,BRAW,Brazil — Brasileirão Feminino A1,224,-0.004624944691662155,-0.001919060214033723,False
+women,uniform_12_months,uniform_24_months,ESP,Spain — Liga F,865,-0.011378565343484673,-0.004739847833870973,False
+women,uniform_12_months,uniform_24_months,GERW,Germany — Frauen-Bundesliga,399,0.013514106403065995,0.0033182244486088907,False
+women,uniform_12_months,uniform_24_months,NORW,Norway — Toppserien,340,-0.04878279223477323,-0.01666125907605128,False
+women,uniform_12_months,uniform_24_months,NWSL,USA — NWSL,216,-0.03715491058543277,0.00024958737126124083,False
+women,uniform_12_months,uniform_24_months,SWE,Sweden — Damallsvenskan,650,-0.013592351115810043,-0.006247835254412249,False
+women,uniform_12_months,uniform_24_months,WSL,England — WSL,174,0.01971720908509016,0.005394733782447527,False
+women,uniform_12_months,uniform_36_months,AUSW,Australia — A-League Women,87,0.10497678413208127,0.022098330489177257,False
+women,uniform_12_months,uniform_36_months,BRAW,Brazil — Brasileirão Feminino A1,228,-0.007060457205063271,-0.0019246671099340936,False
+women,uniform_12_months,uniform_36_months,ESP,Spain — Liga F,900,-0.02143316845095063,-0.008221585675000054,False
+women,uniform_12_months,uniform_36_months,GERW,Germany — Frauen-Bundesliga,405,-0.0006328000766881052,-0.0019649287692500013,False
+women,uniform_12_months,uniform_36_months,NORW,Norway — Toppserien,324,-0.08228940724193913,-0.026903224214702693,False
+women,uniform_12_months,uniform_36_months,NWSL,USA — NWSL,216,-0.03515768474879938,0.0010279022838112547,False
+women,uniform_12_months,uniform_36_months,SWE,Sweden — Damallsvenskan,663,-0.022287971123261367,-0.009691373714958292,False
+women,uniform_12_months,uniform_36_months,WSL,England — WSL,182,0.035866245544933395,0.009911865032803282,False
+women,uniform_12_months,uniform_expanding,AUSW,Australia — A-League Women,82,0.1307845065181328,0.03013947289578512,True
+women,uniform_12_months,uniform_expanding,BRAW,Brazil — Brasileirão Feminino A1,228,-0.007407601958082836,-0.002070555802927606,True
+women,uniform_12_months,uniform_expanding,ESP,Spain — Liga F,912,-0.01854581046616974,-0.0074015212831172,True
+women,uniform_12_months,uniform_expanding,GERW,Germany — Frauen-Bundesliga,354,-0.017150854588062182,-0.006403644650706305,True
+women,uniform_12_months,uniform_expanding,NORW,Norway — Toppserien,327,-0.12097107588878846,-0.041221318852161036,True
+women,uniform_12_months,uniform_expanding,NWSL,USA — NWSL,213,-0.02687894515134609,0.00245071021308254,True
+women,uniform_12_months,uniform_expanding,SWE,Sweden — Damallsvenskan,621,-0.025072571114923083,-0.00962729473675599,True
+women,uniform_12_months,uniform_expanding,WSL,England — WSL,190,0.028494600087803943,0.009581372810753594,True
+women,uniform_18_months,uniform_24_months,AUSW,Australia — A-League Women,93,0.0780048521725677,0.022175214966251477,False
+women,uniform_18_months,uniform_24_months,BRAW,Brazil — Brasileirão Feminino A1,222,0.0010318955353468833,0.0004099238574355167,False
+women,uniform_18_months,uniform_24_months,ESP,Spain — Liga F,843,-0.005460104596856084,-0.0018761505473981822,False
+women,uniform_18_months,uniform_24_months,GERW,Germany — Frauen-Bundesliga,390,0.001425728331508717,0.0005351321812538218,False
+women,uniform_18_months,uniform_24_months,NORW,Norway — Toppserien,341,-0.026506299208470214,-0.00860305040463026,False
+women,uniform_18_months,uniform_24_months,NWSL,USA — NWSL,208,-0.007621151910498419,0.0018734159894949873,False
+women,uniform_18_months,uniform_24_months,SWE,Sweden — Damallsvenskan,628,0.0024337257081688546,-0.001301160920373757,False
+women,uniform_18_months,uniform_24_months,WSL,England — WSL,150,0.013847573258533714,0.0036096399458098484,False
+women,uniform_18_months,uniform_36_months,AUSW,Australia — A-League Women,94,0.09524907052775447,0.01739557115483531,False
+women,uniform_18_months,uniform_36_months,BRAW,Brazil — Brasileirão Feminino A1,226,-0.006920213520301435,-0.0011286285641586404,False
+women,uniform_18_months,uniform_36_months,ESP,Spain — Liga F,875,-0.016383206673726194,-0.005626651888609829,False
+women,uniform_18_months,uniform_36_months,GERW,Germany — Frauen-Bundesliga,393,-0.014765963702826082,-0.003973716201417186,False
+women,uniform_18_months,uniform_36_months,NORW,Norway — Toppserien,326,-0.060180531698624445,-0.019165217389306086,False
+women,uniform_18_months,uniform_36_months,NWSL,USA — NWSL,207,-0.008519038494389989,0.0017537966376784855,False
+women,uniform_18_months,uniform_36_months,SWE,Sweden — Damallsvenskan,640,-0.0044576705368831,-0.004065593639875123,False
+women,uniform_18_months,uniform_36_months,WSL,England — WSL,160,0.0514572984111632,0.012340925753458548,False
+women,uniform_18_months,uniform_expanding,AUSW,Australia — A-League Women,89,0.14235730080265796,0.03177809319985778,True
+women,uniform_18_months,uniform_expanding,BRAW,Brazil — Brasileirão Feminino A1,226,-0.007217260651176081,-0.0012761715193386558,True
+women,uniform_18_months,uniform_expanding,ESP,Spain — Liga F,891,-0.014937705290873288,-0.005110496816898798,True
+women,uniform_18_months,uniform_expanding,GERW,Germany — Frauen-Bundesliga,346,-0.034902673048406156,-0.008922195682373523,True
+women,uniform_18_months,uniform_expanding,NORW,Norway — Toppserien,319,-0.08609735997797555,-0.028780145458683123,True
+women,uniform_18_months,uniform_expanding,NWSL,USA — NWSL,213,-0.010690416755018323,0.0017262597343387525,True
+women,uniform_18_months,uniform_expanding,SWE,Sweden — Damallsvenskan,601,-0.010544179486766793,-0.004559791922439549,True
+women,uniform_18_months,uniform_expanding,WSL,England — WSL,167,0.039679612169905454,0.01109309604772571,True
+women,uniform_24_months,uniform_36_months,AUSW,Australia — A-League Women,95,0.030064719032802837,0.0013750958306073039,False
+women,uniform_24_months,uniform_36_months,BRAW,Brazil — Brasileirão Feminino A1,229,-0.0032032968747956617,-0.00019836657410963896,False
+women,uniform_24_months,uniform_36_months,ESP,Spain — Liga F,848,-0.0037579125397571534,-0.0016953280527529856,False
+women,uniform_24_months,uniform_36_months,GERW,Germany — Frauen-Bundesliga,388,-0.0167860889186122,-0.005523637193513987,False
+women,uniform_24_months,uniform_36_months,NORW,Norway — Toppserien,362,-0.032795631247369915,-0.010155352940643124,False
+women,uniform_24_months,uniform_36_months,NWSL,USA — NWSL,226,-0.008186073524100425,-0.0009708386204530555,False
+women,uniform_24_months,uniform_36_months,SWE,Sweden — Damallsvenskan,638,-0.007715947688447092,-0.002805824855286688,False
+women,uniform_24_months,uniform_36_months,WSL,England — WSL,142,0.007625867981623255,-0.00026061516921709765,False
+women,uniform_24_months,uniform_expanding,AUSW,Australia — A-League Women,91,0.062272353784815895,0.011816687322991867,True
+women,uniform_24_months,uniform_expanding,BRAW,Brazil — Brasileirão Feminino A1,229,-0.0035489257118631774,-0.0003436181985747958,True
+women,uniform_24_months,uniform_expanding,ESP,Spain — Liga F,854,-0.0035731930133507334,-0.0018021570387117677,True
+women,uniform_24_months,uniform_expanding,GERW,Germany — Frauen-Bundesliga,338,-0.043632908207325447,-0.012530740475837158,True
+women,uniform_24_months,uniform_expanding,NORW,Norway — Toppserien,349,-0.06883837915727219,-0.023318530587521227,True
+women,uniform_24_months,uniform_expanding,NWSL,USA — NWSL,221,-0.0032792262532819567,2.3960574903125452e-05,True
+women,uniform_24_months,uniform_expanding,SWE,Sweden — Damallsvenskan,597,-0.011349136891897134,-0.0029817647691992373,True
+women,uniform_24_months,uniform_expanding,WSL,England — WSL,153,0.021124763348947924,0.005753380639124546,True
+women,uniform_36_months,uniform_expanding,AUSW,Australia — A-League Women,100,0.01628615841865945,0.004736139081475393,True
+women,uniform_36_months,uniform_expanding,BRAW,Brazil — Brasileirão Feminino A1,233,-0.00033969529480026324,-0.00014275803434558323,True
+women,uniform_36_months,uniform_expanding,ESP,Spain — Liga F,897,0.0005693087906562923,0.00010577482104209538,True
+women,uniform_36_months,uniform_expanding,GERW,Germany — Frauen-Bundesliga,387,-0.020223881304652153,-0.004532238717385666,True
+women,uniform_36_months,uniform_expanding,NORW,Norway — Toppserien,339,-0.029016862371186104,-0.011478848876214202,True
+women,uniform_36_months,uniform_expanding,NWSL,USA — NWSL,220,-0.0027137842494734084,-0.0003476246590940962,True
+women,uniform_36_months,uniform_expanding,SWE,Sweden — Damallsvenskan,630,-0.0020029686905205695,1.7411801058183677e-05,True
+women,uniform_36_months,uniform_expanding,WSL,England — WSL,166,0.014368308376857517,0.00408466003800548,True

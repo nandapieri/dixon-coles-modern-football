@@ -1,0 +1,15 @@
+gender,configuration_id,candidate_forecast_rows,training_matches_min,training_matches_median,training_matches_q10,training_matches_q90,training_matches_max,home_team_observations_median,away_team_observations_median,home_team_ess_median,away_team_ess_median,competition_ess_median,full_window_available_pct,cold_start_team_slots
+men,uniform_12_months,36864,27,340.0,222.0,494.0,583,34.0,34.0,34.0,34.0,340.0,100.0,356
+men,uniform_18_months,36864,110,500.0,322.0,738.0,952,50.0,50.0,50.0,50.0,500.0,100.0,264
+men,uniform_24_months,36864,204,685.0,452.0,992.0,1205,67.0,67.0,67.0,67.0,685.0,96.05034722222221,264
+men,uniform_36_months,36864,220,939.0,612.0,1423.0,1744,90.0,90.0,90.0,90.0,939.0,71.88856336805556,228
+men,uniform_3_months,36864,0,91.0,33.0,155.0,242,10.0,10.0,10.0,10.0,91.0,100.0,1123
+men,uniform_6_months,36864,0,159.0,90.0,269.0,403,17.0,17.0,17.0,17.0,159.0,100.0,391
+men,uniform_expanding,36864,220,1274.0,679.0,2138.0,3300,106.0,105.0,106.0,105.0,1274.0,100.0,204
+women,uniform_12_months,3560,27,157.0,109.0,248.0,262,23.0,23.0,23.0,23.0,157.0,100.0,44
+women,uniform_18_months,3560,54,223.0,157.0,384.0,420,33.0,33.0,33.0,33.0,223.0,100.0,32
+women,uniform_24_months,3560,75,297.0,216.0,498.0,566,45.0,45.0,45.0,45.0,297.0,94.71910112359551,31
+women,uniform_36_months,3560,108,405.0,301.0,732.0999999999999,808,63.0,63.0,63.0,63.0,405.0,66.23595505617978,28
+women,uniform_3_months,3560,0,48.0,14.0,81.0,112,7.0,7.0,7.0,7.0,48.0,100.0,280
+women,uniform_6_months,3560,0,78.0,33.0,144.0,170,11.0,11.0,11.0,11.0,78.0,100.0,97
+women,uniform_expanding,3560,108,565.0,301.0,1147.0,1498,74.0,74.0,74.0,74.0,565.0,100.0,25

@@ -1,0 +1,1009 @@
+gender,competition_code,competition,cycle,configuration_id,expected_fixtures,successful,failed_fits,empty_support,prediction_failures,full_window_available_fixtures,coverage_pct
+men,ALG,Ligue Professionnelle 1,2022/23,uniform_12_months,240,238,0,0,2,240,99.16666666666667
+men,ALG,Ligue Professionnelle 1,2022/23,uniform_18_months,240,238,0,0,2,240,99.16666666666667
+men,ALG,Ligue Professionnelle 1,2022/23,uniform_24_months,240,238,0,0,2,162,99.16666666666667
+men,ALG,Ligue Professionnelle 1,2022/23,uniform_36_months,240,238,0,0,2,0,99.16666666666667
+men,ALG,Ligue Professionnelle 1,2022/23,uniform_3_months,240,192,18,0,30,240,80.0
+men,ALG,Ligue Professionnelle 1,2022/23,uniform_6_months,240,224,1,0,15,240,93.33333333333333
+men,ALG,Ligue Professionnelle 1,2022/23,uniform_expanding,240,238,0,0,2,240,99.16666666666667
+men,ALG,Ligue Professionnelle 1,2023/24,uniform_12_months,239,237,0,0,2,239,99.16317991631799
+men,ALG,Ligue Professionnelle 1,2023/24,uniform_18_months,239,237,0,0,2,239,99.16317991631799
+men,ALG,Ligue Professionnelle 1,2023/24,uniform_24_months,239,237,0,0,2,239,99.16317991631799
+men,ALG,Ligue Professionnelle 1,2023/24,uniform_36_months,239,237,0,0,2,185,99.16317991631799
+men,ALG,Ligue Professionnelle 1,2023/24,uniform_3_months,239,220,4,0,15,239,92.05020920502092
+men,ALG,Ligue Professionnelle 1,2023/24,uniform_6_months,239,237,0,0,2,239,99.16317991631799
+men,ALG,Ligue Professionnelle 1,2023/24,uniform_expanding,239,237,0,0,2,239,99.16317991631799
+men,ALG,Ligue Professionnelle 1,2024/25,uniform_12_months,240,238,0,0,2,240,99.16666666666667
+men,ALG,Ligue Professionnelle 1,2024/25,uniform_18_months,240,238,0,0,2,240,99.16666666666667
+men,ALG,Ligue Professionnelle 1,2024/25,uniform_24_months,240,238,0,0,2,240,99.16666666666667
+men,ALG,Ligue Professionnelle 1,2024/25,uniform_36_months,240,238,0,0,2,240,99.16666666666667
+men,ALG,Ligue Professionnelle 1,2024/25,uniform_3_months,240,204,6,1,29,240,85.0
+men,ALG,Ligue Professionnelle 1,2024/25,uniform_6_months,240,238,0,0,2,240,99.16666666666667
+men,ALG,Ligue Professionnelle 1,2024/25,uniform_expanding,240,238,0,0,2,240,99.16666666666667
+men,ALG,Ligue Professionnelle 1,2025/26,uniform_12_months,240,238,0,0,2,240,99.16666666666667
+men,ALG,Ligue Professionnelle 1,2025/26,uniform_18_months,240,236,3,0,1,240,98.33333333333333
+men,ALG,Ligue Professionnelle 1,2025/26,uniform_24_months,240,239,0,0,1,240,99.58333333333333
+men,ALG,Ligue Professionnelle 1,2025/26,uniform_36_months,240,239,0,0,1,240,99.58333333333333
+men,ALG,Ligue Professionnelle 1,2025/26,uniform_3_months,240,209,17,0,14,240,87.08333333333333
+men,ALG,Ligue Professionnelle 1,2025/26,uniform_6_months,240,237,0,0,3,240,98.75
+men,ALG,Ligue Professionnelle 1,2025/26,uniform_expanding,240,239,0,0,1,240,99.58333333333333
+men,AUS,A-League Men,2022/23,uniform_12_months,156,155,1,0,0,156,99.35897435897436
+men,AUS,A-League Men,2022/23,uniform_18_months,156,155,1,0,0,156,99.35897435897436
+men,AUS,A-League Men,2022/23,uniform_24_months,156,155,1,0,0,104,99.35897435897436
+men,AUS,A-League Men,2022/23,uniform_36_months,156,155,1,0,0,0,99.35897435897436
+men,AUS,A-League Men,2022/23,uniform_3_months,156,120,18,1,17,156,76.92307692307692
+men,AUS,A-League Men,2022/23,uniform_6_months,156,132,12,0,12,156,84.61538461538461
+men,AUS,A-League Men,2022/23,uniform_expanding,156,155,1,0,0,156,99.35897435897436
+men,AUS,A-League Men,2023/24,uniform_12_months,162,162,0,0,0,162,100.0
+men,AUS,A-League Men,2023/24,uniform_18_months,162,162,0,0,0,162,100.0
+men,AUS,A-League Men,2023/24,uniform_24_months,162,159,3,0,0,162,98.14814814814815
+men,AUS,A-League Men,2023/24,uniform_36_months,162,162,0,0,0,108,100.0
+men,AUS,A-League Men,2023/24,uniform_3_months,162,128,9,1,24,162,79.01234567901234
+men,AUS,A-League Men,2023/24,uniform_6_months,162,132,7,0,23,162,81.48148148148148
+men,AUS,A-League Men,2023/24,uniform_expanding,162,162,0,0,0,162,100.0
+men,AUS,A-League Men,2024/25,uniform_12_months,169,168,0,0,1,169,99.40828402366864
+men,AUS,A-League Men,2024/25,uniform_18_months,169,165,3,0,1,169,97.63313609467455
+men,AUS,A-League Men,2024/25,uniform_24_months,169,162,6,0,1,169,95.85798816568047
+men,AUS,A-League Men,2024/25,uniform_36_months,169,157,11,0,1,169,92.89940828402366
+men,AUS,A-League Men,2024/25,uniform_3_months,169,143,1,1,24,169,84.61538461538461
+men,AUS,A-League Men,2024/25,uniform_6_months,169,148,3,0,18,169,87.57396449704142
+men,AUS,A-League Men,2024/25,uniform_expanding,169,168,0,0,1,169,99.40828402366864
+men,AUS,A-League Men,2025/26,uniform_12_months,156,156,0,0,0,156,100.0
+men,AUS,A-League Men,2025/26,uniform_18_months,156,156,0,0,0,156,100.0
+men,AUS,A-League Men,2025/26,uniform_24_months,156,152,4,0,0,156,97.43589743589743
+men,AUS,A-League Men,2025/26,uniform_36_months,156,151,5,0,0,156,96.7948717948718
+men,AUS,A-League Men,2025/26,uniform_3_months,156,125,10,2,19,156,80.12820512820512
+men,AUS,A-League Men,2025/26,uniform_6_months,156,135,6,0,15,156,86.53846153846153
+men,AUS,A-League Men,2025/26,uniform_expanding,156,152,4,0,0,156,97.43589743589743
+men,BRA,Série A,2023,uniform_12_months,380,376,0,0,4,380,98.94736842105263
+men,BRA,Série A,2023,uniform_18_months,380,378,0,0,2,380,99.47368421052632
+men,BRA,Série A,2023,uniform_24_months,380,378,0,0,2,300,99.47368421052632
+men,BRA,Série A,2023,uniform_36_months,380,378,0,0,2,0,99.47368421052632
+men,BRA,Série A,2023,uniform_3_months,380,339,10,7,24,380,89.21052631578948
+men,BRA,Série A,2023,uniform_6_months,380,369,6,0,5,380,97.10526315789474
+men,BRA,Série A,2023,uniform_expanding,380,378,0,0,2,380,99.47368421052632
+men,BRA,Série A,2024,uniform_12_months,380,377,0,0,3,380,99.21052631578948
+men,BRA,Série A,2024,uniform_18_months,380,378,0,0,2,380,99.47368421052632
+men,BRA,Série A,2024,uniform_24_months,380,378,0,0,2,380,99.47368421052632
+men,BRA,Série A,2024,uniform_36_months,380,378,0,0,2,328,99.47368421052632
+men,BRA,Série A,2024,uniform_3_months,380,340,1,4,35,380,89.47368421052632
+men,BRA,Série A,2024,uniform_6_months,380,375,0,0,5,380,98.6842105263158
+men,BRA,Série A,2024,uniform_expanding,380,378,0,0,2,380,99.47368421052632
+men,BRA,Série A,2025,uniform_12_months,380,376,0,0,4,380,98.94736842105263
+men,BRA,Série A,2025,uniform_18_months,380,377,0,0,3,380,99.21052631578948
+men,BRA,Série A,2025,uniform_24_months,380,377,0,0,3,380,99.21052631578948
+men,BRA,Série A,2025,uniform_36_months,380,378,0,0,2,380,99.47368421052632
+men,BRA,Série A,2025,uniform_3_months,380,336,8,6,30,380,88.42105263157895
+men,BRA,Série A,2025,uniform_6_months,380,376,0,0,4,380,98.94736842105263
+men,BRA,Série A,2025,uniform_expanding,380,379,0,0,1,380,99.73684210526316
+men,BRA,Série A,2026,uniform_12_months,380,376,0,0,4,380,98.94736842105263
+men,BRA,Série A,2026,uniform_18_months,380,377,0,0,3,380,99.21052631578948
+men,BRA,Série A,2026,uniform_24_months,380,377,0,0,3,380,99.21052631578948
+men,BRA,Série A,2026,uniform_36_months,380,378,0,0,2,380,99.47368421052632
+men,BRA,Série A,2026,uniform_3_months,380,363,1,0,16,380,95.52631578947368
+men,BRA,Série A,2026,uniform_6_months,380,375,0,0,5,380,98.6842105263158
+men,BRA,Série A,2026,uniform_expanding,380,379,0,0,1,380,99.73684210526316
+men,BRB,Série B,2022,uniform_12_months,380,373,0,0,7,380,98.15789473684211
+men,BRB,Série B,2022,uniform_18_months,380,371,2,0,7,380,97.63157894736842
+men,BRB,Série B,2022,uniform_24_months,380,373,0,0,7,160,98.15789473684211
+men,BRB,Série B,2022,uniform_36_months,380,373,0,0,7,0,98.15789473684211
+men,BRB,Série B,2022,uniform_3_months,380,335,17,3,25,380,88.15789473684211
+men,BRB,Série B,2022,uniform_6_months,380,371,2,0,7,380,97.63157894736842
+men,BRB,Série B,2022,uniform_expanding,380,373,0,0,7,380,98.15789473684211
+men,BRB,Série B,2023,uniform_12_months,380,370,0,0,10,380,97.36842105263158
+men,BRB,Série B,2023,uniform_18_months,380,372,3,0,5,380,97.89473684210526
+men,BRB,Série B,2023,uniform_24_months,380,375,0,0,5,380,98.6842105263158
+men,BRB,Série B,2023,uniform_36_months,380,376,0,0,4,165,98.94736842105263
+men,BRB,Série B,2023,uniform_3_months,380,353,10,2,15,380,92.89473684210526
+men,BRB,Série B,2023,uniform_6_months,380,367,0,0,13,380,96.57894736842105
+men,BRB,Série B,2023,uniform_expanding,380,376,0,0,4,380,98.94736842105263
+men,BRB,Série B,2024,uniform_12_months,380,373,0,0,7,380,98.15789473684211
+men,BRB,Série B,2024,uniform_18_months,380,375,0,0,5,380,98.6842105263158
+men,BRB,Série B,2024,uniform_24_months,380,375,0,0,5,380,98.6842105263158
+men,BRB,Série B,2024,uniform_36_months,380,377,0,0,3,380,99.21052631578948
+men,BRB,Série B,2024,uniform_3_months,380,343,7,3,27,380,90.26315789473684
+men,BRB,Série B,2024,uniform_6_months,380,362,0,0,18,380,95.26315789473684
+men,BRB,Série B,2024,uniform_expanding,380,378,0,0,2,380,99.47368421052632
+men,BRB,Série B,2025,uniform_12_months,380,374,0,0,6,380,98.42105263157895
+men,BRB,Série B,2025,uniform_18_months,380,375,0,0,5,380,98.6842105263158
+men,BRB,Série B,2025,uniform_24_months,380,375,0,0,5,380,98.6842105263158
+men,BRB,Série B,2025,uniform_36_months,380,376,0,0,4,380,98.94736842105263
+men,BRB,Série B,2025,uniform_3_months,380,351,6,3,20,380,92.36842105263158
+men,BRB,Série B,2025,uniform_6_months,380,364,3,0,13,380,95.78947368421052
+men,BRB,Série B,2025,uniform_expanding,380,376,0,0,4,380,98.94736842105263
+men,CHL,Primera División,2022,uniform_12_months,239,239,0,0,0,239,100.0
+men,CHL,Primera División,2022,uniform_18_months,239,236,3,0,0,239,98.74476987447699
+men,CHL,Primera División,2022,uniform_24_months,239,239,0,0,0,239,100.0
+men,CHL,Primera División,2022,uniform_36_months,239,239,0,0,0,0,100.0
+men,CHL,Primera División,2022,uniform_3_months,239,226,2,0,11,239,94.56066945606695
+men,CHL,Primera División,2022,uniform_6_months,239,238,0,0,1,239,99.581589958159
+men,CHL,Primera División,2022,uniform_expanding,239,239,0,0,0,239,100.0
+men,CHL,Primera División,2023,uniform_12_months,239,237,0,0,2,239,99.16317991631799
+men,CHL,Primera División,2023,uniform_18_months,239,237,0,0,2,239,99.16317991631799
+men,CHL,Primera División,2023,uniform_24_months,239,237,0,0,2,239,99.16317991631799
+men,CHL,Primera División,2023,uniform_36_months,239,234,4,0,1,231,97.90794979079497
+men,CHL,Primera División,2023,uniform_3_months,239,221,5,0,13,239,92.46861924686192
+men,CHL,Primera División,2023,uniform_6_months,239,237,0,0,2,239,99.16317991631799
+men,CHL,Primera División,2023,uniform_expanding,239,234,4,0,1,239,97.90794979079497
+men,CHL,Primera División,2024,uniform_12_months,240,238,0,0,2,240,99.16666666666667
+men,CHL,Primera División,2024,uniform_18_months,240,238,0,0,2,240,99.16666666666667
+men,CHL,Primera División,2024,uniform_24_months,240,238,0,0,2,240,99.16666666666667
+men,CHL,Primera División,2024,uniform_36_months,240,238,0,0,2,240,99.16666666666667
+men,CHL,Primera División,2024,uniform_3_months,240,205,12,0,23,240,85.41666666666667
+men,CHL,Primera División,2024,uniform_6_months,240,233,0,0,7,240,97.08333333333333
+men,CHL,Primera División,2024,uniform_expanding,240,239,0,0,1,240,99.58333333333333
+men,CHL,Primera División,2025,uniform_12_months,240,237,0,0,3,240,98.75
+men,CHL,Primera División,2025,uniform_18_months,240,237,1,0,2,240,98.75
+men,CHL,Primera División,2025,uniform_24_months,240,236,2,0,2,240,98.33333333333333
+men,CHL,Primera División,2025,uniform_36_months,240,239,0,0,1,240,99.58333333333333
+men,CHL,Primera División,2025,uniform_3_months,240,182,17,1,40,240,75.83333333333333
+men,CHL,Primera División,2025,uniform_6_months,240,231,0,0,9,240,96.25
+men,CHL,Primera División,2025,uniform_expanding,240,239,0,0,1,240,99.58333333333333
+men,CHN,Super League,2023,uniform_12_months,240,234,4,0,2,240,97.5
+men,CHN,Super League,2023,uniform_18_months,240,235,3,0,2,240,97.91666666666667
+men,CHN,Super League,2023,uniform_24_months,240,237,1,0,2,232,98.75
+men,CHN,Super League,2023,uniform_36_months,240,233,5,0,2,0,97.08333333333333
+men,CHN,Super League,2023,uniform_3_months,240,182,21,4,33,240,75.83333333333333
+men,CHN,Super League,2023,uniform_6_months,240,231,3,0,6,240,96.25
+men,CHN,Super League,2023,uniform_expanding,240,233,5,0,2,240,97.08333333333333
+men,CHN,Super League,2024,uniform_12_months,240,238,0,0,2,240,99.16666666666667
+men,CHN,Super League,2024,uniform_18_months,240,231,7,0,2,240,96.25
+men,CHN,Super League,2024,uniform_24_months,240,234,4,0,2,240,97.5
+men,CHN,Super League,2024,uniform_36_months,240,238,0,0,2,191,99.16666666666667
+men,CHN,Super League,2024,uniform_3_months,240,223,0,3,14,240,92.91666666666667
+men,CHN,Super League,2024,uniform_6_months,240,234,3,0,3,240,97.5
+men,CHN,Super League,2024,uniform_expanding,240,233,5,0,2,240,97.08333333333333
+men,CHN,Super League,2025,uniform_12_months,240,234,5,0,1,240,97.5
+men,CHN,Super League,2025,uniform_18_months,240,238,0,0,2,240,99.16666666666667
+men,CHN,Super League,2025,uniform_24_months,240,232,6,0,2,240,96.66666666666667
+men,CHN,Super League,2025,uniform_36_months,240,224,15,0,1,240,93.33333333333333
+men,CHN,Super League,2025,uniform_3_months,240,186,8,3,43,240,77.5
+men,CHN,Super League,2025,uniform_6_months,240,199,14,0,27,240,82.91666666666667
+men,CHN,Super League,2025,uniform_expanding,240,233,5,0,2,240,97.08333333333333
+men,CHN,Super League,2026,uniform_12_months,240,238,0,0,2,240,99.16666666666667
+men,CHN,Super League,2026,uniform_18_months,240,233,5,0,2,240,97.08333333333333
+men,CHN,Super League,2026,uniform_24_months,240,230,8,0,2,240,95.83333333333333
+men,CHN,Super League,2026,uniform_36_months,240,231,7,0,2,240,96.25
+men,CHN,Super League,2026,uniform_3_months,240,210,7,1,22,240,87.5
+men,CHN,Super League,2026,uniform_6_months,240,236,0,0,4,240,98.33333333333333
+men,CHN,Super League,2026,uniform_expanding,240,232,6,0,2,240,96.66666666666667
+men,D1,Bundesliga,2022/23,uniform_12_months,306,299,5,0,2,306,97.7124183006536
+men,D1,Bundesliga,2022/23,uniform_18_months,306,306,0,0,0,306,100.0
+men,D1,Bundesliga,2022/23,uniform_24_months,306,306,0,0,0,246,100.0
+men,D1,Bundesliga,2022/23,uniform_36_months,306,305,1,0,0,0,99.67320261437908
+men,D1,Bundesliga,2022/23,uniform_3_months,306,243,24,0,39,306,79.41176470588235
+men,D1,Bundesliga,2022/23,uniform_6_months,306,301,0,0,5,306,98.36601307189542
+men,D1,Bundesliga,2022/23,uniform_expanding,306,305,1,0,0,306,99.67320261437908
+men,D1,Bundesliga,2023/24,uniform_12_months,306,304,0,0,2,306,99.34640522875817
+men,D1,Bundesliga,2023/24,uniform_18_months,306,304,0,0,2,306,99.34640522875817
+men,D1,Bundesliga,2023/24,uniform_24_months,306,289,15,0,2,306,94.44444444444444
+men,D1,Bundesliga,2023/24,uniform_36_months,306,293,11,0,2,270,95.7516339869281
+men,D1,Bundesliga,2023/24,uniform_3_months,306,274,1,0,31,306,89.54248366013071
+men,D1,Bundesliga,2023/24,uniform_6_months,306,302,0,0,4,306,98.69281045751634
+men,D1,Bundesliga,2023/24,uniform_expanding,306,299,5,0,2,306,97.7124183006536
+men,D1,Bundesliga,2024/25,uniform_12_months,306,295,8,0,3,306,96.40522875816994
+men,D1,Bundesliga,2024/25,uniform_18_months,306,287,17,0,2,306,93.79084967320262
+men,D1,Bundesliga,2024/25,uniform_24_months,306,299,5,0,2,306,97.7124183006536
+men,D1,Bundesliga,2024/25,uniform_36_months,306,270,34,0,2,306,88.23529411764706
+men,D1,Bundesliga,2024/25,uniform_3_months,306,231,10,1,64,306,75.49019607843137
+men,D1,Bundesliga,2024/25,uniform_6_months,306,267,0,0,39,306,87.25490196078431
+men,D1,Bundesliga,2024/25,uniform_expanding,306,283,21,0,2,306,92.48366013071896
+men,D1,Bundesliga,2025/26,uniform_12_months,306,304,0,0,2,306,99.34640522875817
+men,D1,Bundesliga,2025/26,uniform_18_months,306,301,4,0,1,306,98.36601307189542
+men,D1,Bundesliga,2025/26,uniform_24_months,306,288,17,0,1,306,94.11764705882354
+men,D1,Bundesliga,2025/26,uniform_36_months,306,269,36,0,1,306,87.90849673202614
+men,D1,Bundesliga,2025/26,uniform_3_months,306,262,6,1,37,306,85.62091503267973
+men,D1,Bundesliga,2025/26,uniform_6_months,306,304,0,0,2,306,99.34640522875817
+men,D1,Bundesliga,2025/26,uniform_expanding,306,274,31,0,1,306,89.54248366013071
+men,D2,2. Bundesliga,2022/23,uniform_12_months,306,298,3,0,5,306,97.38562091503267
+men,D2,2. Bundesliga,2022/23,uniform_18_months,306,303,0,0,3,306,99.01960784313725
+men,D2,2. Bundesliga,2022/23,uniform_24_months,306,303,0,0,3,228,99.01960784313725
+men,D2,2. Bundesliga,2022/23,uniform_36_months,306,303,0,0,3,0,99.01960784313725
+men,D2,2. Bundesliga,2022/23,uniform_3_months,306,273,5,0,28,306,89.2156862745098
+men,D2,2. Bundesliga,2022/23,uniform_6_months,306,301,0,0,5,306,98.36601307189542
+men,D2,2. Bundesliga,2022/23,uniform_expanding,306,303,0,0,3,306,99.01960784313725
+men,D2,2. Bundesliga,2023/24,uniform_12_months,306,301,0,0,5,306,98.36601307189542
+men,D2,2. Bundesliga,2023/24,uniform_18_months,306,302,0,0,4,306,98.69281045751634
+men,D2,2. Bundesliga,2023/24,uniform_24_months,306,298,4,0,4,306,97.38562091503267
+men,D2,2. Bundesliga,2023/24,uniform_36_months,306,303,0,0,3,252,99.01960784313725
+men,D2,2. Bundesliga,2023/24,uniform_3_months,306,293,0,0,13,306,95.7516339869281
+men,D2,2. Bundesliga,2023/24,uniform_6_months,306,301,0,0,5,306,98.36601307189542
+men,D2,2. Bundesliga,2023/24,uniform_expanding,306,303,0,0,3,306,99.01960784313725
+men,D2,2. Bundesliga,2024/25,uniform_12_months,306,301,0,0,5,306,98.36601307189542
+men,D2,2. Bundesliga,2024/25,uniform_18_months,306,303,0,0,3,306,99.01960784313725
+men,D2,2. Bundesliga,2024/25,uniform_24_months,306,303,0,0,3,306,99.01960784313725
+men,D2,2. Bundesliga,2024/25,uniform_36_months,306,301,2,0,3,306,98.36601307189542
+men,D2,2. Bundesliga,2024/25,uniform_3_months,306,288,3,0,15,306,94.11764705882354
+men,D2,2. Bundesliga,2024/25,uniform_6_months,306,294,6,0,6,306,96.07843137254902
+men,D2,2. Bundesliga,2024/25,uniform_expanding,306,303,0,0,3,306,99.01960784313725
+men,D2,2. Bundesliga,2025/26,uniform_12_months,306,299,3,0,4,306,97.7124183006536
+men,D2,2. Bundesliga,2025/26,uniform_18_months,306,303,0,0,3,306,99.01960784313725
+men,D2,2. Bundesliga,2025/26,uniform_24_months,306,303,0,0,3,306,99.01960784313725
+men,D2,2. Bundesliga,2025/26,uniform_36_months,306,304,0,0,2,306,99.34640522875817
+men,D2,2. Bundesliga,2025/26,uniform_3_months,306,287,0,0,19,306,93.79084967320262
+men,D2,2. Bundesliga,2025/26,uniform_6_months,306,302,0,0,4,306,98.69281045751634
+men,D2,2. Bundesliga,2025/26,uniform_expanding,306,306,0,0,0,306,100.0
+men,E0,Premier League,2022/23,uniform_12_months,380,377,0,0,3,380,99.21052631578948
+men,E0,Premier League,2022/23,uniform_18_months,380,378,0,0,2,380,99.47368421052632
+men,E0,Premier League,2022/23,uniform_24_months,380,378,0,0,2,320,99.47368421052632
+men,E0,Premier League,2022/23,uniform_36_months,380,378,0,0,2,0,99.47368421052632
+men,E0,Premier League,2022/23,uniform_3_months,380,339,1,0,40,380,89.21052631578948
+men,E0,Premier League,2022/23,uniform_6_months,380,368,9,0,3,380,96.84210526315789
+men,E0,Premier League,2022/23,uniform_expanding,380,378,0,0,2,380,99.47368421052632
+men,E0,Premier League,2023/24,uniform_12_months,380,377,0,0,3,380,99.21052631578948
+men,E0,Premier League,2023/24,uniform_18_months,380,378,0,0,2,380,99.47368421052632
+men,E0,Premier League,2023/24,uniform_24_months,380,378,0,0,2,380,99.47368421052632
+men,E0,Premier League,2023/24,uniform_36_months,380,379,0,0,1,341,99.73684210526316
+men,E0,Premier League,2023/24,uniform_3_months,380,321,28,0,31,380,84.47368421052632
+men,E0,Premier League,2023/24,uniform_6_months,380,376,0,0,4,380,98.94736842105263
+men,E0,Premier League,2023/24,uniform_expanding,380,379,0,0,1,380,99.73684210526316
+men,E0,Premier League,2024/25,uniform_12_months,380,366,11,0,3,380,96.3157894736842
+men,E0,Premier League,2024/25,uniform_18_months,380,379,0,0,1,380,99.73684210526316
+men,E0,Premier League,2024/25,uniform_24_months,380,379,0,0,1,380,99.73684210526316
+men,E0,Premier League,2024/25,uniform_36_months,380,379,0,0,1,380,99.73684210526316
+men,E0,Premier League,2024/25,uniform_3_months,380,339,0,0,41,380,89.21052631578948
+men,E0,Premier League,2024/25,uniform_6_months,380,377,0,0,3,380,99.21052631578948
+men,E0,Premier League,2024/25,uniform_expanding,380,379,0,0,1,380,99.73684210526316
+men,E0,Premier League,2025/26,uniform_12_months,380,377,0,0,3,380,99.21052631578948
+men,E0,Premier League,2025/26,uniform_18_months,380,378,0,0,2,380,99.47368421052632
+men,E0,Premier League,2025/26,uniform_24_months,380,378,0,0,2,380,99.47368421052632
+men,E0,Premier League,2025/26,uniform_36_months,380,379,0,0,1,380,99.73684210526316
+men,E0,Premier League,2025/26,uniform_3_months,380,355,1,0,24,380,93.42105263157895
+men,E0,Premier League,2025/26,uniform_6_months,380,377,0,0,3,380,99.21052631578948
+men,E0,Premier League,2025/26,uniform_expanding,380,375,4,0,1,380,98.6842105263158
+men,E2,League One,2022/23,uniform_12_months,552,546,0,0,6,552,98.91304347826087
+men,E2,League One,2022/23,uniform_18_months,552,547,0,0,5,552,99.09420289855072
+men,E2,League One,2022/23,uniform_24_months,552,547,0,0,5,468,99.09420289855072
+men,E2,League One,2022/23,uniform_36_months,552,547,0,0,5,0,99.09420289855072
+men,E2,League One,2022/23,uniform_3_months,552,526,0,0,26,552,95.28985507246377
+men,E2,League One,2022/23,uniform_6_months,552,546,0,0,6,552,98.91304347826087
+men,E2,League One,2022/23,uniform_expanding,552,547,0,0,5,552,99.09420289855072
+men,E2,League One,2023/24,uniform_12_months,552,546,0,0,6,552,98.91304347826087
+men,E2,League One,2023/24,uniform_18_months,552,547,0,0,5,552,99.09420289855072
+men,E2,League One,2023/24,uniform_24_months,552,547,0,0,5,552,99.09420289855072
+men,E2,League One,2023/24,uniform_36_months,552,548,0,0,4,478,99.27536231884058
+men,E2,League One,2023/24,uniform_3_months,552,514,0,0,38,552,93.1159420289855
+men,E2,League One,2023/24,uniform_6_months,552,546,0,0,6,552,98.91304347826087
+men,E2,League One,2023/24,uniform_expanding,552,548,0,0,4,552,99.27536231884058
+men,E2,League One,2024/25,uniform_12_months,552,545,0,0,7,552,98.73188405797102
+men,E2,League One,2024/25,uniform_18_months,552,545,0,0,7,552,98.73188405797102
+men,E2,League One,2024/25,uniform_24_months,552,545,0,0,7,552,98.73188405797102
+men,E2,League One,2024/25,uniform_36_months,552,546,0,0,6,552,98.91304347826087
+men,E2,League One,2024/25,uniform_3_months,552,528,0,1,23,552,95.65217391304348
+men,E2,League One,2024/25,uniform_6_months,552,545,0,0,7,552,98.73188405797102
+men,E2,League One,2024/25,uniform_expanding,552,546,0,0,6,552,98.91304347826087
+men,E2,League One,2025/26,uniform_12_months,552,546,0,0,6,552,98.91304347826087
+men,E2,League One,2025/26,uniform_18_months,552,547,0,0,5,552,99.09420289855072
+men,E2,League One,2025/26,uniform_24_months,552,547,0,0,5,552,99.09420289855072
+men,E2,League One,2025/26,uniform_36_months,552,548,0,0,4,552,99.27536231884058
+men,E2,League One,2025/26,uniform_3_months,552,508,1,0,43,552,92.02898550724638
+men,E2,League One,2025/26,uniform_6_months,552,546,0,0,6,552,98.91304347826087
+men,E2,League One,2025/26,uniform_expanding,552,549,0,0,3,552,99.45652173913044
+men,ECU,Serie A,2022,uniform_12_months,239,237,0,0,2,239,99.16317991631799
+men,ECU,Serie A,2022,uniform_18_months,239,233,4,0,2,239,97.48953974895397
+men,ECU,Serie A,2022,uniform_24_months,239,237,0,0,2,239,99.16317991631799
+men,ECU,Serie A,2022,uniform_36_months,239,236,1,0,2,0,98.74476987447699
+men,ECU,Serie A,2022,uniform_3_months,239,222,5,0,12,239,92.88702928870293
+men,ECU,Serie A,2022,uniform_6_months,239,237,0,0,2,239,99.16317991631799
+men,ECU,Serie A,2022,uniform_expanding,239,236,1,0,2,239,98.74476987447699
+men,ECU,Serie A,2023,uniform_12_months,240,236,2,0,2,240,98.33333333333333
+men,ECU,Serie A,2023,uniform_18_months,240,235,3,0,2,240,97.91666666666667
+men,ECU,Serie A,2023,uniform_24_months,240,235,3,0,2,240,97.91666666666667
+men,ECU,Serie A,2023,uniform_36_months,240,238,1,0,1,240,99.16666666666667
+men,ECU,Serie A,2023,uniform_3_months,240,200,4,1,35,240,83.33333333333333
+men,ECU,Serie A,2023,uniform_6_months,240,233,3,0,4,240,97.08333333333333
+men,ECU,Serie A,2023,uniform_expanding,240,239,0,0,1,240,99.58333333333333
+men,ECU,Serie A,2024,uniform_12_months,240,234,4,0,2,240,97.5
+men,ECU,Serie A,2024,uniform_18_months,240,238,1,0,1,240,99.16666666666667
+men,ECU,Serie A,2024,uniform_24_months,240,239,0,0,1,240,99.58333333333333
+men,ECU,Serie A,2024,uniform_36_months,240,230,9,0,1,240,95.83333333333333
+men,ECU,Serie A,2024,uniform_3_months,240,183,14,0,43,240,76.25
+men,ECU,Serie A,2024,uniform_6_months,240,238,0,0,2,240,99.16666666666667
+men,ECU,Serie A,2024,uniform_expanding,240,235,4,0,1,240,97.91666666666667
+men,ECU,Serie A,2025,uniform_12_months,311,308,1,0,2,311,99.03536977491962
+men,ECU,Serie A,2025,uniform_18_months,311,309,0,0,2,311,99.35691318327974
+men,ECU,Serie A,2025,uniform_24_months,311,309,0,0,2,311,99.35691318327974
+men,ECU,Serie A,2025,uniform_36_months,311,308,1,0,2,311,99.03536977491962
+men,ECU,Serie A,2025,uniform_3_months,311,284,6,0,21,311,91.31832797427653
+men,ECU,Serie A,2025,uniform_6_months,311,307,0,0,4,311,98.71382636655949
+men,ECU,Serie A,2025,uniform_expanding,311,309,1,0,1,311,99.35691318327974
+men,F1,Ligue 1,2022/23,uniform_12_months,380,377,0,0,3,380,99.21052631578948
+men,F1,Ligue 1,2022/23,uniform_18_months,380,377,0,0,3,380,99.21052631578948
+men,F1,Ligue 1,2022/23,uniform_24_months,380,377,0,0,3,358,99.21052631578948
+men,F1,Ligue 1,2022/23,uniform_36_months,380,377,0,0,3,0,99.21052631578948
+men,F1,Ligue 1,2022/23,uniform_3_months,380,313,41,0,26,380,82.36842105263158
+men,F1,Ligue 1,2022/23,uniform_6_months,380,377,0,0,3,380,99.21052631578948
+men,F1,Ligue 1,2022/23,uniform_expanding,380,377,0,0,3,380,99.21052631578948
+men,F1,Ligue 1,2023/24,uniform_12_months,306,303,1,0,2,306,99.01960784313725
+men,F1,Ligue 1,2023/24,uniform_18_months,306,296,9,0,1,306,96.73202614379085
+men,F1,Ligue 1,2023/24,uniform_24_months,306,299,6,0,1,306,97.7124183006536
+men,F1,Ligue 1,2023/24,uniform_36_months,306,304,1,0,1,288,99.34640522875817
+men,F1,Ligue 1,2023/24,uniform_3_months,306,280,0,0,26,306,91.50326797385621
+men,F1,Ligue 1,2023/24,uniform_6_months,306,304,0,0,2,306,99.34640522875817
+men,F1,Ligue 1,2023/24,uniform_expanding,306,305,0,0,1,306,99.67320261437908
+men,F1,Ligue 1,2024/25,uniform_12_months,306,303,0,0,3,306,99.01960784313725
+men,F1,Ligue 1,2024/25,uniform_18_months,306,305,0,0,1,306,99.67320261437908
+men,F1,Ligue 1,2024/25,uniform_24_months,306,300,5,0,1,306,98.03921568627452
+men,F1,Ligue 1,2024/25,uniform_36_months,306,306,0,0,0,306,100.0
+men,F1,Ligue 1,2024/25,uniform_3_months,306,270,0,0,36,306,88.23529411764706
+men,F1,Ligue 1,2024/25,uniform_6_months,306,301,2,0,3,306,98.36601307189542
+men,F1,Ligue 1,2024/25,uniform_expanding,306,306,0,0,0,306,100.0
+men,F1,Ligue 1,2025/26,uniform_12_months,306,303,0,0,3,306,99.01960784313725
+men,F1,Ligue 1,2025/26,uniform_18_months,306,305,0,0,1,306,99.67320261437908
+men,F1,Ligue 1,2025/26,uniform_24_months,306,305,0,0,1,306,99.67320261437908
+men,F1,Ligue 1,2025/26,uniform_36_months,306,305,0,0,1,306,99.67320261437908
+men,F1,Ligue 1,2025/26,uniform_3_months,306,251,36,0,19,306,82.02614379084967
+men,F1,Ligue 1,2025/26,uniform_6_months,306,288,0,0,18,306,94.11764705882354
+men,F1,Ligue 1,2025/26,uniform_expanding,306,305,0,0,1,306,99.67320261437908
+men,I1,Serie A,2022/23,uniform_12_months,380,377,0,0,3,380,99.21052631578948
+men,I1,Serie A,2022/23,uniform_18_months,380,377,0,0,3,380,99.21052631578948
+men,I1,Serie A,2022/23,uniform_24_months,380,358,19,0,3,310,94.21052631578948
+men,I1,Serie A,2022/23,uniform_36_months,380,337,40,0,3,0,88.6842105263158
+men,I1,Serie A,2022/23,uniform_3_months,380,333,4,0,43,380,87.63157894736842
+men,I1,Serie A,2022/23,uniform_6_months,380,377,0,0,3,380,99.21052631578948
+men,I1,Serie A,2022/23,uniform_expanding,380,337,40,0,3,380,88.6842105263158
+men,I1,Serie A,2023/24,uniform_12_months,380,377,0,0,3,380,99.21052631578948
+men,I1,Serie A,2023/24,uniform_18_months,380,379,0,0,1,380,99.73684210526316
+men,I1,Serie A,2023/24,uniform_24_months,380,379,0,0,1,380,99.73684210526316
+men,I1,Serie A,2023/24,uniform_36_months,380,379,0,0,1,340,99.73684210526316
+men,I1,Serie A,2023/24,uniform_3_months,380,356,8,0,16,380,93.6842105263158
+men,I1,Serie A,2023/24,uniform_6_months,380,377,0,0,3,380,99.21052631578948
+men,I1,Serie A,2023/24,uniform_expanding,380,379,0,0,1,380,99.73684210526316
+men,I1,Serie A,2024/25,uniform_12_months,380,377,0,0,3,380,99.21052631578948
+men,I1,Serie A,2024/25,uniform_18_months,380,377,0,0,3,380,99.21052631578948
+men,I1,Serie A,2024/25,uniform_24_months,380,377,0,0,3,380,99.21052631578948
+men,I1,Serie A,2024/25,uniform_36_months,380,378,0,0,2,380,99.47368421052632
+men,I1,Serie A,2024/25,uniform_3_months,380,326,17,0,37,380,85.78947368421052
+men,I1,Serie A,2024/25,uniform_6_months,380,364,13,0,3,380,95.78947368421052
+men,I1,Serie A,2024/25,uniform_expanding,380,374,5,0,1,380,98.42105263157895
+men,I1,Serie A,2025/26,uniform_12_months,380,377,0,0,3,380,99.21052631578948
+men,I1,Serie A,2025/26,uniform_18_months,380,378,0,0,2,380,99.47368421052632
+men,I1,Serie A,2025/26,uniform_24_months,380,378,0,0,2,380,99.47368421052632
+men,I1,Serie A,2025/26,uniform_36_months,380,379,0,0,1,380,99.73684210526316
+men,I1,Serie A,2025/26,uniform_3_months,380,356,1,0,23,380,93.6842105263158
+men,I1,Serie A,2025/26,uniform_6_months,380,377,0,0,3,380,99.21052631578948
+men,I1,Serie A,2025/26,uniform_expanding,380,377,2,0,1,380,99.21052631578948
+men,I2,Serie B,2022/23,uniform_12_months,380,373,0,0,7,380,98.15789473684211
+men,I2,Serie B,2022/23,uniform_18_months,380,374,0,0,6,380,98.42105263157895
+men,I2,Serie B,2022/23,uniform_24_months,380,373,1,0,6,320,98.15789473684211
+men,I2,Serie B,2022/23,uniform_36_months,380,374,0,0,6,0,98.42105263157895
+men,I2,Serie B,2022/23,uniform_3_months,380,355,0,1,24,380,93.42105263157895
+men,I2,Serie B,2022/23,uniform_6_months,380,371,0,0,9,380,97.63157894736842
+men,I2,Serie B,2022/23,uniform_expanding,380,374,0,0,6,380,98.42105263157895
+men,I2,Serie B,2023/24,uniform_12_months,380,374,0,0,6,380,98.42105263157895
+men,I2,Serie B,2023/24,uniform_18_months,380,374,0,0,6,380,98.42105263157895
+men,I2,Serie B,2023/24,uniform_24_months,380,374,0,0,6,380,98.42105263157895
+men,I2,Serie B,2023/24,uniform_36_months,380,370,6,0,4,326,97.36842105263158
+men,I2,Serie B,2023/24,uniform_3_months,380,349,6,0,25,380,91.84210526315789
+men,I2,Serie B,2023/24,uniform_6_months,380,367,0,0,13,380,96.57894736842105
+men,I2,Serie B,2023/24,uniform_expanding,380,370,6,0,4,380,97.36842105263158
+men,I2,Serie B,2024/25,uniform_12_months,380,374,0,0,6,380,98.42105263157895
+men,I2,Serie B,2024/25,uniform_18_months,380,375,0,0,5,380,98.6842105263158
+men,I2,Serie B,2024/25,uniform_24_months,380,375,0,0,5,380,98.6842105263158
+men,I2,Serie B,2024/25,uniform_36_months,380,375,0,0,5,380,98.6842105263158
+men,I2,Serie B,2024/25,uniform_3_months,380,353,8,1,18,380,92.89473684210526
+men,I2,Serie B,2024/25,uniform_6_months,380,374,0,0,6,380,98.42105263157895
+men,I2,Serie B,2024/25,uniform_expanding,380,376,0,0,4,380,98.94736842105263
+men,I2,Serie B,2025/26,uniform_12_months,380,374,0,0,6,380,98.42105263157895
+men,I2,Serie B,2025/26,uniform_18_months,380,374,1,0,5,380,98.42105263157895
+men,I2,Serie B,2025/26,uniform_24_months,380,375,0,0,5,380,98.6842105263158
+men,I2,Serie B,2025/26,uniform_36_months,380,375,0,0,5,380,98.6842105263158
+men,I2,Serie B,2025/26,uniform_3_months,380,300,15,1,64,380,78.94736842105263
+men,I2,Serie B,2025/26,uniform_6_months,380,372,0,0,8,380,97.89473684210526
+men,I2,Serie B,2025/26,uniform_expanding,380,378,0,0,2,380,99.47368421052632
+men,IND,Indian Super League,2022/23,uniform_12_months,110,87,8,0,15,110,79.0909090909091
+men,IND,Indian Super League,2022/23,uniform_18_months,110,104,6,0,0,110,94.54545454545455
+men,IND,Indian Super League,2022/23,uniform_24_months,110,100,10,0,0,76,90.9090909090909
+men,IND,Indian Super League,2022/23,uniform_36_months,110,96,14,0,0,0,87.27272727272727
+men,IND,Indian Super League,2022/23,uniform_3_months,110,62,7,1,40,110,56.36363636363637
+men,IND,Indian Super League,2022/23,uniform_6_months,110,61,8,1,40,110,55.45454545454545
+men,IND,Indian Super League,2022/23,uniform_expanding,110,96,14,0,0,110,87.27272727272727
+men,IND,Indian Super League,2023/24,uniform_12_months,131,119,4,0,8,131,90.83969465648855
+men,IND,Indian Super League,2023/24,uniform_18_months,131,111,11,0,9,131,84.73282442748092
+men,IND,Indian Super League,2023/24,uniform_24_months,131,118,12,0,1,131,90.07633587786259
+men,IND,Indian Super League,2023/24,uniform_36_months,131,128,2,0,1,97,97.70992366412214
+men,IND,Indian Super League,2023/24,uniform_3_months,131,101,15,1,14,131,77.09923664122137
+men,IND,Indian Super League,2023/24,uniform_6_months,131,103,15,1,12,131,78.62595419847328
+men,IND,Indian Super League,2023/24,uniform_expanding,131,130,0,0,1,131,99.23664122137404
+men,IND,Indian Super League,2024/25,uniform_12_months,156,150,5,0,1,156,96.15384615384616
+men,IND,Indian Super League,2024/25,uniform_18_months,156,154,1,0,1,156,98.71794871794872
+men,IND,Indian Super League,2024/25,uniform_24_months,156,147,8,0,1,156,94.23076923076923
+men,IND,Indian Super League,2024/25,uniform_36_months,156,130,25,0,1,156,83.33333333333333
+men,IND,Indian Super League,2024/25,uniform_3_months,156,134,11,1,10,156,85.8974358974359
+men,IND,Indian Super League,2024/25,uniform_6_months,156,150,2,0,4,156,96.15384615384616
+men,IND,Indian Super League,2024/25,uniform_expanding,156,155,0,0,1,156,99.35897435897436
+men,IND,Indian Super League,2025/26,uniform_12_months,91,67,5,0,19,91,73.62637362637362
+men,IND,Indian Super League,2025/26,uniform_18_months,91,85,3,0,3,91,93.4065934065934
+men,IND,Indian Super League,2025/26,uniform_24_months,91,84,4,0,3,91,92.3076923076923
+men,IND,Indian Super League,2025/26,uniform_36_months,91,84,4,0,3,91,92.3076923076923
+men,IND,Indian Super League,2025/26,uniform_3_months,91,48,17,2,24,91,52.747252747252745
+men,IND,Indian Super League,2025/26,uniform_6_months,91,48,17,2,24,91,52.747252747252745
+men,IND,Indian Super League,2025/26,uniform_expanding,91,81,7,0,3,91,89.01098901098901
+men,J2,J2 League,2022,uniform_12_months,462,456,0,0,6,462,98.7012987012987
+men,J2,J2 League,2022,uniform_18_months,462,457,0,0,5,462,98.91774891774892
+men,J2,J2 League,2022,uniform_24_months,462,457,0,0,5,452,98.91774891774892
+men,J2,J2 League,2022,uniform_36_months,462,457,0,0,5,0,98.91774891774892
+men,J2,J2 League,2022,uniform_3_months,462,424,14,0,24,462,91.77489177489177
+men,J2,J2 League,2022,uniform_6_months,462,456,0,0,6,462,98.7012987012987
+men,J2,J2 League,2022,uniform_expanding,462,457,0,0,5,462,98.91774891774892
+men,J2,J2 League,2023,uniform_12_months,462,459,0,0,3,462,99.35064935064935
+men,J2,J2 League,2023,uniform_18_months,462,460,0,0,2,462,99.56709956709956
+men,J2,J2 League,2023,uniform_24_months,462,460,0,0,2,462,99.56709956709956
+men,J2,J2 League,2023,uniform_36_months,462,460,0,0,2,451,99.56709956709956
+men,J2,J2 League,2023,uniform_3_months,462,432,0,7,23,462,93.50649350649351
+men,J2,J2 League,2023,uniform_6_months,462,455,0,0,7,462,98.48484848484848
+men,J2,J2 League,2023,uniform_expanding,462,460,0,0,2,462,99.56709956709956
+men,J2,J2 League,2024,uniform_12_months,380,377,0,0,3,380,99.21052631578948
+men,J2,J2 League,2024,uniform_18_months,380,378,0,0,2,380,99.47368421052632
+men,J2,J2 League,2024,uniform_24_months,380,378,0,0,2,380,99.47368421052632
+men,J2,J2 League,2024,uniform_36_months,380,379,0,0,1,380,99.73684210526316
+men,J2,J2 League,2024,uniform_3_months,380,345,8,3,24,380,90.78947368421052
+men,J2,J2 League,2024,uniform_6_months,380,377,0,0,3,380,99.21052631578948
+men,J2,J2 League,2024,uniform_expanding,380,379,0,0,1,380,99.73684210526316
+men,J2,J2 League,2025,uniform_12_months,380,374,0,0,6,380,98.42105263157895
+men,J2,J2 League,2025,uniform_18_months,380,376,0,0,4,380,98.94736842105263
+men,J2,J2 League,2025,uniform_24_months,380,376,0,0,4,380,98.94736842105263
+men,J2,J2 League,2025,uniform_36_months,380,376,0,0,4,380,98.94736842105263
+men,J2,J2 League,2025,uniform_3_months,380,347,6,7,20,380,91.3157894736842
+men,J2,J2 League,2025,uniform_6_months,380,374,0,0,6,380,98.42105263157895
+men,J2,J2 League,2025,uniform_expanding,380,376,0,0,4,380,98.94736842105263
+men,JPN,J1 League,2022,uniform_12_months,306,304,0,0,2,306,99.34640522875817
+men,JPN,J1 League,2022,uniform_18_months,306,304,0,0,2,306,99.34640522875817
+men,JPN,J1 League,2022,uniform_24_months,306,304,0,0,2,297,99.34640522875817
+men,JPN,J1 League,2022,uniform_36_months,306,304,0,0,2,0,99.34640522875817
+men,JPN,J1 League,2022,uniform_3_months,306,275,14,0,17,306,89.86928104575163
+men,JPN,J1 League,2022,uniform_6_months,306,304,0,0,2,306,99.34640522875817
+men,JPN,J1 League,2022,uniform_expanding,306,304,0,0,2,306,99.34640522875817
+men,JPN,J1 League,2023,uniform_12_months,306,304,0,0,2,306,99.34640522875817
+men,JPN,J1 League,2023,uniform_18_months,306,305,0,0,1,306,99.67320261437908
+men,JPN,J1 League,2023,uniform_24_months,306,305,0,0,1,306,99.67320261437908
+men,JPN,J1 League,2023,uniform_36_months,306,305,0,0,1,297,99.67320261437908
+men,JPN,J1 League,2023,uniform_3_months,306,277,6,1,22,306,90.52287581699346
+men,JPN,J1 League,2023,uniform_6_months,306,304,0,0,2,306,99.34640522875817
+men,JPN,J1 League,2023,uniform_expanding,306,305,0,0,1,306,99.67320261437908
+men,JPN,J1 League,2024,uniform_12_months,380,377,0,0,3,380,99.21052631578948
+men,JPN,J1 League,2024,uniform_18_months,380,378,0,0,2,380,99.47368421052632
+men,JPN,J1 League,2024,uniform_24_months,380,378,0,0,2,380,99.47368421052632
+men,JPN,J1 League,2024,uniform_36_months,380,378,0,0,2,380,99.47368421052632
+men,JPN,J1 League,2024,uniform_3_months,380,364,2,0,14,380,95.78947368421052
+men,JPN,J1 League,2024,uniform_6_months,380,377,0,0,3,380,99.21052631578948
+men,JPN,J1 League,2024,uniform_expanding,380,378,0,0,2,380,99.47368421052632
+men,JPN,J1 League,2025,uniform_12_months,380,377,0,0,3,380,99.21052631578948
+men,JPN,J1 League,2025,uniform_18_months,380,378,0,0,2,380,99.47368421052632
+men,JPN,J1 League,2025,uniform_24_months,380,378,0,0,2,380,99.47368421052632
+men,JPN,J1 League,2025,uniform_36_months,380,379,0,0,1,380,99.73684210526316
+men,JPN,J1 League,2025,uniform_3_months,380,372,0,0,8,380,97.89473684210526
+men,JPN,J1 League,2025,uniform_6_months,380,377,0,0,3,380,99.21052631578948
+men,JPN,J1 League,2025,uniform_expanding,380,379,0,0,1,380,99.73684210526316
+men,K1,K League 1,2022,uniform_12_months,228,227,0,0,1,228,99.56140350877193
+men,K1,K League 1,2022,uniform_18_months,228,226,2,0,0,228,99.12280701754386
+men,K1,K League 1,2022,uniform_24_months,228,228,0,0,0,168,100.0
+men,K1,K League 1,2022,uniform_36_months,228,228,0,0,0,0,100.0
+men,K1,K League 1,2022,uniform_3_months,228,217,8,0,3,228,95.17543859649123
+men,K1,K League 1,2022,uniform_6_months,228,227,0,0,1,228,99.56140350877193
+men,K1,K League 1,2022,uniform_expanding,228,228,0,0,0,228,100.0
+men,K1,K League 1,2023,uniform_12_months,228,220,6,0,2,228,96.49122807017544
+men,K1,K League 1,2023,uniform_18_months,228,225,2,0,1,228,98.6842105263158
+men,K1,K League 1,2023,uniform_24_months,228,227,0,0,1,228,99.56140350877193
+men,K1,K League 1,2023,uniform_36_months,228,220,7,0,1,162,96.49122807017544
+men,K1,K League 1,2023,uniform_3_months,228,188,12,3,25,228,82.45614035087719
+men,K1,K League 1,2023,uniform_6_months,228,221,4,0,3,228,96.9298245614035
+men,K1,K League 1,2023,uniform_expanding,228,212,15,0,1,228,92.98245614035088
+men,K1,K League 1,2024,uniform_12_months,228,227,0,0,1,228,99.56140350877193
+men,K1,K League 1,2024,uniform_18_months,228,224,4,0,0,228,98.24561403508773
+men,K1,K League 1,2024,uniform_24_months,228,227,1,0,0,228,99.56140350877193
+men,K1,K League 1,2024,uniform_36_months,228,226,2,0,0,228,99.12280701754386
+men,K1,K League 1,2024,uniform_3_months,228,208,3,0,17,228,91.2280701754386
+men,K1,K League 1,2024,uniform_6_months,228,227,0,0,1,228,99.56140350877193
+men,K1,K League 1,2024,uniform_expanding,228,210,18,0,0,228,92.10526315789474
+men,K1,K League 1,2025,uniform_12_months,228,227,0,0,1,228,99.56140350877193
+men,K1,K League 1,2025,uniform_18_months,228,220,7,0,1,228,96.49122807017544
+men,K1,K League 1,2025,uniform_24_months,228,227,0,0,1,228,99.56140350877193
+men,K1,K League 1,2025,uniform_36_months,228,227,0,0,1,228,99.56140350877193
+men,K1,K League 1,2025,uniform_3_months,228,209,3,0,16,228,91.66666666666667
+men,K1,K League 1,2025,uniform_6_months,228,227,0,0,1,228,99.56140350877193
+men,K1,K League 1,2025,uniform_expanding,228,227,0,0,1,228,99.56140350877193
+men,K2,K League 2,2022,uniform_12_months,220,202,17,0,1,220,91.81818181818181
+men,K2,K League 2,2022,uniform_18_months,220,192,27,0,1,220,87.27272727272727
+men,K2,K League 2,2022,uniform_24_months,220,181,38,0,1,153,82.27272727272727
+men,K2,K League 2,2022,uniform_36_months,220,144,75,0,1,0,65.45454545454545
+men,K2,K League 2,2022,uniform_3_months,220,204,6,2,8,220,92.72727272727273
+men,K2,K League 2,2022,uniform_6_months,220,219,0,0,1,220,99.54545454545455
+men,K2,K League 2,2022,uniform_expanding,220,144,75,0,1,220,65.45454545454545
+men,K2,K League 2,2023,uniform_12_months,234,230,0,0,4,234,98.2905982905983
+men,K2,K League 2,2023,uniform_18_months,234,224,7,0,3,234,95.72649572649573
+men,K2,K League 2,2023,uniform_24_months,234,195,36,0,3,234,83.33333333333333
+men,K2,K League 2,2023,uniform_36_months,234,110,121,0,3,162,47.00854700854701
+men,K2,K League 2,2023,uniform_3_months,234,218,9,6,1,234,93.16239316239316
+men,K2,K League 2,2023,uniform_6_months,234,226,0,0,8,234,96.58119658119658
+men,K2,K League 2,2023,uniform_expanding,234,137,94,0,3,234,58.547008547008545
+men,K2,K League 2,2024,uniform_12_months,234,233,0,0,1,234,99.57264957264957
+men,K2,K League 2,2024,uniform_18_months,234,233,0,0,1,234,99.57264957264957
+men,K2,K League 2,2024,uniform_24_months,234,230,3,0,1,234,98.2905982905983
+men,K2,K League 2,2024,uniform_36_months,234,188,45,0,1,234,80.34188034188034
+men,K2,K League 2,2024,uniform_3_months,234,217,5,2,10,234,92.73504273504274
+men,K2,K League 2,2024,uniform_6_months,234,232,1,0,1,234,99.14529914529915
+men,K2,K League 2,2024,uniform_expanding,234,174,60,0,0,234,74.35897435897436
+men,K2,K League 2,2025,uniform_12_months,273,257,14,0,2,273,94.13919413919415
+men,K2,K League 2,2025,uniform_18_months,273,258,13,0,2,273,94.50549450549451
+men,K2,K League 2,2025,uniform_24_months,273,255,16,0,2,273,93.4065934065934
+men,K2,K League 2,2025,uniform_36_months,273,245,27,0,1,273,89.74358974358974
+men,K2,K League 2,2025,uniform_3_months,273,247,0,4,22,273,90.47619047619048
+men,K2,K League 2,2025,uniform_6_months,273,271,0,0,2,273,99.26739926739927
+men,K2,K League 2,2025,uniform_expanding,273,228,43,0,2,273,83.51648351648352
+men,MAR,Botola Pro,2021/22,uniform_12_months,240,236,3,0,1,240,98.33333333333333
+men,MAR,Botola Pro,2021/22,uniform_18_months,240,239,0,0,1,240,99.58333333333333
+men,MAR,Botola Pro,2021/22,uniform_24_months,240,235,4,0,1,233,97.91666666666667
+men,MAR,Botola Pro,2021/22,uniform_36_months,240,236,3,0,1,0,98.33333333333333
+men,MAR,Botola Pro,2021/22,uniform_3_months,240,209,5,0,26,240,87.08333333333333
+men,MAR,Botola Pro,2021/22,uniform_6_months,240,235,2,0,3,240,97.91666666666667
+men,MAR,Botola Pro,2021/22,uniform_expanding,240,236,3,0,1,240,98.33333333333333
+men,MAR,Botola Pro,2022/23,uniform_12_months,240,238,0,0,2,240,99.16666666666667
+men,MAR,Botola Pro,2022/23,uniform_18_months,240,237,2,0,1,240,98.75
+men,MAR,Botola Pro,2022/23,uniform_24_months,240,217,22,0,1,240,90.41666666666667
+men,MAR,Botola Pro,2022/23,uniform_36_months,240,239,0,0,1,224,99.58333333333333
+men,MAR,Botola Pro,2022/23,uniform_3_months,240,209,9,0,22,240,87.08333333333333
+men,MAR,Botola Pro,2022/23,uniform_6_months,240,237,1,0,2,240,98.75
+men,MAR,Botola Pro,2022/23,uniform_expanding,240,239,0,0,1,240,99.58333333333333
+men,MAR,Botola Pro,2023/24,uniform_12_months,240,238,0,0,2,240,99.16666666666667
+men,MAR,Botola Pro,2023/24,uniform_18_months,240,239,0,0,1,240,99.58333333333333
+men,MAR,Botola Pro,2023/24,uniform_24_months,240,236,3,0,1,240,98.33333333333333
+men,MAR,Botola Pro,2023/24,uniform_36_months,240,240,0,0,0,240,100.0
+men,MAR,Botola Pro,2023/24,uniform_3_months,240,231,1,0,8,240,96.25
+men,MAR,Botola Pro,2023/24,uniform_6_months,240,238,0,0,2,240,99.16666666666667
+men,MAR,Botola Pro,2023/24,uniform_expanding,240,240,0,0,0,240,100.0
+men,MAR,Botola Pro,2024/25,uniform_12_months,240,238,0,0,2,240,99.16666666666667
+men,MAR,Botola Pro,2024/25,uniform_18_months,240,239,0,0,1,240,99.58333333333333
+men,MAR,Botola Pro,2024/25,uniform_24_months,240,239,0,0,1,240,99.58333333333333
+men,MAR,Botola Pro,2024/25,uniform_36_months,240,239,0,0,1,240,99.58333333333333
+men,MAR,Botola Pro,2024/25,uniform_3_months,240,220,0,0,20,240,91.66666666666667
+men,MAR,Botola Pro,2024/25,uniform_6_months,240,238,0,0,2,240,99.16666666666667
+men,MAR,Botola Pro,2024/25,uniform_expanding,240,239,0,0,1,240,99.58333333333333
+men,MEX,Liga MX,2022/23,uniform_12_months,306,306,0,0,0,306,100.0
+men,MEX,Liga MX,2022/23,uniform_18_months,306,306,0,0,0,306,100.0
+men,MEX,Liga MX,2022/23,uniform_24_months,306,306,0,0,0,271,100.0
+men,MEX,Liga MX,2022/23,uniform_36_months,306,306,0,0,0,0,100.0
+men,MEX,Liga MX,2022/23,uniform_3_months,306,267,2,1,36,306,87.25490196078431
+men,MEX,Liga MX,2022/23,uniform_6_months,306,306,0,0,0,306,100.0
+men,MEX,Liga MX,2022/23,uniform_expanding,306,306,0,0,0,306,100.0
+men,MEX,Liga MX,2023/24,uniform_12_months,306,306,0,0,0,306,100.0
+men,MEX,Liga MX,2023/24,uniform_18_months,306,306,0,0,0,306,100.0
+men,MEX,Liga MX,2023/24,uniform_24_months,306,306,0,0,0,306,100.0
+men,MEX,Liga MX,2023/24,uniform_36_months,306,301,5,0,0,280,98.36601307189542
+men,MEX,Liga MX,2023/24,uniform_3_months,306,277,10,0,19,306,90.52287581699346
+men,MEX,Liga MX,2023/24,uniform_6_months,306,305,0,0,1,306,99.67320261437908
+men,MEX,Liga MX,2023/24,uniform_expanding,306,306,0,0,0,306,100.0
+men,MEX,Liga MX,2024/25,uniform_12_months,306,306,0,0,0,306,100.0
+men,MEX,Liga MX,2024/25,uniform_18_months,306,306,0,0,0,306,100.0
+men,MEX,Liga MX,2024/25,uniform_24_months,306,306,0,0,0,306,100.0
+men,MEX,Liga MX,2024/25,uniform_36_months,306,306,0,0,0,306,100.0
+men,MEX,Liga MX,2024/25,uniform_3_months,306,295,0,0,11,306,96.40522875816994
+men,MEX,Liga MX,2024/25,uniform_6_months,306,306,0,0,0,306,100.0
+men,MEX,Liga MX,2024/25,uniform_expanding,306,306,0,0,0,306,100.0
+men,MEX,Liga MX,2025/26,uniform_12_months,306,306,0,0,0,306,100.0
+men,MEX,Liga MX,2025/26,uniform_18_months,306,306,0,0,0,306,100.0
+men,MEX,Liga MX,2025/26,uniform_24_months,306,306,0,0,0,306,100.0
+men,MEX,Liga MX,2025/26,uniform_36_months,306,306,0,0,0,306,100.0
+men,MEX,Liga MX,2025/26,uniform_3_months,306,295,5,0,6,306,96.40522875816994
+men,MEX,Liga MX,2025/26,uniform_6_months,306,306,0,0,0,306,100.0
+men,MEX,Liga MX,2025/26,uniform_expanding,306,306,0,0,0,306,100.0
+men,N1,Eredivisie,2022/23,uniform_12_months,306,302,1,0,3,306,98.69281045751634
+men,N1,Eredivisie,2022/23,uniform_18_months,306,304,0,0,2,306,99.34640522875817
+men,N1,Eredivisie,2022/23,uniform_24_months,306,304,0,0,2,252,99.34640522875817
+men,N1,Eredivisie,2022/23,uniform_36_months,306,304,0,0,2,0,99.34640522875817
+men,N1,Eredivisie,2022/23,uniform_3_months,306,267,7,0,32,306,87.25490196078431
+men,N1,Eredivisie,2022/23,uniform_6_months,306,303,0,0,3,306,99.01960784313725
+men,N1,Eredivisie,2022/23,uniform_expanding,306,304,0,0,2,306,99.34640522875817
+men,N1,Eredivisie,2023/24,uniform_12_months,306,303,0,0,3,306,99.01960784313725
+men,N1,Eredivisie,2023/24,uniform_18_months,306,296,9,0,1,306,96.73202614379085
+men,N1,Eredivisie,2023/24,uniform_24_months,306,305,0,0,1,306,99.67320261437908
+men,N1,Eredivisie,2023/24,uniform_36_months,306,305,0,0,1,274,99.67320261437908
+men,N1,Eredivisie,2023/24,uniform_3_months,306,236,8,0,62,306,77.12418300653594
+men,N1,Eredivisie,2023/24,uniform_6_months,306,295,0,0,11,306,96.40522875816994
+men,N1,Eredivisie,2023/24,uniform_expanding,306,305,0,0,1,306,99.67320261437908
+men,N1,Eredivisie,2024/25,uniform_12_months,306,304,0,0,2,306,99.34640522875817
+men,N1,Eredivisie,2024/25,uniform_18_months,306,299,4,0,3,306,97.7124183006536
+men,N1,Eredivisie,2024/25,uniform_24_months,306,300,4,0,2,306,98.03921568627452
+men,N1,Eredivisie,2024/25,uniform_36_months,306,305,0,0,1,306,99.67320261437908
+men,N1,Eredivisie,2024/25,uniform_3_months,306,265,3,0,38,306,86.60130718954248
+men,N1,Eredivisie,2024/25,uniform_6_months,306,299,0,0,7,306,97.7124183006536
+men,N1,Eredivisie,2024/25,uniform_expanding,306,300,5,0,1,306,98.03921568627452
+men,N1,Eredivisie,2025/26,uniform_12_months,306,303,0,0,3,306,99.01960784313725
+men,N1,Eredivisie,2025/26,uniform_18_months,306,301,4,0,1,306,98.36601307189542
+men,N1,Eredivisie,2025/26,uniform_24_months,306,305,0,0,1,306,99.67320261437908
+men,N1,Eredivisie,2025/26,uniform_36_months,306,304,1,0,1,306,99.34640522875817
+men,N1,Eredivisie,2025/26,uniform_3_months,306,206,15,0,85,306,67.3202614379085
+men,N1,Eredivisie,2025/26,uniform_6_months,306,288,0,0,18,306,94.11764705882354
+men,N1,Eredivisie,2025/26,uniform_expanding,306,304,1,0,1,306,99.34640522875817
+men,P1,Primeira Liga,2022/23,uniform_12_months,306,303,0,0,3,306,99.01960784313725
+men,P1,Primeira Liga,2022/23,uniform_18_months,306,298,6,0,2,306,97.38562091503267
+men,P1,Primeira Liga,2022/23,uniform_24_months,306,304,0,0,2,247,99.34640522875817
+men,P1,Primeira Liga,2022/23,uniform_36_months,306,304,0,0,2,0,99.34640522875817
+men,P1,Primeira Liga,2022/23,uniform_3_months,306,264,8,0,34,306,86.27450980392157
+men,P1,Primeira Liga,2022/23,uniform_6_months,306,303,0,0,3,306,99.01960784313725
+men,P1,Primeira Liga,2022/23,uniform_expanding,306,304,0,0,2,306,99.34640522875817
+men,P1,Primeira Liga,2023/24,uniform_12_months,306,303,0,0,3,306,99.01960784313725
+men,P1,Primeira Liga,2023/24,uniform_18_months,306,294,10,0,2,306,96.07843137254902
+men,P1,Primeira Liga,2023/24,uniform_24_months,306,300,4,0,2,306,98.03921568627452
+men,P1,Primeira Liga,2023/24,uniform_36_months,306,305,0,0,1,262,99.67320261437908
+men,P1,Primeira Liga,2023/24,uniform_3_months,306,280,3,0,23,306,91.50326797385621
+men,P1,Primeira Liga,2023/24,uniform_6_months,306,300,0,0,6,306,98.03921568627452
+men,P1,Primeira Liga,2023/24,uniform_expanding,306,305,0,0,1,306,99.67320261437908
+men,P1,Primeira Liga,2024/25,uniform_12_months,306,300,4,0,2,306,98.03921568627452
+men,P1,Primeira Liga,2024/25,uniform_18_months,306,305,0,0,1,306,99.67320261437908
+men,P1,Primeira Liga,2024/25,uniform_24_months,306,305,0,0,1,306,99.67320261437908
+men,P1,Primeira Liga,2024/25,uniform_36_months,306,301,4,0,1,306,98.36601307189542
+men,P1,Primeira Liga,2024/25,uniform_3_months,306,290,0,0,16,306,94.77124183006536
+men,P1,Primeira Liga,2024/25,uniform_6_months,306,304,0,0,2,306,99.34640522875817
+men,P1,Primeira Liga,2024/25,uniform_expanding,306,305,0,0,1,306,99.67320261437908
+men,P1,Primeira Liga,2025/26,uniform_12_months,306,304,0,0,2,306,99.34640522875817
+men,P1,Primeira Liga,2025/26,uniform_18_months,306,304,0,0,2,306,99.34640522875817
+men,P1,Primeira Liga,2025/26,uniform_24_months,306,304,0,0,2,306,99.34640522875817
+men,P1,Primeira Liga,2025/26,uniform_36_months,306,300,4,0,2,306,98.03921568627452
+men,P1,Primeira Liga,2025/26,uniform_3_months,306,262,1,0,43,306,85.62091503267973
+men,P1,Primeira Liga,2025/26,uniform_6_months,306,303,0,0,3,306,99.01960784313725
+men,P1,Primeira Liga,2025/26,uniform_expanding,306,305,0,0,1,306,99.67320261437908
+men,QAT,Stars League,2022/23,uniform_12_months,132,118,13,0,1,132,89.39393939393939
+men,QAT,Stars League,2022/23,uniform_18_months,132,87,44,0,1,132,65.9090909090909
+men,QAT,Stars League,2022/23,uniform_24_months,132,101,30,0,1,102,76.51515151515152
+men,QAT,Stars League,2022/23,uniform_36_months,132,99,32,0,1,0,75.0
+men,QAT,Stars League,2022/23,uniform_3_months,132,74,9,3,46,132,56.06060606060606
+men,QAT,Stars League,2022/23,uniform_6_months,132,127,0,0,5,132,96.21212121212122
+men,QAT,Stars League,2022/23,uniform_expanding,132,99,32,0,1,132,75.0
+men,QAT,Stars League,2023/24,uniform_12_months,132,122,9,0,1,132,92.42424242424242
+men,QAT,Stars League,2023/24,uniform_18_months,132,128,3,0,1,132,96.96969696969697
+men,QAT,Stars League,2023/24,uniform_24_months,132,111,21,0,0,132,84.0909090909091
+men,QAT,Stars League,2023/24,uniform_36_months,132,116,16,0,0,114,87.87878787878788
+men,QAT,Stars League,2023/24,uniform_3_months,132,72,2,2,56,132,54.54545454545455
+men,QAT,Stars League,2023/24,uniform_6_months,132,119,4,0,9,132,90.15151515151516
+men,QAT,Stars League,2023/24,uniform_expanding,132,115,17,0,0,132,87.12121212121212
+men,QAT,Stars League,2024/25,uniform_12_months,132,124,6,0,2,132,93.93939393939394
+men,QAT,Stars League,2024/25,uniform_18_months,132,119,12,0,1,132,90.15151515151516
+men,QAT,Stars League,2024/25,uniform_24_months,132,127,3,0,2,132,96.21212121212122
+men,QAT,Stars League,2024/25,uniform_36_months,132,123,8,0,1,132,93.18181818181819
+men,QAT,Stars League,2024/25,uniform_3_months,132,89,12,2,29,132,67.42424242424242
+men,QAT,Stars League,2024/25,uniform_6_months,132,119,9,0,4,132,90.15151515151516
+men,QAT,Stars League,2024/25,uniform_expanding,132,118,13,0,1,132,89.39393939393939
+men,QAT,Stars League,2025/26,uniform_12_months,132,117,12,0,3,132,88.63636363636364
+men,QAT,Stars League,2025/26,uniform_18_months,132,110,21,0,1,132,83.33333333333333
+men,QAT,Stars League,2025/26,uniform_24_months,132,126,5,0,1,132,95.45454545454545
+men,QAT,Stars League,2025/26,uniform_36_months,132,127,5,0,0,132,96.21212121212122
+men,QAT,Stars League,2025/26,uniform_3_months,132,87,9,2,34,132,65.9090909090909
+men,QAT,Stars League,2025/26,uniform_6_months,132,125,0,0,7,132,94.6969696969697
+men,QAT,Stars League,2025/26,uniform_expanding,132,132,0,0,0,132,100.0
+men,SAU,Saudi Pro League,2022/23,uniform_12_months,240,232,5,0,3,240,96.66666666666667
+men,SAU,Saudi Pro League,2022/23,uniform_18_months,240,238,0,0,2,240,99.16666666666667
+men,SAU,Saudi Pro League,2022/23,uniform_24_months,240,238,0,0,2,176,99.16666666666667
+men,SAU,Saudi Pro League,2022/23,uniform_36_months,240,238,0,0,2,0,99.16666666666667
+men,SAU,Saudi Pro League,2022/23,uniform_3_months,240,225,1,0,14,240,93.75
+men,SAU,Saudi Pro League,2022/23,uniform_6_months,240,237,0,0,3,240,98.75
+men,SAU,Saudi Pro League,2022/23,uniform_expanding,240,238,0,0,2,240,99.16666666666667
+men,SAU,Saudi Pro League,2023/24,uniform_12_months,306,303,0,0,3,306,99.01960784313725
+men,SAU,Saudi Pro League,2023/24,uniform_18_months,306,304,0,0,2,306,99.34640522875817
+men,SAU,Saudi Pro League,2023/24,uniform_24_months,306,304,0,0,2,306,99.34640522875817
+men,SAU,Saudi Pro League,2023/24,uniform_36_months,306,300,4,0,2,225,98.03921568627452
+men,SAU,Saudi Pro League,2023/24,uniform_3_months,306,296,0,0,10,306,96.73202614379085
+men,SAU,Saudi Pro League,2023/24,uniform_6_months,306,303,0,0,3,306,99.01960784313725
+men,SAU,Saudi Pro League,2023/24,uniform_expanding,306,304,0,0,2,306,99.34640522875817
+men,SAU,Saudi Pro League,2024/25,uniform_12_months,305,302,0,0,3,305,99.01639344262296
+men,SAU,Saudi Pro League,2024/25,uniform_18_months,305,302,0,0,3,305,99.01639344262296
+men,SAU,Saudi Pro League,2024/25,uniform_24_months,305,299,3,0,3,305,98.0327868852459
+men,SAU,Saudi Pro League,2024/25,uniform_36_months,305,302,0,0,3,305,99.01639344262296
+men,SAU,Saudi Pro League,2024/25,uniform_3_months,305,270,9,0,26,305,88.52459016393442
+men,SAU,Saudi Pro League,2024/25,uniform_6_months,305,293,0,0,12,305,96.06557377049181
+men,SAU,Saudi Pro League,2024/25,uniform_expanding,305,303,0,0,2,305,99.34426229508196
+men,SAU,Saudi Pro League,2025/26,uniform_12_months,306,303,0,0,3,306,99.01960784313725
+men,SAU,Saudi Pro League,2025/26,uniform_18_months,306,304,0,0,2,306,99.34640522875817
+men,SAU,Saudi Pro League,2025/26,uniform_24_months,306,304,0,0,2,306,99.34640522875817
+men,SAU,Saudi Pro League,2025/26,uniform_36_months,306,304,0,0,2,306,99.34640522875817
+men,SAU,Saudi Pro League,2025/26,uniform_3_months,306,273,0,3,30,306,89.2156862745098
+men,SAU,Saudi Pro League,2025/26,uniform_6_months,306,302,0,0,4,306,98.69281045751634
+men,SAU,Saudi Pro League,2025/26,uniform_expanding,306,304,0,0,2,306,99.34640522875817
+men,SP1,La Liga,2022/23,uniform_12_months,380,372,5,0,3,380,97.89473684210526
+men,SP1,La Liga,2022/23,uniform_18_months,380,378,0,0,2,380,99.47368421052632
+men,SP1,La Liga,2022/23,uniform_24_months,380,375,3,0,2,331,98.6842105263158
+men,SP1,La Liga,2022/23,uniform_36_months,380,375,3,0,2,0,98.6842105263158
+men,SP1,La Liga,2022/23,uniform_3_months,380,347,17,0,16,380,91.3157894736842
+men,SP1,La Liga,2022/23,uniform_6_months,380,377,0,0,3,380,99.21052631578948
+men,SP1,La Liga,2022/23,uniform_expanding,380,375,3,0,2,380,98.6842105263158
+men,SP1,La Liga,2023/24,uniform_12_months,380,377,0,0,3,380,99.21052631578948
+men,SP1,La Liga,2023/24,uniform_18_months,380,379,0,0,1,380,99.73684210526316
+men,SP1,La Liga,2023/24,uniform_24_months,380,379,0,0,1,380,99.73684210526316
+men,SP1,La Liga,2023/24,uniform_36_months,380,372,7,0,1,341,97.89473684210526
+men,SP1,La Liga,2023/24,uniform_3_months,380,366,0,0,14,380,96.3157894736842
+men,SP1,La Liga,2023/24,uniform_6_months,380,374,1,0,5,380,98.42105263157895
+men,SP1,La Liga,2023/24,uniform_expanding,380,354,25,0,1,380,93.15789473684211
+men,SP1,La Liga,2024/25,uniform_12_months,380,378,0,0,2,380,99.47368421052632
+men,SP1,La Liga,2024/25,uniform_18_months,380,379,0,0,1,380,99.73684210526316
+men,SP1,La Liga,2024/25,uniform_24_months,380,379,0,0,1,380,99.73684210526316
+men,SP1,La Liga,2024/25,uniform_36_months,380,379,0,0,1,380,99.73684210526316
+men,SP1,La Liga,2024/25,uniform_3_months,380,337,2,0,41,380,88.6842105263158
+men,SP1,La Liga,2024/25,uniform_6_months,380,372,6,0,2,380,97.89473684210526
+men,SP1,La Liga,2024/25,uniform_expanding,380,379,0,0,1,380,99.73684210526316
+men,SP1,La Liga,2025/26,uniform_12_months,380,377,0,0,3,380,99.21052631578948
+men,SP1,La Liga,2025/26,uniform_18_months,380,377,0,0,3,380,99.21052631578948
+men,SP1,La Liga,2025/26,uniform_24_months,380,376,1,0,3,380,98.94736842105263
+men,SP1,La Liga,2025/26,uniform_36_months,380,374,4,0,2,380,98.42105263157895
+men,SP1,La Liga,2025/26,uniform_3_months,380,333,10,0,37,380,87.63157894736842
+men,SP1,La Liga,2025/26,uniform_6_months,380,376,0,0,4,380,98.94736842105263
+men,SP1,La Liga,2025/26,uniform_expanding,380,379,0,0,1,380,99.73684210526316
+men,SP2,Segunda División,2022/23,uniform_12_months,462,456,0,0,6,462,98.7012987012987
+men,SP2,Segunda División,2022/23,uniform_18_months,462,447,10,0,5,462,96.75324675324676
+men,SP2,Segunda División,2022/23,uniform_24_months,462,457,0,0,5,408,98.91774891774892
+men,SP2,Segunda División,2022/23,uniform_36_months,462,457,0,0,5,0,98.91774891774892
+men,SP2,Segunda División,2022/23,uniform_3_months,462,451,0,0,11,462,97.61904761904762
+men,SP2,Segunda División,2022/23,uniform_6_months,462,456,0,0,6,462,98.7012987012987
+men,SP2,Segunda División,2022/23,uniform_expanding,462,457,0,0,5,462,98.91774891774892
+men,SP2,Segunda División,2023/24,uniform_12_months,462,456,0,0,6,462,98.7012987012987
+men,SP2,Segunda División,2023/24,uniform_18_months,462,459,0,0,3,462,99.35064935064935
+men,SP2,Segunda División,2023/24,uniform_24_months,462,459,0,0,3,462,99.35064935064935
+men,SP2,Segunda División,2023/24,uniform_36_months,462,459,1,0,2,407,99.35064935064935
+men,SP2,Segunda División,2023/24,uniform_3_months,462,448,1,0,13,462,96.96969696969697
+men,SP2,Segunda División,2023/24,uniform_6_months,462,456,0,0,6,462,98.7012987012987
+men,SP2,Segunda División,2023/24,uniform_expanding,462,460,0,0,2,462,99.56709956709956
+men,SP2,Segunda División,2024/25,uniform_12_months,462,455,0,0,7,462,98.48484848484848
+men,SP2,Segunda División,2024/25,uniform_18_months,462,457,0,0,5,462,98.91774891774892
+men,SP2,Segunda División,2024/25,uniform_24_months,462,457,0,0,5,462,98.91774891774892
+men,SP2,Segunda División,2024/25,uniform_36_months,462,458,0,0,4,462,99.13419913419914
+men,SP2,Segunda División,2024/25,uniform_3_months,462,446,0,0,16,462,96.53679653679653
+men,SP2,Segunda División,2024/25,uniform_6_months,462,455,0,0,7,462,98.48484848484848
+men,SP2,Segunda División,2024/25,uniform_expanding,462,455,4,0,3,462,98.48484848484848
+men,SP2,Segunda División,2025/26,uniform_12_months,462,457,0,0,5,462,98.91774891774892
+men,SP2,Segunda División,2025/26,uniform_18_months,462,458,0,0,4,462,99.13419913419914
+men,SP2,Segunda División,2025/26,uniform_24_months,462,458,0,0,4,462,99.13419913419914
+men,SP2,Segunda División,2025/26,uniform_36_months,462,459,0,0,3,462,99.35064935064935
+men,SP2,Segunda División,2025/26,uniform_3_months,462,433,3,0,26,462,93.72294372294373
+men,SP2,Segunda División,2025/26,uniform_6_months,462,456,0,0,6,462,98.7012987012987
+men,SP2,Segunda División,2025/26,uniform_expanding,462,460,0,0,2,462,99.56709956709956
+men,THA,Thai League 1,2022/23,uniform_12_months,240,237,0,0,3,240,98.75
+men,THA,Thai League 1,2022/23,uniform_18_months,240,238,0,0,2,240,99.16666666666667
+men,THA,Thai League 1,2022/23,uniform_24_months,240,238,0,0,2,240,99.16666666666667
+men,THA,Thai League 1,2022/23,uniform_36_months,240,238,0,0,2,88,99.16666666666667
+men,THA,Thai League 1,2022/23,uniform_3_months,240,204,8,1,27,240,85.0
+men,THA,Thai League 1,2022/23,uniform_6_months,240,236,0,0,4,240,98.33333333333333
+men,THA,Thai League 1,2022/23,uniform_expanding,240,238,0,0,2,240,99.16666666666667
+men,THA,Thai League 1,2023/24,uniform_12_months,240,235,3,0,2,240,97.91666666666667
+men,THA,Thai League 1,2023/24,uniform_18_months,240,237,0,0,3,240,98.75
+men,THA,Thai League 1,2023/24,uniform_24_months,240,237,0,0,3,240,98.75
+men,THA,Thai League 1,2023/24,uniform_36_months,240,238,0,0,2,240,99.16666666666667
+men,THA,Thai League 1,2023/24,uniform_3_months,240,203,10,0,27,240,84.58333333333333
+men,THA,Thai League 1,2023/24,uniform_6_months,240,237,0,0,3,240,98.75
+men,THA,Thai League 1,2023/24,uniform_expanding,240,238,0,0,2,240,99.16666666666667
+men,THA,Thai League 1,2024/25,uniform_12_months,240,237,0,0,3,240,98.75
+men,THA,Thai League 1,2024/25,uniform_18_months,240,239,0,0,1,240,99.58333333333333
+men,THA,Thai League 1,2024/25,uniform_24_months,240,239,0,0,1,240,99.58333333333333
+men,THA,Thai League 1,2024/25,uniform_36_months,240,235,4,0,1,240,97.91666666666667
+men,THA,Thai League 1,2024/25,uniform_3_months,240,200,13,0,27,240,83.33333333333333
+men,THA,Thai League 1,2024/25,uniform_6_months,240,235,0,0,5,240,97.91666666666667
+men,THA,Thai League 1,2024/25,uniform_expanding,240,240,0,0,0,240,100.0
+men,THA,Thai League 1,2025/26,uniform_12_months,240,234,3,0,3,240,97.5
+men,THA,Thai League 1,2025/26,uniform_18_months,240,237,1,0,2,240,98.75
+men,THA,Thai League 1,2025/26,uniform_24_months,240,236,2,0,2,240,98.33333333333333
+men,THA,Thai League 1,2025/26,uniform_36_months,240,238,0,0,2,240,99.16666666666667
+men,THA,Thai League 1,2025/26,uniform_3_months,240,188,2,1,49,240,78.33333333333333
+men,THA,Thai League 1,2025/26,uniform_6_months,240,231,0,0,9,240,96.25
+men,THA,Thai League 1,2025/26,uniform_expanding,240,238,0,0,2,240,99.16666666666667
+men,UAE,Pro League,2022/23,uniform_12_months,181,174,5,0,2,181,96.13259668508287
+men,UAE,Pro League,2022/23,uniform_18_months,181,176,3,0,2,181,97.23756906077348
+men,UAE,Pro League,2022/23,uniform_24_months,181,176,3,0,2,143,97.23756906077348
+men,UAE,Pro League,2022/23,uniform_36_months,181,179,0,0,2,0,98.89502762430939
+men,UAE,Pro League,2022/23,uniform_3_months,181,128,20,4,29,181,70.7182320441989
+men,UAE,Pro League,2022/23,uniform_6_months,181,172,3,0,6,181,95.02762430939227
+men,UAE,Pro League,2022/23,uniform_expanding,181,179,0,0,2,181,98.89502762430939
+men,UAE,Pro League,2023/24,uniform_12_months,181,163,16,0,2,181,90.05524861878453
+men,UAE,Pro League,2023/24,uniform_18_months,181,174,6,0,1,181,96.13259668508287
+men,UAE,Pro League,2023/24,uniform_24_months,181,172,8,0,1,181,95.02762430939227
+men,UAE,Pro League,2023/24,uniform_36_months,181,181,0,0,0,146,100.0
+men,UAE,Pro League,2023/24,uniform_3_months,181,150,10,4,17,181,82.87292817679558
+men,UAE,Pro League,2023/24,uniform_6_months,181,177,1,0,3,181,97.79005524861878
+men,UAE,Pro League,2023/24,uniform_expanding,181,174,7,0,0,181,96.13259668508287
+men,UAE,Pro League,2024/25,uniform_12_months,182,180,0,0,2,182,98.9010989010989
+men,UAE,Pro League,2024/25,uniform_18_months,182,158,24,0,0,182,86.81318681318682
+men,UAE,Pro League,2024/25,uniform_24_months,182,156,24,0,2,182,85.71428571428571
+men,UAE,Pro League,2024/25,uniform_36_months,182,181,0,0,1,182,99.45054945054945
+men,UAE,Pro League,2024/25,uniform_3_months,182,112,21,0,49,182,61.53846153846154
+men,UAE,Pro League,2024/25,uniform_6_months,182,179,0,0,3,182,98.35164835164835
+men,UAE,Pro League,2024/25,uniform_expanding,182,146,35,0,1,182,80.21978021978022
+men,UAE,Pro League,2025/26,uniform_12_months,182,180,0,0,2,182,98.9010989010989
+men,UAE,Pro League,2025/26,uniform_18_months,182,180,0,0,2,182,98.9010989010989
+men,UAE,Pro League,2025/26,uniform_24_months,182,180,0,0,2,182,98.9010989010989
+men,UAE,Pro League,2025/26,uniform_36_months,182,179,3,0,0,182,98.35164835164835
+men,UAE,Pro League,2025/26,uniform_3_months,182,142,8,0,32,182,78.02197802197803
+men,UAE,Pro League,2025/26,uniform_6_months,182,180,0,0,2,182,98.9010989010989
+men,UAE,Pro League,2025/26,uniform_expanding,182,180,2,0,0,182,98.9010989010989
+men,USA,MLS,2022,uniform_12_months,476,475,0,0,1,476,99.78991596638656
+men,USA,MLS,2022,uniform_18_months,476,475,0,0,1,476,99.78991596638656
+men,USA,MLS,2022,uniform_24_months,476,475,0,0,1,462,99.78991596638656
+men,USA,MLS,2022,uniform_36_months,476,475,0,0,1,0,99.78991596638656
+men,USA,MLS,2022,uniform_3_months,476,434,0,9,33,476,91.17647058823529
+men,USA,MLS,2022,uniform_6_months,476,475,0,0,1,476,99.78991596638656
+men,USA,MLS,2022,uniform_expanding,476,475,0,0,1,476,99.78991596638656
+men,USA,MLS,2023,uniform_12_months,493,492,0,0,1,493,99.7971602434077
+men,USA,MLS,2023,uniform_18_months,493,492,0,0,1,493,99.7971602434077
+men,USA,MLS,2023,uniform_24_months,493,492,0,0,1,493,99.7971602434077
+men,USA,MLS,2023,uniform_36_months,493,492,0,0,1,480,99.7971602434077
+men,USA,MLS,2023,uniform_3_months,493,439,29,11,14,493,89.04665314401623
+men,USA,MLS,2023,uniform_6_months,493,492,0,0,1,493,99.7971602434077
+men,USA,MLS,2023,uniform_expanding,493,492,0,0,1,493,99.7971602434077
+men,USA,MLS,2024,uniform_12_months,493,493,0,0,0,493,100.0
+men,USA,MLS,2024,uniform_18_months,493,493,0,0,0,493,100.0
+men,USA,MLS,2024,uniform_24_months,493,493,0,0,0,493,100.0
+men,USA,MLS,2024,uniform_36_months,493,493,0,0,0,493,100.0
+men,USA,MLS,2024,uniform_3_months,493,409,10,1,73,493,82.96146044624746
+men,USA,MLS,2024,uniform_6_months,493,482,0,0,11,493,97.76876267748479
+men,USA,MLS,2024,uniform_expanding,493,493,0,0,0,493,100.0
+men,USA,MLS,2025,uniform_12_months,510,509,0,0,1,510,99.80392156862744
+men,USA,MLS,2025,uniform_18_months,510,509,0,0,1,510,99.80392156862744
+men,USA,MLS,2025,uniform_24_months,510,509,0,0,1,510,99.80392156862744
+men,USA,MLS,2025,uniform_36_months,510,509,0,0,1,510,99.80392156862744
+men,USA,MLS,2025,uniform_3_months,510,443,6,13,48,510,86.86274509803921
+men,USA,MLS,2025,uniform_6_months,510,509,0,0,1,510,99.80392156862744
+men,USA,MLS,2025,uniform_expanding,510,509,0,0,1,510,99.80392156862744
+women,AUSW,Australia — A-League Women,2021,uniform_12_months,54,35,8,0,11,54,64.81481481481481
+women,AUSW,Australia — A-League Women,2021,uniform_18_months,54,37,13,0,4,54,68.51851851851852
+women,AUSW,Australia — A-League Women,2021,uniform_24_months,54,41,13,0,0,54,75.92592592592592
+women,AUSW,Australia — A-League Women,2021,uniform_36_months,54,48,6,0,0,0,88.88888888888889
+women,AUSW,Australia — A-League Women,2021,uniform_3_months,54,31,10,1,12,54,57.407407407407405
+women,AUSW,Australia — A-League Women,2021,uniform_6_months,54,31,10,1,12,54,57.407407407407405
+women,AUSW,Australia — A-League Women,2021,uniform_expanding,54,48,6,0,0,54,88.88888888888889
+women,AUSW,Australia — A-League Women,2022,uniform_12_months,70,62,4,0,4,70,88.57142857142857
+women,AUSW,Australia — A-League Women,2022,uniform_18_months,70,67,2,0,1,70,95.71428571428571
+women,AUSW,Australia — A-League Women,2022,uniform_24_months,70,64,5,0,1,70,91.42857142857143
+women,AUSW,Australia — A-League Women,2022,uniform_36_months,70,63,6,0,1,70,90.0
+women,AUSW,Australia — A-League Women,2022,uniform_3_months,70,39,15,2,14,70,55.714285714285715
+women,AUSW,Australia — A-League Women,2022,uniform_6_months,70,36,19,2,13,70,51.42857142857143
+women,AUSW,Australia — A-League Women,2022,uniform_expanding,70,58,11,0,1,70,82.85714285714286
+women,BRAW,Brazil — Brasileirão Feminino A1,2021,uniform_12_months,120,112,5,0,3,120,93.33333333333333
+women,BRAW,Brazil — Brasileirão Feminino A1,2021,uniform_18_months,120,117,0,0,3,120,97.5
+women,BRAW,Brazil — Brasileirão Feminino A1,2021,uniform_24_months,120,117,0,0,3,120,97.5
+women,BRAW,Brazil — Brasileirão Feminino A1,2021,uniform_36_months,120,117,0,0,3,0,97.5
+women,BRAW,Brazil — Brasileirão Feminino A1,2021,uniform_3_months,120,96,0,3,21,120,80.0
+women,BRAW,Brazil — Brasileirão Feminino A1,2021,uniform_6_months,120,96,0,3,21,120,80.0
+women,BRAW,Brazil — Brasileirão Feminino A1,2021,uniform_expanding,120,117,0,0,3,120,97.5
+women,BRAW,Brazil — Brasileirão Feminino A1,2022,uniform_12_months,120,116,0,0,4,120,96.66666666666667
+women,BRAW,Brazil — Brasileirão Feminino A1,2022,uniform_18_months,120,109,7,0,4,120,90.83333333333333
+women,BRAW,Brazil — Brasileirão Feminino A1,2022,uniform_24_months,120,112,4,0,4,120,93.33333333333333
+women,BRAW,Brazil — Brasileirão Feminino A1,2022,uniform_36_months,120,116,0,0,4,104,96.66666666666667
+women,BRAW,Brazil — Brasileirão Feminino A1,2022,uniform_3_months,120,88,5,1,26,120,73.33333333333333
+women,BRAW,Brazil — Brasileirão Feminino A1,2022,uniform_6_months,120,91,5,1,23,120,75.83333333333333
+women,BRAW,Brazil — Brasileirão Feminino A1,2022,uniform_expanding,120,116,0,0,4,120,96.66666666666667
+women,ESP,Spain — Liga F,2022/23,uniform_12_months,240,237,0,0,3,240,98.75
+women,ESP,Spain — Liga F,2022/23,uniform_18_months,240,221,17,0,2,240,92.08333333333333
+women,ESP,Spain — Liga F,2022/23,uniform_24_months,240,231,7,0,2,217,96.25
+women,ESP,Spain — Liga F,2022/23,uniform_36_months,240,229,9,0,2,0,95.41666666666667
+women,ESP,Spain — Liga F,2022/23,uniform_3_months,240,164,5,5,66,240,68.33333333333333
+women,ESP,Spain — Liga F,2022/23,uniform_6_months,240,181,16,0,43,240,75.41666666666667
+women,ESP,Spain — Liga F,2022/23,uniform_expanding,240,229,9,0,2,240,95.41666666666667
+women,ESP,Spain — Liga F,2023/24,uniform_12_months,240,236,2,0,2,240,98.33333333333333
+women,ESP,Spain — Liga F,2023/24,uniform_18_months,240,232,7,0,1,240,96.66666666666667
+women,ESP,Spain — Liga F,2023/24,uniform_24_months,240,235,4,0,1,240,97.91666666666667
+women,ESP,Spain — Liga F,2023/24,uniform_36_months,240,226,13,0,1,224,94.16666666666667
+women,ESP,Spain — Liga F,2023/24,uniform_3_months,240,190,8,1,41,240,79.16666666666667
+women,ESP,Spain — Liga F,2023/24,uniform_6_months,240,224,0,0,16,240,93.33333333333333
+women,ESP,Spain — Liga F,2023/24,uniform_expanding,240,226,13,0,1,240,94.16666666666667
+women,ESP,Spain — Liga F,2024/25,uniform_12_months,240,234,4,0,2,240,97.5
+women,ESP,Spain — Liga F,2024/25,uniform_18_months,240,233,5,0,2,240,97.08333333333333
+women,ESP,Spain — Liga F,2024/25,uniform_24_months,240,232,6,0,2,240,96.66666666666667
+women,ESP,Spain — Liga F,2024/25,uniform_36_months,240,234,4,0,2,240,97.5
+women,ESP,Spain — Liga F,2024/25,uniform_3_months,240,216,9,0,15,240,90.0
+women,ESP,Spain — Liga F,2024/25,uniform_6_months,240,238,0,0,2,240,99.16666666666667
+women,ESP,Spain — Liga F,2024/25,uniform_expanding,240,236,4,0,0,240,98.33333333333333
+women,ESP,Spain — Liga F,2025/26,uniform_12_months,240,231,8,0,1,240,96.25
+women,ESP,Spain — Liga F,2025/26,uniform_18_months,240,230,8,0,2,240,95.83333333333333
+women,ESP,Spain — Liga F,2025/26,uniform_24_months,240,182,56,0,2,240,75.83333333333333
+women,ESP,Spain — Liga F,2025/26,uniform_36_months,240,224,16,0,0,240,93.33333333333333
+women,ESP,Spain — Liga F,2025/26,uniform_3_months,240,200,7,4,29,240,83.33333333333333
+women,ESP,Spain — Liga F,2025/26,uniform_6_months,240,225,4,0,11,240,93.75
+women,ESP,Spain — Liga F,2025/26,uniform_expanding,240,240,0,0,0,240,100.0
+women,GERW,Germany — Frauen-Bundesliga,2019,uniform_12_months,132,111,18,0,3,132,84.0909090909091
+women,GERW,Germany — Frauen-Bundesliga,2019,uniform_18_months,132,85,47,0,0,132,64.39393939393939
+women,GERW,Germany — Frauen-Bundesliga,2019,uniform_24_months,132,88,44,0,0,132,66.66666666666667
+women,GERW,Germany — Frauen-Bundesliga,2019,uniform_36_months,132,79,53,0,0,0,59.84848484848485
+women,GERW,Germany — Frauen-Bundesliga,2019,uniform_3_months,132,84,9,1,38,132,63.63636363636363
+women,GERW,Germany — Frauen-Bundesliga,2019,uniform_6_months,132,109,12,0,11,132,82.57575757575758
+women,GERW,Germany — Frauen-Bundesliga,2019,uniform_expanding,132,79,53,0,0,132,59.84848484848485
+women,GERW,Germany — Frauen-Bundesliga,2020,uniform_12_months,132,120,11,0,1,132,90.9090909090909
+women,GERW,Germany — Frauen-Bundesliga,2020,uniform_18_months,132,121,11,0,0,132,91.66666666666667
+women,GERW,Germany — Frauen-Bundesliga,2020,uniform_24_months,132,111,21,0,0,132,84.0909090909091
+women,GERW,Germany — Frauen-Bundesliga,2020,uniform_36_months,132,112,20,0,0,120,84.84848484848484
+women,GERW,Germany — Frauen-Bundesliga,2020,uniform_3_months,132,57,14,1,60,132,43.18181818181818
+women,GERW,Germany — Frauen-Bundesliga,2020,uniform_6_months,132,113,3,0,16,132,85.60606060606061
+women,GERW,Germany — Frauen-Bundesliga,2020,uniform_expanding,132,90,42,0,0,132,68.18181818181819
+women,GERW,Germany — Frauen-Bundesliga,2021,uniform_12_months,132,111,19,0,2,132,84.0909090909091
+women,GERW,Germany — Frauen-Bundesliga,2021,uniform_18_months,132,120,11,0,1,132,90.9090909090909
+women,GERW,Germany — Frauen-Bundesliga,2021,uniform_24_months,132,124,7,0,1,132,93.93939393939394
+women,GERW,Germany — Frauen-Bundesliga,2021,uniform_36_months,132,131,0,0,1,132,99.24242424242425
+women,GERW,Germany — Frauen-Bundesliga,2021,uniform_3_months,132,82,11,0,39,132,62.121212121212125
+women,GERW,Germany — Frauen-Bundesliga,2021,uniform_6_months,132,110,15,0,7,132,83.33333333333333
+women,GERW,Germany — Frauen-Bundesliga,2021,uniform_expanding,132,99,32,0,1,132,75.0
+women,GERW,Germany — Frauen-Bundesliga,2022,uniform_12_months,132,125,5,0,2,132,94.6969696969697
+women,GERW,Germany — Frauen-Bundesliga,2022,uniform_18_months,132,125,7,0,0,132,94.6969696969697
+women,GERW,Germany — Frauen-Bundesliga,2022,uniform_24_months,132,128,4,0,0,132,96.96969696969697
+women,GERW,Germany — Frauen-Bundesliga,2022,uniform_36_months,132,126,6,0,0,132,95.45454545454545
+women,GERW,Germany — Frauen-Bundesliga,2022,uniform_3_months,132,63,7,0,62,132,47.72727272727273
+women,GERW,Germany — Frauen-Bundesliga,2022,uniform_6_months,132,122,6,0,4,132,92.42424242424242
+women,GERW,Germany — Frauen-Bundesliga,2022,uniform_expanding,132,128,4,0,0,132,96.96969696969697
+women,NORW,Norway — Toppserien,2019,uniform_12_months,132,131,0,0,1,132,99.24242424242425
+women,NORW,Norway — Toppserien,2019,uniform_18_months,132,128,4,0,0,132,96.96969696969697
+women,NORW,Norway — Toppserien,2019,uniform_24_months,132,130,1,0,1,114,98.48484848484848
+women,NORW,Norway — Toppserien,2019,uniform_36_months,132,125,6,0,1,0,94.6969696969697
+women,NORW,Norway — Toppserien,2019,uniform_3_months,132,84,6,4,38,132,63.63636363636363
+women,NORW,Norway — Toppserien,2019,uniform_6_months,132,102,19,0,11,132,77.27272727272727
+women,NORW,Norway — Toppserien,2019,uniform_expanding,132,125,6,0,1,132,94.6969696969697
+women,NORW,Norway — Toppserien,2020,uniform_12_months,90,90,0,0,0,90,100.0
+women,NORW,Norway — Toppserien,2020,uniform_18_months,90,90,0,0,0,90,100.0
+women,NORW,Norway — Toppserien,2020,uniform_24_months,90,88,2,0,0,90,97.77777777777777
+women,NORW,Norway — Toppserien,2020,uniform_36_months,90,84,6,0,0,90,93.33333333333333
+women,NORW,Norway — Toppserien,2020,uniform_3_months,90,75,2,1,12,90,83.33333333333333
+women,NORW,Norway — Toppserien,2020,uniform_6_months,90,75,2,1,12,90,83.33333333333333
+women,NORW,Norway — Toppserien,2020,uniform_expanding,90,90,0,0,0,90,100.0
+women,NORW,Norway — Toppserien,2021,uniform_12_months,90,86,2,0,2,90,95.55555555555556
+women,NORW,Norway — Toppserien,2021,uniform_18_months,90,84,5,0,1,90,93.33333333333333
+women,NORW,Norway — Toppserien,2021,uniform_24_months,90,87,3,0,0,90,96.66666666666667
+women,NORW,Norway — Toppserien,2021,uniform_36_months,90,90,0,0,0,90,100.0
+women,NORW,Norway — Toppserien,2021,uniform_3_months,90,49,18,4,19,90,54.44444444444444
+women,NORW,Norway — Toppserien,2021,uniform_6_months,90,46,18,0,26,90,51.111111111111114
+women,NORW,Norway — Toppserien,2021,uniform_expanding,90,81,9,0,0,90,90.0
+women,NORW,Norway — Toppserien,2022,uniform_12_months,90,40,41,0,9,90,44.44444444444444
+women,NORW,Norway — Toppserien,2022,uniform_18_months,90,47,42,0,1,90,52.22222222222222
+women,NORW,Norway — Toppserien,2022,uniform_24_months,90,85,2,0,3,90,94.44444444444444
+women,NORW,Norway — Toppserien,2022,uniform_36_months,90,71,16,0,3,90,78.88888888888889
+women,NORW,Norway — Toppserien,2022,uniform_3_months,90,73,0,4,13,90,81.11111111111111
+women,NORW,Norway — Toppserien,2022,uniform_6_months,90,70,5,0,15,90,77.77777777777777
+women,NORW,Norway — Toppserien,2022,uniform_expanding,90,63,26,0,1,90,70.0
+women,NWSL,USA — NWSL,2023,uniform_12_months,132,132,0,0,0,132,100.0
+women,NWSL,USA — NWSL,2023,uniform_18_months,132,129,3,0,0,132,97.72727272727273
+women,NWSL,USA — NWSL,2023,uniform_24_months,132,132,0,0,0,90,100.0
+women,NWSL,USA — NWSL,2023,uniform_36_months,132,132,0,0,0,0,100.0
+women,NWSL,USA — NWSL,2023,uniform_3_months,132,105,6,2,19,132,79.54545454545455
+women,NWSL,USA — NWSL,2023,uniform_6_months,132,106,0,0,26,132,80.3030303030303
+women,NWSL,USA — NWSL,2023,uniform_expanding,132,132,0,0,0,132,100.0
+women,NWSL,USA — NWSL,2024,uniform_12_months,182,107,65,0,10,182,58.79120879120879
+women,NWSL,USA — NWSL,2024,uniform_18_months,182,105,75,0,2,182,57.69230769230769
+women,NWSL,USA — NWSL,2024,uniform_24_months,182,128,52,0,2,182,70.32967032967034
+women,NWSL,USA — NWSL,2024,uniform_36_months,182,119,61,0,2,121,65.38461538461539
+women,NWSL,USA — NWSL,2024,uniform_3_months,182,108,26,4,44,182,59.34065934065934
+women,NWSL,USA — NWSL,2024,uniform_6_months,182,95,37,0,50,182,52.1978021978022
+women,NWSL,USA — NWSL,2024,uniform_expanding,182,112,68,0,2,182,61.53846153846154
+women,SWE,Sweden — Damallsvenskan,2022,uniform_12_months,182,178,0,0,4,182,97.8021978021978
+women,SWE,Sweden — Damallsvenskan,2022,uniform_18_months,182,176,3,0,3,182,96.7032967032967
+women,SWE,Sweden — Damallsvenskan,2022,uniform_24_months,182,155,24,0,3,77,85.16483516483517
+women,SWE,Sweden — Damallsvenskan,2022,uniform_36_months,182,150,29,0,3,0,82.41758241758242
+women,SWE,Sweden — Damallsvenskan,2022,uniform_3_months,182,149,0,1,32,182,81.86813186813187
+women,SWE,Sweden — Damallsvenskan,2022,uniform_6_months,182,172,0,0,10,182,94.50549450549451
+women,SWE,Sweden — Damallsvenskan,2022,uniform_expanding,182,150,29,0,3,182,82.41758241758242
+women,SWE,Sweden — Damallsvenskan,2023,uniform_12_months,182,180,0,0,2,182,98.9010989010989
+women,SWE,Sweden — Damallsvenskan,2023,uniform_18_months,182,177,2,0,3,182,97.25274725274726
+women,SWE,Sweden — Damallsvenskan,2023,uniform_24_months,182,167,13,0,2,182,91.75824175824175
+women,SWE,Sweden — Damallsvenskan,2023,uniform_36_months,182,170,11,0,1,77,93.4065934065934
+women,SWE,Sweden — Damallsvenskan,2023,uniform_3_months,182,136,5,1,40,182,74.72527472527473
+women,SWE,Sweden — Damallsvenskan,2023,uniform_6_months,182,174,0,0,8,182,95.6043956043956
+women,SWE,Sweden — Damallsvenskan,2023,uniform_expanding,182,166,15,0,1,182,91.20879120879121
+women,SWE,Sweden — Damallsvenskan,2024,uniform_12_months,182,177,3,0,2,182,97.25274725274726
+women,SWE,Sweden — Damallsvenskan,2024,uniform_18_months,182,165,16,0,1,182,90.65934065934066
+women,SWE,Sweden — Damallsvenskan,2024,uniform_24_months,182,174,7,0,1,182,95.6043956043956
+women,SWE,Sweden — Damallsvenskan,2024,uniform_36_months,182,176,5,0,1,182,96.7032967032967
+women,SWE,Sweden — Damallsvenskan,2024,uniform_3_months,182,140,12,4,26,182,76.92307692307692
+women,SWE,Sweden — Damallsvenskan,2024,uniform_6_months,182,165,0,0,17,182,90.65934065934066
+women,SWE,Sweden — Damallsvenskan,2024,uniform_expanding,182,153,28,0,1,182,84.06593406593407
+women,SWE,Sweden — Damallsvenskan,2025,uniform_12_months,182,170,8,0,4,182,93.4065934065934
+women,SWE,Sweden — Damallsvenskan,2025,uniform_18_months,182,167,13,0,2,182,91.75824175824175
+women,SWE,Sweden — Damallsvenskan,2025,uniform_24_months,182,166,14,0,2,182,91.20879120879121
+women,SWE,Sweden — Damallsvenskan,2025,uniform_36_months,182,179,1,0,2,182,98.35164835164835
+women,SWE,Sweden — Damallsvenskan,2025,uniform_3_months,182,133,7,3,39,182,73.07692307692308
+women,SWE,Sweden — Damallsvenskan,2025,uniform_6_months,182,153,1,0,28,182,84.06593406593407
+women,SWE,Sweden — Damallsvenskan,2025,uniform_expanding,182,167,13,0,2,182,91.75824175824175
+women,WSL,England — WSL,2023/24,uniform_12_months,132,107,20,0,5,132,81.06060606060606
+women,WSL,England — WSL,2023/24,uniform_18_months,132,102,24,0,6,132,77.27272727272727
+women,WSL,England — WSL,2023/24,uniform_24_months,132,92,37,0,3,132,69.6969696969697
+women,WSL,England — WSL,2023/24,uniform_36_months,132,114,18,0,0,132,86.36363636363636
+women,WSL,England — WSL,2023/24,uniform_3_months,132,101,14,6,11,132,76.51515151515152
+women,WSL,England — WSL,2023/24,uniform_6_months,132,105,3,0,24,132,79.54545454545455
+women,WSL,England — WSL,2023/24,uniform_expanding,132,113,19,0,0,132,85.60606060606061
+women,WSL,England — WSL,2024/25,uniform_12_months,132,129,3,0,0,132,97.72727272727273
+women,WSL,England — WSL,2024/25,uniform_18_months,132,108,23,0,1,132,81.81818181818181
+women,WSL,England — WSL,2024/25,uniform_24_months,132,102,30,0,0,132,77.27272727272727
+women,WSL,England — WSL,2024/25,uniform_36_months,132,89,42,0,1,132,67.42424242424242
+women,WSL,England — WSL,2024/25,uniform_3_months,132,93,8,1,30,132,70.45454545454545
+women,WSL,England — WSL,2024/25,uniform_6_months,132,112,7,0,13,132,84.84848484848484
+women,WSL,England — WSL,2024/25,uniform_expanding,132,104,27,0,1,132,78.78787878787878

@@ -1,0 +1,95 @@
+{
+  "elapsed_seconds_including_preflight_and_summaries": 44.3134028329514,
+  "expected_counts": {
+    "candidate_oos_folds": 144,
+    "fingerprint_date_configuration_rows_inventory_checked": 118223,
+    "fingerprint_recomputed_and_compared_per_task_before_fit": true,
+    "oos_fixtures": 40424,
+    "oos_forecast_rows": 282968,
+    "validation_fixtures": 10394,
+    "validation_forecast_rows": 72758
+  },
+  "experiment": "A historical depth",
+  "failed_model_fits_retried": false,
+  "finished_utc": "2026-12-28T22:20:14Z",
+  "oos_started_after_selection_persisted": true,
+  "protocol_or_config_changed": false,
+  "protocol_version": "1.0.0",
+  "scientific_manifest_verification": {
+    "amendment_report_path": "docs/study5_runtime_benchmark_v1.0.0.md",
+    "documented_benchmark_amendment": {
+      "path": "scripts/study5_runtime_benchmark_v1_0_0.py",
+      "sha256": "1b3ed0910e875c98b9b4b53de2654c11ef00f8c278ce4467a7b96bdf3ae10699"
+    },
+    "manifest_entries": 60,
+    "manifest_sha256": "83f90d853724b19c39afd6e0c6c40e965a49480cd6c51e6ea5ffe7dbb0d1a431",
+    "protocol_version": "1.0.0",
+    "status": "PASS",
+    "verified_entries": 60
+  },
+  "scratch_dir": "/private/tmp/study5_task31_v1_0_0",
+  "selection_manifest_sha256": "dc0c8943c6134a3e991dde26c86c831d4167ef0c025106ea5b8f31f8f3eac330",
+  "stage_execution": [
+    {
+      "competition_checkpoints": 38,
+      "elapsed_seconds": 0.2420351670589298,
+      "fit_cache_reuse_hits": 10233,
+      "fit_requests": 24115,
+      "fit_runtime_seconds": 231.53544506290928,
+      "forecast_rows": 72758,
+      "prediction_cache_reuse_hits": 29811,
+      "prediction_runtime_seconds": 2.5300226497929543,
+      "resumed_checkpoints": 38,
+      "stage": "validation",
+      "unique_fit_jobs": 13859
+    },
+    {
+      "competition_checkpoints": 38,
+      "elapsed_seconds": 1.6743674168828875,
+      "fit_cache_reuse_hits": 5794,
+      "fit_requests": 94108,
+      "fit_runtime_seconds": 2179.701902655186,
+      "forecast_rows": 282968,
+      "prediction_cache_reuse_hits": 15688,
+      "prediction_runtime_seconds": 16.805301611311734,
+      "resumed_checkpoints": 38,
+      "stage": "oos",
+      "unique_fit_jobs": 88233
+    }
+  ],
+  "started_utc": "2026-12-28T22:19:34Z",
+  "status": "completed",
+  "summary": {
+    "expected_counts": {
+      "candidate_oos_folds": 144,
+      "fingerprint_date_configuration_rows_inventory_checked": 118223,
+      "fingerprint_recomputed_and_compared_per_task_before_fit": true,
+      "oos_fixtures": 40424,
+      "oos_forecast_rows": 282968,
+      "validation_fixtures": 10394,
+      "validation_forecast_rows": 72758
+    },
+    "oos_failure_rows": 12066,
+    "oos_rows": 282968,
+    "oos_successful_rows": 270902,
+    "selected_competitions": 24,
+    "selection_rows": 38,
+    "selection_unavailable": 14,
+    "validation_rows": 72758
+  },
+  "timing_disclosure": {
+    "approximate_end_to_end_wall_minutes": 29.5,
+    "approximation_basis": "initial validation execution began near the 2026-12-28T21:40:04Z preflight; final OOS checkpoint was written at 2026-12-28T22:09:36Z. The first consolidation attempt required local checkpoint repair, so no single timer spans the full run.",
+    "checkpoint_execution_source_sha256": "a98687110e15cea04078ab92c0d8589fb7780aec51d5d0dc9866719700e9f37b",
+    "checkpoint_repair": "initial scratch CSV files ended with literal backslash-n bytes; repaired locally and sidecar hashes updated; row counts then parsed exactly; model fits were not repeated",
+    "final_reproducible_runner_sha256": "c5cf016064e2279804178e28eb589ef129fbab6ccf88446ffd6e662556dc5f88",
+    "final_resume_aggregation_pass_seconds": 44.3134028329514,
+    "fit_and_prediction_retry_count": 0,
+    "full_run_wall_time_exactly_captured": false,
+    "oos_first_to_last_checkpoint_span_seconds": 1274.94,
+    "summed_fit_cpu_seconds": 2411.2373477180954,
+    "summed_prediction_call_seconds": 19.335324261104688,
+    "workers": 2
+  },
+  "workers": 2
+}

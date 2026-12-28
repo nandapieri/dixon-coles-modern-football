@@ -1,0 +1,147 @@
+gender,competition_code,competition,cycle,intersection,candidate_fixtures,successful_common_fixtures,shared_pct_of_candidates
+men,ALG,Ligue Professionnelle 1,2022/23,all_seven_windows,240,185,77.08333333333333
+men,ALG,Ligue Professionnelle 1,2023/24,all_seven_windows,239,220,92.05020920502092
+men,ALG,Ligue Professionnelle 1,2024/25,all_seven_windows,240,204,85.0
+men,ALG,Ligue Professionnelle 1,2025/26,all_seven_windows,240,206,85.83333333333333
+men,AUS,A-League Men,2022/23,all_seven_windows,156,114,73.07692307692308
+men,AUS,A-League Men,2023/24,all_seven_windows,162,126,77.77777777777777
+men,AUS,A-League Men,2024/25,all_seven_windows,169,130,76.92307692307692
+men,AUS,A-League Men,2025/26,all_seven_windows,156,119,76.28205128205128
+men,BRA,Série A,2023,all_seven_windows,380,339,89.21052631578948
+men,BRA,Série A,2024,all_seven_windows,380,340,89.47368421052632
+men,BRA,Série A,2025,all_seven_windows,380,336,88.42105263157895
+men,BRA,Série A,2026,all_seven_windows,380,362,95.26315789473684
+men,BRB,Série B,2022,all_seven_windows,380,331,87.10526315789474
+men,BRB,Série B,2023,all_seven_windows,380,349,91.84210526315789
+men,BRB,Série B,2024,all_seven_windows,380,342,90.0
+men,BRB,Série B,2025,all_seven_windows,380,349,91.84210526315789
+men,CHL,Primera División,2022,all_seven_windows,239,223,93.30543933054393
+men,CHL,Primera División,2023,all_seven_windows,239,220,92.05020920502092
+men,CHL,Primera División,2024,all_seven_windows,240,204,85.0
+men,CHL,Primera División,2025,all_seven_windows,240,177,73.75
+men,CHN,Super League,2023,all_seven_windows,240,170,70.83333333333333
+men,CHN,Super League,2024,all_seven_windows,240,207,86.25
+men,CHN,Super League,2025,all_seven_windows,240,161,67.08333333333333
+men,CHN,Super League,2026,all_seven_windows,240,187,77.91666666666667
+men,D1,Bundesliga,2022/23,all_seven_windows,306,236,77.12418300653594
+men,D1,Bundesliga,2023/24,all_seven_windows,306,245,80.06535947712419
+men,D1,Bundesliga,2024/25,all_seven_windows,306,176,57.51633986928105
+men,D1,Bundesliga,2025/26,all_seven_windows,306,199,65.0326797385621
+men,D2,2. Bundesliga,2022/23,all_seven_windows,306,270,88.23529411764706
+men,D2,2. Bundesliga,2023/24,all_seven_windows,306,289,94.44444444444444
+men,D2,2. Bundesliga,2024/25,all_seven_windows,306,279,91.17647058823529
+men,D2,2. Bundesliga,2025/26,all_seven_windows,306,284,92.81045751633987
+men,E0,Premier League,2022/23,all_seven_windows,380,330,86.84210526315789
+men,E0,Premier League,2023/24,all_seven_windows,380,321,84.47368421052632
+men,E0,Premier League,2024/25,all_seven_windows,380,328,86.3157894736842
+men,E0,Premier League,2025/26,all_seven_windows,380,351,92.36842105263158
+men,E2,League One,2022/23,all_seven_windows,552,526,95.28985507246377
+men,E2,League One,2023/24,all_seven_windows,552,514,93.1159420289855
+men,E2,League One,2024/25,all_seven_windows,552,528,95.65217391304348
+men,E2,League One,2025/26,all_seven_windows,552,508,92.02898550724638
+men,ECU,Serie A,2022,all_seven_windows,239,220,92.05020920502092
+men,ECU,Serie A,2023,all_seven_windows,240,191,79.58333333333333
+men,ECU,Serie A,2024,all_seven_windows,240,176,73.33333333333333
+men,ECU,Serie A,2025,all_seven_windows,311,282,90.67524115755627
+men,F1,Ligue 1,2022/23,all_seven_windows,380,313,82.36842105263158
+men,F1,Ligue 1,2023/24,all_seven_windows,306,264,86.27450980392157
+men,F1,Ligue 1,2024/25,all_seven_windows,306,268,87.58169934640523
+men,F1,Ligue 1,2025/26,all_seven_windows,306,248,81.04575163398692
+men,I1,Serie A,2022/23,all_seven_windows,380,303,79.73684210526316
+men,I1,Serie A,2023/24,all_seven_windows,380,356,93.6842105263158
+men,I1,Serie A,2024/25,all_seven_windows,380,315,82.89473684210526
+men,I1,Serie A,2025/26,all_seven_windows,380,354,93.15789473684211
+men,I2,Serie B,2022/23,all_seven_windows,380,353,92.89473684210526
+men,I2,Serie B,2023/24,all_seven_windows,380,342,90.0
+men,I2,Serie B,2024/25,all_seven_windows,380,353,92.89473684210526
+men,I2,Serie B,2025/26,all_seven_windows,380,300,78.94736842105263
+men,IND,Indian Super League,2022/23,all_seven_windows,110,40,36.36363636363637
+men,IND,Indian Super League,2023/24,all_seven_windows,131,80,61.06870229007634
+men,IND,Indian Super League,2024/25,all_seven_windows,156,103,66.02564102564102
+men,IND,Indian Super League,2025/26,all_seven_windows,91,36,39.56043956043956
+men,J2,J2 League,2022,all_seven_windows,462,424,91.77489177489177
+men,J2,J2 League,2023,all_seven_windows,462,431,93.29004329004329
+men,J2,J2 League,2024,all_seven_windows,380,345,90.78947368421052
+men,J2,J2 League,2025,all_seven_windows,380,347,91.3157894736842
+men,JPN,J1 League,2022,all_seven_windows,306,275,89.86928104575163
+men,JPN,J1 League,2023,all_seven_windows,306,277,90.52287581699346
+men,JPN,J1 League,2024,all_seven_windows,380,364,95.78947368421052
+men,JPN,J1 League,2025,all_seven_windows,380,372,97.89473684210526
+men,K1,K League 1,2022,all_seven_windows,228,215,94.29824561403508
+men,K1,K League 1,2023,all_seven_windows,228,158,69.29824561403508
+men,K1,K League 1,2024,all_seven_windows,228,189,82.89473684210526
+men,K1,K League 1,2025,all_seven_windows,228,202,88.59649122807018
+men,K2,K League 2,2022,all_seven_windows,220,87,39.54545454545455
+men,K2,K League 2,2023,all_seven_windows,234,71,30.34188034188034
+men,K2,K League 2,2024,all_seven_windows,234,133,56.837606837606835
+men,K2,K League 2,2025,all_seven_windows,273,167,61.172161172161175
+men,MAR,Botola Pro,2021/22,all_seven_windows,240,199,82.91666666666667
+men,MAR,Botola Pro,2022/23,all_seven_windows,240,187,77.91666666666667
+men,MAR,Botola Pro,2023/24,all_seven_windows,240,228,95.0
+men,MAR,Botola Pro,2024/25,all_seven_windows,240,220,91.66666666666667
+men,MEX,Liga MX,2022/23,all_seven_windows,306,267,87.25490196078431
+men,MEX,Liga MX,2023/24,all_seven_windows,306,271,88.56209150326798
+men,MEX,Liga MX,2024/25,all_seven_windows,306,295,96.40522875816994
+men,MEX,Liga MX,2025/26,all_seven_windows,306,295,96.40522875816994
+men,N1,Eredivisie,2022/23,all_seven_windows,306,266,86.9281045751634
+men,N1,Eredivisie,2023/24,all_seven_windows,306,224,73.20261437908496
+men,N1,Eredivisie,2024/25,all_seven_windows,306,255,83.33333333333333
+men,N1,Eredivisie,2025/26,all_seven_windows,306,193,63.071895424836605
+men,P1,Primeira Liga,2022/23,all_seven_windows,306,260,84.9673202614379
+men,P1,Primeira Liga,2023/24,all_seven_windows,306,263,85.94771241830065
+men,P1,Primeira Liga,2024/25,all_seven_windows,306,282,92.15686274509804
+men,P1,Primeira Liga,2025/26,all_seven_windows,306,262,85.62091503267973
+men,QAT,Stars League,2022/23,all_seven_windows,132,24,18.181818181818183
+men,QAT,Stars League,2023/24,all_seven_windows,132,45,34.09090909090909
+men,QAT,Stars League,2024/25,all_seven_windows,132,60,45.45454545454545
+men,QAT,Stars League,2025/26,all_seven_windows,132,56,42.42424242424242
+men,SAU,Saudi Pro League,2022/23,all_seven_windows,240,220,91.66666666666667
+men,SAU,Saudi Pro League,2023/24,all_seven_windows,306,293,95.7516339869281
+men,SAU,Saudi Pro League,2024/25,all_seven_windows,305,261,85.57377049180327
+men,SAU,Saudi Pro League,2025/26,all_seven_windows,306,272,88.88888888888889
+men,SP1,La Liga,2022/23,all_seven_windows,380,342,90.0
+men,SP1,La Liga,2023/24,all_seven_windows,380,335,88.15789473684211
+men,SP1,La Liga,2024/25,all_seven_windows,380,331,87.10526315789474
+men,SP1,La Liga,2025/26,all_seven_windows,380,332,87.36842105263158
+men,SP2,Segunda División,2022/23,all_seven_windows,462,441,95.45454545454545
+men,SP2,Segunda División,2023/24,all_seven_windows,462,447,96.75324675324676
+men,SP2,Segunda División,2024/25,all_seven_windows,462,443,95.88744588744589
+men,SP2,Segunda División,2025/26,all_seven_windows,462,433,93.72294372294373
+men,THA,Thai League 1,2022/23,all_seven_windows,240,204,85.0
+men,THA,Thai League 1,2023/24,all_seven_windows,240,203,84.58333333333333
+men,THA,Thai League 1,2024/25,all_seven_windows,240,195,81.25
+men,THA,Thai League 1,2025/26,all_seven_windows,240,185,77.08333333333333
+men,UAE,Pro League,2022/23,all_seven_windows,181,114,62.98342541436464
+men,UAE,Pro League,2023/24,all_seven_windows,181,122,67.40331491712708
+men,UAE,Pro League,2024/25,all_seven_windows,182,79,43.40659340659341
+men,UAE,Pro League,2025/26,all_seven_windows,182,142,78.02197802197803
+men,USA,MLS,2022,all_seven_windows,476,434,91.17647058823529
+men,USA,MLS,2023,all_seven_windows,493,439,89.04665314401623
+men,USA,MLS,2024,all_seven_windows,493,408,82.75862068965517
+men,USA,MLS,2025,all_seven_windows,510,443,86.86274509803921
+women,AUSW,Australia — A-League Women,2021,all_seven_windows,54,19,35.18518518518518
+women,AUSW,Australia — A-League Women,2022,all_seven_windows,70,20,28.571428571428573
+women,BRAW,Brazil — Brasileirão Feminino A1,2021,all_seven_windows,120,93,77.5
+women,BRAW,Brazil — Brasileirão Feminino A1,2022,all_seven_windows,120,86,71.66666666666667
+women,ESP,Spain — Liga F,2022/23,all_seven_windows,240,137,57.083333333333336
+women,ESP,Spain — Liga F,2023/24,all_seven_windows,240,157,65.41666666666667
+women,ESP,Spain — Liga F,2024/25,all_seven_windows,240,198,82.5
+women,ESP,Spain — Liga F,2025/26,all_seven_windows,240,136,56.666666666666664
+women,GERW,Germany — Frauen-Bundesliga,2019,all_seven_windows,132,14,10.606060606060606
+women,GERW,Germany — Frauen-Bundesliga,2020,all_seven_windows,132,27,20.454545454545453
+women,GERW,Germany — Frauen-Bundesliga,2021,all_seven_windows,132,55,41.666666666666664
+women,GERW,Germany — Frauen-Bundesliga,2022,all_seven_windows,132,50,37.878787878787875
+women,NORW,Norway — Toppserien,2019,all_seven_windows,132,73,55.303030303030305
+women,NORW,Norway — Toppserien,2020,all_seven_windows,90,68,75.55555555555556
+women,NORW,Norway — Toppserien,2021,all_seven_windows,90,32,35.55555555555556
+women,NORW,Norway — Toppserien,2022,all_seven_windows,90,14,15.555555555555555
+women,NWSL,USA — NWSL,2023,all_seven_windows,132,102,77.27272727272727
+women,NWSL,USA — NWSL,2024,all_seven_windows,182,16,8.791208791208792
+women,SWE,Sweden — Damallsvenskan,2022,all_seven_windows,182,113,62.08791208791209
+women,SWE,Sweden — Damallsvenskan,2023,all_seven_windows,182,118,64.83516483516483
+women,SWE,Sweden — Damallsvenskan,2024,all_seven_windows,182,101,55.494505494505496
+women,SWE,Sweden — Damallsvenskan,2025,all_seven_windows,182,92,50.54945054945055
+women,WSL,England — WSL,2023/24,all_seven_windows,132,24,18.181818181818183
+women,WSL,England — WSL,2024/25,all_seven_windows,132,22,16.666666666666668
+men,,,all_oos_cycles,all_seven_windows,36864,31209,84.65983072916667
+women,,,all_oos_cycles,all_seven_windows,3560,1767,49.63483146067416

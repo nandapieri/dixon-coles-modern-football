@@ -1,0 +1,520 @@
+{
+  "artifact_count": 27,
+  "artifacts": [
+    {
+      "bytes": 9052,
+      "path": "docs/study5_historical_window_evaluation_v1.0.0.md",
+      "sha256": "1b9f09c98ad0568efed6f19bd46895fb016212d8b6aac6c08174f36d7f9644eb"
+    },
+    {
+      "bytes": 4346,
+      "path": "notebooks/24_study5_historical_window_evaluation.ipynb",
+      "sha256": "72b6c9e5ead3cab482185a435348a84b09b040451ce1fec3e8c710bdc1e53119"
+    },
+    {
+      "bytes": 47208,
+      "path": "results/figures/study5_historical_window_evaluation_v1.0.0/oos_log_loss_seven_window_common.png",
+      "sha256": "23acca6498b41ba6fb3fb4afa15061f8cd5c5623959fdb07e8f91575180605e6"
+    },
+    {
+      "bytes": 59487,
+      "path": "results/figures/study5_historical_window_evaluation_v1.0.0/oos_prediction_coverage.png",
+      "sha256": "f18a74222b2ad77cde822be4e84970b156c3396ecaf4e7f3382ac647c5d22479"
+    },
+    {
+      "bytes": 1005,
+      "path": "results/tables/study5_historical_window_evaluation/v1.0.0/execution_preflight_manifest.json",
+      "sha256": "9dc065a634ef6fa2a39fe251f389b7e1444c81e3b75cecb4f76597fb302792a5"
+    },
+    {
+      "bytes": 3951,
+      "path": "results/tables/study5_historical_window_evaluation/v1.0.0/execution_report.json",
+      "sha256": "f0b2f8c49685cce17151957b1f2794264a03d0d1573cd868d04abd9f0dee66b3"
+    },
+    {
+      "bytes": 475,
+      "path": "results/tables/study5_historical_window_evaluation/v1.0.0/execution_runtime_summary.csv",
+      "sha256": "f8319496bccc05aa2189ea7b2146b58f426538af849535140ba036b85ca32309"
+    },
+    {
+      "bytes": 12750,
+      "path": "results/tables/study5_historical_window_evaluation/v1.0.0/fixed_uniform_window_selection_manifest.csv",
+      "sha256": "dc0c8943c6134a3e991dde26c86c831d4167ef0c025106ea5b8f31f8f3eac330"
+    },
+    {
+      "bytes": 781,
+      "path": "results/tables/study5_historical_window_evaluation/v1.0.0/fixed_uniform_window_selection_manifest.json",
+      "sha256": "893247a3e94ede8862052d00d2a12a3994cd08340fadba07ae8ddac9a9901d62"
+    },
+    {
+      "bytes": 160883,
+      "path": "results/tables/study5_historical_window_evaluation/v1.0.0/historical_depth_team_ess_diagnostics_by_competition_season.csv",
+      "sha256": "fb58feeeb5a94ad8ad973a5b304ddfaf4a1ea001144f47efa5fe11ba17bc67eb"
+    },
+    {
+      "bytes": 82065,
+      "path": "results/tables/study5_historical_window_evaluation/v1.0.0/oos_coverage_by_competition_season_configuration.csv",
+      "sha256": "e50d572def9cfd215f16f24f51a6eda181649534fee3dffbd692299aa2104f65"
+    },
+    {
+      "bytes": 961,
+      "path": "results/tables/study5_historical_window_evaluation/v1.0.0/oos_coverage_by_gender_configuration.csv",
+      "sha256": "ff2ef5af3ef18669cd585f5c805e6a3f4ce1295928e32ff2a66f42e4d15c5bfb"
+    },
+    {
+      "bytes": 221704,
+      "path": "results/tables/study5_historical_window_evaluation/v1.0.0/oos_failure_reasons.csv",
+      "sha256": "e4e743dc117219bf9b1a4068c732c20cb51782b33e2541568800d677e36db3ea"
+    },
+    {
+      "bytes": 2007,
+      "path": "results/tables/study5_historical_window_evaluation/v1.0.0/oos_fixed_windows_vs_expanding.csv",
+      "sha256": "31bfd76b40228a1c5fc3ea9ed612b25836b5c709267ba3f3292a6f0965892aa6"
+    },
+    {
+      "bytes": 1633,
+      "path": "results/tables/study5_historical_window_evaluation/v1.0.0/oos_gender_configuration_training_diagnostics.csv",
+      "sha256": "816b7fdeb27cd012c72f92af382ee305dbec4c09e59983e48074a7de10c7aaf8"
+    },
+    {
+      "bytes": 112437,
+      "path": "results/tables/study5_historical_window_evaluation/v1.0.0/oos_historical_depth_team_ess_diagnostics.csv",
+      "sha256": "f6502eacc09723f00ace72e66fa0de1e5fab3ea4ccf1dbf19c90fac416cd41d8"
+    },
+    {
+      "bytes": 88541,
+      "path": "results/tables/study5_historical_window_evaluation/v1.0.0/oos_pairwise_competition_contrasts.csv",
+      "sha256": "c5f0a3ede26ce451330d3a6d64fc8b3cfeef74c05fbbde6538b04cd7f98f1b19"
+    },
+    {
+      "bytes": 6190,
+      "path": "results/tables/study5_historical_window_evaluation/v1.0.0/oos_pairwise_window_contrasts.csv",
+      "sha256": "bf68a3c7e994d83c5b16ccb574ea39c967f3f754c1d72a4de8f709ec7a2c9786"
+    },
+    {
+      "bytes": 6137,
+      "path": "results/tables/study5_historical_window_evaluation/v1.0.0/oos_performance_summary.csv",
+      "sha256": "1faa5755e0455a69afc70506b8e2ee57bc856a44b9b48aa078ef5a446fafbbc9"
+    },
+    {
+      "bytes": 22127858,
+      "path": "results/tables/study5_historical_window_evaluation/v1.0.0/oos_predictions.parquet",
+      "sha256": "dcc46e9fcd2a493356ae1f09e778cb4ae8b165cdeb1c826c293ed07365901875"
+    },
+    {
+      "bytes": 224699,
+      "path": "results/tables/study5_historical_window_evaluation/v1.0.0/oos_season_level_performance.csv",
+      "sha256": "50c731035fa6682a005c988a2ecd0dd3c11e779024f72bd771aeb03d6ddf532c"
+    },
+    {
+      "bytes": 10575,
+      "path": "results/tables/study5_historical_window_evaluation/v1.0.0/oos_seven_window_intersection_summary.csv",
+      "sha256": "ea4adad4662d2e0f2ffa14d827491968ad12320ed7096cb51dfd43887e3d12a5"
+    },
+    {
+      "bytes": 3855,
+      "path": "results/tables/study5_historical_window_evaluation/v1.0.0/oos_validation_selected_vs_expanding_by_competition.csv",
+      "sha256": "e8b82f0f23e07ea2ce67f5b55d513a1255fb9b8599ab0460057fe472a2f3f0b3"
+    },
+    {
+      "bytes": 435,
+      "path": "results/tables/study5_historical_window_evaluation/v1.0.0/oos_validation_selected_vs_expanding_summary.csv",
+      "sha256": "71e1bd4a3bf8830df832a71dbb60c633a827457feb7d109d8c078d18bf7eda32"
+    },
+    {
+      "bytes": 4040223,
+      "path": "results/tables/study5_historical_window_evaluation/v1.0.0/validation_predictions.parquet",
+      "sha256": "c7d1b7bf633903142a5fc3f2cf80a2b324e79a6cddb72f7539dcda279eb4d3b6"
+    },
+    {
+      "bytes": 19189,
+      "path": "scripts/study5_finalize_historical_window_evaluation_v1_0_0.py",
+      "sha256": "7832eb2b46b749d13f958eacefa675db40ac59e0bc58d2326fc338c167935a4c"
+    },
+    {
+      "bytes": 51433,
+      "path": "scripts/study5_historical_window_evaluation_v1_0_0.py",
+      "sha256": "c5cf016064e2279804178e28eb589ef129fbab6ccf88446ffd6e662556dc5f88"
+    }
+  ],
+  "benchmark_script_amendment": {
+    "path": "scripts/study5_runtime_benchmark_v1_0_0.py",
+    "sha256": "1b3ed0910e875c98b9b4b53de2654c11ef00f8c278ce4467a7b96bdf3ae10699"
+  },
+  "execution_model_spec_fingerprint": "8f5e4a4a6a75c6320f445b2609876f505bf9de565bb63e5750ce35de66bf0842",
+  "hash_algorithm": "SHA-256",
+  "manifest_generated_utc": "2026-12-28T22:21:53Z",
+  "protocol_version": "1.0.0",
+  "source_manifests": [
+    {
+      "path": "results/tables/study5_research_protocol/v1.0.0/reproducibility_manifest.json",
+      "sha256": "83f90d853724b19c39afd6e0c6c40e965a49480cd6c51e6ea5ffe7dbb0d1a431"
+    },
+    {
+      "path": "results/tables/study5_research_protocol/v1.0.0/runtime_benchmark/benchmark_manifest.json",
+      "sha256": "aa24e7a6c9140336d27c95e558c9eec63e9335f87026a52fde7b2781ea80ddc9"
+    }
+  ],
+  "verified_scientific_entries": [
+    {
+      "bytes": 9028213,
+      "path": "data/processed/matches_extended.csv",
+      "role": "men European result archive",
+      "sha256": "c11b578a13711fb654de25a60ce130218ee34a8a2d3fc3b4dc2db0b73b89e1ff"
+    },
+    {
+      "bytes": 16213530,
+      "path": "data/processed/international_matches_candidates.csv",
+      "role": "men international result archive",
+      "sha256": "88cd29671301a03b36842911e13cee35f761df83c41d2b869d30bc22fa57aec7"
+    },
+    {
+      "bytes": 2681,
+      "path": "results/tables/study3_protocol/frozen_competition_sample.csv",
+      "role": "Study 3 frozen competition IDs",
+      "sha256": "9cb6b77df8929869b8dc5dd1393fd0b226bf30affdfcae22e197472631dba061"
+    },
+    {
+      "bytes": 3587608,
+      "path": "data/processed/womens_matches_candidates.csv",
+      "role": "women result archive",
+      "sha256": "c92bd62c56bd6d1cfa7124097354b34b410908cae0bbf61bfcf249dd50541250"
+    },
+    {
+      "bytes": 98906,
+      "path": "config/study3_protocol.json",
+      "role": "prior-study cohort provenance",
+      "sha256": "63027dd4b7e4182b05000ce4d066d24000476f1c8a117d08a9c328d002881741"
+    },
+    {
+      "bytes": 6213,
+      "path": "config/study4_protocol.json",
+      "role": "women cohort provenance",
+      "sha256": "3988fd8a802b2abdc4fc9e9656cdeb59c191a1111d7d472b43839142d1a49fce"
+    },
+    {
+      "bytes": 12673,
+      "path": "results/tables/study5_historical_availability/competition_availability.csv",
+      "role": "Task 28 cycle availability ledger",
+      "sha256": "b7d0884ce262d47d4f690d2dab7352083b629adc3765930d774d7c7c8fc575fd"
+    },
+    {
+      "bytes": 148519,
+      "path": "results/tables/study5_historical_availability/evaluation_feasibility.csv",
+      "role": "Task 28 fold feasibility",
+      "sha256": "841f3c637fcb4e6abcc0a2f7b27afd738b99ad26f1275902238177d7410d922b"
+    },
+    {
+      "bytes": 57501975,
+      "path": "results/tables/study5_short_window_availability/fixture_window_availability.csv",
+      "role": "Task 28B fixture/window audit source",
+      "sha256": "4d8faeb6c71c73eb4a13a08af19266822fc631d016d8321a97e39cd324e2702f"
+    },
+    {
+      "bytes": 2861,
+      "path": "results/tables/study5_short_window_availability/seasonal_gap_summary.csv",
+      "role": "Task 28B seasonal gap source",
+      "sha256": "6dd69475543a138e03fa1f15947fc0af975d825787e78c2312272997b74ab44d"
+    },
+    {
+      "bytes": 6930890,
+      "path": "results/tables/study5_short_window_availability/seasonal_monthly_coverage.csv",
+      "role": "Task 28B seasonal coverage source",
+      "sha256": "0c073112569a2278e8b18df2a68186e63ceb680b4ebb5e72645730b6fb915a07"
+    },
+    {
+      "bytes": 64996,
+      "path": "results/tables/study5_short_window_availability/candidate_fixture_intersections.csv",
+      "role": "Task 28B candidate intersection source",
+      "sha256": "4b22cb3580109b4344fe84c1ac922388f44fcb6fd6fd8766634802d81830cc09"
+    },
+    {
+      "bytes": 13189,
+      "path": "docs/study5_research_protocol_draft.md",
+      "role": "preserved v0.1 protocol",
+      "sha256": "7a69d1c2cc3bf4c95acfcc5dba4d8de091362ad43dde9292602f105b5ddede8c"
+    },
+    {
+      "bytes": 9550,
+      "path": "docs/study5_statistical_analysis_plan_draft.md",
+      "role": "preserved v0.1 SAP",
+      "sha256": "7c514643feea5fbbdfd3574ae62805997d078442c480cc7a1b2d70baedac6855"
+    },
+    {
+      "bytes": 11476,
+      "path": "docs/study5_research_protocol_v0.2.md",
+      "role": "preserved v0.2 protocol",
+      "sha256": "4d3dace4bb2cf0ed9b901961fa24ab0c1105e787e182819e3c7a9ada72112b0e"
+    },
+    {
+      "bytes": 7171,
+      "path": "docs/study5_statistical_analysis_plan_v0.2.md",
+      "role": "preserved v0.2 SAP",
+      "sha256": "1c7acecdbad803a058f810bb19e0e44eea783c4d02c28e64c2090df57a5011df"
+    },
+    {
+      "bytes": 3695,
+      "path": "docs/study5_protocol_revision_summary_v0.2.md",
+      "role": "preserved v0.2 revision record",
+      "sha256": "14975152430d59b0ef8e22fea0eca9b8d4aba9027b1d9272e5bd06ddf0c8bd75"
+    },
+    {
+      "bytes": 15058,
+      "path": "scripts/study5_protocol_preflight.py",
+      "role": "preserved v0.1 preflight code",
+      "sha256": "4b431ecfca597f7e866b9b199105fe7dcaf2a6cb160a79c2dd6808ea070f93d1"
+    },
+    {
+      "bytes": 4545486,
+      "path": "results/tables/study5_research_protocol/v0.2/candidate_fixture_intersection_preflight.csv",
+      "role": "preserved v0.2 preflight matrix",
+      "sha256": "4d01d5f762091deb89267f6699e78393b2ad783e60098a72abc402aef2ab32c5"
+    },
+    {
+      "bytes": 39985,
+      "path": "results/tables/study5_research_protocol/v0.2/competition_cycle_role_matrix.csv",
+      "role": "preserved v0.2 preflight matrix",
+      "sha256": "74eea9f6e37e87dbd29eee52aa397f2f028542a49471727dcdda672d1f36676a"
+    },
+    {
+      "bytes": 511018,
+      "path": "results/tables/study5_research_protocol/v0.2/competition_fold_eligibility.csv",
+      "role": "preserved v0.2 preflight matrix",
+      "sha256": "71fbf1996828247f7044eff3b66f941e4b1a26640ec732ead6f70410455ceaf7"
+    },
+    {
+      "bytes": 1072,
+      "path": "results/tables/study5_research_protocol/v0.2/computational_workload_estimate.csv",
+      "role": "preserved v0.2 preflight matrix",
+      "sha256": "f1d1b9a776ec18376141322c5a2be1a27e310949c223d44328e7332024c06491"
+    },
+    {
+      "bytes": 3888,
+      "path": "results/tables/study5_research_protocol/v0.2/experimental_configuration_matrix.csv",
+      "role": "preserved v0.2 preflight matrix",
+      "sha256": "34828ae555df30f1f1491a71ead5f584661952597fe4f81a20939a25d9097c15"
+    },
+    {
+      "bytes": 54730402,
+      "path": "results/tables/study5_research_protocol/v0.2/fixture_configuration_support.csv",
+      "role": "preserved v0.2 preflight matrix",
+      "sha256": "0f40eef6cf6214a7db31a8b190206eb58fa83eef0b15d1654f4d39d25d505edc"
+    },
+    {
+      "bytes": 4629,
+      "path": "results/tables/study5_research_protocol/v0.2/hypothesis_multiplicity_matrix.csv",
+      "role": "preserved v0.2 preflight matrix",
+      "sha256": "7444cfe5ba80ecc66f038bbbabee4204e79c3b23b94f1dc74ff014614fd0c394"
+    },
+    {
+      "bytes": 47854,
+      "path": "results/tables/study5_research_protocol/v0.2/prior_study_exposure_matrix.csv",
+      "role": "preserved v0.2 preflight matrix",
+      "sha256": "cf9c5144f22f6b88b6cdb35cd714ccc25c87f83f4cc9146a980fd4442223826f"
+    },
+    {
+      "bytes": 2510,
+      "path": "results/tables/study5_research_protocol/v0.2/researcher_decisions_for_approval.csv",
+      "role": "preserved v0.2 preflight matrix",
+      "sha256": "6a463f500edfac497afb5c9de2a1b851f4a0452f1194aa587add14939ac730ca"
+    },
+    {
+      "bytes": 10923,
+      "path": "results/tables/study5_research_protocol/v0.2/rolling_reselection_workload.csv",
+      "role": "preserved v0.2 preflight matrix",
+      "sha256": "15f1777c8c5958d95b1ffc9cc086cefa1f9fb7898850fdef9b8f89f6645ce5d3"
+    },
+    {
+      "bytes": 396396,
+      "path": "results/tables/study5_research_protocol/v0.2/team_ess_preflight_summary.csv",
+      "role": "preserved v0.2 preflight matrix",
+      "sha256": "c0d561dde62779626f75d5eaf30dc74098057d0280d095c516087b23bd4a6a33"
+    },
+    {
+      "bytes": 6749893,
+      "path": "results/tables/study5_research_protocol/v0.2/team_training_observation_summary.csv",
+      "role": "preserved v0.2 preflight matrix",
+      "sha256": "09c4a8c1099014c2900ae69185dd366ce1846158de9af4c0db759d9f41976e02"
+    },
+    {
+      "bytes": 132042051,
+      "path": "results/tables/study5_research_protocol/v0.2/training_history_fingerprints.csv",
+      "role": "preserved v0.2 preflight matrix",
+      "sha256": "f196a6cd5073ee2e18315e782e8062887b9909931782a05ff3d962eafc87f656"
+    },
+    {
+      "bytes": 44956,
+      "path": "results/tables/study5_research_protocol/v0.2/validation_selection_preflight.csv",
+      "role": "preserved v0.2 preflight matrix",
+      "sha256": "6b0747b0b66a45490550a244009ec3506c959bc8514cf9fb6be54ed5a0915789"
+    },
+    {
+      "bytes": 11076,
+      "path": "results/tables/study5_research_protocol/v0.2/window_coverage_summary.csv",
+      "role": "preserved v0.2 preflight matrix",
+      "sha256": "5702e8c9ab394538e2d437bc5c1eb2e6b23cfd07c3e498e8b6542a3b83961998"
+    },
+    {
+      "bytes": 4545486,
+      "path": "results/tables/study5_research_protocol/v1.0.0/candidate_fixture_intersection_preflight.csv",
+      "role": "frozen v1.0.0 matrix",
+      "sha256": "4d01d5f762091deb89267f6699e78393b2ad783e60098a72abc402aef2ab32c5"
+    },
+    {
+      "bytes": 39985,
+      "path": "results/tables/study5_research_protocol/v1.0.0/competition_cycle_role_matrix.csv",
+      "role": "frozen v1.0.0 matrix",
+      "sha256": "74eea9f6e37e87dbd29eee52aa397f2f028542a49471727dcdda672d1f36676a"
+    },
+    {
+      "bytes": 511018,
+      "path": "results/tables/study5_research_protocol/v1.0.0/competition_fold_eligibility.csv",
+      "role": "frozen v1.0.0 matrix",
+      "sha256": "71fbf1996828247f7044eff3b66f941e4b1a26640ec732ead6f70410455ceaf7"
+    },
+    {
+      "bytes": 3888,
+      "path": "results/tables/study5_research_protocol/v1.0.0/experimental_configuration_matrix.csv",
+      "role": "frozen v1.0.0 matrix",
+      "sha256": "34828ae555df30f1f1491a71ead5f584661952597fe4f81a20939a25d9097c15"
+    },
+    {
+      "bytes": 6743,
+      "path": "results/tables/study5_research_protocol/v1.0.0/hypothesis_multiplicity_matrix.csv",
+      "role": "frozen v1.0.0 matrix",
+      "sha256": "3c1045ab007b482886b04a61a3d7d12737dcf063b9118aee98eb85184866d254"
+    },
+    {
+      "bytes": 47854,
+      "path": "results/tables/study5_research_protocol/v1.0.0/prior_study_exposure_matrix.csv",
+      "role": "frozen v1.0.0 matrix",
+      "sha256": "cf9c5144f22f6b88b6cdb35cd714ccc25c87f83f4cc9146a980fd4442223826f"
+    },
+    {
+      "bytes": 1928,
+      "path": "results/tables/study5_research_protocol/v1.0.0/researcher_decisions.csv",
+      "role": "frozen v1.0.0 matrix",
+      "sha256": "2fdeb04bc1d2a8cb858ad0169091f99e7049f06f77c09f68b2577f55402b835b"
+    },
+    {
+      "bytes": 10923,
+      "path": "results/tables/study5_research_protocol/v1.0.0/rolling_reselection_workload.csv",
+      "role": "frozen v1.0.0 matrix",
+      "sha256": "15f1777c8c5958d95b1ffc9cc086cefa1f9fb7898850fdef9b8f89f6645ce5d3"
+    },
+    {
+      "bytes": 81281,
+      "path": "results/tables/study5_research_protocol/v1.0.0/validation_selection_preflight.csv",
+      "role": "frozen v1.0.0 matrix",
+      "sha256": "0b4aa5a10f95032f1275739f977a10fbb51b63ddcc4f0c0ca1558626ac843aea"
+    },
+    {
+      "bytes": 11076,
+      "path": "results/tables/study5_research_protocol/v1.0.0/window_coverage_summary.csv",
+      "role": "frozen v1.0.0 matrix",
+      "sha256": "5702e8c9ab394538e2d437bc5c1eb2e6b23cfd07c3e498e8b6542a3b83961998"
+    },
+    {
+      "bytes": 8384,
+      "path": "config/study5_protocol_v1.0.0.json",
+      "role": "protocol or benchmark source code/configuration",
+      "sha256": "7e95dbcef32fed7b5585b52ff1b14a0481f40bce624cce859716d7a6a8d688a1"
+    },
+    {
+      "bytes": 15749,
+      "path": "docs/study5_research_protocol_v1.0.0.md",
+      "role": "protocol or benchmark source code/configuration",
+      "sha256": "5c2749a10db78f0a4ca167e94629ad563a14235820a3baa0c185b57f0f8af578"
+    },
+    {
+      "bytes": 9721,
+      "path": "docs/study5_statistical_analysis_plan_v1.0.0.md",
+      "role": "protocol or benchmark source code/configuration",
+      "sha256": "0eca9cf3a782ca7512cef8e9feedcd5c27e2d4806fefcf2b257b86638fbf5a6f"
+    },
+    {
+      "bytes": 9890,
+      "path": "scripts/validate_study5_protocol_v1_0_0.py",
+      "role": "protocol or benchmark source code/configuration",
+      "sha256": "b5a1e2e07638037464d1a5883fdf7ab715f541d58d64546e317bde473e4ae325"
+    },
+    {
+      "bytes": 9643,
+      "path": "scripts/freeze_study5_protocol_v1_0_0.py",
+      "role": "protocol or benchmark source code/configuration",
+      "sha256": "cf5276e7bc55f60e575093d0a48d799535a52d8f1f2aaef58de298f2298a3a99"
+    },
+    {
+      "bytes": 33980,
+      "path": "scripts/study5_runtime_benchmark_v1_0_0.py",
+      "role": "protocol or benchmark source code/configuration",
+      "sha256": "a39ba5c2cfbcc00c16836c677cff204178158f69f271d9a920ac76eee7ebf67f"
+    },
+    {
+      "bytes": 32753,
+      "path": "scripts/study5_protocol_preflight_v02.py",
+      "role": "protocol or benchmark source code/configuration",
+      "sha256": "b195c4a8ff8bd750f0318cabc7dae013ac19955d7b6bad37651cb225891c6fde"
+    },
+    {
+      "bytes": 9886,
+      "path": "scripts/study5_protocol_finalize_v02.py",
+      "role": "protocol or benchmark source code/configuration",
+      "sha256": "46d0c3fe144735bd03e2baefb6efb8c3217368f4086ea4fb4aa377b341bafea1"
+    },
+    {
+      "bytes": 4024,
+      "path": "scripts/study5_team_summary_v02.py",
+      "role": "protocol or benchmark source code/configuration",
+      "sha256": "a463917b5275f418e057b4cbef648b3f6203c3bcbb54d65c980bc95d701789a1"
+    },
+    {
+      "bytes": 16057,
+      "path": "scripts/study5_short_window_audit.py",
+      "role": "protocol or benchmark source code/configuration",
+      "sha256": "c38a213c0804e3ff4e99d73bbcd6e28d0b985bec85fd402f792e125fc42d721a"
+    },
+    {
+      "bytes": 26363,
+      "path": "src/dixon_coles_modern/models.py",
+      "role": "protocol or benchmark source code/configuration",
+      "sha256": "58a7fe87cfb832ad7f1520fa69553fcf3fa15df8a8c9e5cce60f46177ea774f3"
+    },
+    {
+      "bytes": 653,
+      "path": "pyproject.toml",
+      "role": "protocol or benchmark source code/configuration",
+      "sha256": "d1a96ff1dfa7c96612c8b3521b8b9403f0a595439f33d26cd182c0e84d742161"
+    },
+    {
+      "bytes": 2744,
+      "path": "requirements.lock.txt",
+      "role": "protocol or benchmark source code/configuration",
+      "sha256": "3067161cc5e7120b0be6ab50bd8242bc588939ea84de200f0d6a3dc7f2dab919"
+    },
+    {
+      "bytes": 1464,
+      "path": "results/tables/study5_research_protocol/v1.0.0/protocol_validation_report.json",
+      "role": "protocol or benchmark source code/configuration",
+      "sha256": "025b9741fdb61e6533ac8c5c667cfc38a9bb5390a07b51913cd89e3140e6564b"
+    },
+    {
+      "bytes": 1235,
+      "path": "results/tables/study5_research_protocol/v1.0.0/protocol_validation_report.md",
+      "role": "protocol or benchmark source code/configuration",
+      "sha256": "007c6e4760cc5cf3a17c8f4a00b67d7321a87eef64a8f7d259d002325237238d"
+    },
+    {
+      "bytes": 10577,
+      "installed_path": "/Users/fernanda/Library/Mobile Documents/com~apple~CloudDocs/Projetos/dixon-coles-modern-football/.venv/lib/python3.12/site-packages/penaltyblog/models/dixon_coles.py",
+      "module_path": "penaltyblog/models/dixon_coles.py",
+      "sha256": "7eacec95d5cd22f578a4088ad92cc70d3d0386f7e3b2ba3c1716eb0d00c8009e"
+    },
+    {
+      "bytes": 20866,
+      "installed_path": "/Users/fernanda/Library/Mobile Documents/com~apple~CloudDocs/Projetos/dixon-coles-modern-football/.venv/lib/python3.12/site-packages/penaltyblog/models/base_model.py",
+      "module_path": "penaltyblog/models/base_model.py",
+      "sha256": "d87adc9f02039f043f900ae3473d5695d31a38b07bc3cfe1538ae7336e901166"
+    }
+  ]
+}
