@@ -1,0 +1,57 @@
+# Study 5 research protocol — draft v0.2
+
+**Status:** review draft; not frozen. No models have been fitted under this revision.
+
+## Purpose and scope
+
+Study 5 asks how much historical match data remains useful for football prediction, how temporal weighting changes performance, and how stable these findings are across competitions and seasons. Retain all 38 candidate competitions (30 men's and 8 women's) and the existing result archives. Do not acquire results or player data. Defer squad continuity measurement: verified longitudinal player coverage and data-use rights remain insufficient. Future hypothesis: greater squad continuity may preserve the relevance of older results and reduce the need for aggressive temporal decay; this is untested.
+
+Some Study 5 evaluation seasons and competitions were examined in Studies 1–4. Chronological forecasts prevent future-to-past leakage within this design, but do not make those observations an entirely independent research replication. See the prior-exposure matrix; cycle completeness in the Task 28 ledger is distinguished from independent schedule verification.
+
+## Chronological design
+
+Use the first ledger-complete observed cycle for warm-up, the next for initial validation, and each later ledger-complete cycle as one of the 144 candidate OOS folds (120 men's, 24 women's). These are candidate folds, not a claim that each configuration will converge on each fixture. The second complete cycle selects the fixed strategy; each later cycle can also be evaluated with rolling reselection from the immediately preceding completed validation cycle. Training rows must satisfy `match_date < prediction_date`; exclude all same-day matches.
+
+Retain early folds even when a nominal rolling window extends before the archive begins. For every competition/date/configuration record nominal length, realized span, full-window availability, positive-weight observation count, team support, and a deterministic training-history fingerprint. Report a sensitivity restricted to fully available windows. Cycles known to be genuinely incomplete are distinct from cycles with unverified completeness. Primary histories retain their valid scored rows; a sensitivity removes all rows from flagged cycles. Do not treat unverified completeness as proof of incompleteness.
+
+## Experiments and configurations
+
+Keep the existing Dixon–Coles implementation, outcome extraction and forecast schema. Reuse 20 unique weighting configurations in the configuration matrix.
+
+**A — historical depth.** Uniform weights in 3, 6, 12, 18, 24 and 36 calendar-month rolling intervals, plus uniform expanding history.
+
+**B — temporal weighting.** Compare expanding uniform with the existing positive exponential grid (`xi` per day: 0.0009, 0.0018, 0.0036, 0.005, 0.007), four linear horizons, and four season-geometric parameters. Exponential and season-geometric use the expanding archive. Linear weights are `w(a; T) = max(0, 1 − a/T)`, age `a` in days, `T ∈ {180, 365, 730, 1460}`. Although its input archive expands, each linear configuration has finite effective support: only matches with `a < T` have positive weight.
+
+For all methods, remove zero-weight rows before computing team eligibility, ESS, fingerprints, and model input. The implementation check found the installed penaltyblog model constructor creates its team universe from rows supplied to it, so the adapter must filter zero-weight rows before construction. Empty positive-weight support is an operational forecast failure and remains in the coverage denominator.
+
+For the 20 rows, see [configuration matrix](../results/tables/study5_research_protocol/v0.2/experimental_configuration_matrix.csv). Mathematically identical positive histories and exact float64 weights may reuse one fit; keep separate output rows per configuration and fixture.
+
+## Validation and selection
+
+Pre-register five strategies: (1) best uniform window among all seven, (2) best positive exponential parameter, (3) best linear horizon, (4) best season-geometric parameter, and (5) best overall weighting configuration among the 14 expanding-support candidates (uniform expanding plus 13 nonuniform configurations). Short uniform windows do not enter weighting-family selection. For each strategy and competition, define the selection set as fixtures with valid forecasts for every candidate in that strategy; selection uses that intersection and validation Log Loss. Preserve each candidate's failures and report its coverage separately.
+
+The proposed validation adequacy rule is at least 100 successful common fixtures and at least 80% of the cycle's candidate fixtures. If a selection set fails either condition, selection is unavailable: do not fall back to another strategy or use OOS scores to choose. This numerical rule and its denominator are approval items in the decision register. Resolve ties using unrounded Log Loss (within `1e-12`): uniform prefers longer history; exponential prefers smaller `xi`; linear prefers larger `T`; season-geometric prefers larger `gamma`; overall prefers uniform expanding, then the less decayed parameter under those family rules, then lexical configuration ID. Exact tie handling and adequacy are fixed before OOS results are opened.
+
+Evaluate fixed initial selection over every OOS fold and rolling reselection using the immediately preceding completed validation cycle. Reselection uses stored candidate validation predictions. Reuse stored candidate fits/predictions for the selected configuration; do not refit identical configuration/date histories. An unavailable preceding selection remains unavailable until a later cycle supplies an adequate preceding validation set; do not silently substitute.
+
+## Eligibility, outcomes and explanatory covariates
+
+All 38 competitions and 144 folds remain in the candidate preflight universe. Eligibility is reported per fold and configuration, including zero positive-support forecasts, full-window completeness and cycle-status sensitivities; no arbitrary minimum training-match threshold is imposed. Before fitting, report fixture denominators, positive support, cold starts, realized span, and model-fit fingerprint reuse counts.
+
+The current preflight contains 30 men's competitions/120 OOS folds and 8 women's competitions/24 OOS folds. The validation and OOS fixture denominators are 9,320 and 36,864 for men, and 1,074 and 3,560 for women. Across those 46,184 men's and 4,634 women's fixtures, uniform 3-month histories have positive support on 46,007 (99.62%) and 4,561 (98.42%); 6-month histories on 46,179 (99.99%) and 4,621 (99.72%). Uniform expanding histories and the expanding exponential/season-geometric candidates have positive support on every preflight fixture. Linear T=180 days has 5 men's and 14 women's empty-support fixtures. These are historical availability counts, not convergence estimates or model eligibility thresholds. The [coverage matrix](../results/tables/study5_research_protocol/v0.2/window_coverage_summary.csv) reports the other windows and weighted ESS summaries.
+
+Primary predictive metric: Log Loss. Secondary: Ranked Probability Score. Operational outcomes: prediction coverage, valid probability output and convergence. Store one expected row per fixture/configuration including failures and reason. No imputation, retries, silent deletion or same-day training. Paired comparisons use identical fixture keys and report each pair's intersection, the intersection across all configurations, and each configuration's full-denominator coverage separately. The shortest history does not define the sole comparison sample.
+
+Exploratory covariates are fixed before looking at OOS performance associations: nominal training count; positive-weight count; realized oldest-to-newest history span; competition-level and team-level ESS; cold-start team indicators/frequency; off-season and competition-break gap days; scoring rate and draw/low-score characteristics; and season-to-season changes in scoring and competitive patterns. Report raw units plus predeclared log1p transforms for counts, spans and ESS; standardize continuous covariates within gender stratum using training/preflight values only, with missingness indicators. ESS summarizes concentration of weights and is not an independent-observation count. Associations are descriptive/exploratory; do not infer causal gender differences.
+
+## Design and workload
+
+The preflight outputs separate configuration definitions, fold/fixture support, history fingerprints, validation selection adequacy, prior-study exposure, coverage, team-level observation/ESS summaries, candidate fixture intersections, and rolling-selection events. The [team observation summary](../results/tables/study5_research_protocol/v0.2/team_training_observation_summary.csv) names teams and reports team-date observation quantiles and cold starts; the [team ESS summary](../results/tables/study5_research_protocol/v0.2/team_ess_preflight_summary.csv) reports per-date team ESS ranges. The [candidate intersection preflight](../results/tables/study5_research_protocol/v0.2/candidate_fixture_intersection_preflight.csv) counts fixtures with nonempty training support for each pair and across all 20 configurations. Those are historical-support intersections only: successful forecast intersections remain unknown until fitting. Initial validation includes 20 candidate configurations per prediction date; OOS includes the same 20 per prediction date. Rolling reselection adds 5 strategy decisions per later cycle and zero fits if all candidate predictions are stored. Deduplicate mathematically identical fits by a key containing positive match payloads, exact weights and implementation version, while preserving all configuration rows. Counts are pre-fit only; convergence and runtime remain unknown.
+
+The preflight expects 186,400 men's and 21,480 women's initial-validation configuration-fixture rows, plus 737,280 and 71,200 OOS rows. Across validation and OOS, the current date-level fit inventory has 302,888 men's and 34,776 women's nonempty fit requests, reduced by exact fingerprint reuse to 289,104 and 32,533 unique mathematical histories. This is a count of candidate date/configuration fits, not elapsed time; rolling reselection requires 450 men's and 80 women's strategy decisions, with zero extra fits when candidate predictions are cached.
+
+Before a future fit run, benchmark one men's and one women's competition at six dates each (earliest, middle, latest, early-season and post-break coverage represented), with all 20 configurations: 240 date/configuration requests before deduplication. Measure seconds per unique fit/prediction and peak memory. Do not run that benchmark as part of this revision. Proposed execution: at most four competition-level workers, one BLAS/OpenMP thread each; checkpoint atomically by competition/cycle/config/date fingerprint, persist a manifest of data/code versions and completion/failure state, and resume only missing fingerprints. These are execution proposals, not a protocol freeze.
+
+## Decisions still open
+
+See [researcher decision register](../results/tables/study5_research_protocol/v0.2/researcher_decisions_for_approval.csv). In particular, approve or amend the validation adequacy threshold, the inferential role of the best-overall selected strategy, and the exact fixed-competition bootstrap construction before looking at OOS results. No results-based tuning is permitted.
