@@ -1,0 +1,211 @@
+{
+  "study": "Study 5: How Much Historical Data Is Still Useful for Football Prediction?",
+  "protocol_version": "1.0.0",
+  "freeze_state": "frozen",
+  "scope": {
+    "men_competitions": 30,
+    "women_competitions": 8,
+    "candidate_competitions_total": 38,
+    "men_oos_folds": 120,
+    "women_oos_folds": 24,
+    "candidate_oos_folds_total": 144,
+    "acquire_additional_results": false,
+    "squad_continuity_analysis": "deferred; future hypothesis only"
+  },
+  "chronology": {
+    "initial_warmup_cycle": "first observed ledger-complete cycle per competition",
+    "initial_validation_cycle": "second observed ledger-complete cycle per competition",
+    "out_of_sample_cycles": "all subsequent observed ledger-complete cycles",
+    "training_date_rule": "match_date < prediction_date; exclude all same-day matches",
+    "early_partial_rolling_windows": "retain in primary OOS; add full-window-available sensitivity",
+    "flagged_cycle_rows": "retain valid scored rows in primary histories; exclude rows from flagged cycles in sensitivity",
+    "unverified_completeness": "distinguish from known incomplete; do not infer missing fixtures from unverified status"
+  },
+  "model": {
+    "implementation": "penaltyblog.models.DixonColesGoalModel",
+    "penaltyblog_version": "1.13.1",
+    "fit_options": {
+      "maxiter": 1000,
+      "ftol": 1e-08,
+      "use_gradient": true
+    },
+    "prediction_score_grid": "0 through 19 goals per side; existing normalized finite-grid H/D/A output",
+    "retry_or_fallback": false,
+    "zero_weight_policy": "filter w <= 0 rows before computing teams, ESS and constructing model"
+  },
+  "configurations": {
+    "count": 20,
+    "uniform_calendar_months": [
+      3,
+      6,
+      12,
+      18,
+      24,
+      36
+    ],
+    "uniform_expanding": true,
+    "exponential_xi_per_day": [
+      0.0009,
+      0.0018,
+      0.0036,
+      0.005,
+      0.007
+    ],
+    "linear_weight": "max(0, 1 - age_days/T_days)",
+    "linear_T_days": [
+      180,
+      365,
+      730,
+      1460
+    ],
+    "season_geometric_gamma": [
+      0.25,
+      0.5,
+      0.75,
+      0.9
+    ],
+    "linear_support": "finite; age_days < T_days; input archive remains expanding",
+    "age_days": "integer elapsed calendar days, prediction_date - match_date"
+  },
+  "selection": {
+    "strategies": {
+      "best_uniform_window": [
+        "uniform_3_months",
+        "uniform_6_months",
+        "uniform_12_months",
+        "uniform_18_months",
+        "uniform_24_months",
+        "uniform_36_months",
+        "uniform_expanding"
+      ],
+      "best_positive_exponential": [
+        "exponential_xi_0.0009",
+        "exponential_xi_0.0018",
+        "exponential_xi_0.0036",
+        "exponential_xi_0.005",
+        "exponential_xi_0.007"
+      ],
+      "best_linear_horizon": [
+        "linear_T_180",
+        "linear_T_365",
+        "linear_T_730",
+        "linear_T_1460"
+      ],
+      "best_season_geometric": [
+        "season_gamma_0.25",
+        "season_gamma_0.5",
+        "season_gamma_0.75",
+        "season_gamma_0.9"
+      ],
+      "best_overall_expanding_weight": [
+        "uniform_expanding",
+        "exponential_xi_0.0009",
+        "exponential_xi_0.0018",
+        "exponential_xi_0.0036",
+        "exponential_xi_0.005",
+        "exponential_xi_0.007",
+        "linear_T_180",
+        "linear_T_365",
+        "linear_T_730",
+        "linear_T_1460",
+        "season_gamma_0.25",
+        "season_gamma_0.5",
+        "season_gamma_0.75",
+        "season_gamma_0.9"
+      ]
+    },
+    "primary_minimum_successful_common_fixtures": 40,
+    "selection_sensitivity_minimum_successful_common_fixtures": 100,
+    "minimum_successful_fraction_of_validation_cycle": 0.8,
+    "selection_sample": "successful validation fixture intersection within the relevant candidate set",
+    "unavailable_rule": "no fallback and no OOS-based selection",
+    "log_loss_tie_tolerance": 1e-12,
+    "family_ties": {
+      "uniform": "longest calendar window; expanding is longest",
+      "exponential": "smallest xi",
+      "linear": "largest T",
+      "season_geometric": "largest gamma",
+      "overall": "uniform expanding first; otherwise largest mean competition-level validation ESS on identical successful validation fixtures; then lexical configuration_id ascending"
+    },
+    "overall_mean_ess": "arithmetic mean of date-level competition ESS across the identical common validation fixture keys; fixtures on the same date carry repeated date ESS"
+  },
+  "registered_hypotheses": {
+    "H1": "six fixed uniform windows and validation-selected best uniform window versus uniform expanding",
+    "H2": "validation-selected best exponential, linear, season-geometric and overall weighting versus uniform expanding",
+    "H3": "rolling reselection versus fixed initial selection for each of the five selection strategies",
+    "multiplicity": "separate Holm families by research question, metric and gender stratum",
+    "complementary": "all 21 pairwise uniform historical-depth contrasts; all 13 individual nonuniform configurations versus uniform expanding"
+  },
+  "contrast_direction": "reference loss - candidate loss; positive favors candidate",
+  "inference": {
+    "primary_aggregation": "equal mean of competition-specific paired fixture mean differences",
+    "complementary_aggregation": "match-weighted pooled paired difference",
+    "bootstrap_replicates": 10000,
+    "rng_bit_generator": "PCG64",
+    "fixed_competition_seed_root": 20261230,
+    "hierarchical_seed_root": 20261231,
+    "seed_sequence_components": {
+      "family": {
+        "H1": 1,
+        "H2": 2,
+        "H3": 3,
+        "depth_pairwise": 4,
+        "individual_weighting": 5
+      },
+      "metric": {
+        "log_loss": 1,
+        "rps": 2
+      },
+      "gender": {
+        "men": 1,
+        "women": 2
+      },
+      "block_days": [
+        7,
+        14,
+        28,
+        56
+      ]
+    },
+    "primary_block_days": 28,
+    "sensitivity_block_days": [
+      7,
+      14,
+      56
+    ],
+    "block_anchor": "1970-01-05 (Monday)",
+    "block_assignment": "floor((fixture_date - anchor).days / block_days)",
+    "calendar_span": "all integer block IDs from first to last candidate OOS fixture date within competition, including empty intervals",
+    "draw_rule": "sample with replacement as many block IDs as the competition calendar span contains; retain all paired fixture differences in sampled blocks with multiplicity; empty blocks contribute no fixtures",
+    "invalid_replicate": "invalid if any competition in the contrast-specific eligible set has zero paired fixtures after sampling; do not redraw",
+    "suppress_inference_if_invalid_fraction_gt": 0.05,
+    "confidence_intervals": "pointwise percentile 95%; linear quantile interpolation",
+    "p_value": "null-centered two-sided: plus-one correction on |bootstrap_mean - observed_mean| >= |observed_mean| - 1e-14*max(1, |observed_mean|), denominator valid_replicates + 1",
+    "competition_inclusion": "per contrast and gender, include each competition with at least one successful paired OOS fixture over the complete candidate OOS period; retain all other candidate fixtures in coverage denominators; if no competition is eligible, contrast is unavailable",
+    "hierarchical_sensitivity": "sample the contrast-eligible competitions with replacement, then sample each selected competition's full-span calendar blocks with replacement; repeated sampled competitions count as repeated clusters; invalid if any sampled cluster has no paired fixture"
+  },
+  "runtime_benchmark": {
+    "period": "validation cycle only",
+    "competitions": {
+      "Premier League": "E0",
+      "League One": "E2",
+      "MLS": "USA",
+      "Liga F": "ESP",
+      "Damallsvenskan": "SWE",
+      "A-League Women": "AUSW"
+    },
+    "dates_per_competition": 3,
+    "date_sampling": "earliest, median-date and latest distinct fixture dates in the configured validation cycle",
+    "configurations_per_date": 20,
+    "raw_fit_requests": 360,
+    "worker_counts": [
+      1,
+      2,
+      4
+    ],
+    "blas_threads_per_worker": 1,
+    "outputs": "fit timing, training size, convergence/technical errors, RSS, parallel throughput, fingerprint reuse and checkpoint recovery only; no forecast metrics or accuracy"
+  },
+  "freeze_timestamp_utc": "2026-12-28T21:08:50Z",
+  "freeze_repository_head": "1218137899926e6b681f95eeca43d7a099879df5"
+}

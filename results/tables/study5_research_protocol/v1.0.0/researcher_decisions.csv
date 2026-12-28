@@ -1,0 +1,11 @@
+decision_id,decision_area,final_decision,status
+D1,validation adequacy,"Primary: at least 40 successful common fixtures and at least 80% of validation-cycle candidate fixtures; sensitivity: 100 and same 80%",approved by Task 30C
+D2,tie handling,"Unrounded mean validation Log Loss; tie set within absolute 1e-12 of minimum; prescribed family tie order and lexical final key",approved by Task 30C
+D3,registered H1/H2/H3,"H1 six fixed uniform windows plus validation-selected best uniform vs uniform expanding; H2 four selected weighting strategies vs uniform expanding; H3 rolling vs fixed for all five selectors",approved by Task 30C
+D4,bootstrap and p-values,"10,000 PCG64 replicates; plus-one null-centered two-sided p-values; pointwise percentile 95% intervals; no redraw; suppress inference when invalid fraction >5%",approved by Task 30C
+D5,block construction,"Anchor 1970-01-05; primary 28-day blocks; 7/14/56 sensitivities; full calendar span includes empty blocks; blocks may span season/fold boundaries",approved by Task 30C
+D6,flagged-cycle sensitivity,"Keep valid flagged-cycle scores in primary history; exclude all flagged-cycle scored rows in sensitivity",approved by Task 30C
+D7,prior-study exposure,"Publish exact available cycle/competition exposure mapping and state chronological OOS is not independent replication",approved by Task 30C
+D8,fit reuse fingerprint,"Cache only when ordered positive match payloads, exact float64 weights and complete frozen fit specification hash are identical; preserve configuration output rows",approved by Task 30C
+D9,linear age convention,"Integer elapsed days prediction_date minus match_date; linear row positive iff age<T",approved by Task 30C
+D10,benchmark/execution plan,"Validation-only technical benchmark in six named competitions; 3 dates each; all 20 configurations; workers 1/2/4; local atomic checkpoint and recovery; no predictive metrics",approved by Task 30C

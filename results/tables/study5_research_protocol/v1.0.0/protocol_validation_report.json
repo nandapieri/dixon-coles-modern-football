@@ -1,0 +1,31 @@
+{
+  "checks": [
+    "PASS protocol candidate version and scope: 38 competitions, 144 OOS folds",
+    "PASS candidate membership, gender strata and 144 OOS folds",
+    "PASS 20 configurations and penaltyblog 1.13.1 consistency",
+    "PASS chronological integrity, positive-weight count conservation and 321,637 fingerprint equivalence groups",
+    "PASS positive-weight filtering before Dixon-Coles team universe; constructor-only check, no fit",
+    "PASS 40/80 primary adequacy, 100/80 sensitivity and H1/H2/H3 family registry",
+    "PASS validation-only benchmark sample and exact preflight fingerprints (360 config-date requests)",
+    "PASS previous Study 5 artifacts preserved; no tracked files modified"
+  ],
+  "counts": {
+    "benchmark_logical_fit_requests": 360,
+    "benchmark_unique_fit_cache_keys": 298,
+    "competitions": 38,
+    "configurations": 20,
+    "fit_fingerprint_groups": 321637,
+    "men_competitions": 30,
+    "oos_folds": 144,
+    "women_competitions": 8
+  },
+  "freeze_timestamp_utc": "2026-12-28T21:08:50Z",
+  "frozen_protocol": "docs/study5_research_protocol_v1.0.0.md",
+  "frozen_statistical_analysis_plan": "docs/study5_statistical_analysis_plan_v1.0.0.md",
+  "model_fitting_performed": false,
+  "predictive_metrics_calculated": false,
+  "protocol_version": "1.0.0",
+  "repository_head_at_freeze": "1218137899926e6b681f95eeca43d7a099879df5",
+  "status": "PASS",
+  "validation_script": "scripts/validate_study5_protocol_v1_0_0.py"
+}

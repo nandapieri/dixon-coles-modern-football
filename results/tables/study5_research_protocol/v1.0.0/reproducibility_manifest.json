@@ -1,0 +1,691 @@
+{
+  "environment": {
+    "library_versions": {
+      "numpy": "2.5.4",
+      "pandas": "3.1.1",
+      "penaltyblog": "1.13.1",
+      "psutil": "7.2.2",
+      "pyarrow": "21.0.0",
+      "scipy": "1.18.1",
+      "threadpoolctl": "3.8.0"
+    },
+    "platform": "macOS-14.6-arm64-arm-64bit",
+    "python": "3.12.12 (main, Oct  9 2025, 11:07:00) [Clang 16.0.0 (clang-1600.0.26.6)]"
+  },
+  "freeze_timestamp_utc": "2026-12-28T21:08:50Z",
+  "frozen_v1_matrices": [
+    {
+      "bytes": 4545486,
+      "path": "results/tables/study5_research_protocol/v1.0.0/candidate_fixture_intersection_preflight.csv",
+      "role": "frozen v1.0.0 matrix",
+      "sha256": "4d01d5f762091deb89267f6699e78393b2ad783e60098a72abc402aef2ab32c5"
+    },
+    {
+      "bytes": 39985,
+      "path": "results/tables/study5_research_protocol/v1.0.0/competition_cycle_role_matrix.csv",
+      "role": "frozen v1.0.0 matrix",
+      "sha256": "74eea9f6e37e87dbd29eee52aa397f2f028542a49471727dcdda672d1f36676a"
+    },
+    {
+      "bytes": 511018,
+      "path": "results/tables/study5_research_protocol/v1.0.0/competition_fold_eligibility.csv",
+      "role": "frozen v1.0.0 matrix",
+      "sha256": "71fbf1996828247f7044eff3b66f941e4b1a26640ec732ead6f70410455ceaf7"
+    },
+    {
+      "bytes": 3888,
+      "path": "results/tables/study5_research_protocol/v1.0.0/experimental_configuration_matrix.csv",
+      "role": "frozen v1.0.0 matrix",
+      "sha256": "34828ae555df30f1f1491a71ead5f584661952597fe4f81a20939a25d9097c15"
+    },
+    {
+      "bytes": 6743,
+      "path": "results/tables/study5_research_protocol/v1.0.0/hypothesis_multiplicity_matrix.csv",
+      "role": "frozen v1.0.0 matrix",
+      "sha256": "3c1045ab007b482886b04a61a3d7d12737dcf063b9118aee98eb85184866d254"
+    },
+    {
+      "bytes": 47854,
+      "path": "results/tables/study5_research_protocol/v1.0.0/prior_study_exposure_matrix.csv",
+      "role": "frozen v1.0.0 matrix",
+      "sha256": "cf9c5144f22f6b88b6cdb35cd714ccc25c87f83f4cc9146a980fd4442223826f"
+    },
+    {
+      "bytes": 1928,
+      "path": "results/tables/study5_research_protocol/v1.0.0/researcher_decisions.csv",
+      "role": "frozen v1.0.0 matrix",
+      "sha256": "2fdeb04bc1d2a8cb858ad0169091f99e7049f06f77c09f68b2577f55402b835b"
+    },
+    {
+      "bytes": 10923,
+      "path": "results/tables/study5_research_protocol/v1.0.0/rolling_reselection_workload.csv",
+      "role": "frozen v1.0.0 matrix",
+      "sha256": "15f1777c8c5958d95b1ffc9cc086cefa1f9fb7898850fdef9b8f89f6645ce5d3"
+    },
+    {
+      "bytes": 81281,
+      "path": "results/tables/study5_research_protocol/v1.0.0/validation_selection_preflight.csv",
+      "role": "frozen v1.0.0 matrix",
+      "sha256": "0b4aa5a10f95032f1275739f977a10fbb51b63ddcc4f0c0ca1558626ac843aea"
+    },
+    {
+      "bytes": 11076,
+      "path": "results/tables/study5_research_protocol/v1.0.0/window_coverage_summary.csv",
+      "role": "frozen v1.0.0 matrix",
+      "sha256": "5702e8c9ab394538e2d437bc5c1eb2e6b23cfd07c3e498e8b6542a3b83961998"
+    }
+  ],
+  "hash_algorithm": "SHA-256 over exact file bytes; UTF-8 for JSON/docs and exact source CSV bytes",
+  "inputs": [
+    {
+      "bytes": 9028213,
+      "path": "data/processed/matches_extended.csv",
+      "role": "men European result archive",
+      "sha256": "c11b578a13711fb654de25a60ce130218ee34a8a2d3fc3b4dc2db0b73b89e1ff"
+    },
+    {
+      "bytes": 16213530,
+      "path": "data/processed/international_matches_candidates.csv",
+      "role": "men international result archive",
+      "sha256": "88cd29671301a03b36842911e13cee35f761df83c41d2b869d30bc22fa57aec7"
+    },
+    {
+      "bytes": 2681,
+      "path": "results/tables/study3_protocol/frozen_competition_sample.csv",
+      "role": "Study 3 frozen competition IDs",
+      "sha256": "9cb6b77df8929869b8dc5dd1393fd0b226bf30affdfcae22e197472631dba061"
+    },
+    {
+      "bytes": 3587608,
+      "path": "data/processed/womens_matches_candidates.csv",
+      "role": "women result archive",
+      "sha256": "c92bd62c56bd6d1cfa7124097354b34b410908cae0bbf61bfcf249dd50541250"
+    },
+    {
+      "bytes": 98906,
+      "path": "config/study3_protocol.json",
+      "role": "prior-study cohort provenance",
+      "sha256": "63027dd4b7e4182b05000ce4d066d24000476f1c8a117d08a9c328d002881741"
+    },
+    {
+      "bytes": 6213,
+      "path": "config/study4_protocol.json",
+      "role": "women cohort provenance",
+      "sha256": "3988fd8a802b2abdc4fc9e9656cdeb59c191a1111d7d472b43839142d1a49fce"
+    },
+    {
+      "bytes": 12673,
+      "path": "results/tables/study5_historical_availability/competition_availability.csv",
+      "role": "Task 28 cycle availability ledger",
+      "sha256": "b7d0884ce262d47d4f690d2dab7352083b629adc3765930d774d7c7c8fc575fd"
+    },
+    {
+      "bytes": 148519,
+      "path": "results/tables/study5_historical_availability/evaluation_feasibility.csv",
+      "role": "Task 28 fold feasibility",
+      "sha256": "841f3c637fcb4e6abcc0a2f7b27afd738b99ad26f1275902238177d7410d922b"
+    },
+    {
+      "bytes": 57501975,
+      "path": "results/tables/study5_short_window_availability/fixture_window_availability.csv",
+      "role": "Task 28B fixture/window audit source",
+      "sha256": "4d8faeb6c71c73eb4a13a08af19266822fc631d016d8321a97e39cd324e2702f"
+    },
+    {
+      "bytes": 2861,
+      "path": "results/tables/study5_short_window_availability/seasonal_gap_summary.csv",
+      "role": "Task 28B seasonal gap source",
+      "sha256": "6dd69475543a138e03fa1f15947fc0af975d825787e78c2312272997b74ab44d"
+    },
+    {
+      "bytes": 6930890,
+      "path": "results/tables/study5_short_window_availability/seasonal_monthly_coverage.csv",
+      "role": "Task 28B seasonal coverage source",
+      "sha256": "0c073112569a2278e8b18df2a68186e63ceb680b4ebb5e72645730b6fb915a07"
+    },
+    {
+      "bytes": 64996,
+      "path": "results/tables/study5_short_window_availability/candidate_fixture_intersections.csv",
+      "role": "Task 28B candidate intersection source",
+      "sha256": "4b22cb3580109b4344fe84c1ac922388f44fcb6fd6fd8766634802d81830cc09"
+    },
+    {
+      "bytes": 13189,
+      "path": "docs/study5_research_protocol_draft.md",
+      "role": "preserved v0.1 protocol",
+      "sha256": "7a69d1c2cc3bf4c95acfcc5dba4d8de091362ad43dde9292602f105b5ddede8c"
+    },
+    {
+      "bytes": 9550,
+      "path": "docs/study5_statistical_analysis_plan_draft.md",
+      "role": "preserved v0.1 SAP",
+      "sha256": "7c514643feea5fbbdfd3574ae62805997d078442c480cc7a1b2d70baedac6855"
+    },
+    {
+      "bytes": 11476,
+      "path": "docs/study5_research_protocol_v0.2.md",
+      "role": "preserved v0.2 protocol",
+      "sha256": "4d3dace4bb2cf0ed9b901961fa24ab0c1105e787e182819e3c7a9ada72112b0e"
+    },
+    {
+      "bytes": 7171,
+      "path": "docs/study5_statistical_analysis_plan_v0.2.md",
+      "role": "preserved v0.2 SAP",
+      "sha256": "1c7acecdbad803a058f810bb19e0e44eea783c4d02c28e64c2090df57a5011df"
+    },
+    {
+      "bytes": 3695,
+      "path": "docs/study5_protocol_revision_summary_v0.2.md",
+      "role": "preserved v0.2 revision record",
+      "sha256": "14975152430d59b0ef8e22fea0eca9b8d4aba9027b1d9272e5bd06ddf0c8bd75"
+    },
+    {
+      "bytes": 15058,
+      "path": "scripts/study5_protocol_preflight.py",
+      "role": "preserved v0.1 preflight code",
+      "sha256": "4b431ecfca597f7e866b9b199105fe7dcaf2a6cb160a79c2dd6808ea070f93d1"
+    },
+    {
+      "bytes": 4545486,
+      "path": "results/tables/study5_research_protocol/v0.2/candidate_fixture_intersection_preflight.csv",
+      "role": "preserved v0.2 preflight matrix",
+      "sha256": "4d01d5f762091deb89267f6699e78393b2ad783e60098a72abc402aef2ab32c5"
+    },
+    {
+      "bytes": 39985,
+      "path": "results/tables/study5_research_protocol/v0.2/competition_cycle_role_matrix.csv",
+      "role": "preserved v0.2 preflight matrix",
+      "sha256": "74eea9f6e37e87dbd29eee52aa397f2f028542a49471727dcdda672d1f36676a"
+    },
+    {
+      "bytes": 511018,
+      "path": "results/tables/study5_research_protocol/v0.2/competition_fold_eligibility.csv",
+      "role": "preserved v0.2 preflight matrix",
+      "sha256": "71fbf1996828247f7044eff3b66f941e4b1a26640ec732ead6f70410455ceaf7"
+    },
+    {
+      "bytes": 1072,
+      "path": "results/tables/study5_research_protocol/v0.2/computational_workload_estimate.csv",
+      "role": "preserved v0.2 preflight matrix",
+      "sha256": "f1d1b9a776ec18376141322c5a2be1a27e310949c223d44328e7332024c06491"
+    },
+    {
+      "bytes": 3888,
+      "path": "results/tables/study5_research_protocol/v0.2/experimental_configuration_matrix.csv",
+      "role": "preserved v0.2 preflight matrix",
+      "sha256": "34828ae555df30f1f1491a71ead5f584661952597fe4f81a20939a25d9097c15"
+    },
+    {
+      "bytes": 54730402,
+      "path": "results/tables/study5_research_protocol/v0.2/fixture_configuration_support.csv",
+      "role": "preserved v0.2 preflight matrix",
+      "sha256": "0f40eef6cf6214a7db31a8b190206eb58fa83eef0b15d1654f4d39d25d505edc"
+    },
+    {
+      "bytes": 4629,
+      "path": "results/tables/study5_research_protocol/v0.2/hypothesis_multiplicity_matrix.csv",
+      "role": "preserved v0.2 preflight matrix",
+      "sha256": "7444cfe5ba80ecc66f038bbbabee4204e79c3b23b94f1dc74ff014614fd0c394"
+    },
+    {
+      "bytes": 47854,
+      "path": "results/tables/study5_research_protocol/v0.2/prior_study_exposure_matrix.csv",
+      "role": "preserved v0.2 preflight matrix",
+      "sha256": "cf9c5144f22f6b88b6cdb35cd714ccc25c87f83f4cc9146a980fd4442223826f"
+    },
+    {
+      "bytes": 2510,
+      "path": "results/tables/study5_research_protocol/v0.2/researcher_decisions_for_approval.csv",
+      "role": "preserved v0.2 preflight matrix",
+      "sha256": "6a463f500edfac497afb5c9de2a1b851f4a0452f1194aa587add14939ac730ca"
+    },
+    {
+      "bytes": 10923,
+      "path": "results/tables/study5_research_protocol/v0.2/rolling_reselection_workload.csv",
+      "role": "preserved v0.2 preflight matrix",
+      "sha256": "15f1777c8c5958d95b1ffc9cc086cefa1f9fb7898850fdef9b8f89f6645ce5d3"
+    },
+    {
+      "bytes": 396396,
+      "path": "results/tables/study5_research_protocol/v0.2/team_ess_preflight_summary.csv",
+      "role": "preserved v0.2 preflight matrix",
+      "sha256": "c0d561dde62779626f75d5eaf30dc74098057d0280d095c516087b23bd4a6a33"
+    },
+    {
+      "bytes": 6749893,
+      "path": "results/tables/study5_research_protocol/v0.2/team_training_observation_summary.csv",
+      "role": "preserved v0.2 preflight matrix",
+      "sha256": "09c4a8c1099014c2900ae69185dd366ce1846158de9af4c0db759d9f41976e02"
+    },
+    {
+      "bytes": 132042051,
+      "path": "results/tables/study5_research_protocol/v0.2/training_history_fingerprints.csv",
+      "role": "preserved v0.2 preflight matrix",
+      "sha256": "f196a6cd5073ee2e18315e782e8062887b9909931782a05ff3d962eafc87f656"
+    },
+    {
+      "bytes": 44956,
+      "path": "results/tables/study5_research_protocol/v0.2/validation_selection_preflight.csv",
+      "role": "preserved v0.2 preflight matrix",
+      "sha256": "6b0747b0b66a45490550a244009ec3506c959bc8514cf9fb6be54ed5a0915789"
+    },
+    {
+      "bytes": 11076,
+      "path": "results/tables/study5_research_protocol/v0.2/window_coverage_summary.csv",
+      "role": "preserved v0.2 preflight matrix",
+      "sha256": "5702e8c9ab394538e2d437bc5c1eb2e6b23cfd07c3e498e8b6542a3b83961998"
+    }
+  ],
+  "installed_model_package_sources": [
+    {
+      "bytes": 10577,
+      "installed_path": "/Users/fernanda/Library/Mobile Documents/com~apple~CloudDocs/Projetos/dixon-coles-modern-football/.venv/lib/python3.12/site-packages/penaltyblog/models/dixon_coles.py",
+      "module_path": "penaltyblog/models/dixon_coles.py",
+      "sha256": "7eacec95d5cd22f578a4088ad92cc70d3d0386f7e3b2ba3c1716eb0d00c8009e"
+    },
+    {
+      "bytes": 20866,
+      "installed_path": "/Users/fernanda/Library/Mobile Documents/com~apple~CloudDocs/Projetos/dixon-coles-modern-football/.venv/lib/python3.12/site-packages/penaltyblog/models/base_model.py",
+      "module_path": "penaltyblog/models/base_model.py",
+      "sha256": "d87adc9f02039f043f900ae3473d5695d31a38b07bc3cfe1538ae7336e901166"
+    }
+  ],
+  "manifest_version": "1.0.0",
+  "model_configuration": {
+    "fit_options": {
+      "ftol": 1e-08,
+      "maxiter": 1000,
+      "use_gradient": true
+    },
+    "implementation": "penaltyblog.models.DixonColesGoalModel",
+    "penaltyblog_version": "1.13.1",
+    "prediction_score_grid": "0 through 19 goals per side; existing normalized finite-grid H/D/A output",
+    "retry_or_fallback": false,
+    "zero_weight_policy": "filter w <= 0 rows before computing teams, ESS and constructing model"
+  },
+  "pre_freeze_validation": {
+    "checks": [
+      "PASS protocol candidate version and scope: 38 competitions, 144 OOS folds",
+      "PASS candidate membership, gender strata and 144 OOS folds",
+      "PASS 20 configurations and penaltyblog 1.13.1 consistency",
+      "PASS chronological integrity, positive-weight count conservation and 321,637 fingerprint equivalence groups",
+      "PASS positive-weight filtering before Dixon-Coles team universe; constructor-only check, no fit",
+      "PASS 40/80 primary adequacy, 100/80 sensitivity and H1/H2/H3 family registry",
+      "PASS validation-only benchmark sample and exact preflight fingerprints (360 config-date requests)",
+      "PASS previous Study 5 artifacts preserved; no tracked files modified"
+    ],
+    "counts": {
+      "benchmark_logical_fit_requests": 360,
+      "benchmark_unique_fit_cache_keys": 298,
+      "competitions": 38,
+      "configurations": 20,
+      "fit_fingerprint_groups": 321637,
+      "men_competitions": 30,
+      "oos_folds": 144,
+      "women_competitions": 8
+    },
+    "freeze_timestamp_utc": "2026-12-28T21:08:50Z",
+    "frozen_protocol": "docs/study5_research_protocol_v1.0.0.md",
+    "frozen_statistical_analysis_plan": "docs/study5_statistical_analysis_plan_v1.0.0.md",
+    "model_fitting_performed": false,
+    "predictive_metrics_calculated": false,
+    "protocol_version": "1.0.0",
+    "repository_head_at_freeze": "1218137899926e6b681f95eeca43d7a099879df5",
+    "status": "PASS",
+    "validation_script": "scripts/validate_study5_protocol_v1_0_0.py"
+  },
+  "preservation_statement": "All pre-existing tracked artifacts were unchanged at freeze; v0.1 and v0.2 files are explicitly hashed above.",
+  "protocol_version": "1.0.0",
+  "repository_head_at_freeze": "1218137899926e6b681f95eeca43d7a099879df5",
+  "rng_seeds": {
+    "block_anchor": "1970-01-05 (Monday)",
+    "block_assignment": "floor((fixture_date - anchor).days / block_days)",
+    "bootstrap_replicates": 10000,
+    "calendar_span": "all integer block IDs from first to last candidate OOS fixture date within competition, including empty intervals",
+    "competition_inclusion": "per contrast and gender, include each competition with at least one successful paired OOS fixture over the complete candidate OOS period; retain all other candidate fixtures in coverage denominators; if no competition is eligible, contrast is unavailable",
+    "complementary_aggregation": "match-weighted pooled paired difference",
+    "confidence_intervals": "pointwise percentile 95%; linear quantile interpolation",
+    "draw_rule": "sample with replacement as many block IDs as the competition calendar span contains; retain all paired fixture differences in sampled blocks with multiplicity; empty blocks contribute no fixtures",
+    "fixed_competition_seed_root": 20261230,
+    "hierarchical_seed_root": 20261231,
+    "hierarchical_sensitivity": "sample the contrast-eligible competitions with replacement, then sample each selected competition's full-span calendar blocks with replacement; repeated sampled competitions count as repeated clusters; invalid if any sampled cluster has no paired fixture",
+    "invalid_replicate": "invalid if any competition in the contrast-specific eligible set has zero paired fixtures after sampling; do not redraw",
+    "p_value": "null-centered two-sided: plus-one correction on |bootstrap_mean - observed_mean| >= |observed_mean| - 1e-14*max(1, |observed_mean|), denominator valid_replicates + 1",
+    "primary_aggregation": "equal mean of competition-specific paired fixture mean differences",
+    "primary_block_days": 28,
+    "rng_bit_generator": "PCG64",
+    "seed_sequence_components": {
+      "block_days": [
+        7,
+        14,
+        28,
+        56
+      ],
+      "family": {
+        "H1": 1,
+        "H2": 2,
+        "H3": 3,
+        "depth_pairwise": 4,
+        "individual_weighting": 5
+      },
+      "gender": {
+        "men": 1,
+        "women": 2
+      },
+      "metric": {
+        "log_loss": 1,
+        "rps": 2
+      }
+    },
+    "sensitivity_block_days": [
+      7,
+      14,
+      56
+    ],
+    "suppress_inference_if_invalid_fraction_gt": 0.05
+  },
+  "runtime_benchmark": "planned after protocol freeze; technical validation dates only; benchmark report has a separate execution manifest",
+  "source_code_and_configuration": [
+    {
+      "bytes": 8384,
+      "path": "config/study5_protocol_v1.0.0.json",
+      "role": "protocol or benchmark source code/configuration",
+      "sha256": "7e95dbcef32fed7b5585b52ff1b14a0481f40bce624cce859716d7a6a8d688a1"
+    },
+    {
+      "bytes": 15749,
+      "path": "docs/study5_research_protocol_v1.0.0.md",
+      "role": "protocol or benchmark source code/configuration",
+      "sha256": "5c2749a10db78f0a4ca167e94629ad563a14235820a3baa0c185b57f0f8af578"
+    },
+    {
+      "bytes": 9721,
+      "path": "docs/study5_statistical_analysis_plan_v1.0.0.md",
+      "role": "protocol or benchmark source code/configuration",
+      "sha256": "0eca9cf3a782ca7512cef8e9feedcd5c27e2d4806fefcf2b257b86638fbf5a6f"
+    },
+    {
+      "bytes": 9890,
+      "path": "scripts/validate_study5_protocol_v1_0_0.py",
+      "role": "protocol or benchmark source code/configuration",
+      "sha256": "b5a1e2e07638037464d1a5883fdf7ab715f541d58d64546e317bde473e4ae325"
+    },
+    {
+      "bytes": 9643,
+      "path": "scripts/freeze_study5_protocol_v1_0_0.py",
+      "role": "protocol or benchmark source code/configuration",
+      "sha256": "cf5276e7bc55f60e575093d0a48d799535a52d8f1f2aaef58de298f2298a3a99"
+    },
+    {
+      "bytes": 33980,
+      "path": "scripts/study5_runtime_benchmark_v1_0_0.py",
+      "role": "protocol or benchmark source code/configuration",
+      "sha256": "a39ba5c2cfbcc00c16836c677cff204178158f69f271d9a920ac76eee7ebf67f"
+    },
+    {
+      "bytes": 32753,
+      "path": "scripts/study5_protocol_preflight_v02.py",
+      "role": "protocol or benchmark source code/configuration",
+      "sha256": "b195c4a8ff8bd750f0318cabc7dae013ac19955d7b6bad37651cb225891c6fde"
+    },
+    {
+      "bytes": 9886,
+      "path": "scripts/study5_protocol_finalize_v02.py",
+      "role": "protocol or benchmark source code/configuration",
+      "sha256": "46d0c3fe144735bd03e2baefb6efb8c3217368f4086ea4fb4aa377b341bafea1"
+    },
+    {
+      "bytes": 4024,
+      "path": "scripts/study5_team_summary_v02.py",
+      "role": "protocol or benchmark source code/configuration",
+      "sha256": "a463917b5275f418e057b4cbef648b3f6203c3bcbb54d65c980bc95d701789a1"
+    },
+    {
+      "bytes": 16057,
+      "path": "scripts/study5_short_window_audit.py",
+      "role": "protocol or benchmark source code/configuration",
+      "sha256": "c38a213c0804e3ff4e99d73bbcd6e28d0b985bec85fd402f792e125fc42d721a"
+    },
+    {
+      "bytes": 26363,
+      "path": "src/dixon_coles_modern/models.py",
+      "role": "protocol or benchmark source code/configuration",
+      "sha256": "58a7fe87cfb832ad7f1520fa69553fcf3fa15df8a8c9e5cce60f46177ea774f3"
+    },
+    {
+      "bytes": 653,
+      "path": "pyproject.toml",
+      "role": "protocol or benchmark source code/configuration",
+      "sha256": "d1a96ff1dfa7c96612c8b3521b8b9403f0a595439f33d26cd182c0e84d742161"
+    },
+    {
+      "bytes": 2744,
+      "path": "requirements.lock.txt",
+      "role": "protocol or benchmark source code/configuration",
+      "sha256": "3067161cc5e7120b0be6ab50bd8242bc588939ea84de200f0d6a3dc7f2dab919"
+    },
+    {
+      "bytes": 1464,
+      "path": "results/tables/study5_research_protocol/v1.0.0/protocol_validation_report.json",
+      "role": "protocol or benchmark source code/configuration",
+      "sha256": "025b9741fdb61e6533ac8c5c667cfc38a9bb5390a07b51913cd89e3140e6564b"
+    },
+    {
+      "bytes": 1235,
+      "path": "results/tables/study5_research_protocol/v1.0.0/protocol_validation_report.md",
+      "role": "protocol or benchmark source code/configuration",
+      "sha256": "007c6e4760cc5cf3a17c8f4a00b67d7321a87eef64a8f7d259d002325237238d"
+    }
+  ],
+  "study_configuration": {
+    "chronology": {
+      "early_partial_rolling_windows": "retain in primary OOS; add full-window-available sensitivity",
+      "flagged_cycle_rows": "retain valid scored rows in primary histories; exclude rows from flagged cycles in sensitivity",
+      "initial_validation_cycle": "second observed ledger-complete cycle per competition",
+      "initial_warmup_cycle": "first observed ledger-complete cycle per competition",
+      "out_of_sample_cycles": "all subsequent observed ledger-complete cycles",
+      "training_date_rule": "match_date < prediction_date; exclude all same-day matches",
+      "unverified_completeness": "distinguish from known incomplete; do not infer missing fixtures from unverified status"
+    },
+    "configurations": {
+      "age_days": "integer elapsed calendar days, prediction_date - match_date",
+      "count": 20,
+      "exponential_xi_per_day": [
+        0.0009,
+        0.0018,
+        0.0036,
+        0.005,
+        0.007
+      ],
+      "linear_T_days": [
+        180,
+        365,
+        730,
+        1460
+      ],
+      "linear_support": "finite; age_days < T_days; input archive remains expanding",
+      "linear_weight": "max(0, 1 - age_days/T_days)",
+      "season_geometric_gamma": [
+        0.25,
+        0.5,
+        0.75,
+        0.9
+      ],
+      "uniform_calendar_months": [
+        3,
+        6,
+        12,
+        18,
+        24,
+        36
+      ],
+      "uniform_expanding": true
+    },
+    "contrast_direction": "reference loss - candidate loss; positive favors candidate",
+    "freeze_repository_head": "1218137899926e6b681f95eeca43d7a099879df5",
+    "freeze_state": "frozen",
+    "freeze_timestamp_utc": "2026-12-28T21:08:50Z",
+    "inference": {
+      "block_anchor": "1970-01-05 (Monday)",
+      "block_assignment": "floor((fixture_date - anchor).days / block_days)",
+      "bootstrap_replicates": 10000,
+      "calendar_span": "all integer block IDs from first to last candidate OOS fixture date within competition, including empty intervals",
+      "competition_inclusion": "per contrast and gender, include each competition with at least one successful paired OOS fixture over the complete candidate OOS period; retain all other candidate fixtures in coverage denominators; if no competition is eligible, contrast is unavailable",
+      "complementary_aggregation": "match-weighted pooled paired difference",
+      "confidence_intervals": "pointwise percentile 95%; linear quantile interpolation",
+      "draw_rule": "sample with replacement as many block IDs as the competition calendar span contains; retain all paired fixture differences in sampled blocks with multiplicity; empty blocks contribute no fixtures",
+      "fixed_competition_seed_root": 20261230,
+      "hierarchical_seed_root": 20261231,
+      "hierarchical_sensitivity": "sample the contrast-eligible competitions with replacement, then sample each selected competition's full-span calendar blocks with replacement; repeated sampled competitions count as repeated clusters; invalid if any sampled cluster has no paired fixture",
+      "invalid_replicate": "invalid if any competition in the contrast-specific eligible set has zero paired fixtures after sampling; do not redraw",
+      "p_value": "null-centered two-sided: plus-one correction on |bootstrap_mean - observed_mean| >= |observed_mean| - 1e-14*max(1, |observed_mean|), denominator valid_replicates + 1",
+      "primary_aggregation": "equal mean of competition-specific paired fixture mean differences",
+      "primary_block_days": 28,
+      "rng_bit_generator": "PCG64",
+      "seed_sequence_components": {
+        "block_days": [
+          7,
+          14,
+          28,
+          56
+        ],
+        "family": {
+          "H1": 1,
+          "H2": 2,
+          "H3": 3,
+          "depth_pairwise": 4,
+          "individual_weighting": 5
+        },
+        "gender": {
+          "men": 1,
+          "women": 2
+        },
+        "metric": {
+          "log_loss": 1,
+          "rps": 2
+        }
+      },
+      "sensitivity_block_days": [
+        7,
+        14,
+        56
+      ],
+      "suppress_inference_if_invalid_fraction_gt": 0.05
+    },
+    "model": {
+      "fit_options": {
+        "ftol": 1e-08,
+        "maxiter": 1000,
+        "use_gradient": true
+      },
+      "implementation": "penaltyblog.models.DixonColesGoalModel",
+      "penaltyblog_version": "1.13.1",
+      "prediction_score_grid": "0 through 19 goals per side; existing normalized finite-grid H/D/A output",
+      "retry_or_fallback": false,
+      "zero_weight_policy": "filter w <= 0 rows before computing teams, ESS and constructing model"
+    },
+    "protocol_version": "1.0.0",
+    "registered_hypotheses": {
+      "H1": "six fixed uniform windows and validation-selected best uniform window versus uniform expanding",
+      "H2": "validation-selected best exponential, linear, season-geometric and overall weighting versus uniform expanding",
+      "H3": "rolling reselection versus fixed initial selection for each of the five selection strategies",
+      "complementary": "all 21 pairwise uniform historical-depth contrasts; all 13 individual nonuniform configurations versus uniform expanding",
+      "multiplicity": "separate Holm families by research question, metric and gender stratum"
+    },
+    "runtime_benchmark": {
+      "blas_threads_per_worker": 1,
+      "competitions": {
+        "A-League Women": "AUSW",
+        "Damallsvenskan": "SWE",
+        "League One": "E2",
+        "Liga F": "ESP",
+        "MLS": "USA",
+        "Premier League": "E0"
+      },
+      "configurations_per_date": 20,
+      "date_sampling": "earliest, median-date and latest distinct fixture dates in the configured validation cycle",
+      "dates_per_competition": 3,
+      "outputs": "fit timing, training size, convergence/technical errors, RSS, parallel throughput, fingerprint reuse and checkpoint recovery only; no forecast metrics or accuracy",
+      "period": "validation cycle only",
+      "raw_fit_requests": 360,
+      "worker_counts": [
+        1,
+        2,
+        4
+      ]
+    },
+    "scope": {
+      "acquire_additional_results": false,
+      "candidate_competitions_total": 38,
+      "candidate_oos_folds_total": 144,
+      "men_competitions": 30,
+      "men_oos_folds": 120,
+      "squad_continuity_analysis": "deferred; future hypothesis only",
+      "women_competitions": 8,
+      "women_oos_folds": 24
+    },
+    "selection": {
+      "family_ties": {
+        "exponential": "smallest xi",
+        "linear": "largest T",
+        "overall": "uniform expanding first; otherwise largest mean competition-level validation ESS on identical successful validation fixtures; then lexical configuration_id ascending",
+        "season_geometric": "largest gamma",
+        "uniform": "longest calendar window; expanding is longest"
+      },
+      "log_loss_tie_tolerance": 1e-12,
+      "minimum_successful_fraction_of_validation_cycle": 0.8,
+      "overall_mean_ess": "arithmetic mean of date-level competition ESS across the identical common validation fixture keys; fixtures on the same date carry repeated date ESS",
+      "primary_minimum_successful_common_fixtures": 40,
+      "selection_sample": "successful validation fixture intersection within the relevant candidate set",
+      "selection_sensitivity_minimum_successful_common_fixtures": 100,
+      "strategies": {
+        "best_linear_horizon": [
+          "linear_T_180",
+          "linear_T_365",
+          "linear_T_730",
+          "linear_T_1460"
+        ],
+        "best_overall_expanding_weight": [
+          "uniform_expanding",
+          "exponential_xi_0.0009",
+          "exponential_xi_0.0018",
+          "exponential_xi_0.0036",
+          "exponential_xi_0.005",
+          "exponential_xi_0.007",
+          "linear_T_180",
+          "linear_T_365",
+          "linear_T_730",
+          "linear_T_1460",
+          "season_gamma_0.25",
+          "season_gamma_0.5",
+          "season_gamma_0.75",
+          "season_gamma_0.9"
+        ],
+        "best_positive_exponential": [
+          "exponential_xi_0.0009",
+          "exponential_xi_0.0018",
+          "exponential_xi_0.0036",
+          "exponential_xi_0.005",
+          "exponential_xi_0.007"
+        ],
+        "best_season_geometric": [
+          "season_gamma_0.25",
+          "season_gamma_0.5",
+          "season_gamma_0.75",
+          "season_gamma_0.9"
+        ],
+        "best_uniform_window": [
+          "uniform_3_months",
+          "uniform_6_months",
+          "uniform_12_months",
+          "uniform_18_months",
+          "uniform_24_months",
+          "uniform_36_months",
+          "uniform_expanding"
+        ]
+      },
+      "unavailable_rule": "no fallback and no OOS-based selection"
+    },
+    "study": "Study 5: How Much Historical Data Is Still Useful for Football Prediction?"
+  }
+}
