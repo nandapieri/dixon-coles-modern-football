@@ -1,0 +1,107 @@
+{
+  "completed_checkpoint_fit_cpu_seconds": 5531.229102533776,
+  "contrast_sign_convention": "reference/baseline loss minus candidate loss; positive favors candidate",
+  "cycle_geometric_distance_audit": {
+    "distance": "difference in parsed season start years; skipped years are not compressed",
+    "rows": 719,
+    "skipped_cycle_pairs": 355
+  },
+  "exact_end_to_end_wall_seconds": 83.217505,
+  "expected_counts": {
+    "all20_oos_rows": 808480,
+    "all20_validation_rows": 207880,
+    "candidate_competitions": 38,
+    "candidate_oos_folds": 144,
+    "nonuniform_oos_rows": 525512,
+    "nonuniform_validation_rows": 135122,
+    "oos_fixture_denominator": 40424,
+    "validation_fixture_denominator": 10394
+  },
+  "experiment": "B temporal weighting",
+  "failed_fits_retried": false,
+  "fingerprint_reuse": {
+    "fit_cache_reuse_hits": 0,
+    "prediction_cache_reuse_hits": 0,
+    "preflight_rows_checked": 337780
+  },
+  "finished_utc": "2026-12-29T12:09:15Z",
+  "full_wall_time_across_initial_invocation_and_resume_exactly_captured": false,
+  "generated_counts": {
+    "oos_failed_rows": 21738,
+    "oos_rows": 808480,
+    "oos_successful_rows": 786742,
+    "selected_rows": 128,
+    "selection_rows": 152,
+    "unavailable_rows": 24,
+    "validation_rows": 207880,
+    "validation_successful_rows": 202021
+  },
+  "protocol_version": "1.0.0",
+  "scientific_manifest_verification": {
+    "amendment_report_path": "docs/study5_runtime_benchmark_v1.0.0.md",
+    "documented_benchmark_amendment": {
+      "path": "scripts/study5_runtime_benchmark_v1_0_0.py",
+      "sha256": "1b3ed0910e875c98b9b4b53de2654c11ef00f8c278ce4467a7b96bdf3ae10699"
+    },
+    "manifest_entries": 60,
+    "manifest_sha256": "83f90d853724b19c39afd6e0c6c40e965a49480cd6c51e6ea5ffe7dbb0d1a431",
+    "protocol_version": "1.0.0",
+    "status": "PASS",
+    "verified_entries": 60
+  },
+  "scratch_dir": "/private/tmp/study5_task32_temporal_weighting",
+  "selection_persisted_before_oos_execution": true,
+  "stage_execution": [
+    {
+      "competition_checkpoints": 38,
+      "expected_nonuniform_rows": 135122,
+      "fit_cache_reuse_hits": 0,
+      "fit_requests": 44785,
+      "fit_runtime_seconds": 629.7739888443612,
+      "forecast_rows": 135122,
+      "prediction_cache_reuse_hits": 0,
+      "prediction_runtime_seconds": 8.88293135841377,
+      "resumed_checkpoints": 38,
+      "stage": "validation",
+      "stage_wall_seconds": 0.45538275013677776,
+      "unique_fit_jobs": 44781
+    },
+    {
+      "competition_checkpoints": 38,
+      "expected_nonuniform_rows": 525512,
+      "fit_cache_reuse_hits": 0,
+      "fit_requests": 174772,
+      "fit_runtime_seconds": 4901.455113689415,
+      "forecast_rows": 525512,
+      "prediction_cache_reuse_hits": 0,
+      "prediction_runtime_seconds": 40.27937593217939,
+      "resumed_checkpoints": 38,
+      "stage": "oos",
+      "stage_wall_seconds": 2.1243340829387307,
+      "unique_fit_jobs": 174764
+    }
+  ],
+  "started_utc": "2026-12-29T12:07:52Z",
+  "status": "completed",
+  "summary": {
+    "oos_rows": 808480,
+    "selected": 128,
+    "unavailable": 24,
+    "validation_rows": 207880
+  },
+  "task31_artifact_integrity": {
+    "artifact_count": 27,
+    "manifest_sha256": "08d9cb70f61d896180aaec09740c2639946b0f2f0cd09afbfd509fa61538ebcf",
+    "status": "PASS",
+    "verified": 27
+  },
+  "task31_reporting_only_corrections": {
+    "contrast_sign_convention": "reference/baseline loss minus candidate loss; positive favors candidate",
+    "preserved_original_prediction_artifacts": true,
+    "status": "verified in Task 31 report and carried forward; no Experiment A refit",
+    "women_seven_window_common_equal_competition_log_loss_minimum": "uniform_24_months = 0.930549",
+    "women_seven_window_common_match_weighted_log_loss_minimum": "uniform_12_months"
+  },
+  "wall_time_scope": "final successful resume invocation from preflight through final report and artifact manifest; all fitting checkpoints were already complete and verified on this invocation",
+  "workers": 2
+}
