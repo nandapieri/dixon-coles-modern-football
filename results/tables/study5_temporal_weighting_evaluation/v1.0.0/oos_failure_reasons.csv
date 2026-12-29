@@ -1,0 +1,141 @@
+gender,configuration_id,status,error,failed_forecast_rows
+men,exponential_xi_0.0009,fit_failed,ValueError: Optimization failed with message: Iteration limit reached,354
+men,exponential_xi_0.0009,prediction_failed,ValueError: Both teams must have been in the training data.,198
+men,exponential_xi_0.0018,fit_failed,ValueError: Optimization failed with message: Iteration limit reached,173
+men,exponential_xi_0.0018,prediction_failed,ValueError: Both teams must have been in the training data.,198
+men,exponential_xi_0.0036,fit_failed,ValueError: Optimization failed with message: Iteration limit reached,48
+men,exponential_xi_0.0036,prediction_failed,ValueError: Both teams must have been in the training data.,198
+men,exponential_xi_0.0036,prediction_failed,ValueError: goal_matrix contains negative probabilities,2
+men,exponential_xi_0.005,fit_failed,ValueError: Optimization failed with message: Iteration limit reached,11
+men,exponential_xi_0.005,prediction_failed,ValueError: Both teams must have been in the training data.,198
+men,exponential_xi_0.005,prediction_failed,ValueError: goal_matrix contains negative probabilities,4
+men,exponential_xi_0.007,fit_failed,ValueError: Optimization failed with message: Iteration limit reached,35
+men,exponential_xi_0.007,prediction_failed,ValueError: Both teams must have been in the training data.,198
+men,exponential_xi_0.007,prediction_failed,ValueError: goal_matrix contains negative probabilities,19
+men,linear_T_1460,fit_failed,ValueError: Optimization failed with message: Iteration limit reached,293
+men,linear_T_1460,prediction_failed,ValueError: Both teams must have been in the training data.,196
+men,linear_T_180,empty_positive_support,ValueError: No positive-weight training observations,4
+men,linear_T_180,fit_failed,ValueError: Optimization failed with message: Iteration limit reached,228
+men,linear_T_180,fit_failed,ValueError: Optimization failed with message: Positive directional derivative for linesearch,1
+men,linear_T_180,prediction_failed,ValueError: Both teams must have been in the training data.,339
+men,linear_T_180,prediction_failed,ValueError: Invalid unnormalized score probability grid,13
+men,linear_T_180,prediction_failed,ValueError: goal_matrix contains negative probabilities,748
+men,linear_T_365,fit_failed,ValueError: Optimization failed with message: Iteration limit reached,31
+men,linear_T_365,fit_failed,ValueError: Optimization failed with message: Positive directional derivative for linesearch,2
+men,linear_T_365,prediction_failed,ValueError: Both teams must have been in the training data.,332
+men,linear_T_365,prediction_failed,ValueError: Invalid unnormalized score probability grid,3
+men,linear_T_365,prediction_failed,ValueError: goal_matrix contains negative probabilities,77
+men,linear_T_730,fit_failed,ValueError: Optimization failed with message: Iteration limit reached,56
+men,linear_T_730,prediction_failed,ValueError: Both teams must have been in the training data.,249
+men,linear_T_730,prediction_failed,ValueError: Invalid unnormalized score probability grid,1
+men,linear_T_730,prediction_failed,ValueError: goal_matrix contains negative probabilities,3
+men,season_gamma_0.25,fit_failed,ValueError: Optimization failed with message: Iteration limit reached,94
+men,season_gamma_0.25,prediction_failed,ValueError: Both teams must have been in the training data.,198
+men,season_gamma_0.25,prediction_failed,ValueError: goal_matrix contains negative probabilities,2
+men,season_gamma_0.5,fit_failed,ValueError: Optimization failed with message: Iteration limit reached,194
+men,season_gamma_0.5,prediction_failed,ValueError: Both teams must have been in the training data.,198
+men,season_gamma_0.75,fit_failed,ValueError: Optimization failed with message: Iteration limit reached,423
+men,season_gamma_0.75,prediction_failed,ValueError: Both teams must have been in the training data.,192
+men,season_gamma_0.9,fit_failed,ValueError: Optimization failed with message: Iteration limit reached,544
+men,season_gamma_0.9,prediction_failed,ValueError: Both teams must have been in the training data.,194
+men,uniform_12_months,fit_failed,ValueError: Optimization failed with message: Iteration limit reached,192
+men,uniform_12_months,prediction_failed,ValueError: Both teams must have been in the training data.,330
+men,uniform_12_months,prediction_failed,ValueError: Invalid unnormalized score probability grid,2
+men,uniform_12_months,prediction_failed,ValueError: goal_matrix contains negative probabilities,45
+men,uniform_18_months,fit_failed,ValueError: Optimization failed with message: Iteration limit reached,312
+men,uniform_18_months,prediction_failed,ValueError: Both teams must have been in the training data.,248
+men,uniform_18_months,prediction_failed,ValueError: Invalid unnormalized score probability grid,1
+men,uniform_18_months,prediction_failed,ValueError: goal_matrix contains negative probabilities,9
+men,uniform_24_months,fit_failed,ValueError: Optimization failed with message: Iteration limit reached,378
+men,uniform_24_months,prediction_failed,ValueError: Both teams must have been in the training data.,250
+men,uniform_24_months,prediction_failed,ValueError: Invalid unnormalized score probability grid,1
+men,uniform_36_months,fit_failed,ValueError: Optimization failed with message: Iteration limit reached,617
+men,uniform_36_months,prediction_failed,ValueError: Both teams must have been in the training data.,212
+men,uniform_3_months,empty_positive_support,ValueError: No positive-weight training observations,150
+men,uniform_3_months,fit_failed,ValueError: Optimization failed with message: Iteration limit reached,895
+men,uniform_3_months,prediction_failed,ValueError: Both teams must have been in the training data.,446
+men,uniform_3_months,prediction_failed,ValueError: Invalid unnormalized score probability grid,77
+men,uniform_3_months,prediction_failed,ValueError: goal_matrix contains negative probabilities,2687
+men,uniform_6_months,empty_positive_support,ValueError: No positive-weight training observations,4
+men,uniform_6_months,fit_failed,ValueError: Optimization failed with message: Iteration limit reached,167
+men,uniform_6_months,prediction_failed,ValueError: Both teams must have been in the training data.,341
+men,uniform_6_months,prediction_failed,ValueError: Invalid unnormalized score probability grid,5
+men,uniform_6_months,prediction_failed,ValueError: goal_matrix contains negative probabilities,395
+men,uniform_expanding,fit_failed,ValueError: Optimization failed with message: Iteration limit reached,624
+men,uniform_expanding,prediction_failed,ValueError: Both teams must have been in the training data.,194
+women,exponential_xi_0.0009,fit_failed,ValueError: Optimization failed with message: Iteration limit reached,260
+women,exponential_xi_0.0009,prediction_failed,ValueError: Both teams must have been in the training data.,23
+women,exponential_xi_0.0009,prediction_failed,ValueError: goal_matrix contains negative probabilities,1
+women,exponential_xi_0.0018,fit_failed,ValueError: Optimization failed with message: Iteration limit reached,154
+women,exponential_xi_0.0018,fit_failed,ValueError: Optimization failed with message: Positive directional derivative for linesearch,6
+women,exponential_xi_0.0018,prediction_failed,ValueError: Both teams must have been in the training data.,23
+women,exponential_xi_0.0018,prediction_failed,ValueError: goal_matrix contains negative probabilities,2
+women,exponential_xi_0.0036,fit_failed,ValueError: Optimization failed with message: Iteration limit reached,69
+women,exponential_xi_0.0036,fit_failed,ValueError: Optimization failed with message: Positive directional derivative for linesearch,18
+women,exponential_xi_0.0036,prediction_failed,ValueError: Both teams must have been in the training data.,24
+women,exponential_xi_0.0036,prediction_failed,ValueError: goal_matrix contains negative probabilities,10
+women,exponential_xi_0.005,fit_failed,ValueError: Optimization failed with message: Iteration limit reached,98
+women,exponential_xi_0.005,fit_failed,ValueError: Optimization failed with message: Positive directional derivative for linesearch,35
+women,exponential_xi_0.005,prediction_failed,ValueError: Both teams must have been in the training data.,24
+women,exponential_xi_0.005,prediction_failed,ValueError: goal_matrix contains negative probabilities,15
+women,exponential_xi_0.007,fit_failed,ValueError: Optimization failed with message: Iteration limit reached,103
+women,exponential_xi_0.007,fit_failed,ValueError: Optimization failed with message: Positive directional derivative for linesearch,11
+women,exponential_xi_0.007,prediction_failed,ValueError: Both teams must have been in the training data.,24
+women,exponential_xi_0.007,prediction_failed,ValueError: goal_matrix contains negative probabilities,43
+women,linear_T_1460,fit_failed,ValueError: Optimization failed with message: Iteration limit reached,231
+women,linear_T_1460,fit_failed,ValueError: Optimization failed with message: Positive directional derivative for linesearch,4
+women,linear_T_1460,prediction_failed,ValueError: Both teams must have been in the training data.,24
+women,linear_T_1460,prediction_failed,ValueError: goal_matrix contains negative probabilities,2
+women,linear_T_180,empty_positive_support,ValueError: No positive-weight training observations,8
+women,linear_T_180,fit_failed,ValueError: Optimization failed with message: Iteration limit reached,185
+women,linear_T_180,prediction_failed,ValueError: Both teams must have been in the training data.,56
+women,linear_T_180,prediction_failed,ValueError: Invalid unnormalized score probability grid,4
+women,linear_T_180,prediction_failed,ValueError: goal_matrix contains negative probabilities,409
+women,linear_T_365,fit_failed,ValueError: Optimization failed with message: Iteration limit reached,139
+women,linear_T_365,fit_failed,ValueError: Optimization failed with message: Positive directional derivative for linesearch,2
+women,linear_T_365,prediction_failed,ValueError: Both teams must have been in the training data.,40
+women,linear_T_365,prediction_failed,ValueError: goal_matrix contains negative probabilities,84
+women,linear_T_730,fit_failed,ValueError: Optimization failed with message: Iteration limit reached,169
+women,linear_T_730,fit_failed,ValueError: Optimization failed with message: Positive directional derivative for linesearch,5
+women,linear_T_730,prediction_failed,ValueError: Both teams must have been in the training data.,30
+women,linear_T_730,prediction_failed,ValueError: goal_matrix contains negative probabilities,13
+women,season_gamma_0.25,fit_failed,ValueError: Optimization failed with message: Iteration limit reached,132
+women,season_gamma_0.25,fit_failed,ValueError: Optimization failed with message: Positive directional derivative for linesearch,33
+women,season_gamma_0.25,prediction_failed,ValueError: Both teams must have been in the training data.,24
+women,season_gamma_0.25,prediction_failed,ValueError: goal_matrix contains negative probabilities,14
+women,season_gamma_0.5,fit_failed,ValueError: Optimization failed with message: Iteration limit reached,189
+women,season_gamma_0.5,fit_failed,ValueError: Optimization failed with message: Positive directional derivative for linesearch,2
+women,season_gamma_0.5,prediction_failed,ValueError: Both teams must have been in the training data.,24
+women,season_gamma_0.5,prediction_failed,ValueError: goal_matrix contains negative probabilities,1
+women,season_gamma_0.75,fit_failed,ValueError: Optimization failed with message: Iteration limit reached,255
+women,season_gamma_0.75,prediction_failed,ValueError: Both teams must have been in the training data.,24
+women,season_gamma_0.75,prediction_failed,ValueError: goal_matrix contains negative probabilities,1
+women,season_gamma_0.9,fit_failed,ValueError: Optimization failed with message: Iteration limit reached,350
+women,season_gamma_0.9,prediction_failed,ValueError: Both teams must have been in the training data.,23
+women,season_gamma_0.9,prediction_failed,ValueError: goal_matrix contains negative probabilities,1
+women,uniform_12_months,fit_failed,ValueError: Optimization failed with message: Iteration limit reached,223
+women,uniform_12_months,fit_failed,ValueError: Optimization failed with message: Positive directional derivative for linesearch,3
+women,uniform_12_months,prediction_failed,ValueError: Both teams must have been in the training data.,36
+women,uniform_12_months,prediction_failed,ValueError: goal_matrix contains negative probabilities,41
+women,uniform_18_months,fit_failed,ValueError: Optimization failed with message: Iteration limit reached,345
+women,uniform_18_months,prediction_failed,ValueError: Both teams must have been in the training data.,29
+women,uniform_18_months,prediction_failed,ValueError: goal_matrix contains negative probabilities,11
+women,uniform_24_months,fit_failed,ValueError: Optimization failed with message: Iteration limit reached,353
+women,uniform_24_months,fit_failed,ValueError: Optimization failed with message: Positive directional derivative for linesearch,3
+women,uniform_24_months,prediction_failed,ValueError: Both teams must have been in the training data.,28
+women,uniform_24_months,prediction_failed,ValueError: goal_matrix contains negative probabilities,5
+women,uniform_36_months,fit_failed,ValueError: Optimization failed with message: Iteration limit reached,328
+women,uniform_36_months,prediction_failed,ValueError: Both teams must have been in the training data.,26
+women,uniform_36_months,prediction_failed,ValueError: goal_matrix contains negative probabilities,2
+women,uniform_3_months,empty_positive_support,ValueError: No positive-weight training observations,54
+women,uniform_3_months,fit_failed,ValueError: Optimization failed with message: Iteration limit reached,204
+women,uniform_3_months,prediction_failed,ValueError: Both teams must have been in the training data.,92
+women,uniform_3_months,prediction_failed,ValueError: Invalid unnormalized score probability grid,14
+women,uniform_3_months,prediction_failed,ValueError: goal_matrix contains negative probabilities,640
+women,uniform_6_months,empty_positive_support,ValueError: No positive-weight training observations,8
+women,uniform_6_months,fit_failed,ValueError: Optimization failed with message: Iteration limit reached,182
+women,uniform_6_months,prediction_failed,ValueError: Both teams must have been in the training data.,55
+women,uniform_6_months,prediction_failed,ValueError: Invalid unnormalized score probability grid,2
+women,uniform_6_months,prediction_failed,ValueError: goal_matrix contains negative probabilities,362
+women,uniform_expanding,fit_failed,ValueError: Optimization failed with message: Iteration limit reached,414
+women,uniform_expanding,prediction_failed,ValueError: Both teams must have been in the training data.,24
