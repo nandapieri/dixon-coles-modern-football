@@ -1,0 +1,135 @@
+{
+  "artifact_count": 23,
+  "artifacts": [
+    {
+      "bytes": 13561,
+      "path": "docs/study5_temporal_weighting_evaluation_v1.0.0.md",
+      "sha256": "f3cd4350040340d992c266301981abec074607589c5878375b4c6a52e4db7f36"
+    },
+    {
+      "bytes": 2714,
+      "path": "notebooks/25_study5_temporal_weighting_evaluation.ipynb",
+      "sha256": "413e703f735d7e7483464996046995d9c1c908233bd7818e834d9cfa1d2c07f8"
+    },
+    {
+      "bytes": 100637,
+      "path": "results/figures/study5_temporal_weighting_evaluation_v1.0.0/experiment_b_common_equal_competition_log_loss.png",
+      "sha256": "388101a611700eecf6088db9fb08154a133229009e9fcae35859b1988b8e3015"
+    },
+    {
+      "bytes": 6289,
+      "path": "results/figures/study5_temporal_weighting_evaluation_v1.0.0/experiment_b_common_equal_competition_log_loss.svg",
+      "sha256": "7eeb1dd1ee1b2d943dc2e5fe7523c03fafe0d3611fc21acca29e71c7eb7cc4de"
+    },
+    {
+      "bytes": 7085,
+      "path": "results/figures/study5_temporal_weighting_evaluation_v1.0.0/prediction_coverage_all_configurations.svg",
+      "sha256": "db2800fb5402e597aecc8e8e682c1b6b73ac35762633ff93e86ba05f9541855c"
+    },
+    {
+      "bytes": 1660,
+      "path": "results/tables/study5_temporal_weighting_evaluation/v1.0.0/execution_preflight_manifest.json",
+      "sha256": "8dd01148e503613efeb47e14685b79b41f339d4a6a3176cfc979218146241d48"
+    },
+    {
+      "bytes": 4008,
+      "path": "results/tables/study5_temporal_weighting_evaluation/v1.0.0/execution_report.json",
+      "sha256": "e45891c12450b3eceb9b4c2e99937e7fd3b2568970818ac04d2df7d4bb1494ed"
+    },
+    {
+      "bytes": 47552,
+      "path": "results/tables/study5_temporal_weighting_evaluation/v1.0.0/fixed_selection_manifest.csv",
+      "sha256": "918925dc614b8f4f5a0e5674ed8e9e7f1fd6fde8d30205ad6c5849dc0b6462e6"
+    },
+    {
+      "bytes": 1514,
+      "path": "results/tables/study5_temporal_weighting_evaluation/v1.0.0/fixed_selection_manifest.json",
+      "sha256": "b6ce20e15b1407efa6c71f647473b21470132f718c76330aa36663aea0e09cab"
+    },
+    {
+      "bytes": 18851,
+      "path": "results/tables/study5_temporal_weighting_evaluation/v1.0.0/fixed_selection_manifest.parquet",
+      "sha256": "256246c664dfc3f0395b8d29c1ca12228e01b9646d42212a0d8b58aac2e82193"
+    },
+    {
+      "bytes": 527005,
+      "path": "results/tables/study5_temporal_weighting_evaluation/v1.0.0/oos_competition_season_training_diagnostics.csv",
+      "sha256": "44b47d00855af000571869ad6463c544a02186fc947daeda287e96d66e8af776"
+    },
+    {
+      "bytes": 2791,
+      "path": "results/tables/study5_temporal_weighting_evaluation/v1.0.0/oos_coverage_by_gender_configuration.csv",
+      "sha256": "2245af635fefd969ff5c8f3f418a565fbcae9bd0dbe85638f6eafdaa802d0e3a"
+    },
+    {
+      "bytes": 14857,
+      "path": "results/tables/study5_temporal_weighting_evaluation/v1.0.0/oos_failure_reasons.csv",
+      "sha256": "b5323ece36708a9b394d98739115aec4453cf4ed7be7ee5ca9c80b289f78cf04"
+    },
+    {
+      "bytes": 3768,
+      "path": "results/tables/study5_temporal_weighting_evaluation/v1.0.0/oos_pairwise_vs_uniform_expanding.csv",
+      "sha256": "4bb2f1c2f5d052df3b9ef66447c63eb5b7be3b38c2fdbbbf2af601f626906cbb"
+    },
+    {
+      "bytes": 22759,
+      "path": "results/tables/study5_temporal_weighting_evaluation/v1.0.0/oos_performance_summary.csv",
+      "sha256": "3ec7fc850c5cab51cbce190968e766e68d0aed31184292b56f0aa089f5d5b42d"
+    },
+    {
+      "bytes": 63124387,
+      "path": "results/tables/study5_temporal_weighting_evaluation/v1.0.0/oos_predictions.parquet",
+      "sha256": "bbe96aebb6de7e2a09d744855cc027eba4d36c355335ef7e4f87e9222e7e1140"
+    },
+    {
+      "bytes": 933721,
+      "path": "results/tables/study5_temporal_weighting_evaluation/v1.0.0/oos_season_level_performance.csv",
+      "sha256": "427474a0c21fbca0803e576664efc665a5aa7a0804ff71cbcce802aa70af7842"
+    },
+    {
+      "bytes": 8187152,
+      "path": "results/tables/study5_temporal_weighting_evaluation/v1.0.0/oos_team_training_observation_summary.csv",
+      "sha256": "00bf09254c20f8a22ffec9edd3d5467bdb07f6ce5dde85278e5b3d916b63344f"
+    },
+    {
+      "bytes": 27319,
+      "path": "results/tables/study5_temporal_weighting_evaluation/v1.0.0/oos_validation_selected_vs_expanding.csv",
+      "sha256": "3d3fa29f213963617cbb9da6d02dfe594a9ab43708ae724dc3bed7278b0790b4"
+    },
+    {
+      "bytes": 80790,
+      "path": "results/tables/study5_temporal_weighting_evaluation/v1.0.0/season_geometric_cycle_distance_audit.csv",
+      "sha256": "935e3db1f752437dec6c09865b06559f24e26640909e346f1dfb534b6940adc6"
+    },
+    {
+      "bytes": 1720,
+      "path": "results/tables/study5_temporal_weighting_evaluation/v1.0.0/selected_configuration_distribution.csv",
+      "sha256": "b45c6f39c5b7da4f2d569e114f08c2f29d972350fffb6e84d95f0706021c07ea"
+    },
+    {
+      "bytes": 14712586,
+      "path": "results/tables/study5_temporal_weighting_evaluation/v1.0.0/validation_predictions.parquet",
+      "sha256": "a0a2ef8129921b9a584e97432fdc21a72a37d8ba3bd41bc9fb1f32247db1df3a"
+    },
+    {
+      "bytes": 67593,
+      "path": "scripts/study5_temporal_weighting_evaluation_v1_0_0.py",
+      "sha256": "1a87866ce87a667bd92d5df5a948688b311c2556f9fa05e22ad8cb28cf493aa6"
+    }
+  ],
+  "exact_wall_seconds": 83.217505,
+  "execution_report_sha256": "e45891c12450b3eceb9b4c2e99937e7fd3b2568970818ac04d2df7d4bb1494ed",
+  "hash_algorithm": "SHA-256",
+  "manifest_generated_utc": "2026-12-29T12:09:15Z",
+  "protocol_version": "1.0.0",
+  "source_manifests": [
+    {
+      "path": "results/tables/study5_research_protocol/v1.0.0/reproducibility_manifest.json",
+      "sha256": "83f90d853724b19c39afd6e0c6c40e965a49480cd6c51e6ea5ffe7dbb0d1a431"
+    },
+    {
+      "path": "results/tables/study5_historical_window_evaluation/v1.0.0/artifact_integrity_manifest.json",
+      "sha256": "08d9cb70f61d896180aaec09740c2639946b0f2f0cd09afbfd509fa61538ebcf"
+    }
+  ]
+}
