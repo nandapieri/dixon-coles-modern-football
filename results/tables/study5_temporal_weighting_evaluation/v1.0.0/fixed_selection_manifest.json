@@ -1,0 +1,52 @@
+{
+  "adequacy": {
+    "minimum_validation_cycle_fraction": 0.8,
+    "primary_common_successes": 40,
+    "sensitivity_common_successes": 100
+  },
+  "candidate_configurations_by_strategy": {
+    "best_linear_horizon": [
+      "linear_T_180",
+      "linear_T_365",
+      "linear_T_730",
+      "linear_T_1460"
+    ],
+    "best_overall_expanding_weight": [
+      "uniform_expanding",
+      "exponential_xi_0.0009",
+      "exponential_xi_0.0018",
+      "exponential_xi_0.0036",
+      "exponential_xi_0.005",
+      "exponential_xi_0.007",
+      "linear_T_180",
+      "linear_T_365",
+      "linear_T_730",
+      "linear_T_1460",
+      "season_gamma_0.25",
+      "season_gamma_0.5",
+      "season_gamma_0.75",
+      "season_gamma_0.9"
+    ],
+    "best_positive_exponential": [
+      "exponential_xi_0.0009",
+      "exponential_xi_0.0018",
+      "exponential_xi_0.0036",
+      "exponential_xi_0.005",
+      "exponential_xi_0.007"
+    ],
+    "best_season_geometric": [
+      "season_gamma_0.25",
+      "season_gamma_0.5",
+      "season_gamma_0.75",
+      "season_gamma_0.9"
+    ]
+  },
+  "oos_results_used": false,
+  "persisted_utc": "2026-12-29T12:08:07Z",
+  "protocol_version": "1.0.0",
+  "rows": 152,
+  "selection_csv_sha256": "918925dc614b8f4f5a0e5674ed8e9e7f1fd6fde8d30205ad6c5849dc0b6462e6",
+  "selection_parquet_sha256": "256246c664dfc3f0395b8d29c1ca12228e01b9646d42212a0d8b58aac2e82193",
+  "tie_tolerance": 1e-12,
+  "validation_predictions_sha256": "a0a2ef8129921b9a584e97432fdc21a72a37d8ba3bd41bc9fb1f32247db1df3a"
+}

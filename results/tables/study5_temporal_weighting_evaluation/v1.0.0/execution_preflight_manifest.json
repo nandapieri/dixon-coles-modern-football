@@ -1,0 +1,42 @@
+{
+  "all20_fingerprint_rows_checked": 337780,
+  "candidate_competitions": 38,
+  "candidate_oos_folds": 144,
+  "model_spec_fingerprint": "8f5e4a4a6a75c6320f445b2609876f505bf9de565bb63e5750ce35de66bf0842",
+  "nonuniform_configuration_count": 13,
+  "nonuniform_cycle_fingerprint_probes": 2366,
+  "oos_fixtures": 40424,
+  "protocol_version": "1.0.0",
+  "scientific_manifest_verification": {
+    "amendment_report_path": "docs/study5_runtime_benchmark_v1.0.0.md",
+    "documented_benchmark_amendment": {
+      "path": "scripts/study5_runtime_benchmark_v1_0_0.py",
+      "sha256": "1b3ed0910e875c98b9b4b53de2654c11ef00f8c278ce4467a7b96bdf3ae10699"
+    },
+    "manifest_entries": 60,
+    "manifest_sha256": "83f90d853724b19c39afd6e0c6c40e965a49480cd6c51e6ea5ffe7dbb0d1a431",
+    "protocol_version": "1.0.0",
+    "status": "PASS",
+    "verified_entries": 60
+  },
+  "season_cycle_audit_rows": 719,
+  "season_cycle_skipped_pairs": 355,
+  "status": "PASS",
+  "task31_artifact_integrity": {
+    "artifact_count": 27,
+    "manifest_sha256": "08d9cb70f61d896180aaec09740c2639946b0f2f0cd09afbfd509fa61538ebcf",
+    "status": "PASS",
+    "verified": 27
+  },
+  "task31_predictions_reused": true,
+  "task31_reporting_correction_check": {
+    "contrast_sign_convention_documented": true,
+    "reporting_only_no_refit": true,
+    "status": "PASS",
+    "women_equal_competition_minimum_configuration": "uniform_24_months",
+    "women_equal_competition_minimum_log_loss": 0.9305492506870707,
+    "women_match_weighted_minimum_configuration": "uniform_12_months"
+  },
+  "team_eligibility_zero_weight_rule": "filter w <= 0 before teams, ESS and fit",
+  "validation_fixtures": 10394
+}
