@@ -1,0 +1,245 @@
+{
+  "artifact_count": 45,
+  "artifacts": [
+    {
+      "bytes": 5945,
+      "path": "docs/study5_cross_season_stability_v1.0.0.md",
+      "sha256": "0d9fca604cb20a7b123405fe989440bf7932571ae1de518e68dd53741a2ae5a8"
+    },
+    {
+      "bytes": 2032,
+      "path": "notebooks/26_study5_cross_season_stability.ipynb",
+      "sha256": "ba153cff4a33f6355a1566d668d69c23b26986a0a992c7283319b619ce61c4fd"
+    },
+    {
+      "bytes": 338463,
+      "path": "results/tables/study5_cross_season_stability/v1.0.0/chronological_selection_ledger.csv",
+      "sha256": "f74e1ca50acc3e8e29016f1c3d35dea2389daea5020dd1c53cbf47c18086d4d2"
+    },
+    {
+      "bytes": 169843,
+      "path": "results/tables/study5_cross_season_stability/v1.0.0/chronological_selection_ledger_100_fixture_sensitivity.csv",
+      "sha256": "15a66f1e8575dbb4fa6f5e8ee74e9fc26a68cc4038cb8a2501bd4432473dff93"
+    },
+    {
+      "bytes": 12831,
+      "path": "results/tables/study5_cross_season_stability/v1.0.0/configuration_transition_counts.csv",
+      "sha256": "9ebb234b6affb7b3d339bf6fbdd7907f5c737f762e37d36719bd82197d1a1378"
+    },
+    {
+      "bytes": 183,
+      "path": "results/tables/study5_cross_season_stability/v1.0.0/configuration_transition_matrix_men_best_linear_horizon.csv",
+      "sha256": "48b5fd4940463b87c4a03b8962ea9e514a1e7427c73ab84b57465ee6a8617cfc"
+    },
+    {
+      "bytes": 741,
+      "path": "results/tables/study5_cross_season_stability/v1.0.0/configuration_transition_matrix_men_best_overall_expanding_weight.csv",
+      "sha256": "672227ffc52c2635aefbf23ba1f9acc64d19e948b759605bc59f6eaa8965726e"
+    },
+    {
+      "bytes": 313,
+      "path": "results/tables/study5_cross_season_stability/v1.0.0/configuration_transition_matrix_men_best_positive_exponential.csv",
+      "sha256": "db8202328a9527c6ad55b5c9414abb6cb8b40f940870be088381cb4587f58fee"
+    },
+    {
+      "bytes": 216,
+      "path": "results/tables/study5_cross_season_stability/v1.0.0/configuration_transition_matrix_men_best_season_geometric.csv",
+      "sha256": "a1dd1f93a6d667e69b3869dcacaef4a0cde84b53bb7d2ed2de609220243a9282"
+    },
+    {
+      "bytes": 305,
+      "path": "results/tables/study5_cross_season_stability/v1.0.0/configuration_transition_matrix_men_best_uniform_window.csv",
+      "sha256": "12cb8012fd985b4970cbce04a71b4c53b5f14f02cee139224648bce3d95053a1"
+    },
+    {
+      "bytes": 114,
+      "path": "results/tables/study5_cross_season_stability/v1.0.0/configuration_transition_matrix_women_best_linear_horizon.csv",
+      "sha256": "f5090fabfbeb1a7c9dc39a247e237c8d7d151e0b78af01f209bc3fbd3e3a6ad3"
+    },
+    {
+      "bytes": 196,
+      "path": "results/tables/study5_cross_season_stability/v1.0.0/configuration_transition_matrix_women_best_overall_expanding_weight.csv",
+      "sha256": "73ca2034c0a18d36ff896dcd585f8f419879ccd843c63ddb488d7417cbe9d561"
+    },
+    {
+      "bytes": 276,
+      "path": "results/tables/study5_cross_season_stability/v1.0.0/configuration_transition_matrix_women_best_positive_exponential.csv",
+      "sha256": "2fd380e6f59efa8d6ecc7a0cf953d1b6ba75f60bdd7fd419135874ad390f8021"
+    },
+    {
+      "bytes": 133,
+      "path": "results/tables/study5_cross_season_stability/v1.0.0/configuration_transition_matrix_women_best_season_geometric.csv",
+      "sha256": "96e1af9fddaac258b8dbddc6f5d28b43e52345fd7ebabb8bd1f1dcd3bf6bedff"
+    },
+    {
+      "bytes": 89,
+      "path": "results/tables/study5_cross_season_stability/v1.0.0/configuration_transition_matrix_women_best_uniform_window.csv",
+      "sha256": "b1719890e702f16307f4a8dee08fca013be1c2bd0f5effc8f436cc14e7be8abd"
+    },
+    {
+      "bytes": 1397,
+      "path": "results/tables/study5_cross_season_stability/v1.0.0/descriptive_performance_when_selection_changes.csv",
+      "sha256": "a0072096522233a7b73e8c79765921c3aee597288cc1e16b63567e9e3ef5496b"
+    },
+    {
+      "bytes": 2214,
+      "path": "results/tables/study5_cross_season_stability/v1.0.0/execution_preflight_and_report.json",
+      "sha256": "aea81ccb3576bb02efc3bd4cc5e1b958b70c2a7b6644058d9d552255efe0b1a1"
+    },
+    {
+      "bytes": 2733,
+      "path": "results/tables/study5_cross_season_stability/v1.0.0/five_strategy_common_intersection_summary.csv",
+      "sha256": "f951546e4e716f7efbc57acebd01bd2597aafb97b0f80dac23fec3d553dfd493"
+    },
+    {
+      "bytes": 36444092,
+      "path": "results/tables/study5_cross_season_stability/v1.0.0/fixed_rolling_selected_forecasts.parquet",
+      "sha256": "89037c01168f4875d8e59bec03ebc24cfdeb517c0ca10e8538aa683c1dce136e"
+    },
+    {
+      "bytes": 35818,
+      "path": "results/tables/study5_cross_season_stability/v1.0.0/fixed_vs_rolling_performance.csv",
+      "sha256": "60f588f0f47978ba828a461af045337d714d06854bd8368d1be7e63d89b08ca4"
+    },
+    {
+      "bytes": 98015,
+      "path": "results/tables/study5_cross_season_stability/v1.0.0/fixed_vs_rolling_season_level.csv",
+      "sha256": "441524431da6aa7a1104b422731ab21b03561b7b03fd469528c6276d19649bb0"
+    },
+    {
+      "bytes": 6033,
+      "path": "results/tables/study5_cross_season_stability/v1.0.0/pairwise_strategy_common_intersections.csv",
+      "sha256": "4e3e1574f4ec97ce098d174e53823af8cae5c50ec6cafccf68114731e631832c"
+    },
+    {
+      "bytes": 92818,
+      "path": "results/tables/study5_cross_season_stability/v1.0.0/parameter_change_detail.csv",
+      "sha256": "8b6f3932addb963e2c31fd4aaf449e3ad94a9904a8a36bda39a1cf9a88b5ab2a"
+    },
+    {
+      "bytes": 1003,
+      "path": "results/tables/study5_cross_season_stability/v1.0.0/parameter_change_magnitude_summary.csv",
+      "sha256": "171f6a3b46128cfb094ec539c5366992cbb31bcf3617733dcb0d0e81b1ab0d84"
+    },
+    {
+      "bytes": 760,
+      "path": "results/tables/study5_cross_season_stability/v1.0.0/parameter_persistence_summary.csv",
+      "sha256": "c04f407e3156ce010fce467b39f582287c73f63e4f648a4fbf7078fc2a06effa"
+    },
+    {
+      "bytes": 4160,
+      "path": "results/tables/study5_cross_season_stability/v1.0.0/performance_by_oos_fold.csv",
+      "sha256": "5e025c5a4a08750c915d7115561a42ddba5681818e6ce316a083ac463adbacfe"
+    },
+    {
+      "bytes": 1474,
+      "path": "results/tables/study5_cross_season_stability/v1.0.0/post_initial_fold_performance.csv",
+      "sha256": "62b3f3c79405e60b6b5c962717bad18790087e881df47e3e722ad78d1e26130d"
+    },
+    {
+      "bytes": 2502,
+      "path": "results/tables/study5_cross_season_stability/v1.0.0/selection_eligibility_transitions.csv",
+      "sha256": "eded4895160a9990d8008aed1a068cef1aed85b28c66e62e997723cc3f63bc9b"
+    },
+    {
+      "bytes": 1813,
+      "path": "results/tables/study5_cross_season_stability/v1.0.0/selection_stability_by_fold.csv",
+      "sha256": "5cc097a4c230ac578a9fa437f74f9a519502bf0d74548d3bfd90ca125c93703e"
+    },
+    {
+      "bytes": 4636,
+      "path": "results/tables/study5_cross_season_stability/v1.0.0/strategy_availability_and_coverage.csv",
+      "sha256": "91dd0ba2903637b647d8476a131b70921339ef800522164c4fdca94fda5300c0"
+    },
+    {
+      "bytes": 272407,
+      "path": "results/tables/study5_cross_season_stability/v1.0.0/strategy_coverage_by_competition_season.csv",
+      "sha256": "92995adc4e328fb9c7d9a024f426d880bcc6d294129fac9d48609864ea1bdfb6"
+    },
+    {
+      "bytes": 2867,
+      "path": "results/tables/study5_cross_season_stability/v1.0.0/weighting_family_transition_counts.csv",
+      "sha256": "3b825cc1723b451955448143098b39dba5f07a4e54244d6f242fbf84e81fd2f1"
+    },
+    {
+      "bytes": 61,
+      "path": "results/tables/study5_cross_season_stability/v1.0.0/weighting_family_transition_matrix_men_best_linear_horizon.csv",
+      "sha256": "51e8282af93ffc31cceabf0b99be75ac2c07c91d7d8128e90bfc52f652ba3477"
+    },
+    {
+      "bytes": 159,
+      "path": "results/tables/study5_cross_season_stability/v1.0.0/weighting_family_transition_matrix_men_best_overall_expanding_weight.csv",
+      "sha256": "1d4ba19e983a26e026ad8f85c6ab8e0c94167b3cf67a246123f1f4aa9ec1a1e4"
+    },
+    {
+      "bytes": 71,
+      "path": "results/tables/study5_cross_season_stability/v1.0.0/weighting_family_transition_matrix_men_best_positive_exponential.csv",
+      "sha256": "6d5752a4e04f9d8f936fa2b4549f9992f3df62dda7d31eb3460292564f4315ae"
+    },
+    {
+      "bytes": 61,
+      "path": "results/tables/study5_cross_season_stability/v1.0.0/weighting_family_transition_matrix_men_best_season_geometric.csv",
+      "sha256": "fa8db780d0cf7ce599c9ac0ff8f19ba361bd943254a234de08947156b41de676"
+    },
+    {
+      "bytes": 63,
+      "path": "results/tables/study5_cross_season_stability/v1.0.0/weighting_family_transition_matrix_men_best_uniform_window.csv",
+      "sha256": "d11cbac45e549b2a88cddfefb5fa3275c4033bd3bfea0fd1fbb15355c46590c6"
+    },
+    {
+      "bytes": 60,
+      "path": "results/tables/study5_cross_season_stability/v1.0.0/weighting_family_transition_matrix_women_best_linear_horizon.csv",
+      "sha256": "ca44ceeba5fabd300e2aa60163ed7a626cf2ee49c011fd02b681b0ed84d2377a"
+    },
+    {
+      "bytes": 94,
+      "path": "results/tables/study5_cross_season_stability/v1.0.0/weighting_family_transition_matrix_women_best_overall_expanding_weight.csv",
+      "sha256": "18038554ca9f526b4a0d37f0703fa6c93f80bf1a417030ab74f8787ef8e3bd17"
+    },
+    {
+      "bytes": 70,
+      "path": "results/tables/study5_cross_season_stability/v1.0.0/weighting_family_transition_matrix_women_best_positive_exponential.csv",
+      "sha256": "747e6bc3bcb642bfd458304f40cec0fc131447cd220a63fec389d2e6c57d64aa"
+    },
+    {
+      "bytes": 60,
+      "path": "results/tables/study5_cross_season_stability/v1.0.0/weighting_family_transition_matrix_women_best_season_geometric.csv",
+      "sha256": "f1cfbd4ae0c8af1c70b2a13372ef227170cf4b8e9e9a3e0818be3a7b73979a16"
+    },
+    {
+      "bytes": 62,
+      "path": "results/tables/study5_cross_season_stability/v1.0.0/weighting_family_transition_matrix_women_best_uniform_window.csv",
+      "sha256": "36208d4c65ead86efbb5645dd8f29121c61e93a09d4f0293bef8e5905af72f5a"
+    },
+    {
+      "bytes": 42550,
+      "path": "results/figures/study5_cross_season_stability_v1.0.0/fixed_vs_rolling_men.svg",
+      "sha256": "23d66e020ae6beffcb5eb17388bc0400969c7a5974c021eea6df327ee21cbf68"
+    },
+    {
+      "bytes": 43075,
+      "path": "results/figures/study5_cross_season_stability_v1.0.0/fixed_vs_rolling_women.svg",
+      "sha256": "50d53e9e5fbea2d4636c68341714859c78e9d5490df623d6fb7d90cded63e2d9"
+    },
+    {
+      "bytes": 37334,
+      "path": "results/figures/study5_cross_season_stability_v1.0.0/selection_change_frequency_by_fold.svg",
+      "sha256": "cd09e903487c4f5b46e93faf9802a2e9e78f7b4abbff7d129c5d80d4c5d64659"
+    }
+  ],
+  "generated_utc": "2026-12-29T12:32:37Z",
+  "model_refits": 0,
+  "protocol_version": "1.0.0",
+  "source_code": {
+    "path": "scripts/study5_cross_season_stability_v1_0_0.py",
+    "sha256": "e58319b0433478cf8c8593d4df782be6f8d38e34476be25dcc87dae2050f62d7"
+  },
+  "task": "Task 33 cross-season stability",
+  "verified_inputs": {
+    "fixed_selection_manifest": "918925dc614b8f4f5a0e5674ed8e9e7f1fd6fde8d30205ad6c5849dc0b6462e6",
+    "oos_predictions": "bbe96aebb6de7e2a09d744855cc027eba4d36c355335ef7e4f87e9222e7e1140",
+    "task31_manifest": "08d9cb70f61d896180aaec09740c2639946b0f2f0cd09afbfd509fa61538ebcf",
+    "task32_manifest": "d83cc9a97f61cb7a5b99df17e58e025e94fa7c04f87f9d56b3a7ec0dc507baa0",
+    "validation_predictions": "a0a2ef8129921b9a584e97432fdc21a72a37d8ba3bd41bc9fb1f32247db1df3a"
+  }
+}

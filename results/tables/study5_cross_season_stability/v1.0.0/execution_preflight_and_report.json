@@ -1,0 +1,53 @@
+{
+  "chronological_leakage_checks": {
+    "first_fold_mismatches": 0,
+    "first_oos_fold_fixed_equals_rolling_when_available": true,
+    "rolling_origin_rule": "preceding completed cycle only",
+    "same_day_training_excluded": true,
+    "status": "PASS",
+    "target_cycle_after_selection_cycle": true
+  },
+  "formal_inference": false,
+  "frozen_protocol": {
+    "benchmark_script_amendment": {
+      "path": "scripts/study5_runtime_benchmark_v1_0_0.py",
+      "sha256": "1b3ed0910e875c98b9b4b53de2654c11ef00f8c278ce4467a7b96bdf3ae10699",
+      "status": "PASS"
+    },
+    "manifest_sha256": "83f90d853724b19c39afd6e0c6c40e965a49480cd6c51e6ea5ffe7dbb0d1a431",
+    "status": "PASS",
+    "verified_entries": 25
+  },
+  "generated_utc": "2026-12-29T12:32:37Z",
+  "input_hashes": {
+    "fixed_selection_manifest": "918925dc614b8f4f5a0e5674ed8e9e7f1fd6fde8d30205ad6c5849dc0b6462e6",
+    "oos_predictions": "bbe96aebb6de7e2a09d744855cc027eba4d36c355335ef7e4f87e9222e7e1140",
+    "task31_manifest": "08d9cb70f61d896180aaec09740c2639946b0f2f0cd09afbfd509fa61538ebcf",
+    "task32_manifest": "d83cc9a97f61cb7a5b99df17e58e025e94fa7c04f87f9d56b3a7ec0dc507baa0",
+    "validation_predictions": "a0a2ef8129921b9a584e97432fdc21a72a37d8ba3bd41bc9fb1f32247db1df3a"
+  },
+  "model_refits": 0,
+  "rows": {
+    "first_fold_mismatches": 0,
+    "fixed_rolling_scored_rows": 712819,
+    "oos_predictions": 808480,
+    "selected_forecast_denominator_rows": 808480,
+    "selection_ledger_rows": 1440,
+    "validation_predictions": 207880
+  },
+  "task31": {
+    "artifact_count": 27,
+    "path": "results/tables/study5_historical_window_evaluation/v1.0.0/artifact_integrity_manifest.json",
+    "sha256": "08d9cb70f61d896180aaec09740c2639946b0f2f0cd09afbfd509fa61538ebcf",
+    "status": "PASS"
+  },
+  "task32": {
+    "artifact_count": 23,
+    "path": "results/tables/study5_temporal_weighting_evaluation/v1.0.0/artifact_integrity_manifest.json",
+    "sha256": "d83cc9a97f61cb7a5b99df17e58e025e94fa7c04f87f9d56b3a7ec0dc507baa0",
+    "status": "PASS"
+  },
+  "task32_fixed_selection_sha256": "918925dc614b8f4f5a0e5674ed8e9e7f1fd6fde8d30205ad6c5849dc0b6462e6",
+  "task34_explanatory_analysis": false,
+  "wall_seconds_analysis_only": 66.959333
+}
