@@ -1,0 +1,1113 @@
+competition_code,competition,cycle,oos_fold_index,paired_fixtures,log_loss_fixed_minus_rolling,rps_fixed_minus_rolling,gender,strategy,adequacy_threshold
+ESP,Spain — Liga F,2022/23,1,238,0.0,0.0,women,best_linear_horizon,40
+ESP,Spain — Liga F,2024/25,3,238,0.0,0.0,women,best_linear_horizon,40
+ESP,Spain — Liga F,2025/26,4,234,-0.0054823217523664956,0.000264692953439469,women,best_linear_horizon,40
+SWE,Sweden — Damallsvenskan,2022,1,160,0.0,0.0,women,best_linear_horizon,40
+SWE,Sweden — Damallsvenskan,2024,3,176,0.011822255224383064,0.0072569892135269575,women,best_linear_horizon,40
+SWE,Sweden — Damallsvenskan,2025,4,172,0.10787170134575502,0.029714954695390126,women,best_linear_horizon,40
+ESP,Spain — Liga F,2022/23,1,221,0.0,0.0,women,best_uniform_window,100
+ESP,Spain — Liga F,2025/26,4,223,0.007959750866855499,0.0031257844288036644,women,best_uniform_window,100
+AUSW,Australia — A-League Women,2021,1,52,0.0,0.0,women,best_positive_exponential,40
+AUSW,Australia — A-League Women,2022,2,66,0.0,0.0,women,best_positive_exponential,40
+BRAW,Brazil — Brasileirão Feminino A1,2021,1,117,0.0,0.0,women,best_positive_exponential,40
+BRAW,Brazil — Brasileirão Feminino A1,2022,2,116,0.006286258421929682,0.0015311893617135817,women,best_positive_exponential,40
+ESP,Spain — Liga F,2022/23,1,233,0.0,0.0,women,best_positive_exponential,40
+ESP,Spain — Liga F,2023/24,2,238,-0.0008269269300010171,-0.0016553471998934774,women,best_positive_exponential,40
+ESP,Spain — Liga F,2024/25,3,240,-0.00018301198379950533,-0.0026272014732738763,women,best_positive_exponential,40
+ESP,Spain — Liga F,2025/26,4,236,0.0038883938424444206,-0.0003991433327760055,women,best_positive_exponential,40
+NWSL,USA — NWSL,2023,1,132,0.0,0.0,women,best_positive_exponential,40
+NWSL,USA — NWSL,2024,2,63,-0.1547904540006336,-0.02109786394051057,women,best_positive_exponential,40
+SWE,Sweden — Damallsvenskan,2022,1,162,0.0,0.0,women,best_positive_exponential,40
+SWE,Sweden — Damallsvenskan,2023,2,172,0.006445114438374514,0.0020190708831837284,women,best_positive_exponential,40
+SWE,Sweden — Damallsvenskan,2024,3,179,0.007931415620661053,0.0045470924409110915,women,best_positive_exponential,40
+SWE,Sweden — Damallsvenskan,2025,4,170,0.10235309721480415,0.02650544361273722,women,best_positive_exponential,40
+WSL,England — WSL,2023/24,1,128,0.0,0.0,women,best_positive_exponential,40
+WSL,England — WSL,2024/25,2,117,0.019684166614103108,0.004257773581926222,women,best_positive_exponential,40
+ALG,Ligue Professionnelle 1,2022/23,1,238,0.0,0.0,men,best_positive_exponential,100
+ALG,Ligue Professionnelle 1,2023/24,2,237,0.0,0.0,men,best_positive_exponential,100
+ALG,Ligue Professionnelle 1,2024/25,3,238,0.009178090027410947,0.001285073875892809,men,best_positive_exponential,100
+ALG,Ligue Professionnelle 1,2025/26,4,239,-0.0057149131229018366,-0.0012574729847863472,men,best_positive_exponential,100
+AUS,A-League Men,2022/23,1,155,0.0,0.0,men,best_positive_exponential,100
+AUS,A-League Men,2023/24,2,162,0.009830473899424326,0.0022836027388271245,men,best_positive_exponential,100
+AUS,A-League Men,2024/25,3,167,-0.007198444626138835,-0.005890815373469703,men,best_positive_exponential,100
+AUS,A-League Men,2025/26,4,156,0.0,0.0,men,best_positive_exponential,100
+BRA,Série A,2023,1,378,0.0,0.0,men,best_positive_exponential,100
+BRA,Série A,2024,2,378,0.006973313097196851,0.0016314549602441956,men,best_positive_exponential,100
+BRA,Série A,2025,3,379,0.012437514903269341,0.003928208953833436,men,best_positive_exponential,100
+BRA,Série A,2026,4,379,0.003681018110135425,0.000120339122956535,men,best_positive_exponential,100
+BRB,Série B,2022,1,373,0.0,0.0,men,best_positive_exponential,100
+BRB,Série B,2023,2,376,-0.012428616803110979,-0.0018467451902729468,men,best_positive_exponential,100
+BRB,Série B,2024,3,378,0.0,0.0,men,best_positive_exponential,100
+BRB,Série B,2025,4,376,0.0012335936426993482,0.00020649531931633488,men,best_positive_exponential,100
+CHL,Primera División,2022,1,239,0.0,0.0,men,best_positive_exponential,100
+CHL,Primera División,2023,2,237,-0.0014287101274657883,-0.00022909508856365003,men,best_positive_exponential,100
+CHL,Primera División,2024,3,239,0.0014135804782706878,0.0007607288678625194,men,best_positive_exponential,100
+CHL,Primera División,2025,4,239,0.009576305291113259,0.003030996441274291,men,best_positive_exponential,100
+CHN,Super League,2023,1,238,0.0,0.0,men,best_positive_exponential,100
+CHN,Super League,2024,2,238,-0.007149565811614679,-0.0020786902228409794,men,best_positive_exponential,100
+CHN,Super League,2025,3,238,0.0,0.0,men,best_positive_exponential,100
+CHN,Super League,2026,4,238,0.004223003801902642,0.0023498167422140673,men,best_positive_exponential,100
+D1,Bundesliga,2022/23,1,306,0.0,0.0,men,best_positive_exponential,100
+D1,Bundesliga,2023/24,2,296,-0.005001009595526388,-0.001708254279365387,men,best_positive_exponential,100
+D1,Bundesliga,2024/25,3,288,-0.02831746132857793,-0.006313632018836609,men,best_positive_exponential,100
+D1,Bundesliga,2025/26,4,268,0.0018727148503564427,0.00034224474848737257,men,best_positive_exponential,100
+D2,2. Bundesliga,2022/23,1,303,0.0,0.0,men,best_positive_exponential,100
+D2,2. Bundesliga,2023/24,2,303,0.00017618641039692133,0.0004189587340303685,men,best_positive_exponential,100
+D2,2. Bundesliga,2024/25,3,303,-0.0007170832286501938,-0.00016059042942376527,men,best_positive_exponential,100
+D2,2. Bundesliga,2025/26,4,306,0.0,0.0,men,best_positive_exponential,100
+E0,Premier League,2022/23,1,378,0.0,0.0,men,best_positive_exponential,100
+E0,Premier League,2023/24,2,379,-0.011126001834177359,-0.0024617282917001127,men,best_positive_exponential,100
+E0,Premier League,2024/25,3,379,-0.011194782979060331,-0.0036428360697378474,men,best_positive_exponential,100
+E0,Premier League,2025/26,4,379,-0.009569573734143787,-0.0018849989840320485,men,best_positive_exponential,100
+E2,League One,2022/23,1,547,0.0,0.0,men,best_positive_exponential,100
+E2,League One,2023/24,2,548,0.010763743765794235,0.0028028260517789366,men,best_positive_exponential,100
+E2,League One,2024/25,3,546,0.003671946539763747,-0.0008538468911360479,men,best_positive_exponential,100
+E2,League One,2025/26,4,549,0.00841726660602491,0.0015265530501109652,men,best_positive_exponential,100
+ECU,Serie A,2022,1,237,0.0,0.0,men,best_positive_exponential,100
+ECU,Serie A,2023,2,239,0.004350330002226789,0.0011533455433636974,men,best_positive_exponential,100
+ECU,Serie A,2024,3,238,0.007832613890657163,0.0006392195519137508,men,best_positive_exponential,100
+ECU,Serie A,2025,4,310,0.004075483736313311,-0.00032293055147798695,men,best_positive_exponential,100
+F1,Ligue 1,2022/23,1,377,0.0,0.0,men,best_positive_exponential,100
+F1,Ligue 1,2023/24,2,305,-0.02034851054103307,-0.006961845441701672,men,best_positive_exponential,100
+F1,Ligue 1,2024/25,3,306,-0.0010925842699928755,-0.0003800689374227937,men,best_positive_exponential,100
+F1,Ligue 1,2025/26,4,305,0.0,0.0,men,best_positive_exponential,100
+I1,Serie A,2022/23,1,375,0.0,0.0,men,best_positive_exponential,100
+I1,Serie A,2023/24,2,379,0.00640662009228735,0.002919622384118372,men,best_positive_exponential,100
+I1,Serie A,2024/25,3,379,-0.00846751558125876,-0.0026252006604805737,men,best_positive_exponential,100
+I1,Serie A,2025/26,4,379,0.0,0.0,men,best_positive_exponential,100
+I2,Serie B,2022/23,1,374,0.0,0.0,men,best_positive_exponential,100
+I2,Serie B,2023/24,2,375,0.00017435844513407096,9.841043758589437e-05,men,best_positive_exponential,100
+I2,Serie B,2024/25,3,376,0.0029980347658446374,0.0010188094123160624,men,best_positive_exponential,100
+I2,Serie B,2025/26,4,378,0.005478794978992282,3.0201554205781923e-06,men,best_positive_exponential,100
+J2,J2 League,2022,1,457,0.0,0.0,men,best_positive_exponential,100
+J2,J2 League,2023,2,460,0.009920231792009692,0.0026502761460064964,men,best_positive_exponential,100
+J2,J2 League,2024,3,379,0.013717253835300931,0.002453978736942022,men,best_positive_exponential,100
+J2,J2 League,2025,4,376,0.005741127596542621,0.00026248858348325196,men,best_positive_exponential,100
+JPN,J1 League,2022,1,304,0.0,0.0,men,best_positive_exponential,100
+JPN,J1 League,2023,2,305,0.0,0.0,men,best_positive_exponential,100
+JPN,J1 League,2024,3,378,0.002239403416401791,0.00047022592696560985,men,best_positive_exponential,100
+JPN,J1 League,2025,4,379,0.005427322297747766,0.0020086780818338898,men,best_positive_exponential,100
+K1,K League 1,2022,1,228,0.0,0.0,men,best_positive_exponential,100
+K1,K League 1,2023,2,224,0.0,0.0,men,best_positive_exponential,100
+K1,K League 1,2024,3,228,-0.0021699296495744304,-0.0009078272384194363,men,best_positive_exponential,100
+K1,K League 1,2025,4,227,-0.001277622589101817,-0.0003807335793719905,men,best_positive_exponential,100
+MAR,Botola Pro,2021/22,1,239,0.0,0.0,men,best_positive_exponential,100
+MAR,Botola Pro,2022/23,2,236,0.0,0.0,men,best_positive_exponential,100
+MAR,Botola Pro,2023/24,3,240,0.013539485106043034,0.0033751268217397006,men,best_positive_exponential,100
+MAR,Botola Pro,2024/25,4,239,0.013864594835022599,0.004040336232449258,men,best_positive_exponential,100
+MEX,Liga MX,2022/23,1,306,0.0,0.0,men,best_positive_exponential,100
+MEX,Liga MX,2023/24,2,306,0.0,0.0,men,best_positive_exponential,100
+MEX,Liga MX,2024/25,3,306,0.023735109164732072,0.0076040088983161235,men,best_positive_exponential,100
+MEX,Liga MX,2025/26,4,306,0.0012699841748341559,0.0010111169585742858,men,best_positive_exponential,100
+N1,Eredivisie,2022/23,1,304,0.0,0.0,men,best_positive_exponential,100
+N1,Eredivisie,2023/24,2,295,0.006671981800754957,0.001592596663739766,men,best_positive_exponential,100
+N1,Eredivisie,2024/25,3,305,-0.02076783839058377,-0.006360868335189891,men,best_positive_exponential,100
+N1,Eredivisie,2025/26,4,305,-0.0026972660404437163,-0.0012489310361772598,men,best_positive_exponential,100
+P1,Primeira Liga,2022/23,1,301,0.0,0.0,men,best_positive_exponential,100
+P1,Primeira Liga,2023/24,2,301,-0.007205552125429261,-0.003441475020103348,men,best_positive_exponential,100
+P1,Primeira Liga,2024/25,3,305,-0.002930301763674019,-0.0004932387684689715,men,best_positive_exponential,100
+P1,Primeira Liga,2025/26,4,305,0.0,0.0,men,best_positive_exponential,100
+QAT,Stars League,2022/23,1,131,0.0,0.0,men,best_positive_exponential,100
+SAU,Saudi Pro League,2022/23,1,238,0.0,0.0,men,best_positive_exponential,100
+SAU,Saudi Pro League,2023/24,2,304,-0.0031077495566203196,-0.0014788980901693145,men,best_positive_exponential,100
+SAU,Saudi Pro League,2024/25,3,303,0.0,0.0,men,best_positive_exponential,100
+SAU,Saudi Pro League,2025/26,4,304,-0.008690834808034698,-0.0023751710337676602,men,best_positive_exponential,100
+SP1,La Liga,2022/23,1,378,0.0,0.0,men,best_positive_exponential,100
+SP1,La Liga,2023/24,2,377,0.0,0.0,men,best_positive_exponential,100
+SP1,La Liga,2024/25,3,379,0.0016475734990122534,0.0006888168852656233,men,best_positive_exponential,100
+SP1,La Liga,2025/26,4,379,-0.0004826455466390354,-0.0002245083110316256,men,best_positive_exponential,100
+SP2,Segunda División,2022/23,1,457,0.0,0.0,men,best_positive_exponential,100
+SP2,Segunda División,2023/24,2,460,0.0,0.0,men,best_positive_exponential,100
+SP2,Segunda División,2024/25,3,459,-0.0023925272061537405,-0.0010737610481262674,men,best_positive_exponential,100
+SP2,Segunda División,2025/26,4,460,0.0,0.0,men,best_positive_exponential,100
+THA,Thai League 1,2022/23,1,238,0.0,0.0,men,best_positive_exponential,100
+THA,Thai League 1,2023/24,2,238,-0.00029418700105237613,6.187174536074511e-05,men,best_positive_exponential,100
+THA,Thai League 1,2024/25,3,240,0.0,0.0,men,best_positive_exponential,100
+THA,Thai League 1,2025/26,4,238,0.006352081524758349,0.0017540617262303947,men,best_positive_exponential,100
+UAE,Pro League,2022/23,1,179,0.0,0.0,men,best_positive_exponential,100
+UAE,Pro League,2023/24,2,176,0.0018199960999077142,9.384487151854085e-05,men,best_positive_exponential,100
+UAE,Pro League,2024/25,3,181,0.008413563543503566,0.002158286233552554,men,best_positive_exponential,100
+UAE,Pro League,2025/26,4,179,0.011386075066107407,0.0032663683933835137,men,best_positive_exponential,100
+USA,MLS,2022,1,475,0.0,0.0,men,best_positive_exponential,100
+USA,MLS,2023,2,492,0.0,0.0,men,best_positive_exponential,100
+USA,MLS,2024,3,493,0.006538003416389366,0.0030128279289438533,men,best_positive_exponential,100
+USA,MLS,2025,4,509,-0.0039503801847939534,-0.0010975503170697002,men,best_positive_exponential,100
+ESP,Spain — Liga F,2022/23,1,233,0.0,0.0,women,best_overall_expanding_weight,100
+ESP,Spain — Liga F,2024/25,3,240,-0.00018301198379950533,-0.0026272014732738763,women,best_overall_expanding_weight,100
+ESP,Spain — Liga F,2025/26,4,236,0.0038883938424444206,-0.0003991433327760055,women,best_overall_expanding_weight,100
+SWE,Sweden — Damallsvenskan,2022,1,172,0.0,0.0,women,best_overall_expanding_weight,100
+ALG,Ligue Professionnelle 1,2022/23,1,238,0.0,0.0,men,best_uniform_window,40
+ALG,Ligue Professionnelle 1,2024/25,3,238,0.013197484829203259,0.0021955763953955326,men,best_uniform_window,40
+ALG,Ligue Professionnelle 1,2025/26,4,238,-0.00660604934997558,-0.0012577740773783064,men,best_uniform_window,40
+BRA,Série A,2023,1,378,0.0,0.0,men,best_uniform_window,40
+BRA,Série A,2024,2,378,0.0,0.0,men,best_uniform_window,40
+BRA,Série A,2025,3,377,-0.006908527667434554,-0.0021084080764036815,men,best_uniform_window,40
+BRA,Série A,2026,4,379,0.0,0.0,men,best_uniform_window,40
+BRB,Série B,2022,1,373,0.0,0.0,men,best_uniform_window,40
+BRB,Série B,2023,2,367,0.014787623545474173,0.0020895072170952415,men,best_uniform_window,40
+BRB,Série B,2024,3,373,0.016677370385720394,0.004640818637819714,men,best_uniform_window,40
+BRB,Série B,2025,4,374,0.007382317523959588,0.001433722915420224,men,best_uniform_window,40
+CHL,Primera División,2022,1,239,0.0,0.0,men,best_uniform_window,40
+CHL,Primera División,2023,2,234,-0.005579172978240582,-0.0013975643158764747,men,best_uniform_window,40
+CHL,Primera División,2024,3,238,7.402948915625632e-05,0.0009982885344335367,men,best_uniform_window,40
+CHL,Primera División,2025,4,237,0.011283838961576106,0.0036547832578499276,men,best_uniform_window,40
+CHN,Super League,2023,1,231,0.0,0.0,men,best_uniform_window,40
+CHN,Super League,2025,3,199,0.0,0.0,men,best_uniform_window,40
+D2,2. Bundesliga,2022/23,1,303,0.0,0.0,men,best_uniform_window,40
+D2,2. Bundesliga,2023/24,2,298,-0.00908039196242142,-0.001754653698124565,men,best_uniform_window,40
+D2,2. Bundesliga,2024/25,3,303,0.0,0.0,men,best_uniform_window,40
+D2,2. Bundesliga,2025/26,4,304,-0.0066617232838502615,-0.0032077256054456387,men,best_uniform_window,40
+E0,Premier League,2022/23,1,377,0.0,0.0,men,best_uniform_window,40
+E0,Premier League,2023/24,2,377,0.0,0.0,men,best_uniform_window,40
+E0,Premier League,2024/25,3,366,-0.025981904701769094,-0.007708143918786166,men,best_uniform_window,40
+E0,Premier League,2025/26,4,377,0.0,0.0,men,best_uniform_window,40
+E2,League One,2022/23,1,546,0.0,0.0,men,best_uniform_window,40
+E2,League One,2023/24,2,546,0.021899515346112054,0.005960596917660359,men,best_uniform_window,40
+E2,League One,2024/25,3,545,0.010760118084034986,0.0006790350689745398,men,best_uniform_window,40
+E2,League One,2025/26,4,546,0.012155057084657256,0.003160733901147431,men,best_uniform_window,40
+ECU,Serie A,2022,1,237,0.0,0.0,men,best_uniform_window,40
+ECU,Serie A,2023,2,233,0.0033700607238959634,0.0022078039084027683,men,best_uniform_window,40
+F1,Ligue 1,2022/23,1,377,0.0,0.0,men,best_uniform_window,40
+F1,Ligue 1,2023/24,2,296,0.0,0.0,men,best_uniform_window,40
+F1,Ligue 1,2024/25,3,305,0.019355049832837264,0.002505587519632204,men,best_uniform_window,40
+F1,Ligue 1,2025/26,4,303,-0.016414528439959872,-0.003041343889575431,men,best_uniform_window,40
+I1,Serie A,2022/23,1,377,0.0,0.0,men,best_uniform_window,40
+I1,Serie A,2024/25,3,377,-0.008504839463883905,-0.0025399443933803475,men,best_uniform_window,40
+I1,Serie A,2025/26,4,378,0.0046664867379046125,0.0010537727758827815,men,best_uniform_window,40
+I2,Serie B,2022/23,1,373,0.0,0.0,men,best_uniform_window,40
+I2,Serie B,2023/24,2,374,0.0037278784151825494,-0.0004376790429713332,men,best_uniform_window,40
+I2,Serie B,2024/25,3,374,0.0,0.0,men,best_uniform_window,40
+I2,Serie B,2025/26,4,374,0.004691068247353218,-0.0014134894928083002,men,best_uniform_window,40
+J2,J2 League,2022,1,456,0.0,0.0,men,best_uniform_window,40
+J2,J2 League,2023,2,455,0.03288555336864137,0.007729971795014705,men,best_uniform_window,40
+J2,J2 League,2024,3,377,0.028430737267831845,0.005967039710511895,men,best_uniform_window,40
+J2,J2 League,2025,4,374,0.024682348225474795,0.0035662944257640753,men,best_uniform_window,40
+JPN,J1 League,2022,1,304,0.0,0.0,men,best_uniform_window,40
+JPN,J1 League,2023,2,305,0.00023055512195984117,-0.0008982862106719046,men,best_uniform_window,40
+JPN,J1 League,2024,3,378,0.002296214600133069,0.001298557756760124,men,best_uniform_window,40
+JPN,J1 League,2025,4,378,-0.003315023649741344,-0.00148846982837404,men,best_uniform_window,40
+K1,K League 1,2022,1,227,0.0,0.0,men,best_uniform_window,40
+K1,K League 1,2023,2,220,0.018013930787983135,0.004284863032194172,men,best_uniform_window,40
+K1,K League 1,2025,4,227,0.0,0.0,men,best_uniform_window,40
+MAR,Botola Pro,2021/22,1,236,0.0,0.0,men,best_uniform_window,40
+MAR,Botola Pro,2022/23,2,239,0.0,0.0,men,best_uniform_window,40
+MAR,Botola Pro,2024/25,4,238,0.02469080642858132,0.0064137758966629245,men,best_uniform_window,40
+N1,Eredivisie,2022/23,1,304,0.0,0.0,men,best_uniform_window,40
+N1,Eredivisie,2023/24,2,303,0.011732949967406998,0.0019939824671271274,men,best_uniform_window,40
+N1,Eredivisie,2025/26,4,304,0.0,0.0,men,best_uniform_window,40
+P1,Primeira Liga,2022/23,1,298,0.0,0.0,men,best_uniform_window,40
+P1,Primeira Liga,2023/24,2,293,-0.00886928932887723,-0.0025296365545432855,men,best_uniform_window,40
+P1,Primeira Liga,2024/25,3,305,0.01695987730894219,0.004538940070128958,men,best_uniform_window,40
+P1,Primeira Liga,2025/26,4,304,0.007431059087658195,0.0033793083568938093,men,best_uniform_window,40
+SAU,Saudi Pro League,2022/23,1,238,0.0,0.0,men,best_uniform_window,40
+SAU,Saudi Pro League,2023/24,2,304,-0.0019361239139488978,0.0013793627485145425,men,best_uniform_window,40
+SAU,Saudi Pro League,2024/25,3,299,0.0011701070411296278,0.0018001981285869408,men,best_uniform_window,40
+SAU,Saudi Pro League,2025/26,4,304,0.030333575093060946,0.009071956575201948,men,best_uniform_window,40
+SP1,La Liga,2022/23,1,375,0.0,0.0,men,best_uniform_window,40
+SP1,La Liga,2023/24,2,354,0.0,0.0,men,best_uniform_window,40
+SP1,La Liga,2024/25,3,379,0.001586514525993708,0.0007834431152370891,men,best_uniform_window,40
+SP1,La Liga,2025/26,4,374,-0.0008052026420937,-0.0010178941226518365,men,best_uniform_window,40
+SP2,Segunda División,2022/23,1,447,0.0,0.0,men,best_uniform_window,40
+SP2,Segunda División,2023/24,2,459,0.0,0.0,men,best_uniform_window,40
+SP2,Segunda División,2024/25,3,454,-0.002413639248573153,-0.0025577473387050583,men,best_uniform_window,40
+SP2,Segunda División,2025/26,4,458,0.0,0.0,men,best_uniform_window,40
+THA,Thai League 1,2022/23,1,238,0.0,0.0,men,best_uniform_window,40
+THA,Thai League 1,2023/24,2,237,0.004757068838926907,0.0010246598467116281,men,best_uniform_window,40
+THA,Thai League 1,2024/25,3,239,-0.005958272612504533,-0.0009040127016233626,men,best_uniform_window,40
+THA,Thai League 1,2025/26,4,236,-0.0008211604629417089,6.255662983596114e-05,men,best_uniform_window,40
+USA,MLS,2022,1,475,0.0,0.0,men,best_uniform_window,40
+USA,MLS,2023,2,492,-0.004216364227032193,-0.0023659290575366353,men,best_uniform_window,40
+USA,MLS,2024,3,493,0.0,0.0,men,best_uniform_window,40
+USA,MLS,2025,4,509,0.0,0.0,men,best_uniform_window,40
+ALG,Ligue Professionnelle 1,2022/23,1,238,0.0,0.0,men,best_linear_horizon,100
+ALG,Ligue Professionnelle 1,2023/24,2,237,0.0,0.0,men,best_linear_horizon,100
+ALG,Ligue Professionnelle 1,2024/25,3,234,0.012795075950606642,0.0019239113499325482,men,best_linear_horizon,100
+ALG,Ligue Professionnelle 1,2025/26,4,238,-0.004441194671766619,-0.0014478430769451066,men,best_linear_horizon,100
+AUS,A-League Men,2022/23,1,149,0.0,0.0,men,best_linear_horizon,100
+AUS,A-League Men,2024/25,3,161,0.001161733170389382,-0.005173599479846102,men,best_linear_horizon,100
+AUS,A-League Men,2025/26,4,156,0.0,0.0,men,best_linear_horizon,100
+BRA,Série A,2023,1,376,0.0,0.0,men,best_linear_horizon,100
+BRA,Série A,2024,2,377,0.017161498082921306,0.004007249437095392,men,best_linear_horizon,100
+BRA,Série A,2025,3,376,0.024754353867383224,0.007633925452326466,men,best_linear_horizon,100
+BRA,Série A,2026,4,376,0.01594259880224766,0.0025406698703791665,men,best_linear_horizon,100
+BRB,Série B,2022,1,373,0.0,0.0,men,best_linear_horizon,100
+BRB,Série B,2023,2,375,0.0,0.0,men,best_linear_horizon,100
+BRB,Série B,2024,3,375,0.009233177222901515,0.0023510845501590934,men,best_linear_horizon,100
+BRB,Série B,2025,4,375,0.003689045873181997,0.0008942350352806041,men,best_linear_horizon,100
+CHL,Primera División,2022,1,239,0.0,0.0,men,best_linear_horizon,100
+CHL,Primera División,2023,2,237,-0.006092571782002585,-0.001779648187364912,men,best_linear_horizon,100
+CHL,Primera División,2024,3,239,0.0,0.0,men,best_linear_horizon,100
+CHL,Primera División,2025,4,239,0.0,0.0,men,best_linear_horizon,100
+CHN,Super League,2023,1,217,0.0,0.0,men,best_linear_horizon,100
+CHN,Super League,2024,2,228,0.0015193788164110382,-0.0013917151761605737,men,best_linear_horizon,100
+CHN,Super League,2025,3,196,0.023189062525299727,0.005676443235019161,men,best_linear_horizon,100
+CHN,Super League,2026,4,232,0.048308983374672716,0.01371230565650284,men,best_linear_horizon,100
+D1,Bundesliga,2022/23,1,306,0.0,0.0,men,best_linear_horizon,100
+D1,Bundesliga,2023/24,2,302,-0.00876687290771913,-0.0029662505057561164,men,best_linear_horizon,100
+D1,Bundesliga,2024/25,3,303,-0.02126437580842314,-0.004518556494263661,men,best_linear_horizon,100
+D1,Bundesliga,2025/26,4,278,0.015340523542277492,0.0037199505919621252,men,best_linear_horizon,100
+D2,2. Bundesliga,2022/23,1,303,0.0,0.0,men,best_linear_horizon,100
+D2,2. Bundesliga,2023/24,2,303,0.0,0.0,men,best_linear_horizon,100
+D2,2. Bundesliga,2024/25,3,303,0.0,0.0,men,best_linear_horizon,100
+D2,2. Bundesliga,2025/26,4,305,0.0,0.0,men,best_linear_horizon,100
+E0,Premier League,2022/23,1,378,0.0,0.0,men,best_linear_horizon,100
+E0,Premier League,2023/24,2,376,-0.009467088809047265,-0.0019669669788685484,men,best_linear_horizon,100
+E0,Premier League,2024/25,3,379,-0.015463816321761912,-0.004571283298824216,men,best_linear_horizon,100
+E0,Premier League,2025/26,4,378,0.0,0.0,men,best_linear_horizon,100
+E2,League One,2022/23,1,546,0.0,0.0,men,best_linear_horizon,100
+E2,League One,2023/24,2,546,0.013503607896640193,0.0032986141370584736,men,best_linear_horizon,100
+E2,League One,2024/25,3,545,0.002676059932183943,-0.001133532463805381,men,best_linear_horizon,100
+E2,League One,2025/26,4,546,0.011615043488023896,0.002078759657125684,men,best_linear_horizon,100
+ECU,Serie A,2022,1,237,0.0,0.0,men,best_linear_horizon,100
+ECU,Serie A,2023,2,237,0.014431792547527286,0.003654806850865136,men,best_linear_horizon,100
+ECU,Serie A,2024,3,238,0.008542938322712836,0.0012734818641082896,men,best_linear_horizon,100
+ECU,Serie A,2025,4,309,0.009167914610349609,0.0002989730925069889,men,best_linear_horizon,100
+F1,Ligue 1,2022/23,1,377,0.0,0.0,men,best_linear_horizon,100
+F1,Ligue 1,2023/24,2,304,-0.015285521369552448,-0.005061259347477146,men,best_linear_horizon,100
+F1,Ligue 1,2024/25,3,305,0.015494543049528258,0.001064282668688663,men,best_linear_horizon,100
+F1,Ligue 1,2025/26,4,305,0.010762404037288687,0.0033356651846278176,men,best_linear_horizon,100
+I1,Serie A,2022/23,1,377,0.0,0.0,men,best_linear_horizon,100
+I1,Serie A,2023/24,2,379,0.004004892831086337,0.0019206378508012012,men,best_linear_horizon,100
+I1,Serie A,2024/25,3,373,-0.012172406835599827,-0.0031063434032812722,men,best_linear_horizon,100
+I1,Serie A,2025/26,4,379,0.0,0.0,men,best_linear_horizon,100
+I2,Serie B,2022/23,1,373,0.0,0.0,men,best_linear_horizon,100
+I2,Serie B,2023/24,2,374,0.0036484654317446483,-0.00010247038405749326,men,best_linear_horizon,100
+I2,Serie B,2024/25,3,374,0.00377031761674991,0.0006309629687854434,men,best_linear_horizon,100
+I2,Serie B,2025/26,4,374,-0.0016194800079438675,-0.0014990949193933417,men,best_linear_horizon,100
+J2,J2 League,2022,1,456,0.0,0.0,men,best_linear_horizon,100
+J2,J2 League,2023,2,458,0.0,0.0,men,best_linear_horizon,100
+J2,J2 League,2024,3,377,0.016656430319860836,0.002939160698390906,men,best_linear_horizon,100
+J2,J2 League,2025,4,374,0.010633590486131859,0.0008130609058238533,men,best_linear_horizon,100
+JPN,J1 League,2022,1,304,0.0,0.0,men,best_linear_horizon,100
+JPN,J1 League,2023,2,305,0.00405388332193752,0.0012587570293224265,men,best_linear_horizon,100
+JPN,J1 League,2024,3,378,-0.0016888452066136817,-0.00018132641466083168,men,best_linear_horizon,100
+JPN,J1 League,2025,4,378,0.0,0.0,men,best_linear_horizon,100
+K1,K League 1,2022,1,228,0.0,0.0,men,best_linear_horizon,100
+K1,K League 1,2023,2,227,0.0,0.0,men,best_linear_horizon,100
+K1,K League 1,2024,3,228,-0.007453194580322808,-0.0021185125962497613,men,best_linear_horizon,100
+K1,K League 1,2025,4,227,0.0,0.0,men,best_linear_horizon,100
+K2,K League 2,2022,1,173,0.0,0.0,men,best_linear_horizon,100
+K2,K League 2,2024,3,233,-0.013869732976170472,-0.004410791990253295,men,best_linear_horizon,100
+K2,K League 2,2025,4,247,0.0,0.0,men,best_linear_horizon,100
+MAR,Botola Pro,2021/22,1,236,0.0,0.0,men,best_linear_horizon,100
+MAR,Botola Pro,2022/23,2,239,0.0,0.0,men,best_linear_horizon,100
+MAR,Botola Pro,2023/24,3,239,0.007397563973022731,0.0016571322170463388,men,best_linear_horizon,100
+MAR,Botola Pro,2024/25,4,238,-0.0018995961516621634,-4.006343858049063e-05,men,best_linear_horizon,100
+MEX,Liga MX,2022/23,1,306,0.0,0.0,men,best_linear_horizon,100
+MEX,Liga MX,2023/24,2,302,0.0,0.0,men,best_linear_horizon,100
+MEX,Liga MX,2024/25,3,306,0.02101567269370674,0.006549955320177573,men,best_linear_horizon,100
+MEX,Liga MX,2025/26,4,306,0.0008311897164385792,0.0007039776525644352,men,best_linear_horizon,100
+N1,Eredivisie,2022/23,1,304,0.0,0.0,men,best_linear_horizon,100
+N1,Eredivisie,2023/24,2,305,0.011712943850341348,0.00239457046347088,men,best_linear_horizon,100
+N1,Eredivisie,2024/25,3,299,-0.026034045978090625,-0.006577042438990605,men,best_linear_horizon,100
+N1,Eredivisie,2025/26,4,305,0.0,0.0,men,best_linear_horizon,100
+P1,Primeira Liga,2022/23,1,300,0.0,0.0,men,best_linear_horizon,100
+P1,Primeira Liga,2023/24,2,303,-0.008728224751443732,-0.00370926718350246,men,best_linear_horizon,100
+P1,Primeira Liga,2024/25,3,305,0.0,0.0,men,best_linear_horizon,100
+P1,Primeira Liga,2025/26,4,305,0.0,0.0,men,best_linear_horizon,100
+SAU,Saudi Pro League,2022/23,1,237,0.0,0.0,men,best_linear_horizon,100
+SAU,Saudi Pro League,2023/24,2,303,0.007083484305791294,0.002199734307927285,men,best_linear_horizon,100
+SAU,Saudi Pro League,2024/25,3,302,0.005204828736534283,0.0018195604078281606,men,best_linear_horizon,100
+SAU,Saudi Pro League,2025/26,4,303,0.01628732943508158,0.005361300469269367,men,best_linear_horizon,100
+SP1,La Liga,2022/23,1,378,0.0,0.0,men,best_linear_horizon,100
+SP1,La Liga,2023/24,2,379,0.0,0.0,men,best_linear_horizon,100
+SP1,La Liga,2024/25,3,379,0.0,0.0,men,best_linear_horizon,100
+SP1,La Liga,2025/26,4,379,0.0,0.0,men,best_linear_horizon,100
+SP2,Segunda División,2022/23,1,457,0.0,0.0,men,best_linear_horizon,100
+SP2,Segunda División,2023/24,2,459,0.0,0.0,men,best_linear_horizon,100
+SP2,Segunda División,2024/25,3,457,0.0017068364356864418,-0.0013156487927327989,men,best_linear_horizon,100
+SP2,Segunda División,2025/26,4,458,0.0024467084161233455,0.0006092816898212417,men,best_linear_horizon,100
+THA,Thai League 1,2022/23,1,238,0.0,0.0,men,best_linear_horizon,100
+THA,Thai League 1,2023/24,2,238,0.0,0.0,men,best_linear_horizon,100
+THA,Thai League 1,2024/25,3,240,0.0,0.0,men,best_linear_horizon,100
+THA,Thai League 1,2025/26,4,238,0.0,0.0,men,best_linear_horizon,100
+UAE,Pro League,2022/23,1,179,0.0,0.0,men,best_linear_horizon,100
+UAE,Pro League,2023/24,2,179,0.001646111653859023,-0.0001425122938371536,men,best_linear_horizon,100
+UAE,Pro League,2024/25,3,180,0.031905904187479905,0.0077465631676283744,men,best_linear_horizon,100
+UAE,Pro League,2025/26,4,177,0.00877641795480817,0.004322388265502397,men,best_linear_horizon,100
+USA,MLS,2022,1,475,0.0,0.0,men,best_linear_horizon,100
+USA,MLS,2023,2,492,-0.00328796503185506,-0.0013320409657555138,men,best_linear_horizon,100
+USA,MLS,2024,3,493,0.0,0.0,men,best_linear_horizon,100
+USA,MLS,2025,4,509,0.0,0.0,men,best_linear_horizon,100
+ESP,Spain — Liga F,2022/23,1,233,0.0,0.0,women,best_overall_expanding_weight,40
+ESP,Spain — Liga F,2024/25,3,240,-0.00018301198379950533,-0.0026272014732738763,women,best_overall_expanding_weight,40
+ESP,Spain — Liga F,2025/26,4,236,0.0038883938424444206,-0.0003991433327760055,women,best_overall_expanding_weight,40
+SWE,Sweden — Damallsvenskan,2022,1,172,0.0,0.0,women,best_overall_expanding_weight,40
+AUSW,Australia — A-League Women,2021,1,53,0.0,0.0,women,best_season_geometric,40
+AUSW,Australia — A-League Women,2022,2,52,-0.06814292717730569,-0.01856604678795282,women,best_season_geometric,40
+BRAW,Brazil — Brasileirão Feminino A1,2021,1,117,0.0,0.0,women,best_season_geometric,40
+BRAW,Brazil — Brasileirão Feminino A1,2022,2,116,0.00621388323218141,0.001614089444707309,women,best_season_geometric,40
+ESP,Spain — Liga F,2022/23,1,238,0.0,0.0,women,best_season_geometric,40
+ESP,Spain — Liga F,2023/24,2,229,-0.013412972545697835,-0.004077842516761133,women,best_season_geometric,40
+ESP,Spain — Liga F,2024/25,3,240,0.0,0.0,women,best_season_geometric,40
+ESP,Spain — Liga F,2025/26,4,240,0.0,0.0,women,best_season_geometric,40
+NWSL,USA — NWSL,2023,1,132,0.0,0.0,women,best_season_geometric,40
+NWSL,USA — NWSL,2024,2,58,-0.12986171895323625,-0.01925369251588357,women,best_season_geometric,40
+SWE,Sweden — Damallsvenskan,2022,1,176,0.0,0.0,women,best_season_geometric,40
+SWE,Sweden — Damallsvenskan,2024,3,181,0.0,0.0,women,best_season_geometric,40
+SWE,Sweden — Damallsvenskan,2025,4,180,0.0,0.0,women,best_season_geometric,40
+WSL,England — WSL,2023/24,1,119,0.0,0.0,women,best_season_geometric,40
+ESP,Spain — Liga F,2022/23,1,238,0.0,0.0,women,best_linear_horizon,100
+ESP,Spain — Liga F,2024/25,3,238,0.0,0.0,women,best_linear_horizon,100
+ESP,Spain — Liga F,2025/26,4,234,-0.0054823217523664956,0.000264692953439469,women,best_linear_horizon,100
+SWE,Sweden — Damallsvenskan,2022,1,160,0.0,0.0,women,best_linear_horizon,100
+SWE,Sweden — Damallsvenskan,2024,3,176,0.011822255224383064,0.0072569892135269575,women,best_linear_horizon,100
+SWE,Sweden — Damallsvenskan,2025,4,172,0.10787170134575502,0.029714954695390126,women,best_linear_horizon,100
+ALG,Ligue Professionnelle 1,2022/23,1,238,0.0,0.0,men,best_linear_horizon,40
+ALG,Ligue Professionnelle 1,2023/24,2,237,0.0,0.0,men,best_linear_horizon,40
+ALG,Ligue Professionnelle 1,2024/25,3,234,0.012795075950606642,0.0019239113499325482,men,best_linear_horizon,40
+ALG,Ligue Professionnelle 1,2025/26,4,238,-0.004441194671766619,-0.0014478430769451066,men,best_linear_horizon,40
+AUS,A-League Men,2022/23,1,149,0.0,0.0,men,best_linear_horizon,40
+AUS,A-League Men,2024/25,3,161,0.001161733170389382,-0.005173599479846102,men,best_linear_horizon,40
+AUS,A-League Men,2025/26,4,156,0.0,0.0,men,best_linear_horizon,40
+BRA,Série A,2023,1,376,0.0,0.0,men,best_linear_horizon,40
+BRA,Série A,2024,2,377,0.017161498082921306,0.004007249437095392,men,best_linear_horizon,40
+BRA,Série A,2025,3,376,0.024754353867383224,0.007633925452326466,men,best_linear_horizon,40
+BRA,Série A,2026,4,376,0.01594259880224766,0.0025406698703791665,men,best_linear_horizon,40
+BRB,Série B,2022,1,373,0.0,0.0,men,best_linear_horizon,40
+BRB,Série B,2023,2,375,0.0,0.0,men,best_linear_horizon,40
+BRB,Série B,2024,3,375,0.009233177222901515,0.0023510845501590934,men,best_linear_horizon,40
+BRB,Série B,2025,4,375,0.003689045873181997,0.0008942350352806041,men,best_linear_horizon,40
+CHL,Primera División,2022,1,239,0.0,0.0,men,best_linear_horizon,40
+CHL,Primera División,2023,2,237,-0.006092571782002585,-0.001779648187364912,men,best_linear_horizon,40
+CHL,Primera División,2024,3,239,0.0,0.0,men,best_linear_horizon,40
+CHL,Primera División,2025,4,239,0.0,0.0,men,best_linear_horizon,40
+CHN,Super League,2023,1,217,0.0,0.0,men,best_linear_horizon,40
+CHN,Super League,2024,2,228,0.0015193788164110382,-0.0013917151761605737,men,best_linear_horizon,40
+CHN,Super League,2025,3,196,0.023189062525299727,0.005676443235019161,men,best_linear_horizon,40
+CHN,Super League,2026,4,232,0.048308983374672716,0.01371230565650284,men,best_linear_horizon,40
+D1,Bundesliga,2022/23,1,306,0.0,0.0,men,best_linear_horizon,40
+D1,Bundesliga,2023/24,2,302,-0.00876687290771913,-0.0029662505057561164,men,best_linear_horizon,40
+D1,Bundesliga,2024/25,3,303,-0.02126437580842314,-0.004518556494263661,men,best_linear_horizon,40
+D1,Bundesliga,2025/26,4,278,0.015340523542277492,0.0037199505919621252,men,best_linear_horizon,40
+D2,2. Bundesliga,2022/23,1,303,0.0,0.0,men,best_linear_horizon,40
+D2,2. Bundesliga,2023/24,2,303,0.0,0.0,men,best_linear_horizon,40
+D2,2. Bundesliga,2024/25,3,303,0.0,0.0,men,best_linear_horizon,40
+D2,2. Bundesliga,2025/26,4,305,0.0,0.0,men,best_linear_horizon,40
+E0,Premier League,2022/23,1,378,0.0,0.0,men,best_linear_horizon,40
+E0,Premier League,2023/24,2,376,-0.009467088809047265,-0.0019669669788685484,men,best_linear_horizon,40
+E0,Premier League,2024/25,3,379,-0.015463816321761912,-0.004571283298824216,men,best_linear_horizon,40
+E0,Premier League,2025/26,4,378,0.0,0.0,men,best_linear_horizon,40
+E2,League One,2022/23,1,546,0.0,0.0,men,best_linear_horizon,40
+E2,League One,2023/24,2,546,0.013503607896640193,0.0032986141370584736,men,best_linear_horizon,40
+E2,League One,2024/25,3,545,0.002676059932183943,-0.001133532463805381,men,best_linear_horizon,40
+E2,League One,2025/26,4,546,0.011615043488023896,0.002078759657125684,men,best_linear_horizon,40
+ECU,Serie A,2022,1,237,0.0,0.0,men,best_linear_horizon,40
+ECU,Serie A,2023,2,237,0.014431792547527286,0.003654806850865136,men,best_linear_horizon,40
+ECU,Serie A,2024,3,238,0.008542938322712836,0.0012734818641082896,men,best_linear_horizon,40
+ECU,Serie A,2025,4,309,0.009167914610349609,0.0002989730925069889,men,best_linear_horizon,40
+F1,Ligue 1,2022/23,1,377,0.0,0.0,men,best_linear_horizon,40
+F1,Ligue 1,2023/24,2,304,-0.015285521369552448,-0.005061259347477146,men,best_linear_horizon,40
+F1,Ligue 1,2024/25,3,305,0.015494543049528258,0.001064282668688663,men,best_linear_horizon,40
+F1,Ligue 1,2025/26,4,305,0.010762404037288687,0.0033356651846278176,men,best_linear_horizon,40
+I1,Serie A,2022/23,1,377,0.0,0.0,men,best_linear_horizon,40
+I1,Serie A,2023/24,2,379,0.004004892831086337,0.0019206378508012012,men,best_linear_horizon,40
+I1,Serie A,2024/25,3,373,-0.012172406835599827,-0.0031063434032812722,men,best_linear_horizon,40
+I1,Serie A,2025/26,4,379,0.0,0.0,men,best_linear_horizon,40
+I2,Serie B,2022/23,1,373,0.0,0.0,men,best_linear_horizon,40
+I2,Serie B,2023/24,2,374,0.0036484654317446483,-0.00010247038405749326,men,best_linear_horizon,40
+I2,Serie B,2024/25,3,374,0.00377031761674991,0.0006309629687854434,men,best_linear_horizon,40
+I2,Serie B,2025/26,4,374,-0.0016194800079438675,-0.0014990949193933417,men,best_linear_horizon,40
+J2,J2 League,2022,1,456,0.0,0.0,men,best_linear_horizon,40
+J2,J2 League,2023,2,458,0.0,0.0,men,best_linear_horizon,40
+J2,J2 League,2024,3,377,0.016656430319860836,0.002939160698390906,men,best_linear_horizon,40
+J2,J2 League,2025,4,374,0.010633590486131859,0.0008130609058238533,men,best_linear_horizon,40
+JPN,J1 League,2022,1,304,0.0,0.0,men,best_linear_horizon,40
+JPN,J1 League,2023,2,305,0.00405388332193752,0.0012587570293224265,men,best_linear_horizon,40
+JPN,J1 League,2024,3,378,-0.0016888452066136817,-0.00018132641466083168,men,best_linear_horizon,40
+JPN,J1 League,2025,4,378,0.0,0.0,men,best_linear_horizon,40
+K1,K League 1,2022,1,228,0.0,0.0,men,best_linear_horizon,40
+K1,K League 1,2023,2,227,0.0,0.0,men,best_linear_horizon,40
+K1,K League 1,2024,3,228,-0.007453194580322808,-0.0021185125962497613,men,best_linear_horizon,40
+K1,K League 1,2025,4,227,0.0,0.0,men,best_linear_horizon,40
+K2,K League 2,2022,1,173,0.0,0.0,men,best_linear_horizon,40
+K2,K League 2,2024,3,233,-0.013869732976170472,-0.004410791990253295,men,best_linear_horizon,40
+K2,K League 2,2025,4,247,0.0,0.0,men,best_linear_horizon,40
+MAR,Botola Pro,2021/22,1,236,0.0,0.0,men,best_linear_horizon,40
+MAR,Botola Pro,2022/23,2,239,0.0,0.0,men,best_linear_horizon,40
+MAR,Botola Pro,2023/24,3,239,0.007397563973022731,0.0016571322170463388,men,best_linear_horizon,40
+MAR,Botola Pro,2024/25,4,238,-0.0018995961516621634,-4.006343858049063e-05,men,best_linear_horizon,40
+MEX,Liga MX,2022/23,1,306,0.0,0.0,men,best_linear_horizon,40
+MEX,Liga MX,2023/24,2,302,0.0,0.0,men,best_linear_horizon,40
+MEX,Liga MX,2024/25,3,306,0.02101567269370674,0.006549955320177573,men,best_linear_horizon,40
+MEX,Liga MX,2025/26,4,306,0.0008311897164385792,0.0007039776525644352,men,best_linear_horizon,40
+N1,Eredivisie,2022/23,1,304,0.0,0.0,men,best_linear_horizon,40
+N1,Eredivisie,2023/24,2,305,0.011712943850341348,0.00239457046347088,men,best_linear_horizon,40
+N1,Eredivisie,2024/25,3,299,-0.026034045978090625,-0.006577042438990605,men,best_linear_horizon,40
+N1,Eredivisie,2025/26,4,305,0.0,0.0,men,best_linear_horizon,40
+P1,Primeira Liga,2022/23,1,300,0.0,0.0,men,best_linear_horizon,40
+P1,Primeira Liga,2023/24,2,303,-0.008728224751443732,-0.00370926718350246,men,best_linear_horizon,40
+P1,Primeira Liga,2024/25,3,305,0.0,0.0,men,best_linear_horizon,40
+P1,Primeira Liga,2025/26,4,305,0.0,0.0,men,best_linear_horizon,40
+SAU,Saudi Pro League,2022/23,1,237,0.0,0.0,men,best_linear_horizon,40
+SAU,Saudi Pro League,2023/24,2,303,0.007083484305791294,0.002199734307927285,men,best_linear_horizon,40
+SAU,Saudi Pro League,2024/25,3,302,0.005204828736534283,0.0018195604078281606,men,best_linear_horizon,40
+SAU,Saudi Pro League,2025/26,4,303,0.01628732943508158,0.005361300469269367,men,best_linear_horizon,40
+SP1,La Liga,2022/23,1,378,0.0,0.0,men,best_linear_horizon,40
+SP1,La Liga,2023/24,2,379,0.0,0.0,men,best_linear_horizon,40
+SP1,La Liga,2024/25,3,379,0.0,0.0,men,best_linear_horizon,40
+SP1,La Liga,2025/26,4,379,0.0,0.0,men,best_linear_horizon,40
+SP2,Segunda División,2022/23,1,457,0.0,0.0,men,best_linear_horizon,40
+SP2,Segunda División,2023/24,2,459,0.0,0.0,men,best_linear_horizon,40
+SP2,Segunda División,2024/25,3,457,0.0017068364356864418,-0.0013156487927327989,men,best_linear_horizon,40
+SP2,Segunda División,2025/26,4,458,0.0024467084161233455,0.0006092816898212417,men,best_linear_horizon,40
+THA,Thai League 1,2022/23,1,238,0.0,0.0,men,best_linear_horizon,40
+THA,Thai League 1,2023/24,2,238,0.0,0.0,men,best_linear_horizon,40
+THA,Thai League 1,2024/25,3,240,0.0,0.0,men,best_linear_horizon,40
+THA,Thai League 1,2025/26,4,238,0.0,0.0,men,best_linear_horizon,40
+UAE,Pro League,2022/23,1,179,0.0,0.0,men,best_linear_horizon,40
+UAE,Pro League,2023/24,2,179,0.001646111653859023,-0.0001425122938371536,men,best_linear_horizon,40
+UAE,Pro League,2024/25,3,180,0.031905904187479905,0.0077465631676283744,men,best_linear_horizon,40
+UAE,Pro League,2025/26,4,177,0.00877641795480817,0.004322388265502397,men,best_linear_horizon,40
+USA,MLS,2022,1,475,0.0,0.0,men,best_linear_horizon,40
+USA,MLS,2023,2,492,-0.00328796503185506,-0.0013320409657555138,men,best_linear_horizon,40
+USA,MLS,2024,3,493,0.0,0.0,men,best_linear_horizon,40
+USA,MLS,2025,4,509,0.0,0.0,men,best_linear_horizon,40
+ALG,Ligue Professionnelle 1,2022/23,1,238,0.0,0.0,men,best_overall_expanding_weight,100
+ALG,Ligue Professionnelle 1,2023/24,2,237,0.01709566870969751,0.003219187569928339,men,best_overall_expanding_weight,100
+ALG,Ligue Professionnelle 1,2024/25,3,238,0.008715913222612373,0.0011134015594374662,men,best_overall_expanding_weight,100
+ALG,Ligue Professionnelle 1,2025/26,4,239,-0.0057149131229018366,-0.0012574729847863472,men,best_overall_expanding_weight,100
+AUS,A-League Men,2022/23,1,147,0.0,0.0,men,best_overall_expanding_weight,100
+AUS,A-League Men,2024/25,3,167,-0.0052327101676699714,-0.003474203876774814,men,best_overall_expanding_weight,100
+BRA,Série A,2023,1,378,0.0,0.0,men,best_overall_expanding_weight,100
+BRA,Série A,2024,2,378,0.006545803587658569,0.0015349711538278504,men,best_overall_expanding_weight,100
+BRA,Série A,2025,3,379,0.013179412173019602,0.004170466770152769,men,best_overall_expanding_weight,100
+BRA,Série A,2026,4,379,0.0036851975485780427,5.1952840632302964e-05,men,best_overall_expanding_weight,100
+BRB,Série B,2022,1,373,0.0,0.0,men,best_overall_expanding_weight,100
+BRB,Série B,2023,2,375,-0.0032466393531273,-0.0002025776179663444,men,best_overall_expanding_weight,100
+BRB,Série B,2024,3,375,0.009233177222901515,0.0023510845501590934,men,best_overall_expanding_weight,100
+BRB,Série B,2025,4,375,0.008218243376574763,0.002336142177878204,men,best_overall_expanding_weight,100
+CHL,Primera División,2022,1,239,0.0,0.0,men,best_overall_expanding_weight,100
+CHL,Primera División,2023,2,237,-0.004470297032336219,-0.001141160581541352,men,best_overall_expanding_weight,100
+CHL,Primera División,2024,3,239,0.0030261980626727306,0.0014412523909563193,men,best_overall_expanding_weight,100
+CHL,Primera División,2025,4,239,0.023242330362457226,0.007661072295843137,men,best_overall_expanding_weight,100
+CHN,Super League,2023,1,238,0.0,0.0,men,best_overall_expanding_weight,100
+CHN,Super League,2024,2,238,-0.0023529598893481537,-0.0006431170241492902,men,best_overall_expanding_weight,100
+CHN,Super League,2025,3,238,0.0,0.0,men,best_overall_expanding_weight,100
+D1,Bundesliga,2022/23,1,306,0.0,0.0,men,best_overall_expanding_weight,100
+D1,Bundesliga,2023/24,2,299,-0.01152572281015738,-0.00388045818772564,men,best_overall_expanding_weight,100
+D1,Bundesliga,2024/25,3,288,-0.03025745475109671,-0.006857797362568966,men,best_overall_expanding_weight,100
+D2,2. Bundesliga,2022/23,1,303,0.0,0.0,men,best_overall_expanding_weight,100
+D2,2. Bundesliga,2023/24,2,303,0.0023712568422574265,0.0014026398081756035,men,best_overall_expanding_weight,100
+D2,2. Bundesliga,2024/25,3,303,0.0018305715758114268,0.0007749217452716437,men,best_overall_expanding_weight,100
+D2,2. Bundesliga,2025/26,4,306,0.0030021421604580394,0.000712334037718447,men,best_overall_expanding_weight,100
+E0,Premier League,2022/23,1,378,0.0,0.0,men,best_overall_expanding_weight,100
+E0,Premier League,2023/24,2,378,-0.0015530261456220425,-8.341467264511186e-05,men,best_overall_expanding_weight,100
+E0,Premier League,2024/25,3,379,-0.025779673545766872,-0.008043722068780302,men,best_overall_expanding_weight,100
+E0,Premier League,2025/26,4,378,0.0,0.0,men,best_overall_expanding_weight,100
+E2,League One,2022/23,1,547,0.0,0.0,men,best_overall_expanding_weight,100
+E2,League One,2023/24,2,548,0.0,0.0,men,best_overall_expanding_weight,100
+E2,League One,2024/25,3,546,-0.0028759646412856526,-0.0019735023621030266,men,best_overall_expanding_weight,100
+E2,League One,2025/26,4,549,0.0007368805842132518,-1.0278777440102555e-05,men,best_overall_expanding_weight,100
+ECU,Serie A,2022,1,237,0.0,0.0,men,best_overall_expanding_weight,100
+ECU,Serie A,2023,2,237,0.014431792547527286,0.003654806850865136,men,best_overall_expanding_weight,100
+ECU,Serie A,2024,3,238,0.008542938322712836,0.0012734818641082896,men,best_overall_expanding_weight,100
+ECU,Serie A,2025,4,309,0.010364464695044547,0.00015579701395358275,men,best_overall_expanding_weight,100
+F1,Ligue 1,2022/23,1,377,0.0,0.0,men,best_overall_expanding_weight,100
+F1,Ligue 1,2023/24,2,305,-0.019601946386213823,-0.006697809760751414,men,best_overall_expanding_weight,100
+F1,Ligue 1,2024/25,3,306,-0.004430608508042739,-0.001626000509686511,men,best_overall_expanding_weight,100
+F1,Ligue 1,2025/26,4,305,0.0,0.0,men,best_overall_expanding_weight,100
+I1,Serie A,2022/23,1,377,0.0,0.0,men,best_overall_expanding_weight,100
+I1,Serie A,2023/24,2,379,0.004593577879342024,0.002103082661963441,men,best_overall_expanding_weight,100
+I1,Serie A,2024/25,3,379,-0.007869277741398586,-0.0022267939160434485,men,best_overall_expanding_weight,100
+I1,Serie A,2025/26,4,379,0.004555291858289615,0.0011655219195074017,men,best_overall_expanding_weight,100
+I2,Serie B,2022/23,1,373,0.0,0.0,men,best_overall_expanding_weight,100
+I2,Serie B,2023/24,2,374,0.006701317284540622,0.0008624813684057997,men,best_overall_expanding_weight,100
+I2,Serie B,2024/25,3,374,0.005608130603619445,0.0012982368379988452,men,best_overall_expanding_weight,100
+I2,Serie B,2025/26,4,374,0.004897027569672061,-0.00024083283969043365,men,best_overall_expanding_weight,100
+J2,J2 League,2022,1,456,0.0,0.0,men,best_overall_expanding_weight,100
+J2,J2 League,2023,2,458,0.019040023578505084,0.005420469109186788,men,best_overall_expanding_weight,100
+J2,J2 League,2024,3,377,0.01941095268763233,0.004007728671799233,men,best_overall_expanding_weight,100
+J2,J2 League,2025,4,374,0.01481637265294575,0.0021703685881168866,men,best_overall_expanding_weight,100
+JPN,J1 League,2022,1,304,0.0,0.0,men,best_overall_expanding_weight,100
+JPN,J1 League,2023,2,305,-0.003603083515345466,-0.000942736219529085,men,best_overall_expanding_weight,100
+JPN,J1 League,2024,3,378,-0.0026889615457411356,-0.0007208436197558843,men,best_overall_expanding_weight,100
+JPN,J1 League,2025,4,379,0.0,0.0,men,best_overall_expanding_weight,100
+K1,K League 1,2022,1,228,0.0,0.0,men,best_overall_expanding_weight,100
+K1,K League 1,2023,2,212,0.0,0.0,men,best_overall_expanding_weight,100
+K1,K League 1,2024,3,210,0.0011930129935967331,0.0006520691750894868,men,best_overall_expanding_weight,100
+K1,K League 1,2025,4,227,-0.004792899863782874,-0.001283256757041101,men,best_overall_expanding_weight,100
+MAR,Botola Pro,2021/22,1,236,0.0,0.0,men,best_overall_expanding_weight,100
+MAR,Botola Pro,2022/23,2,239,0.0,0.0,men,best_overall_expanding_weight,100
+MAR,Botola Pro,2023/24,3,240,0.022640170673864878,0.006153191469551354,men,best_overall_expanding_weight,100
+MAR,Botola Pro,2024/25,4,238,0.022270382767054814,0.0068421758023313175,men,best_overall_expanding_weight,100
+MEX,Liga MX,2022/23,1,306,0.0,0.0,men,best_overall_expanding_weight,100
+MEX,Liga MX,2023/24,2,301,-0.00046435277895515056,-0.00018915529890617934,men,best_overall_expanding_weight,100
+MEX,Liga MX,2024/25,3,306,0.02802772860574664,0.008904798514534934,men,best_overall_expanding_weight,100
+MEX,Liga MX,2025/26,4,306,0.0054843411604054305,0.0022101597835379903,men,best_overall_expanding_weight,100
+N1,Eredivisie,2022/23,1,304,0.0,0.0,men,best_overall_expanding_weight,100
+N1,Eredivisie,2023/24,2,305,0.027332923951796147,0.0062726532874521155,men,best_overall_expanding_weight,100
+N1,Eredivisie,2024/25,3,295,-0.04704092711884346,-0.01333263371005248,men,best_overall_expanding_weight,100
+N1,Eredivisie,2025/26,4,304,0.0,0.0,men,best_overall_expanding_weight,100
+P1,Primeira Liga,2022/23,1,302,0.0,0.0,men,best_overall_expanding_weight,100
+P1,Primeira Liga,2023/24,2,304,-0.006496907917903998,-0.0021688666491278597,men,best_overall_expanding_weight,100
+P1,Primeira Liga,2024/25,3,305,-0.005323737816443221,-0.0009853205600554066,men,best_overall_expanding_weight,100
+P1,Primeira Liga,2025/26,4,305,0.0007969185821550258,0.00015226104730235203,men,best_overall_expanding_weight,100
+SAU,Saudi Pro League,2022/23,1,238,0.0,0.0,men,best_overall_expanding_weight,100
+SAU,Saudi Pro League,2023/24,2,304,0.004754179441666374,0.001453769158294531,men,best_overall_expanding_weight,100
+SAU,Saudi Pro League,2024/25,3,303,0.007125429188471935,0.0021347341268915035,men,best_overall_expanding_weight,100
+SAU,Saudi Pro League,2025/26,4,304,0.012656717071178073,0.004204146427786952,men,best_overall_expanding_weight,100
+SP1,La Liga,2022/23,1,378,0.0,0.0,men,best_overall_expanding_weight,100
+SP1,La Liga,2023/24,2,352,-0.002349396998083106,-0.000780786225087832,men,best_overall_expanding_weight,100
+SP1,La Liga,2024/25,3,379,0.0008410683949234615,0.0005350221400060984,men,best_overall_expanding_weight,100
+SP1,La Liga,2025/26,4,379,-0.001781756275731826,-0.0008420337308258857,men,best_overall_expanding_weight,100
+SP2,Segunda División,2022/23,1,457,0.0,0.0,men,best_overall_expanding_weight,100
+SP2,Segunda División,2023/24,2,459,0.0021416073694819227,7.162672747110553e-05,men,best_overall_expanding_weight,100
+SP2,Segunda División,2024/25,3,455,-0.0009238400959481464,-0.002835715091517086,men,best_overall_expanding_weight,100
+SP2,Segunda División,2025/26,4,460,0.0018106534537697403,0.00018031155880162252,men,best_overall_expanding_weight,100
+THA,Thai League 1,2022/23,1,232,0.0,0.0,men,best_overall_expanding_weight,100
+THA,Thai League 1,2023/24,2,238,0.000508257143502766,0.00035376512313172766,men,best_overall_expanding_weight,100
+THA,Thai League 1,2024/25,3,240,0.0045115518939574635,0.0012000176409891,men,best_overall_expanding_weight,100
+THA,Thai League 1,2025/26,4,238,0.011868697800996182,0.002813547807137407,men,best_overall_expanding_weight,100
+UAE,Pro League,2022/23,1,179,0.0,0.0,men,best_overall_expanding_weight,100
+UAE,Pro League,2023/24,2,176,0.0018199960999077142,9.384487151854085e-05,men,best_overall_expanding_weight,100
+UAE,Pro League,2024/25,3,180,0.010652949558389965,0.0020317517256810084,men,best_overall_expanding_weight,100
+USA,MLS,2022,1,475,0.0,0.0,men,best_overall_expanding_weight,100
+USA,MLS,2023,2,492,-0.0006414952362536022,-0.0003783241924201608,men,best_overall_expanding_weight,100
+USA,MLS,2024,3,493,0.005362636095192857,0.0012703919589598684,men,best_overall_expanding_weight,100
+USA,MLS,2025,4,509,0.0016191924749051029,0.0005940691897486644,men,best_overall_expanding_weight,100
+ALG,Ligue Professionnelle 1,2022/23,1,238,0.0,0.0,men,best_season_geometric,40
+ALG,Ligue Professionnelle 1,2023/24,2,237,0.0,0.0,men,best_season_geometric,40
+ALG,Ligue Professionnelle 1,2024/25,3,238,0.009067172160430166,0.0021237860321070127,men,best_season_geometric,40
+ALG,Ligue Professionnelle 1,2025/26,4,237,-0.004626731026785069,-0.001199211214507667,men,best_season_geometric,40
+AUS,A-League Men,2022/23,1,147,0.0,0.0,men,best_season_geometric,40
+AUS,A-League Men,2023/24,2,162,0.00769265137623794,0.0015464286178226063,men,best_season_geometric,40
+AUS,A-League Men,2024/25,3,167,-0.008205244624442467,-0.005339763047996806,men,best_season_geometric,40
+AUS,A-League Men,2025/26,4,156,0.0,0.0,men,best_season_geometric,40
+BRA,Série A,2023,1,378,0.0,0.0,men,best_season_geometric,40
+BRA,Série A,2024,2,378,-0.00015222603421613846,-4.2282298425235694e-05,men,best_season_geometric,40
+BRA,Série A,2025,3,379,0.0014020927625303958,0.0005216916805202772,men,best_season_geometric,40
+BRA,Série A,2026,4,379,-0.00052985509124497,-0.00034261068395321397,men,best_season_geometric,40
+BRB,Série B,2022,1,373,0.0,0.0,men,best_season_geometric,40
+BRB,Série B,2023,2,376,-0.009200207344148571,-0.0009213191212502382,men,best_season_geometric,40
+BRB,Série B,2024,3,378,0.0003199101367732322,0.00015641525255623162,men,best_season_geometric,40
+BRB,Série B,2025,4,376,0.0008344897153034006,0.00027279768440477073,men,best_season_geometric,40
+CHL,Primera División,2022,1,239,0.0,0.0,men,best_season_geometric,40
+CHL,Primera División,2023,2,237,-0.0012335797662973295,-0.0001242004594446627,men,best_season_geometric,40
+CHL,Primera División,2024,3,239,0.005303922413276967,0.0023308674642198743,men,best_season_geometric,40
+CHL,Primera División,2025,4,239,0.023242330362457226,0.007661072295843137,men,best_season_geometric,40
+CHN,Super League,2023,1,238,0.0,0.0,men,best_season_geometric,40
+CHN,Super League,2024,2,232,0.0,0.0,men,best_season_geometric,40
+CHN,Super League,2025,3,225,0.0,0.0,men,best_season_geometric,40
+CHN,Super League,2026,4,238,0.0,0.0,men,best_season_geometric,40
+D1,Bundesliga,2022/23,1,306,0.0,0.0,men,best_season_geometric,40
+D1,Bundesliga,2023/24,2,297,-0.01004945156151879,-0.003258412991690575,men,best_season_geometric,40
+D1,Bundesliga,2024/25,3,289,-0.00997823318813711,-0.0019154720712623757,men,best_season_geometric,40
+D1,Bundesliga,2025/26,4,255,0.0023457971510107483,0.0003831308462069871,men,best_season_geometric,40
+D2,2. Bundesliga,2022/23,1,303,0.0,0.0,men,best_season_geometric,40
+D2,2. Bundesliga,2023/24,2,303,0.0010104243830501923,0.0004967655143682405,men,best_season_geometric,40
+D2,2. Bundesliga,2024/25,3,303,0.0019681435815781384,0.0007178883861679301,men,best_season_geometric,40
+D2,2. Bundesliga,2025/26,4,306,0.001567941508972929,0.00035811792997014383,men,best_season_geometric,40
+E0,Premier League,2022/23,1,378,0.0,0.0,men,best_season_geometric,40
+E0,Premier League,2023/24,2,379,-0.007684023089914849,-0.0017838980579102841,men,best_season_geometric,40
+E0,Premier League,2024/25,3,379,-0.02239495011029433,-0.007374652009788909,men,best_season_geometric,40
+E0,Premier League,2025/26,4,374,-0.007832694222631172,-0.001649813813591648,men,best_season_geometric,40
+E2,League One,2022/23,1,547,0.0,0.0,men,best_season_geometric,40
+E2,League One,2023/24,2,548,0.0,0.0,men,best_season_geometric,40
+E2,League One,2024/25,3,546,-0.0028759646412856526,-0.0019735023621030266,men,best_season_geometric,40
+E2,League One,2025/26,4,549,0.0038338170503472717,0.0005555397195251488,men,best_season_geometric,40
+ECU,Serie A,2022,1,237,0.0,0.0,men,best_season_geometric,40
+ECU,Serie A,2023,2,239,0.0,0.0,men,best_season_geometric,40
+ECU,Serie A,2024,3,239,0.0,0.0,men,best_season_geometric,40
+ECU,Serie A,2025,4,310,-0.002573451303828184,-0.0019338503981579077,men,best_season_geometric,40
+F1,Ligue 1,2022/23,1,377,0.0,0.0,men,best_season_geometric,40
+F1,Ligue 1,2023/24,2,305,-0.007787384709009848,-0.0026263185224145247,men,best_season_geometric,40
+F1,Ligue 1,2024/25,3,306,-0.00312520123546982,-0.0012025113450720565,men,best_season_geometric,40
+F1,Ligue 1,2025/26,4,305,0.0,0.0,men,best_season_geometric,40
+I1,Serie A,2022/23,1,359,0.0,0.0,men,best_season_geometric,40
+I1,Serie A,2023/24,2,379,0.008059335706064983,0.0034186168187407403,men,best_season_geometric,40
+I1,Serie A,2024/25,3,379,-0.010145524975180648,-0.003535531124249613,men,best_season_geometric,40
+I1,Serie A,2025/26,4,379,-0.0003649040400751406,5.733889676089858e-05,men,best_season_geometric,40
+I2,Serie B,2022/23,1,374,0.0,0.0,men,best_season_geometric,40
+I2,Serie B,2023/24,2,375,-0.0009988426634435377,-0.00030827082485092663,men,best_season_geometric,40
+I2,Serie B,2024/25,3,376,0.0,0.0,men,best_season_geometric,40
+I2,Serie B,2025/26,4,378,0.0030883502134450855,-0.00033365985821429833,men,best_season_geometric,40
+J2,J2 League,2022,1,457,0.0,0.0,men,best_season_geometric,40
+J2,J2 League,2023,2,460,0.002433842707386331,0.0005368120457861399,men,best_season_geometric,40
+J2,J2 League,2024,3,379,0.0038345701508606875,0.0006059770399184417,men,best_season_geometric,40
+J2,J2 League,2025,4,376,0.00020202528609552186,-0.0002644609852923705,men,best_season_geometric,40
+JPN,J1 League,2022,1,304,0.0,0.0,men,best_season_geometric,40
+JPN,J1 League,2023,2,305,-0.0020479147069803693,-0.0004874836640195325,men,best_season_geometric,40
+JPN,J1 League,2024,3,378,0.0,0.0,men,best_season_geometric,40
+JPN,J1 League,2025,4,379,0.0,0.0,men,best_season_geometric,40
+K1,K League 1,2022,1,228,0.0,0.0,men,best_season_geometric,40
+K1,K League 1,2023,2,220,0.0,0.0,men,best_season_geometric,40
+K1,K League 1,2024,3,221,0.004062098490476451,0.000642447670158321,men,best_season_geometric,40
+K1,K League 1,2025,4,227,-0.005536314563880233,-0.0015519815483135517,men,best_season_geometric,40
+MAR,Botola Pro,2021/22,1,238,0.0,0.0,men,best_season_geometric,40
+MAR,Botola Pro,2022/23,2,239,0.0,0.0,men,best_season_geometric,40
+MAR,Botola Pro,2023/24,3,237,0.012585793046793983,0.003418107356992647,men,best_season_geometric,40
+MAR,Botola Pro,2024/25,4,239,0.027475094914698524,0.008190599587700768,men,best_season_geometric,40
+MEX,Liga MX,2022/23,1,306,0.0,0.0,men,best_season_geometric,40
+MEX,Liga MX,2023/24,2,301,0.0022323650360078205,0.0005908546949758983,men,best_season_geometric,40
+MEX,Liga MX,2024/25,3,306,0.025190478930545813,0.008229332040302477,men,best_season_geometric,40
+MEX,Liga MX,2025/26,4,297,0.005170888346617643,0.0023276919550538236,men,best_season_geometric,40
+N1,Eredivisie,2022/23,1,304,0.0,0.0,men,best_season_geometric,40
+N1,Eredivisie,2023/24,2,305,0.016517866886185166,0.0038468733009758994,men,best_season_geometric,40
+N1,Eredivisie,2024/25,3,304,-0.032205046801181414,-0.008958396859916997,men,best_season_geometric,40
+N1,Eredivisie,2025/26,4,304,-0.003588807676823,-0.0013170554680271744,men,best_season_geometric,40
+P1,Primeira Liga,2022/23,1,302,0.0,0.0,men,best_season_geometric,40
+P1,Primeira Liga,2023/24,2,304,-0.006496907917903998,-0.0021688666491278597,men,best_season_geometric,40
+P1,Primeira Liga,2024/25,3,305,0.0,0.0,men,best_season_geometric,40
+P1,Primeira Liga,2025/26,4,305,0.0,0.0,men,best_season_geometric,40
+QAT,Stars League,2022/23,1,112,0.0,0.0,men,best_season_geometric,40
+SAU,Saudi Pro League,2022/23,1,238,0.0,0.0,men,best_season_geometric,40
+SAU,Saudi Pro League,2023/24,2,304,0.0,0.0,men,best_season_geometric,40
+SAU,Saudi Pro League,2024/25,3,303,0.0,0.0,men,best_season_geometric,40
+SAU,Saudi Pro League,2025/26,4,304,-0.009704519875943686,-0.002814988181352106,men,best_season_geometric,40
+SP1,La Liga,2022/23,1,375,0.0,0.0,men,best_season_geometric,40
+SP1,La Liga,2023/24,2,362,0.0,0.0,men,best_season_geometric,40
+SP1,La Liga,2024/25,3,379,0.003586264598404407,0.0014863758193989847,men,best_season_geometric,40
+SP1,La Liga,2025/26,4,379,0.0015801095186686594,0.00014481404229028613,men,best_season_geometric,40
+SP2,Segunda División,2022/23,1,457,0.0,0.0,men,best_season_geometric,40
+SP2,Segunda División,2023/24,2,460,0.01667429090591628,0.003638931453052587,men,best_season_geometric,40
+SP2,Segunda División,2024/25,3,459,0.000993906807066572,-0.0021130681252068896,men,best_season_geometric,40
+SP2,Segunda División,2025/26,4,460,0.0023423081431427767,0.0003847391345412599,men,best_season_geometric,40
+THA,Thai League 1,2022/23,1,232,0.0,0.0,men,best_season_geometric,40
+THA,Thai League 1,2023/24,2,238,-0.0028992220631679395,-0.0007905879517471716,men,best_season_geometric,40
+THA,Thai League 1,2024/25,3,240,0.0,0.0,men,best_season_geometric,40
+THA,Thai League 1,2025/26,4,238,0.015554390422886881,0.004308498254886109,men,best_season_geometric,40
+UAE,Pro League,2022/23,1,179,0.0,0.0,men,best_season_geometric,40
+UAE,Pro League,2023/24,2,176,-0.002775659785971918,-0.0020372387673872343,men,best_season_geometric,40
+UAE,Pro League,2024/25,3,181,0.0,0.0,men,best_season_geometric,40
+UAE,Pro League,2025/26,4,179,0.01292875491066664,0.002811965728847717,men,best_season_geometric,40
+USA,MLS,2022,1,475,0.0,0.0,men,best_season_geometric,40
+USA,MLS,2023,2,492,0.0,0.0,men,best_season_geometric,40
+USA,MLS,2024,3,493,0.0,0.0,men,best_season_geometric,40
+USA,MLS,2025,4,509,-0.0007282752067125012,-2.862388105656709e-06,men,best_season_geometric,40
+ALG,Ligue Professionnelle 1,2022/23,1,238,0.0,0.0,men,best_overall_expanding_weight,40
+ALG,Ligue Professionnelle 1,2023/24,2,237,0.01709566870969751,0.003219187569928339,men,best_overall_expanding_weight,40
+ALG,Ligue Professionnelle 1,2024/25,3,238,0.008715913222612373,0.0011134015594374662,men,best_overall_expanding_weight,40
+ALG,Ligue Professionnelle 1,2025/26,4,239,-0.0057149131229018366,-0.0012574729847863472,men,best_overall_expanding_weight,40
+AUS,A-League Men,2022/23,1,147,0.0,0.0,men,best_overall_expanding_weight,40
+AUS,A-League Men,2024/25,3,167,-0.0052327101676699714,-0.003474203876774814,men,best_overall_expanding_weight,40
+BRA,Série A,2023,1,378,0.0,0.0,men,best_overall_expanding_weight,40
+BRA,Série A,2024,2,378,0.006545803587658569,0.0015349711538278504,men,best_overall_expanding_weight,40
+BRA,Série A,2025,3,379,0.013179412173019602,0.004170466770152769,men,best_overall_expanding_weight,40
+BRA,Série A,2026,4,379,0.0036851975485780427,5.1952840632302964e-05,men,best_overall_expanding_weight,40
+BRB,Série B,2022,1,373,0.0,0.0,men,best_overall_expanding_weight,40
+BRB,Série B,2023,2,375,-0.0032466393531273,-0.0002025776179663444,men,best_overall_expanding_weight,40
+BRB,Série B,2024,3,375,0.009233177222901515,0.0023510845501590934,men,best_overall_expanding_weight,40
+BRB,Série B,2025,4,375,0.008218243376574763,0.002336142177878204,men,best_overall_expanding_weight,40
+CHL,Primera División,2022,1,239,0.0,0.0,men,best_overall_expanding_weight,40
+CHL,Primera División,2023,2,237,-0.004470297032336219,-0.001141160581541352,men,best_overall_expanding_weight,40
+CHL,Primera División,2024,3,239,0.0030261980626727306,0.0014412523909563193,men,best_overall_expanding_weight,40
+CHL,Primera División,2025,4,239,0.023242330362457226,0.007661072295843137,men,best_overall_expanding_weight,40
+CHN,Super League,2023,1,238,0.0,0.0,men,best_overall_expanding_weight,40
+CHN,Super League,2024,2,238,-0.0023529598893481537,-0.0006431170241492902,men,best_overall_expanding_weight,40
+CHN,Super League,2025,3,238,0.0,0.0,men,best_overall_expanding_weight,40
+D1,Bundesliga,2022/23,1,306,0.0,0.0,men,best_overall_expanding_weight,40
+D1,Bundesliga,2023/24,2,299,-0.01152572281015738,-0.00388045818772564,men,best_overall_expanding_weight,40
+D1,Bundesliga,2024/25,3,288,-0.03025745475109671,-0.006857797362568966,men,best_overall_expanding_weight,40
+D2,2. Bundesliga,2022/23,1,303,0.0,0.0,men,best_overall_expanding_weight,40
+D2,2. Bundesliga,2023/24,2,303,0.0023712568422574265,0.0014026398081756035,men,best_overall_expanding_weight,40
+D2,2. Bundesliga,2024/25,3,303,0.0018305715758114268,0.0007749217452716437,men,best_overall_expanding_weight,40
+D2,2. Bundesliga,2025/26,4,306,0.0030021421604580394,0.000712334037718447,men,best_overall_expanding_weight,40
+E0,Premier League,2022/23,1,378,0.0,0.0,men,best_overall_expanding_weight,40
+E0,Premier League,2023/24,2,378,-0.0015530261456220425,-8.341467264511186e-05,men,best_overall_expanding_weight,40
+E0,Premier League,2024/25,3,379,-0.025779673545766872,-0.008043722068780302,men,best_overall_expanding_weight,40
+E0,Premier League,2025/26,4,378,0.0,0.0,men,best_overall_expanding_weight,40
+E2,League One,2022/23,1,547,0.0,0.0,men,best_overall_expanding_weight,40
+E2,League One,2023/24,2,548,0.0,0.0,men,best_overall_expanding_weight,40
+E2,League One,2024/25,3,546,-0.0028759646412856526,-0.0019735023621030266,men,best_overall_expanding_weight,40
+E2,League One,2025/26,4,549,0.0007368805842132518,-1.0278777440102555e-05,men,best_overall_expanding_weight,40
+ECU,Serie A,2022,1,237,0.0,0.0,men,best_overall_expanding_weight,40
+ECU,Serie A,2023,2,237,0.014431792547527286,0.003654806850865136,men,best_overall_expanding_weight,40
+ECU,Serie A,2024,3,238,0.008542938322712836,0.0012734818641082896,men,best_overall_expanding_weight,40
+ECU,Serie A,2025,4,309,0.010364464695044547,0.00015579701395358275,men,best_overall_expanding_weight,40
+F1,Ligue 1,2022/23,1,377,0.0,0.0,men,best_overall_expanding_weight,40
+F1,Ligue 1,2023/24,2,305,-0.019601946386213823,-0.006697809760751414,men,best_overall_expanding_weight,40
+F1,Ligue 1,2024/25,3,306,-0.004430608508042739,-0.001626000509686511,men,best_overall_expanding_weight,40
+F1,Ligue 1,2025/26,4,305,0.0,0.0,men,best_overall_expanding_weight,40
+I1,Serie A,2022/23,1,377,0.0,0.0,men,best_overall_expanding_weight,40
+I1,Serie A,2023/24,2,379,0.004593577879342024,0.002103082661963441,men,best_overall_expanding_weight,40
+I1,Serie A,2024/25,3,379,-0.007869277741398586,-0.0022267939160434485,men,best_overall_expanding_weight,40
+I1,Serie A,2025/26,4,379,0.004555291858289615,0.0011655219195074017,men,best_overall_expanding_weight,40
+I2,Serie B,2022/23,1,373,0.0,0.0,men,best_overall_expanding_weight,40
+I2,Serie B,2023/24,2,374,0.006701317284540622,0.0008624813684057997,men,best_overall_expanding_weight,40
+I2,Serie B,2024/25,3,374,0.005608130603619445,0.0012982368379988452,men,best_overall_expanding_weight,40
+I2,Serie B,2025/26,4,374,0.004897027569672061,-0.00024083283969043365,men,best_overall_expanding_weight,40
+J2,J2 League,2022,1,456,0.0,0.0,men,best_overall_expanding_weight,40
+J2,J2 League,2023,2,458,0.019040023578505084,0.005420469109186788,men,best_overall_expanding_weight,40
+J2,J2 League,2024,3,377,0.01941095268763233,0.004007728671799233,men,best_overall_expanding_weight,40
+J2,J2 League,2025,4,374,0.01481637265294575,0.0021703685881168866,men,best_overall_expanding_weight,40
+JPN,J1 League,2022,1,304,0.0,0.0,men,best_overall_expanding_weight,40
+JPN,J1 League,2023,2,305,-0.003603083515345466,-0.000942736219529085,men,best_overall_expanding_weight,40
+JPN,J1 League,2024,3,378,-0.0026889615457411356,-0.0007208436197558843,men,best_overall_expanding_weight,40
+JPN,J1 League,2025,4,379,0.0,0.0,men,best_overall_expanding_weight,40
+K1,K League 1,2022,1,228,0.0,0.0,men,best_overall_expanding_weight,40
+K1,K League 1,2023,2,212,0.0,0.0,men,best_overall_expanding_weight,40
+K1,K League 1,2024,3,210,0.0011930129935967331,0.0006520691750894868,men,best_overall_expanding_weight,40
+K1,K League 1,2025,4,227,-0.004792899863782874,-0.001283256757041101,men,best_overall_expanding_weight,40
+MAR,Botola Pro,2021/22,1,236,0.0,0.0,men,best_overall_expanding_weight,40
+MAR,Botola Pro,2022/23,2,239,0.0,0.0,men,best_overall_expanding_weight,40
+MAR,Botola Pro,2023/24,3,240,0.022640170673864878,0.006153191469551354,men,best_overall_expanding_weight,40
+MAR,Botola Pro,2024/25,4,238,0.022270382767054814,0.0068421758023313175,men,best_overall_expanding_weight,40
+MEX,Liga MX,2022/23,1,306,0.0,0.0,men,best_overall_expanding_weight,40
+MEX,Liga MX,2023/24,2,301,-0.00046435277895515056,-0.00018915529890617934,men,best_overall_expanding_weight,40
+MEX,Liga MX,2024/25,3,306,0.02802772860574664,0.008904798514534934,men,best_overall_expanding_weight,40
+MEX,Liga MX,2025/26,4,306,0.0054843411604054305,0.0022101597835379903,men,best_overall_expanding_weight,40
+N1,Eredivisie,2022/23,1,304,0.0,0.0,men,best_overall_expanding_weight,40
+N1,Eredivisie,2023/24,2,305,0.027332923951796147,0.0062726532874521155,men,best_overall_expanding_weight,40
+N1,Eredivisie,2024/25,3,295,-0.04704092711884346,-0.01333263371005248,men,best_overall_expanding_weight,40
+N1,Eredivisie,2025/26,4,304,0.0,0.0,men,best_overall_expanding_weight,40
+P1,Primeira Liga,2022/23,1,302,0.0,0.0,men,best_overall_expanding_weight,40
+P1,Primeira Liga,2023/24,2,304,-0.006496907917903998,-0.0021688666491278597,men,best_overall_expanding_weight,40
+P1,Primeira Liga,2024/25,3,305,-0.005323737816443221,-0.0009853205600554066,men,best_overall_expanding_weight,40
+P1,Primeira Liga,2025/26,4,305,0.0007969185821550258,0.00015226104730235203,men,best_overall_expanding_weight,40
+SAU,Saudi Pro League,2022/23,1,238,0.0,0.0,men,best_overall_expanding_weight,40
+SAU,Saudi Pro League,2023/24,2,304,0.004754179441666374,0.001453769158294531,men,best_overall_expanding_weight,40
+SAU,Saudi Pro League,2024/25,3,303,0.007125429188471935,0.0021347341268915035,men,best_overall_expanding_weight,40
+SAU,Saudi Pro League,2025/26,4,304,0.012656717071178073,0.004204146427786952,men,best_overall_expanding_weight,40
+SP1,La Liga,2022/23,1,378,0.0,0.0,men,best_overall_expanding_weight,40
+SP1,La Liga,2023/24,2,352,-0.002349396998083106,-0.000780786225087832,men,best_overall_expanding_weight,40
+SP1,La Liga,2024/25,3,379,0.0008410683949234615,0.0005350221400060984,men,best_overall_expanding_weight,40
+SP1,La Liga,2025/26,4,379,-0.001781756275731826,-0.0008420337308258857,men,best_overall_expanding_weight,40
+SP2,Segunda División,2022/23,1,457,0.0,0.0,men,best_overall_expanding_weight,40
+SP2,Segunda División,2023/24,2,459,0.0021416073694819227,7.162672747110553e-05,men,best_overall_expanding_weight,40
+SP2,Segunda División,2024/25,3,455,-0.0009238400959481464,-0.002835715091517086,men,best_overall_expanding_weight,40
+SP2,Segunda División,2025/26,4,460,0.0018106534537697403,0.00018031155880162252,men,best_overall_expanding_weight,40
+THA,Thai League 1,2022/23,1,232,0.0,0.0,men,best_overall_expanding_weight,40
+THA,Thai League 1,2023/24,2,238,0.000508257143502766,0.00035376512313172766,men,best_overall_expanding_weight,40
+THA,Thai League 1,2024/25,3,240,0.0045115518939574635,0.0012000176409891,men,best_overall_expanding_weight,40
+THA,Thai League 1,2025/26,4,238,0.011868697800996182,0.002813547807137407,men,best_overall_expanding_weight,40
+UAE,Pro League,2022/23,1,179,0.0,0.0,men,best_overall_expanding_weight,40
+UAE,Pro League,2023/24,2,176,0.0018199960999077142,9.384487151854085e-05,men,best_overall_expanding_weight,40
+UAE,Pro League,2024/25,3,180,0.010652949558389965,0.0020317517256810084,men,best_overall_expanding_weight,40
+USA,MLS,2022,1,475,0.0,0.0,men,best_overall_expanding_weight,40
+USA,MLS,2023,2,492,-0.0006414952362536022,-0.0003783241924201608,men,best_overall_expanding_weight,40
+USA,MLS,2024,3,493,0.005362636095192857,0.0012703919589598684,men,best_overall_expanding_weight,40
+USA,MLS,2025,4,509,0.0016191924749051029,0.0005940691897486644,men,best_overall_expanding_weight,40
+BRAW,Brazil — Brasileirão Feminino A1,2021,1,117,0.0,0.0,women,best_season_geometric,100
+BRAW,Brazil — Brasileirão Feminino A1,2022,2,116,0.00621388323218141,0.001614089444707309,women,best_season_geometric,100
+ESP,Spain — Liga F,2022/23,1,238,0.0,0.0,women,best_season_geometric,100
+ESP,Spain — Liga F,2023/24,2,229,-0.013412972545697835,-0.004077842516761133,women,best_season_geometric,100
+ESP,Spain — Liga F,2024/25,3,240,0.0,0.0,women,best_season_geometric,100
+ESP,Spain — Liga F,2025/26,4,240,0.0,0.0,women,best_season_geometric,100
+NWSL,USA — NWSL,2023,1,132,0.0,0.0,women,best_season_geometric,100
+NWSL,USA — NWSL,2024,2,58,-0.12986171895323625,-0.01925369251588357,women,best_season_geometric,100
+SWE,Sweden — Damallsvenskan,2022,1,176,0.0,0.0,women,best_season_geometric,100
+SWE,Sweden — Damallsvenskan,2024,3,181,0.0,0.0,women,best_season_geometric,100
+SWE,Sweden — Damallsvenskan,2025,4,180,0.0,0.0,women,best_season_geometric,100
+WSL,England — WSL,2023/24,1,119,0.0,0.0,women,best_season_geometric,100
+ALG,Ligue Professionnelle 1,2022/23,1,238,0.0,0.0,men,best_uniform_window,100
+ALG,Ligue Professionnelle 1,2024/25,3,238,0.013197484829203259,0.0021955763953955326,men,best_uniform_window,100
+ALG,Ligue Professionnelle 1,2025/26,4,238,-0.00660604934997558,-0.0012577740773783064,men,best_uniform_window,100
+BRA,Série A,2023,1,378,0.0,0.0,men,best_uniform_window,100
+BRA,Série A,2024,2,378,0.0,0.0,men,best_uniform_window,100
+BRA,Série A,2025,3,377,-0.006908527667434554,-0.0021084080764036815,men,best_uniform_window,100
+BRA,Série A,2026,4,379,0.0,0.0,men,best_uniform_window,100
+BRB,Série B,2022,1,373,0.0,0.0,men,best_uniform_window,100
+BRB,Série B,2023,2,367,0.014787623545474173,0.0020895072170952415,men,best_uniform_window,100
+BRB,Série B,2024,3,373,0.016677370385720394,0.004640818637819714,men,best_uniform_window,100
+BRB,Série B,2025,4,374,0.007382317523959588,0.001433722915420224,men,best_uniform_window,100
+CHL,Primera División,2022,1,239,0.0,0.0,men,best_uniform_window,100
+CHL,Primera División,2023,2,234,-0.005579172978240582,-0.0013975643158764747,men,best_uniform_window,100
+CHL,Primera División,2024,3,238,7.402948915625632e-05,0.0009982885344335367,men,best_uniform_window,100
+CHL,Primera División,2025,4,237,0.011283838961576106,0.0036547832578499276,men,best_uniform_window,100
+CHN,Super League,2023,1,231,0.0,0.0,men,best_uniform_window,100
+CHN,Super League,2025,3,199,0.0,0.0,men,best_uniform_window,100
+D2,2. Bundesliga,2022/23,1,303,0.0,0.0,men,best_uniform_window,100
+D2,2. Bundesliga,2023/24,2,298,-0.00908039196242142,-0.001754653698124565,men,best_uniform_window,100
+D2,2. Bundesliga,2024/25,3,303,0.0,0.0,men,best_uniform_window,100
+D2,2. Bundesliga,2025/26,4,304,-0.0066617232838502615,-0.0032077256054456387,men,best_uniform_window,100
+E0,Premier League,2022/23,1,377,0.0,0.0,men,best_uniform_window,100
+E0,Premier League,2023/24,2,377,0.0,0.0,men,best_uniform_window,100
+E0,Premier League,2024/25,3,366,-0.025981904701769094,-0.007708143918786166,men,best_uniform_window,100
+E0,Premier League,2025/26,4,377,0.0,0.0,men,best_uniform_window,100
+E2,League One,2022/23,1,546,0.0,0.0,men,best_uniform_window,100
+E2,League One,2023/24,2,546,0.021899515346112054,0.005960596917660359,men,best_uniform_window,100
+E2,League One,2024/25,3,545,0.010760118084034986,0.0006790350689745398,men,best_uniform_window,100
+E2,League One,2025/26,4,546,0.012155057084657256,0.003160733901147431,men,best_uniform_window,100
+ECU,Serie A,2022,1,237,0.0,0.0,men,best_uniform_window,100
+ECU,Serie A,2023,2,233,0.0033700607238959634,0.0022078039084027683,men,best_uniform_window,100
+F1,Ligue 1,2022/23,1,377,0.0,0.0,men,best_uniform_window,100
+F1,Ligue 1,2023/24,2,296,0.0,0.0,men,best_uniform_window,100
+F1,Ligue 1,2024/25,3,305,0.019355049832837264,0.002505587519632204,men,best_uniform_window,100
+F1,Ligue 1,2025/26,4,303,-0.016414528439959872,-0.003041343889575431,men,best_uniform_window,100
+I1,Serie A,2022/23,1,377,0.0,0.0,men,best_uniform_window,100
+I1,Serie A,2024/25,3,377,-0.008504839463883905,-0.0025399443933803475,men,best_uniform_window,100
+I1,Serie A,2025/26,4,378,0.0046664867379046125,0.0010537727758827815,men,best_uniform_window,100
+I2,Serie B,2022/23,1,373,0.0,0.0,men,best_uniform_window,100
+I2,Serie B,2023/24,2,374,0.0037278784151825494,-0.0004376790429713332,men,best_uniform_window,100
+I2,Serie B,2024/25,3,374,0.0,0.0,men,best_uniform_window,100
+I2,Serie B,2025/26,4,374,0.004691068247353218,-0.0014134894928083002,men,best_uniform_window,100
+J2,J2 League,2022,1,456,0.0,0.0,men,best_uniform_window,100
+J2,J2 League,2023,2,455,0.03288555336864137,0.007729971795014705,men,best_uniform_window,100
+J2,J2 League,2024,3,377,0.028430737267831845,0.005967039710511895,men,best_uniform_window,100
+J2,J2 League,2025,4,374,0.024682348225474795,0.0035662944257640753,men,best_uniform_window,100
+JPN,J1 League,2022,1,304,0.0,0.0,men,best_uniform_window,100
+JPN,J1 League,2023,2,305,0.00023055512195984117,-0.0008982862106719046,men,best_uniform_window,100
+JPN,J1 League,2024,3,378,0.002296214600133069,0.001298557756760124,men,best_uniform_window,100
+JPN,J1 League,2025,4,378,-0.003315023649741344,-0.00148846982837404,men,best_uniform_window,100
+K1,K League 1,2022,1,227,0.0,0.0,men,best_uniform_window,100
+K1,K League 1,2023,2,220,0.018013930787983135,0.004284863032194172,men,best_uniform_window,100
+K1,K League 1,2025,4,227,0.0,0.0,men,best_uniform_window,100
+MAR,Botola Pro,2021/22,1,236,0.0,0.0,men,best_uniform_window,100
+MAR,Botola Pro,2022/23,2,239,0.0,0.0,men,best_uniform_window,100
+MAR,Botola Pro,2024/25,4,238,0.02469080642858132,0.0064137758966629245,men,best_uniform_window,100
+N1,Eredivisie,2022/23,1,304,0.0,0.0,men,best_uniform_window,100
+N1,Eredivisie,2023/24,2,303,0.011732949967406998,0.0019939824671271274,men,best_uniform_window,100
+N1,Eredivisie,2025/26,4,304,0.0,0.0,men,best_uniform_window,100
+P1,Primeira Liga,2022/23,1,298,0.0,0.0,men,best_uniform_window,100
+P1,Primeira Liga,2023/24,2,293,-0.00886928932887723,-0.0025296365545432855,men,best_uniform_window,100
+P1,Primeira Liga,2024/25,3,305,0.01695987730894219,0.004538940070128958,men,best_uniform_window,100
+P1,Primeira Liga,2025/26,4,304,0.007431059087658195,0.0033793083568938093,men,best_uniform_window,100
+SAU,Saudi Pro League,2022/23,1,238,0.0,0.0,men,best_uniform_window,100
+SAU,Saudi Pro League,2023/24,2,304,-0.0019361239139488978,0.0013793627485145425,men,best_uniform_window,100
+SAU,Saudi Pro League,2024/25,3,299,0.0011701070411296278,0.0018001981285869408,men,best_uniform_window,100
+SAU,Saudi Pro League,2025/26,4,304,0.030333575093060946,0.009071956575201948,men,best_uniform_window,100
+SP1,La Liga,2022/23,1,375,0.0,0.0,men,best_uniform_window,100
+SP1,La Liga,2023/24,2,354,0.0,0.0,men,best_uniform_window,100
+SP1,La Liga,2024/25,3,379,0.001586514525993708,0.0007834431152370891,men,best_uniform_window,100
+SP1,La Liga,2025/26,4,374,-0.0008052026420937,-0.0010178941226518365,men,best_uniform_window,100
+SP2,Segunda División,2022/23,1,447,0.0,0.0,men,best_uniform_window,100
+SP2,Segunda División,2023/24,2,459,0.0,0.0,men,best_uniform_window,100
+SP2,Segunda División,2024/25,3,454,-0.002413639248573153,-0.0025577473387050583,men,best_uniform_window,100
+SP2,Segunda División,2025/26,4,458,0.0,0.0,men,best_uniform_window,100
+THA,Thai League 1,2022/23,1,238,0.0,0.0,men,best_uniform_window,100
+THA,Thai League 1,2023/24,2,237,0.004757068838926907,0.0010246598467116281,men,best_uniform_window,100
+THA,Thai League 1,2024/25,3,239,-0.005958272612504533,-0.0009040127016233626,men,best_uniform_window,100
+THA,Thai League 1,2025/26,4,236,-0.0008211604629417089,6.255662983596114e-05,men,best_uniform_window,100
+USA,MLS,2022,1,475,0.0,0.0,men,best_uniform_window,100
+USA,MLS,2023,2,492,-0.004216364227032193,-0.0023659290575366353,men,best_uniform_window,100
+USA,MLS,2024,3,493,0.0,0.0,men,best_uniform_window,100
+USA,MLS,2025,4,509,0.0,0.0,men,best_uniform_window,100
+ALG,Ligue Professionnelle 1,2022/23,1,238,0.0,0.0,men,best_positive_exponential,40
+ALG,Ligue Professionnelle 1,2023/24,2,237,0.0,0.0,men,best_positive_exponential,40
+ALG,Ligue Professionnelle 1,2024/25,3,238,0.009178090027410947,0.001285073875892809,men,best_positive_exponential,40
+ALG,Ligue Professionnelle 1,2025/26,4,239,-0.0057149131229018366,-0.0012574729847863472,men,best_positive_exponential,40
+AUS,A-League Men,2022/23,1,155,0.0,0.0,men,best_positive_exponential,40
+AUS,A-League Men,2023/24,2,162,0.009830473899424326,0.0022836027388271245,men,best_positive_exponential,40
+AUS,A-League Men,2024/25,3,167,-0.007198444626138835,-0.005890815373469703,men,best_positive_exponential,40
+AUS,A-League Men,2025/26,4,156,0.0,0.0,men,best_positive_exponential,40
+BRA,Série A,2023,1,378,0.0,0.0,men,best_positive_exponential,40
+BRA,Série A,2024,2,378,0.006973313097196851,0.0016314549602441956,men,best_positive_exponential,40
+BRA,Série A,2025,3,379,0.012437514903269341,0.003928208953833436,men,best_positive_exponential,40
+BRA,Série A,2026,4,379,0.003681018110135425,0.000120339122956535,men,best_positive_exponential,40
+BRB,Série B,2022,1,373,0.0,0.0,men,best_positive_exponential,40
+BRB,Série B,2023,2,376,-0.012428616803110979,-0.0018467451902729468,men,best_positive_exponential,40
+BRB,Série B,2024,3,378,0.0,0.0,men,best_positive_exponential,40
+BRB,Série B,2025,4,376,0.0012335936426993482,0.00020649531931633488,men,best_positive_exponential,40
+CHL,Primera División,2022,1,239,0.0,0.0,men,best_positive_exponential,40
+CHL,Primera División,2023,2,237,-0.0014287101274657883,-0.00022909508856365003,men,best_positive_exponential,40
+CHL,Primera División,2024,3,239,0.0014135804782706878,0.0007607288678625194,men,best_positive_exponential,40
+CHL,Primera División,2025,4,239,0.009576305291113259,0.003030996441274291,men,best_positive_exponential,40
+CHN,Super League,2023,1,238,0.0,0.0,men,best_positive_exponential,40
+CHN,Super League,2024,2,238,-0.007149565811614679,-0.0020786902228409794,men,best_positive_exponential,40
+CHN,Super League,2025,3,238,0.0,0.0,men,best_positive_exponential,40
+CHN,Super League,2026,4,238,0.004223003801902642,0.0023498167422140673,men,best_positive_exponential,40
+D1,Bundesliga,2022/23,1,306,0.0,0.0,men,best_positive_exponential,40
+D1,Bundesliga,2023/24,2,296,-0.005001009595526388,-0.001708254279365387,men,best_positive_exponential,40
+D1,Bundesliga,2024/25,3,288,-0.02831746132857793,-0.006313632018836609,men,best_positive_exponential,40
+D1,Bundesliga,2025/26,4,268,0.0018727148503564427,0.00034224474848737257,men,best_positive_exponential,40
+D2,2. Bundesliga,2022/23,1,303,0.0,0.0,men,best_positive_exponential,40
+D2,2. Bundesliga,2023/24,2,303,0.00017618641039692133,0.0004189587340303685,men,best_positive_exponential,40
+D2,2. Bundesliga,2024/25,3,303,-0.0007170832286501938,-0.00016059042942376527,men,best_positive_exponential,40
+D2,2. Bundesliga,2025/26,4,306,0.0,0.0,men,best_positive_exponential,40
+E0,Premier League,2022/23,1,378,0.0,0.0,men,best_positive_exponential,40
+E0,Premier League,2023/24,2,379,-0.011126001834177359,-0.0024617282917001127,men,best_positive_exponential,40
+E0,Premier League,2024/25,3,379,-0.011194782979060331,-0.0036428360697378474,men,best_positive_exponential,40
+E0,Premier League,2025/26,4,379,-0.009569573734143787,-0.0018849989840320485,men,best_positive_exponential,40
+E2,League One,2022/23,1,547,0.0,0.0,men,best_positive_exponential,40
+E2,League One,2023/24,2,548,0.010763743765794235,0.0028028260517789366,men,best_positive_exponential,40
+E2,League One,2024/25,3,546,0.003671946539763747,-0.0008538468911360479,men,best_positive_exponential,40
+E2,League One,2025/26,4,549,0.00841726660602491,0.0015265530501109652,men,best_positive_exponential,40
+ECU,Serie A,2022,1,237,0.0,0.0,men,best_positive_exponential,40
+ECU,Serie A,2023,2,239,0.004350330002226789,0.0011533455433636974,men,best_positive_exponential,40
+ECU,Serie A,2024,3,238,0.007832613890657163,0.0006392195519137508,men,best_positive_exponential,40
+ECU,Serie A,2025,4,310,0.004075483736313311,-0.00032293055147798695,men,best_positive_exponential,40
+F1,Ligue 1,2022/23,1,377,0.0,0.0,men,best_positive_exponential,40
+F1,Ligue 1,2023/24,2,305,-0.02034851054103307,-0.006961845441701672,men,best_positive_exponential,40
+F1,Ligue 1,2024/25,3,306,-0.0010925842699928755,-0.0003800689374227937,men,best_positive_exponential,40
+F1,Ligue 1,2025/26,4,305,0.0,0.0,men,best_positive_exponential,40
+I1,Serie A,2022/23,1,375,0.0,0.0,men,best_positive_exponential,40
+I1,Serie A,2023/24,2,379,0.00640662009228735,0.002919622384118372,men,best_positive_exponential,40
+I1,Serie A,2024/25,3,379,-0.00846751558125876,-0.0026252006604805737,men,best_positive_exponential,40
+I1,Serie A,2025/26,4,379,0.0,0.0,men,best_positive_exponential,40
+I2,Serie B,2022/23,1,374,0.0,0.0,men,best_positive_exponential,40
+I2,Serie B,2023/24,2,375,0.00017435844513407096,9.841043758589437e-05,men,best_positive_exponential,40
+I2,Serie B,2024/25,3,376,0.0029980347658446374,0.0010188094123160624,men,best_positive_exponential,40
+I2,Serie B,2025/26,4,378,0.005478794978992282,3.0201554205781923e-06,men,best_positive_exponential,40
+IND,Indian Super League,2022/23,1,109,0.0,0.0,men,best_positive_exponential,40
+IND,Indian Super League,2023/24,2,126,0.022361025076621348,0.007136702274289042,men,best_positive_exponential,40
+IND,Indian Super League,2024/25,3,155,-0.020411401915564984,-0.005608827932038404,men,best_positive_exponential,40
+IND,Indian Super League,2025/26,4,88,0.017536426441830972,0.004582487972172454,men,best_positive_exponential,40
+J2,J2 League,2022,1,457,0.0,0.0,men,best_positive_exponential,40
+J2,J2 League,2023,2,460,0.009920231792009692,0.0026502761460064964,men,best_positive_exponential,40
+J2,J2 League,2024,3,379,0.013717253835300931,0.002453978736942022,men,best_positive_exponential,40
+J2,J2 League,2025,4,376,0.005741127596542621,0.00026248858348325196,men,best_positive_exponential,40
+JPN,J1 League,2022,1,304,0.0,0.0,men,best_positive_exponential,40
+JPN,J1 League,2023,2,305,0.0,0.0,men,best_positive_exponential,40
+JPN,J1 League,2024,3,378,0.002239403416401791,0.00047022592696560985,men,best_positive_exponential,40
+JPN,J1 League,2025,4,379,0.005427322297747766,0.0020086780818338898,men,best_positive_exponential,40
+K1,K League 1,2022,1,228,0.0,0.0,men,best_positive_exponential,40
+K1,K League 1,2023,2,224,0.0,0.0,men,best_positive_exponential,40
+K1,K League 1,2024,3,228,-0.0021699296495744304,-0.0009078272384194363,men,best_positive_exponential,40
+K1,K League 1,2025,4,227,-0.001277622589101817,-0.0003807335793719905,men,best_positive_exponential,40
+MAR,Botola Pro,2021/22,1,239,0.0,0.0,men,best_positive_exponential,40
+MAR,Botola Pro,2022/23,2,236,0.0,0.0,men,best_positive_exponential,40
+MAR,Botola Pro,2023/24,3,240,0.013539485106043034,0.0033751268217397006,men,best_positive_exponential,40
+MAR,Botola Pro,2024/25,4,239,0.013864594835022599,0.004040336232449258,men,best_positive_exponential,40
+MEX,Liga MX,2022/23,1,306,0.0,0.0,men,best_positive_exponential,40
+MEX,Liga MX,2023/24,2,306,0.0,0.0,men,best_positive_exponential,40
+MEX,Liga MX,2024/25,3,306,0.023735109164732072,0.0076040088983161235,men,best_positive_exponential,40
+MEX,Liga MX,2025/26,4,306,0.0012699841748341559,0.0010111169585742858,men,best_positive_exponential,40
+N1,Eredivisie,2022/23,1,304,0.0,0.0,men,best_positive_exponential,40
+N1,Eredivisie,2023/24,2,295,0.006671981800754957,0.001592596663739766,men,best_positive_exponential,40
+N1,Eredivisie,2024/25,3,305,-0.02076783839058377,-0.006360868335189891,men,best_positive_exponential,40
+N1,Eredivisie,2025/26,4,305,-0.0026972660404437163,-0.0012489310361772598,men,best_positive_exponential,40
+P1,Primeira Liga,2022/23,1,301,0.0,0.0,men,best_positive_exponential,40
+P1,Primeira Liga,2023/24,2,301,-0.007205552125429261,-0.003441475020103348,men,best_positive_exponential,40
+P1,Primeira Liga,2024/25,3,305,-0.002930301763674019,-0.0004932387684689715,men,best_positive_exponential,40
+P1,Primeira Liga,2025/26,4,305,0.0,0.0,men,best_positive_exponential,40
+QAT,Stars League,2022/23,1,131,0.0,0.0,men,best_positive_exponential,40
+SAU,Saudi Pro League,2022/23,1,238,0.0,0.0,men,best_positive_exponential,40
+SAU,Saudi Pro League,2023/24,2,304,-0.0031077495566203196,-0.0014788980901693145,men,best_positive_exponential,40
+SAU,Saudi Pro League,2024/25,3,303,0.0,0.0,men,best_positive_exponential,40
+SAU,Saudi Pro League,2025/26,4,304,-0.008690834808034698,-0.0023751710337676602,men,best_positive_exponential,40
+SP1,La Liga,2022/23,1,378,0.0,0.0,men,best_positive_exponential,40
+SP1,La Liga,2023/24,2,377,0.0,0.0,men,best_positive_exponential,40
+SP1,La Liga,2024/25,3,379,0.0016475734990122534,0.0006888168852656233,men,best_positive_exponential,40
+SP1,La Liga,2025/26,4,379,-0.0004826455466390354,-0.0002245083110316256,men,best_positive_exponential,40
+SP2,Segunda División,2022/23,1,457,0.0,0.0,men,best_positive_exponential,40
+SP2,Segunda División,2023/24,2,460,0.0,0.0,men,best_positive_exponential,40
+SP2,Segunda División,2024/25,3,459,-0.0023925272061537405,-0.0010737610481262674,men,best_positive_exponential,40
+SP2,Segunda División,2025/26,4,460,0.0,0.0,men,best_positive_exponential,40
+THA,Thai League 1,2022/23,1,238,0.0,0.0,men,best_positive_exponential,40
+THA,Thai League 1,2023/24,2,238,-0.00029418700105237613,6.187174536074511e-05,men,best_positive_exponential,40
+THA,Thai League 1,2024/25,3,240,0.0,0.0,men,best_positive_exponential,40
+THA,Thai League 1,2025/26,4,238,0.006352081524758349,0.0017540617262303947,men,best_positive_exponential,40
+UAE,Pro League,2022/23,1,179,0.0,0.0,men,best_positive_exponential,40
+UAE,Pro League,2023/24,2,176,0.0018199960999077142,9.384487151854085e-05,men,best_positive_exponential,40
+UAE,Pro League,2024/25,3,181,0.008413563543503566,0.002158286233552554,men,best_positive_exponential,40
+UAE,Pro League,2025/26,4,179,0.011386075066107407,0.0032663683933835137,men,best_positive_exponential,40
+USA,MLS,2022,1,475,0.0,0.0,men,best_positive_exponential,40
+USA,MLS,2023,2,492,0.0,0.0,men,best_positive_exponential,40
+USA,MLS,2024,3,493,0.006538003416389366,0.0030128279289438533,men,best_positive_exponential,40
+USA,MLS,2025,4,509,-0.0039503801847939534,-0.0010975503170697002,men,best_positive_exponential,40
+ALG,Ligue Professionnelle 1,2022/23,1,238,0.0,0.0,men,best_season_geometric,100
+ALG,Ligue Professionnelle 1,2023/24,2,237,0.0,0.0,men,best_season_geometric,100
+ALG,Ligue Professionnelle 1,2024/25,3,238,0.009067172160430166,0.0021237860321070127,men,best_season_geometric,100
+ALG,Ligue Professionnelle 1,2025/26,4,237,-0.004626731026785069,-0.001199211214507667,men,best_season_geometric,100
+AUS,A-League Men,2022/23,1,147,0.0,0.0,men,best_season_geometric,100
+AUS,A-League Men,2023/24,2,162,0.00769265137623794,0.0015464286178226063,men,best_season_geometric,100
+AUS,A-League Men,2024/25,3,167,-0.008205244624442467,-0.005339763047996806,men,best_season_geometric,100
+AUS,A-League Men,2025/26,4,156,0.0,0.0,men,best_season_geometric,100
+BRA,Série A,2023,1,378,0.0,0.0,men,best_season_geometric,100
+BRA,Série A,2024,2,378,-0.00015222603421613846,-4.2282298425235694e-05,men,best_season_geometric,100
+BRA,Série A,2025,3,379,0.0014020927625303958,0.0005216916805202772,men,best_season_geometric,100
+BRA,Série A,2026,4,379,-0.00052985509124497,-0.00034261068395321397,men,best_season_geometric,100
+BRB,Série B,2022,1,373,0.0,0.0,men,best_season_geometric,100
+BRB,Série B,2023,2,376,-0.009200207344148571,-0.0009213191212502382,men,best_season_geometric,100
+BRB,Série B,2024,3,378,0.0003199101367732322,0.00015641525255623162,men,best_season_geometric,100
+BRB,Série B,2025,4,376,0.0008344897153034006,0.00027279768440477073,men,best_season_geometric,100
+CHL,Primera División,2022,1,239,0.0,0.0,men,best_season_geometric,100
+CHL,Primera División,2023,2,237,-0.0012335797662973295,-0.0001242004594446627,men,best_season_geometric,100
+CHL,Primera División,2024,3,239,0.005303922413276967,0.0023308674642198743,men,best_season_geometric,100
+CHL,Primera División,2025,4,239,0.023242330362457226,0.007661072295843137,men,best_season_geometric,100
+CHN,Super League,2023,1,238,0.0,0.0,men,best_season_geometric,100
+CHN,Super League,2024,2,232,0.0,0.0,men,best_season_geometric,100
+CHN,Super League,2025,3,225,0.0,0.0,men,best_season_geometric,100
+CHN,Super League,2026,4,238,0.0,0.0,men,best_season_geometric,100
+D1,Bundesliga,2022/23,1,306,0.0,0.0,men,best_season_geometric,100
+D1,Bundesliga,2023/24,2,297,-0.01004945156151879,-0.003258412991690575,men,best_season_geometric,100
+D1,Bundesliga,2024/25,3,289,-0.00997823318813711,-0.0019154720712623757,men,best_season_geometric,100
+D1,Bundesliga,2025/26,4,255,0.0023457971510107483,0.0003831308462069871,men,best_season_geometric,100
+D2,2. Bundesliga,2022/23,1,303,0.0,0.0,men,best_season_geometric,100
+D2,2. Bundesliga,2023/24,2,303,0.0010104243830501923,0.0004967655143682405,men,best_season_geometric,100
+D2,2. Bundesliga,2024/25,3,303,0.0019681435815781384,0.0007178883861679301,men,best_season_geometric,100
+D2,2. Bundesliga,2025/26,4,306,0.001567941508972929,0.00035811792997014383,men,best_season_geometric,100
+E0,Premier League,2022/23,1,378,0.0,0.0,men,best_season_geometric,100
+E0,Premier League,2023/24,2,379,-0.007684023089914849,-0.0017838980579102841,men,best_season_geometric,100
+E0,Premier League,2024/25,3,379,-0.02239495011029433,-0.007374652009788909,men,best_season_geometric,100
+E0,Premier League,2025/26,4,374,-0.007832694222631172,-0.001649813813591648,men,best_season_geometric,100
+E2,League One,2022/23,1,547,0.0,0.0,men,best_season_geometric,100
+E2,League One,2023/24,2,548,0.0,0.0,men,best_season_geometric,100
+E2,League One,2024/25,3,546,-0.0028759646412856526,-0.0019735023621030266,men,best_season_geometric,100
+E2,League One,2025/26,4,549,0.0038338170503472717,0.0005555397195251488,men,best_season_geometric,100
+ECU,Serie A,2022,1,237,0.0,0.0,men,best_season_geometric,100
+ECU,Serie A,2023,2,239,0.0,0.0,men,best_season_geometric,100
+ECU,Serie A,2024,3,239,0.0,0.0,men,best_season_geometric,100
+ECU,Serie A,2025,4,310,-0.002573451303828184,-0.0019338503981579077,men,best_season_geometric,100
+F1,Ligue 1,2022/23,1,377,0.0,0.0,men,best_season_geometric,100
+F1,Ligue 1,2023/24,2,305,-0.007787384709009848,-0.0026263185224145247,men,best_season_geometric,100
+F1,Ligue 1,2024/25,3,306,-0.00312520123546982,-0.0012025113450720565,men,best_season_geometric,100
+F1,Ligue 1,2025/26,4,305,0.0,0.0,men,best_season_geometric,100
+I1,Serie A,2022/23,1,359,0.0,0.0,men,best_season_geometric,100
+I1,Serie A,2023/24,2,379,0.008059335706064983,0.0034186168187407403,men,best_season_geometric,100
+I1,Serie A,2024/25,3,379,-0.010145524975180648,-0.003535531124249613,men,best_season_geometric,100
+I1,Serie A,2025/26,4,379,-0.0003649040400751406,5.733889676089858e-05,men,best_season_geometric,100
+I2,Serie B,2022/23,1,374,0.0,0.0,men,best_season_geometric,100
+I2,Serie B,2023/24,2,375,-0.0009988426634435377,-0.00030827082485092663,men,best_season_geometric,100
+I2,Serie B,2024/25,3,376,0.0,0.0,men,best_season_geometric,100
+I2,Serie B,2025/26,4,378,0.0030883502134450855,-0.00033365985821429833,men,best_season_geometric,100
+J2,J2 League,2022,1,457,0.0,0.0,men,best_season_geometric,100
+J2,J2 League,2023,2,460,0.002433842707386331,0.0005368120457861399,men,best_season_geometric,100
+J2,J2 League,2024,3,379,0.0038345701508606875,0.0006059770399184417,men,best_season_geometric,100
+J2,J2 League,2025,4,376,0.00020202528609552186,-0.0002644609852923705,men,best_season_geometric,100
+JPN,J1 League,2022,1,304,0.0,0.0,men,best_season_geometric,100
+JPN,J1 League,2023,2,305,-0.0020479147069803693,-0.0004874836640195325,men,best_season_geometric,100
+JPN,J1 League,2024,3,378,0.0,0.0,men,best_season_geometric,100
+JPN,J1 League,2025,4,379,0.0,0.0,men,best_season_geometric,100
+K1,K League 1,2022,1,228,0.0,0.0,men,best_season_geometric,100
+K1,K League 1,2023,2,220,0.0,0.0,men,best_season_geometric,100
+K1,K League 1,2024,3,221,0.004062098490476451,0.000642447670158321,men,best_season_geometric,100
+K1,K League 1,2025,4,227,-0.005536314563880233,-0.0015519815483135517,men,best_season_geometric,100
+MAR,Botola Pro,2021/22,1,238,0.0,0.0,men,best_season_geometric,100
+MAR,Botola Pro,2022/23,2,239,0.0,0.0,men,best_season_geometric,100
+MAR,Botola Pro,2023/24,3,237,0.012585793046793983,0.003418107356992647,men,best_season_geometric,100
+MAR,Botola Pro,2024/25,4,239,0.027475094914698524,0.008190599587700768,men,best_season_geometric,100
+MEX,Liga MX,2022/23,1,306,0.0,0.0,men,best_season_geometric,100
+MEX,Liga MX,2023/24,2,301,0.0022323650360078205,0.0005908546949758983,men,best_season_geometric,100
+MEX,Liga MX,2024/25,3,306,0.025190478930545813,0.008229332040302477,men,best_season_geometric,100
+MEX,Liga MX,2025/26,4,297,0.005170888346617643,0.0023276919550538236,men,best_season_geometric,100
+N1,Eredivisie,2022/23,1,304,0.0,0.0,men,best_season_geometric,100
+N1,Eredivisie,2023/24,2,305,0.016517866886185166,0.0038468733009758994,men,best_season_geometric,100
+N1,Eredivisie,2024/25,3,304,-0.032205046801181414,-0.008958396859916997,men,best_season_geometric,100
+N1,Eredivisie,2025/26,4,304,-0.003588807676823,-0.0013170554680271744,men,best_season_geometric,100
+P1,Primeira Liga,2022/23,1,302,0.0,0.0,men,best_season_geometric,100
+P1,Primeira Liga,2023/24,2,304,-0.006496907917903998,-0.0021688666491278597,men,best_season_geometric,100
+P1,Primeira Liga,2024/25,3,305,0.0,0.0,men,best_season_geometric,100
+P1,Primeira Liga,2025/26,4,305,0.0,0.0,men,best_season_geometric,100
+QAT,Stars League,2022/23,1,112,0.0,0.0,men,best_season_geometric,100
+SAU,Saudi Pro League,2022/23,1,238,0.0,0.0,men,best_season_geometric,100
+SAU,Saudi Pro League,2023/24,2,304,0.0,0.0,men,best_season_geometric,100
+SAU,Saudi Pro League,2024/25,3,303,0.0,0.0,men,best_season_geometric,100
+SAU,Saudi Pro League,2025/26,4,304,-0.009704519875943686,-0.002814988181352106,men,best_season_geometric,100
+SP1,La Liga,2022/23,1,375,0.0,0.0,men,best_season_geometric,100
+SP1,La Liga,2023/24,2,362,0.0,0.0,men,best_season_geometric,100
+SP1,La Liga,2024/25,3,379,0.003586264598404407,0.0014863758193989847,men,best_season_geometric,100
+SP1,La Liga,2025/26,4,379,0.0015801095186686594,0.00014481404229028613,men,best_season_geometric,100
+SP2,Segunda División,2022/23,1,457,0.0,0.0,men,best_season_geometric,100
+SP2,Segunda División,2023/24,2,460,0.01667429090591628,0.003638931453052587,men,best_season_geometric,100
+SP2,Segunda División,2024/25,3,459,0.000993906807066572,-0.0021130681252068896,men,best_season_geometric,100
+SP2,Segunda División,2025/26,4,460,0.0023423081431427767,0.0003847391345412599,men,best_season_geometric,100
+THA,Thai League 1,2022/23,1,232,0.0,0.0,men,best_season_geometric,100
+THA,Thai League 1,2023/24,2,238,-0.0028992220631679395,-0.0007905879517471716,men,best_season_geometric,100
+THA,Thai League 1,2024/25,3,240,0.0,0.0,men,best_season_geometric,100
+THA,Thai League 1,2025/26,4,238,0.015554390422886881,0.004308498254886109,men,best_season_geometric,100
+UAE,Pro League,2022/23,1,179,0.0,0.0,men,best_season_geometric,100
+UAE,Pro League,2023/24,2,176,-0.002775659785971918,-0.0020372387673872343,men,best_season_geometric,100
+UAE,Pro League,2024/25,3,181,0.0,0.0,men,best_season_geometric,100
+UAE,Pro League,2025/26,4,179,0.01292875491066664,0.002811965728847717,men,best_season_geometric,100
+USA,MLS,2022,1,475,0.0,0.0,men,best_season_geometric,100
+USA,MLS,2023,2,492,0.0,0.0,men,best_season_geometric,100
+USA,MLS,2024,3,493,0.0,0.0,men,best_season_geometric,100
+USA,MLS,2025,4,509,-0.0007282752067125012,-2.862388105656709e-06,men,best_season_geometric,100
+ESP,Spain — Liga F,2022/23,1,221,0.0,0.0,women,best_uniform_window,40
+ESP,Spain — Liga F,2025/26,4,223,0.007959750866855499,0.0031257844288036644,women,best_uniform_window,40
+BRAW,Brazil — Brasileirão Feminino A1,2021,1,117,0.0,0.0,women,best_positive_exponential,100
+BRAW,Brazil — Brasileirão Feminino A1,2022,2,116,0.006286258421929682,0.0015311893617135817,women,best_positive_exponential,100
+ESP,Spain — Liga F,2022/23,1,233,0.0,0.0,women,best_positive_exponential,100
+ESP,Spain — Liga F,2023/24,2,238,-0.0008269269300010171,-0.0016553471998934774,women,best_positive_exponential,100
+ESP,Spain — Liga F,2024/25,3,240,-0.00018301198379950533,-0.0026272014732738763,women,best_positive_exponential,100
+ESP,Spain — Liga F,2025/26,4,236,0.0038883938424444206,-0.0003991433327760055,women,best_positive_exponential,100
+NWSL,USA — NWSL,2023,1,132,0.0,0.0,women,best_positive_exponential,100
+NWSL,USA — NWSL,2024,2,63,-0.1547904540006336,-0.02109786394051057,women,best_positive_exponential,100
+SWE,Sweden — Damallsvenskan,2022,1,162,0.0,0.0,women,best_positive_exponential,100
+SWE,Sweden — Damallsvenskan,2023,2,172,0.006445114438374514,0.0020190708831837284,women,best_positive_exponential,100
+SWE,Sweden — Damallsvenskan,2024,3,179,0.007931415620661053,0.0045470924409110915,women,best_positive_exponential,100
+SWE,Sweden — Damallsvenskan,2025,4,170,0.10235309721480415,0.02650544361273722,women,best_positive_exponential,100
+WSL,England — WSL,2023/24,1,128,0.0,0.0,women,best_positive_exponential,100
+WSL,England — WSL,2024/25,2,117,0.019684166614103108,0.004257773581926222,women,best_positive_exponential,100

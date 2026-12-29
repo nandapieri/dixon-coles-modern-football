@@ -1,0 +1,322 @@
+gender,strategy,adequacy_threshold,paired_fixtures,eligible_competitions,log_loss_fixed_minus_rolling_equal_competition,log_loss_fixed_minus_rolling_match_weighted,rps_fixed_minus_rolling_equal_competition,rps_fixed_minus_rolling_match_weighted,record_type,competition_code,competition
+men,best_linear_horizon,40,34975,28.0,0.0022600498923194237,0.0022505743025233093,0.0003554170277203542,0.00036389519430335675,,,
+men,best_linear_horizon,40,947,,,0.002045452418755544,,0.00011151911675953595,competition,ALG,Ligue Professionnelle 1
+men,best_linear_horizon,40,466,,,0.0004013713314006224,,-0.001787445313852409,competition,AUS,A-League Men
+men,best_linear_horizon,40,1505,,,0.014466404638566473,,0.003545768025994871,competition,BRA,Série A
+men,best_linear_horizon,40,1498,,,0.0032348689325976746,,0.0008124131138450511,competition,BRB,Série B
+men,best_linear_horizon,40,954,,,-0.0015135634301201393,,-0.0004421138578673837,competition,CHL,Primera División
+men,best_linear_horizon,40,873,,,0.018441189883189612,,0.00455501343208225,competition,CHN,Super League
+men,best_linear_horizon,40,1189,,,-0.004058903232405589,,-0.0010351421412403417,competition,D1,Bundesliga
+men,best_linear_horizon,40,1214,,,0.0,,0.0,competition,D2,2. Bundesliga
+men,best_linear_horizon,40,1511,,,-0.006234554452779309,,-0.0016360661510979166,competition,E0,Premier League
+men,best_linear_horizon,40,2183,,,0.006950635052252331,,0.0010619655972746757,competition,E2,League One
+men,best_linear_horizon,40,1021,,,0.008116003691643144,,0.0012357106688515864,competition,ECU,Serie A
+men,best_linear_horizon,40,1291,,,0.0026038500117236433,,-0.00015231506302984147,competition,F1,Ligue 1
+men,best_linear_horizon,40,1508,,,-0.002004279420886613,,-0.00028563948539141854,competition,I1,Serie A
+men,best_linear_horizon,40,1495,,,0.001450795543254822,,-0.00024281289174906762,competition,I2,Serie B
+men,best_linear_horizon,40,1665,,,0.0061600222657062186,,0.0008481371543972932,competition,J2,J2 League
+men,best_linear_horizon,40,1365,,,0.0004381325458541917,,0.00023104725948831185,competition,JPN,J1 League
+men,best_linear_horizon,40,910,,,-0.0018673938069380222,,-0.0005307921669724676,competition,K1,K League 1
+men,best_linear_horizon,40,653,,,-0.004948924630088393,,-0.0015738354268438253,competition,K2,K League 2
+men,best_linear_horizon,40,952,,,0.0013822625057319723,,0.0004060078797184013,competition,MAR,Botola Pro
+men,best_linear_horizon,40,1220,,,0.00547962286680694,,0.001819429089884471,competition,MEX,Liga MX
+men,best_linear_horizon,40,1213,,,-0.0034721614782316453,,-0.0010191192892824172,competition,N1,Eredivisie
+men,best_linear_horizon,40,1213,,,-0.0021802572957027627,,-0.0009265523137685452,competition,P1,Primeira Liga
+men,best_linear_horizon,40,1145,,,0.007557392875037411,,0.002480786707995363,competition,SAU,Saudi Pro League
+men,best_linear_horizon,40,1515,,,0.0,,0.0,competition,SP1,La Liga
+men,best_linear_horizon,40,1831,,,0.001038021139100599,,-0.00017596968014241428,competition,SP2,Segunda División
+men,best_linear_horizon,40,954,,,0.0,,0.0,competition,THA,Thai League 1
+men,best_linear_horizon,40,715,,,0.01061698282208139,,0.002984523625972282,competition,UAE,Pro League
+men,best_linear_horizon,40,1969,,,-0.0008215737916062417,,-0.0003328411148561264,competition,USA,MLS
+men,best_linear_horizon,100,34975,28.0,0.0022600498923194237,0.0022505743025233093,0.0003554170277203542,0.00036389519430335675,,,
+men,best_linear_horizon,100,947,,,0.002045452418755544,,0.00011151911675953595,competition,ALG,Ligue Professionnelle 1
+men,best_linear_horizon,100,466,,,0.0004013713314006224,,-0.001787445313852409,competition,AUS,A-League Men
+men,best_linear_horizon,100,1505,,,0.014466404638566473,,0.003545768025994871,competition,BRA,Série A
+men,best_linear_horizon,100,1498,,,0.0032348689325976746,,0.0008124131138450511,competition,BRB,Série B
+men,best_linear_horizon,100,954,,,-0.0015135634301201393,,-0.0004421138578673837,competition,CHL,Primera División
+men,best_linear_horizon,100,873,,,0.018441189883189612,,0.00455501343208225,competition,CHN,Super League
+men,best_linear_horizon,100,1189,,,-0.004058903232405589,,-0.0010351421412403417,competition,D1,Bundesliga
+men,best_linear_horizon,100,1214,,,0.0,,0.0,competition,D2,2. Bundesliga
+men,best_linear_horizon,100,1511,,,-0.006234554452779309,,-0.0016360661510979166,competition,E0,Premier League
+men,best_linear_horizon,100,2183,,,0.006950635052252331,,0.0010619655972746757,competition,E2,League One
+men,best_linear_horizon,100,1021,,,0.008116003691643144,,0.0012357106688515864,competition,ECU,Serie A
+men,best_linear_horizon,100,1291,,,0.0026038500117236433,,-0.00015231506302984147,competition,F1,Ligue 1
+men,best_linear_horizon,100,1508,,,-0.002004279420886613,,-0.00028563948539141854,competition,I1,Serie A
+men,best_linear_horizon,100,1495,,,0.001450795543254822,,-0.00024281289174906762,competition,I2,Serie B
+men,best_linear_horizon,100,1665,,,0.0061600222657062186,,0.0008481371543972932,competition,J2,J2 League
+men,best_linear_horizon,100,1365,,,0.0004381325458541917,,0.00023104725948831185,competition,JPN,J1 League
+men,best_linear_horizon,100,910,,,-0.0018673938069380222,,-0.0005307921669724676,competition,K1,K League 1
+men,best_linear_horizon,100,653,,,-0.004948924630088393,,-0.0015738354268438253,competition,K2,K League 2
+men,best_linear_horizon,100,952,,,0.0013822625057319723,,0.0004060078797184013,competition,MAR,Botola Pro
+men,best_linear_horizon,100,1220,,,0.00547962286680694,,0.001819429089884471,competition,MEX,Liga MX
+men,best_linear_horizon,100,1213,,,-0.0034721614782316453,,-0.0010191192892824172,competition,N1,Eredivisie
+men,best_linear_horizon,100,1213,,,-0.0021802572957027627,,-0.0009265523137685452,competition,P1,Primeira Liga
+men,best_linear_horizon,100,1145,,,0.007557392875037411,,0.002480786707995363,competition,SAU,Saudi Pro League
+men,best_linear_horizon,100,1515,,,0.0,,0.0,competition,SP1,La Liga
+men,best_linear_horizon,100,1831,,,0.001038021139100599,,-0.00017596968014241428,competition,SP2,Segunda División
+men,best_linear_horizon,100,954,,,0.0,,0.0,competition,THA,Thai League 1
+men,best_linear_horizon,100,715,,,0.01061698282208139,,0.002984523625972282,competition,UAE,Pro League
+men,best_linear_horizon,100,1969,,,-0.0008215737916062417,,-0.0003328411148561264,competition,USA,MLS
+men,best_overall_expanding_weight,40,33504,27.0,0.0016189696722165403,0.0017057688332669967,0.0002643030242383432,0.00028967337323134216,,,
+men,best_overall_expanding_weight,40,952,,,0.005000206507149701,,0.0007640766616126013,competition,ALG,Ligue Professionnelle 1
+men,best_overall_expanding_weight,40,314,,,-0.002783001904461419,,-0.0018477453739534837,competition,AUS,A-League Men
+men,best_overall_expanding_weight,40,1514,,,0.005856011123263175,,0.0014402352236687385,competition,BRA,Série A
+men,best_overall_expanding_weight,40,1498,,,0.0035559365603343566,,0.0011226591563929288,competition,BRB,Série B
+men,best_overall_expanding_weight,40,954,,,0.005470354189667061,,0.00199685591438131,competition,CHL,Primera División
+men,best_overall_expanding_weight,40,714,,,-0.0007843199631160514,,-0.00021437234138309673,competition,CHN,Super League
+men,best_overall_expanding_weight,40,893,,,-0.013617399875199228,,-0.003510977198823996,competition,D1,Bundesliga
+men,best_overall_expanding_weight,40,1215,,,0.0018039584459053682,,0.0007224488610998852,competition,D2,2. Bundesliga
+men,best_overall_expanding_weight,40,1513,,,-0.006845697393847175,,-0.0020357577067598065,competition,E0,Premier League
+men,best_overall_expanding_weight,40,2190,,,-0.0005322964627437858,,-0.0004946006111976571,competition,E2,League One
+men,best_overall_expanding_weight,40,1021,,,0.008478132953318692,,0.0011923792209838073,competition,ECU,Serie A
+men,best_overall_expanding_weight,40,1293,,,-0.005672358740337429,,-0.001964724000768177,competition,F1,Ligue 1
+men,best_overall_expanding_weight,40,1514,,,0.0003203205855827789,,0.0002607967253612832,competition,I1,Serie A
+men,best_overall_expanding_weight,40,1495,,,0.004304496201491115,,0.00048029239274322065,competition,I2,Serie B
+men,best_overall_expanding_weight,40,1665,,,0.012960710711348005,,0.002886009857796743,competition,J2,J2 League
+men,best_overall_expanding_weight,40,1366,,,-0.0015485856050296606,,-0.000409965911584257,competition,JPN,J1 League
+men,best_overall_expanding_weight,40,877,,,-0.0009549093961498271,,-0.00017601454627085234,competition,K1,K League 1
+men,best_overall_expanding_weight,40,953,,,0.011263370472493825,,0.0032583460583915824,competition,MAR,Botola Pro
+men,best_overall_expanding_weight,40,1219,,,0.008297722036076321,,0.0027434302659881506,competition,MEX,Liga MX
+men,best_overall_expanding_weight,40,1208,,,-0.004586532859901484,,-0.0016721586852587633,competition,N1,Eredivisie
+men,best_overall_expanding_weight,40,1216,,,-0.00275965450123414,,-0.0007511666223063742,competition,P1,Primeira Liga
+men,best_overall_expanding_weight,40,1149,,,0.006485567958234733,,0.0020599049422253234,competition,SAU,Saudi Pro League
+men,best_overall_expanding_weight,40,1488,,,-0.0007953685820911451,,-0.00026289929042447324,competition,SP1,La Liga
+men,best_overall_expanding_weight,40,1831,,,0.0007621797529600637,,-0.000641414736036204,competition,SP2,Segunda División
+men,best_overall_expanding_weight,40,948,,,0.0042494596322157595,,0.0010989712143897026,competition,THA,Thai League 1
+men,best_overall_expanding_weight,40,535,,,0.004182897633820471,,0.0007144523514202703,competition,UAE,Pro League
+men,best_overall_expanding_weight,40,1969,,,0.0016009816700964972,,0.00037711983274685946,competition,USA,MLS
+men,best_overall_expanding_weight,100,33504,27.0,0.0016189696722165403,0.0017057688332669967,0.0002643030242383432,0.00028967337323134216,,,
+men,best_overall_expanding_weight,100,952,,,0.005000206507149701,,0.0007640766616126013,competition,ALG,Ligue Professionnelle 1
+men,best_overall_expanding_weight,100,314,,,-0.002783001904461419,,-0.0018477453739534837,competition,AUS,A-League Men
+men,best_overall_expanding_weight,100,1514,,,0.005856011123263175,,0.0014402352236687385,competition,BRA,Série A
+men,best_overall_expanding_weight,100,1498,,,0.0035559365603343566,,0.0011226591563929288,competition,BRB,Série B
+men,best_overall_expanding_weight,100,954,,,0.005470354189667061,,0.00199685591438131,competition,CHL,Primera División
+men,best_overall_expanding_weight,100,714,,,-0.0007843199631160514,,-0.00021437234138309673,competition,CHN,Super League
+men,best_overall_expanding_weight,100,893,,,-0.013617399875199228,,-0.003510977198823996,competition,D1,Bundesliga
+men,best_overall_expanding_weight,100,1215,,,0.0018039584459053682,,0.0007224488610998852,competition,D2,2. Bundesliga
+men,best_overall_expanding_weight,100,1513,,,-0.006845697393847175,,-0.0020357577067598065,competition,E0,Premier League
+men,best_overall_expanding_weight,100,2190,,,-0.0005322964627437858,,-0.0004946006111976571,competition,E2,League One
+men,best_overall_expanding_weight,100,1021,,,0.008478132953318692,,0.0011923792209838073,competition,ECU,Serie A
+men,best_overall_expanding_weight,100,1293,,,-0.005672358740337429,,-0.001964724000768177,competition,F1,Ligue 1
+men,best_overall_expanding_weight,100,1514,,,0.0003203205855827789,,0.0002607967253612832,competition,I1,Serie A
+men,best_overall_expanding_weight,100,1495,,,0.004304496201491115,,0.00048029239274322065,competition,I2,Serie B
+men,best_overall_expanding_weight,100,1665,,,0.012960710711348005,,0.002886009857796743,competition,J2,J2 League
+men,best_overall_expanding_weight,100,1366,,,-0.0015485856050296606,,-0.000409965911584257,competition,JPN,J1 League
+men,best_overall_expanding_weight,100,877,,,-0.0009549093961498271,,-0.00017601454627085234,competition,K1,K League 1
+men,best_overall_expanding_weight,100,953,,,0.011263370472493825,,0.0032583460583915824,competition,MAR,Botola Pro
+men,best_overall_expanding_weight,100,1219,,,0.008297722036076321,,0.0027434302659881506,competition,MEX,Liga MX
+men,best_overall_expanding_weight,100,1208,,,-0.004586532859901484,,-0.0016721586852587633,competition,N1,Eredivisie
+men,best_overall_expanding_weight,100,1216,,,-0.00275965450123414,,-0.0007511666223063742,competition,P1,Primeira Liga
+men,best_overall_expanding_weight,100,1149,,,0.006485567958234733,,0.0020599049422253234,competition,SAU,Saudi Pro League
+men,best_overall_expanding_weight,100,1488,,,-0.0007953685820911451,,-0.00026289929042447324,competition,SP1,La Liga
+men,best_overall_expanding_weight,100,1831,,,0.0007621797529600637,,-0.000641414736036204,competition,SP2,Segunda División
+men,best_overall_expanding_weight,100,948,,,0.0042494596322157595,,0.0010989712143897026,competition,THA,Thai League 1
+men,best_overall_expanding_weight,100,535,,,0.004182897633820471,,0.0007144523514202703,competition,UAE,Pro League
+men,best_overall_expanding_weight,100,1969,,,0.0016009816700964972,,0.00037711983274685946,competition,USA,MLS
+men,best_positive_exponential,40,35214,29.0,0.0006148316366524821,0.0006269493434988388,7.680531954176899e-05,7.815207378846344e-05,,,
+men,best_positive_exponential,40,952,,,0.0008597911661242292,,5.579347792596205e-06,competition,ALG,Ligue Professionnelle 1
+men,best_positive_exponential,40,640,,,0.0006099945611586808,,-0.0009590976932491349,competition,AUS,A-League Men
+men,best_positive_exponential,40,1514,,,0.005775981745588386,,0.0014207990066550228,competition,BRA,Série A
+men,best_positive_exponential,40,1503,,,-0.0028006179030703746,,-0.00041033529705900614,competition,BRB,Série B
+men,best_positive_exponential,40,954,,,0.0023983002082530107,,0.000893005044962382,competition,CHL,Primera División
+men,best_positive_exponential,40,952,,,-0.0007316405024280101,,6.778162984327203e-05,competition,CHN,Super League
+men,best_positive_exponential,40,1158,,,-0.007887599415380595,,-0.0019276750393112966,competition,D1,Bundesliga
+men,best_positive_exponential,40,1215,,,-0.00013489031763847025,,6.443258954386885e-05,competition,D2,2. Bundesliga
+men,best_positive_exponential,40,1515,,,-0.007977852072249228,,-0.001998709246160484,competition,E0,Premier League
+men,best_positive_exponential,40,2190,,,0.005718946922864805,,0.0008711533782308197,competition,E2,League One
+men,best_positive_exponential,40,1024,,,0.004069620053482163,,0.00031999547584103563,competition,ECU,Serie A
+men,best_positive_exponential,40,1293,,,-0.005058489173730012,,-0.0017321453631634846,competition,F1,Ligue 1
+men,best_positive_exponential,40,1512,,,-0.0005165868983598973,,7.380015427164408e-05,competition,I1,Serie A
+men,best_positive_exponential,40,1503,,,0.0021714105062820644,,0.00028018487816003216,competition,I2,Serie B
+men,best_positive_exponential,40,478,,,0.002504032195863686,,0.0009060985327314703,competition,IND,Indian Super League
+men,best_positive_exponential,40,1672,,,0.00712967093552843,,0.0013444262415393045,competition,J2,J2 League
+men,best_positive_exponential,40,1366,,,0.0021255121831963986,,0.0006874336701376607,competition,JPN,J1 League
+men,best_positive_exponential,40,907,,,-0.0008652307473308518,,-0.0003234962876263212,competition,K1,K League 1
+men,best_positive_exponential,40,954,,,0.006879575042998667,,0.001861290143367821,competition,MAR,Botola Pro
+men,best_positive_exponential,40,1224,,,0.006251273334891557,,0.002153781464222602,competition,MEX,Liga MX
+men,best_positive_exponential,40,1209,,,-0.0042916643674447245,,-0.0015311602915332922,competition,N1,Eredivisie
+men,best_positive_exponential,40,1212,,,-0.002526908603692066,,-0.000978813370820251,competition,P1,Primeira Liga
+men,best_positive_exponential,40,131,,,0.0,,0.0,competition,QAT,Stars League
+men,best_positive_exponential,40,1149,,,-0.003121644601266428,,-0.001019701491450688,competition,SAU,Saudi Pro League
+men,best_positive_exponential,40,1513,,,0.00029180944742197574,,0.00011630730312933581,competition,SP1,La Liga
+men,best_positive_exponential,40,1836,,,-0.0005981318015384349,,-0.00026844026203156685,competition,SP2,Segunda División
+men,best_positive_exponential,40,954,,,0.001511298633796668,,0.00045303162079527397,competition,THA,Thai League 1
+men,best_positive_exponential,40,715,,,0.005428366086421159,,0.0013871978294768173,competition,UAE,Pro League
+men,best_positive_exponential,40,1969,,,0.0006157908431791947,,0.0004706302984158672,competition,USA,MLS
+men,best_positive_exponential,100,34736,28.0,0.0005473601881092249,0.0006011189196322335,4.718770478499395e-05,6.67587525259474e-05,,,
+men,best_positive_exponential,100,952,,,0.0008597911661242292,,5.579347792596205e-06,competition,ALG,Ligue Professionnelle 1
+men,best_positive_exponential,100,640,,,0.0006099945611586808,,-0.0009590976932491349,competition,AUS,A-League Men
+men,best_positive_exponential,100,1514,,,0.005775981745588386,,0.0014207990066550228,competition,BRA,Série A
+men,best_positive_exponential,100,1503,,,-0.0028006179030703746,,-0.00041033529705900614,competition,BRB,Série B
+men,best_positive_exponential,100,954,,,0.0023983002082530107,,0.000893005044962382,competition,CHL,Primera División
+men,best_positive_exponential,100,952,,,-0.0007316405024280101,,6.778162984327203e-05,competition,CHN,Super League
+men,best_positive_exponential,100,1158,,,-0.007887599415380595,,-0.0019276750393112966,competition,D1,Bundesliga
+men,best_positive_exponential,100,1215,,,-0.00013489031763847025,,6.443258954386885e-05,competition,D2,2. Bundesliga
+men,best_positive_exponential,100,1515,,,-0.007977852072249228,,-0.001998709246160484,competition,E0,Premier League
+men,best_positive_exponential,100,2190,,,0.005718946922864805,,0.0008711533782308197,competition,E2,League One
+men,best_positive_exponential,100,1024,,,0.004069620053482163,,0.00031999547584103563,competition,ECU,Serie A
+men,best_positive_exponential,100,1293,,,-0.005058489173730012,,-0.0017321453631634846,competition,F1,Ligue 1
+men,best_positive_exponential,100,1512,,,-0.0005165868983598973,,7.380015427164408e-05,competition,I1,Serie A
+men,best_positive_exponential,100,1503,,,0.0021714105062820644,,0.00028018487816003216,competition,I2,Serie B
+men,best_positive_exponential,100,1672,,,0.00712967093552843,,0.0013444262415393045,competition,J2,J2 League
+men,best_positive_exponential,100,1366,,,0.0021255121831963986,,0.0006874336701376607,competition,JPN,J1 League
+men,best_positive_exponential,100,907,,,-0.0008652307473308518,,-0.0003234962876263212,competition,K1,K League 1
+men,best_positive_exponential,100,954,,,0.006879575042998667,,0.001861290143367821,competition,MAR,Botola Pro
+men,best_positive_exponential,100,1224,,,0.006251273334891557,,0.002153781464222602,competition,MEX,Liga MX
+men,best_positive_exponential,100,1209,,,-0.0042916643674447245,,-0.0015311602915332922,competition,N1,Eredivisie
+men,best_positive_exponential,100,1212,,,-0.002526908603692066,,-0.000978813370820251,competition,P1,Primeira Liga
+men,best_positive_exponential,100,131,,,0.0,,0.0,competition,QAT,Stars League
+men,best_positive_exponential,100,1149,,,-0.003121644601266428,,-0.001019701491450688,competition,SAU,Saudi Pro League
+men,best_positive_exponential,100,1513,,,0.00029180944742197574,,0.00011630730312933581,competition,SP1,La Liga
+men,best_positive_exponential,100,1836,,,-0.0005981318015384349,,-0.00026844026203156685,competition,SP2,Segunda División
+men,best_positive_exponential,100,954,,,0.001511298633796668,,0.00045303162079527397,competition,THA,Thai League 1
+men,best_positive_exponential,100,715,,,0.005428366086421159,,0.0013871978294768173,competition,UAE,Pro League
+men,best_positive_exponential,100,1969,,,0.0006157908431791947,,0.0004706302984158672,competition,USA,MLS
+men,best_season_geometric,40,34619,28.0,0.00041416005630272036,0.00025300217999483913,2.5115071435384046e-05,-2.4442985345422914e-05,,,
+men,best_season_geometric,40,950,,,0.001117317600878229,,0.00023289265031910744,competition,ALG,Ligue Professionnelle 1
+men,best_season_geometric,40,632,,,-0.00019630748311921586,,-0.001014587014126906,competition,AUS,A-League Men
+men,best_season_geometric,40,1514,,,0.00018034123942105437,,3.427277998294441e-05,competition,BRA,Série A
+men,best_season_geometric,40,1503,,,-0.00201236446889255,,-0.00012290026266642727,competition,BRB,Série B
+men,best_season_geometric,40,954,,,0.006845069191601682,,0.002472366974598192,competition,CHL,Primera División
+men,best_season_geometric,40,933,,,0.0,,0.0,competition,CHN,Super League
+men,best_season_geometric,40,1147,,,-0.004594784857571896,,-0.0012411697657751927,competition,D1,Bundesliga
+men,best_season_geometric,40,1215,,,0.0011376923415869137,,0.0003931063526200195,competition,D2,2. Bundesliga
+men,best_season_geometric,40,1510,,,-0.009489641378902873,,-0.002707364795987597,competition,E0,Premier League
+men,best_season_geometric,40,2190,,,0.00024405884315008522,,-0.0003527584400406146,competition,E2,League One
+men,best_season_geometric,40,1025,,,-0.0007783121016455969,,-0.0005848718277355623,competition,ECU,Serie A
+men,best_season_geometric,40,1293,,,-0.0025765382167840445,,-0.0009040956078333175,competition,F1,Ligue 1
+men,best_season_geometric,40,1496,,,-0.0006209654840797556,,-1.5092967857942753e-05,competition,I1,Serie A
+men,best_season_geometric,40,1503,,,0.0005274985907457855,,-0.00016082833381510456,competition,I2,Serie B
+men,best_season_geometric,40,1672,,,0.0015842292106135341,,0.00022557506502439136,competition,J2,J2 League
+men,best_season_geometric,40,1366,,,-0.00045725767615593894,,-0.0001088451812049469,competition,JPN,J1 League
+men,best_season_geometric,40,896,,,-0.000400691562059728,,-0.00023473088879708413,competition,K1,K League 1
+men,best_season_geometric,40,953,,,0.010020336449845877,,0.0029041392917814705,competition,MAR,Botola Pro
+men,best_season_geometric,40,1210,,,0.008195026667380836,,0.002799460643116768,competition,MEX,Liga MX
+men,best_season_geometric,40,1217,,,-0.004801464553021255,,-0.0016026632299896287,competition,N1,Eredivisie
+men,best_season_geometric,40,1216,,,-0.001624226979475999,,-0.0005422166622819649,competition,P1,Primeira Liga
+men,best_season_geometric,40,112,,,0.0,,0.0,competition,QAT,Stars League
+men,best_season_geometric,40,1149,,,-0.0025676014293184338,,-0.0007447836441523415,competition,SAU,Saudi Pro League
+men,best_season_geometric,40,1495,,,0.0013097363146292252,,0.0004135257241339358,competition,SP1,La Liga
+men,best_season_geometric,40,1836,,,0.005012984088785795,,0.0004798421573111149,competition,SP2,Segunda División
+men,best_season_geometric,40,948,,,0.003177141423642519,,0.0008831884516319271,competition,THA,Thai League 1
+men,best_season_geometric,40,715,,,0.00255346993941017,,0.00020250047888613736,competition,UAE,Pro League
+men,best_season_geometric,40,1969,,,-0.00018826413418824949,,-7.399469506243093e-07,competition,USA,MLS
+men,best_season_geometric,100,34619,28.0,0.00041416005630272036,0.00025300217999483913,2.5115071435384046e-05,-2.4442985345422914e-05,,,
+men,best_season_geometric,100,950,,,0.001117317600878229,,0.00023289265031910744,competition,ALG,Ligue Professionnelle 1
+men,best_season_geometric,100,632,,,-0.00019630748311921586,,-0.001014587014126906,competition,AUS,A-League Men
+men,best_season_geometric,100,1514,,,0.00018034123942105437,,3.427277998294441e-05,competition,BRA,Série A
+men,best_season_geometric,100,1503,,,-0.00201236446889255,,-0.00012290026266642727,competition,BRB,Série B
+men,best_season_geometric,100,954,,,0.006845069191601682,,0.002472366974598192,competition,CHL,Primera División
+men,best_season_geometric,100,933,,,0.0,,0.0,competition,CHN,Super League
+men,best_season_geometric,100,1147,,,-0.004594784857571896,,-0.0012411697657751927,competition,D1,Bundesliga
+men,best_season_geometric,100,1215,,,0.0011376923415869137,,0.0003931063526200195,competition,D2,2. Bundesliga
+men,best_season_geometric,100,1510,,,-0.009489641378902873,,-0.002707364795987597,competition,E0,Premier League
+men,best_season_geometric,100,2190,,,0.00024405884315008522,,-0.0003527584400406146,competition,E2,League One
+men,best_season_geometric,100,1025,,,-0.0007783121016455969,,-0.0005848718277355623,competition,ECU,Serie A
+men,best_season_geometric,100,1293,,,-0.0025765382167840445,,-0.0009040956078333175,competition,F1,Ligue 1
+men,best_season_geometric,100,1496,,,-0.0006209654840797556,,-1.5092967857942753e-05,competition,I1,Serie A
+men,best_season_geometric,100,1503,,,0.0005274985907457855,,-0.00016082833381510456,competition,I2,Serie B
+men,best_season_geometric,100,1672,,,0.0015842292106135341,,0.00022557506502439136,competition,J2,J2 League
+men,best_season_geometric,100,1366,,,-0.00045725767615593894,,-0.0001088451812049469,competition,JPN,J1 League
+men,best_season_geometric,100,896,,,-0.000400691562059728,,-0.00023473088879708413,competition,K1,K League 1
+men,best_season_geometric,100,953,,,0.010020336449845877,,0.0029041392917814705,competition,MAR,Botola Pro
+men,best_season_geometric,100,1210,,,0.008195026667380836,,0.002799460643116768,competition,MEX,Liga MX
+men,best_season_geometric,100,1217,,,-0.004801464553021255,,-0.0016026632299896287,competition,N1,Eredivisie
+men,best_season_geometric,100,1216,,,-0.001624226979475999,,-0.0005422166622819649,competition,P1,Primeira Liga
+men,best_season_geometric,100,112,,,0.0,,0.0,competition,QAT,Stars League
+men,best_season_geometric,100,1149,,,-0.0025676014293184338,,-0.0007447836441523415,competition,SAU,Saudi Pro League
+men,best_season_geometric,100,1495,,,0.0013097363146292252,,0.0004135257241339358,competition,SP1,La Liga
+men,best_season_geometric,100,1836,,,0.005012984088785795,,0.0004798421573111149,competition,SP2,Segunda División
+men,best_season_geometric,100,948,,,0.003177141423642519,,0.0008831884516319271,competition,THA,Thai League 1
+men,best_season_geometric,100,715,,,0.00255346993941017,,0.00020250047888613736,competition,UAE,Pro League
+men,best_season_geometric,100,1969,,,-0.00018826413418824949,,-7.399469506243093e-07,competition,USA,MLS
+men,best_uniform_window,40,28246,23.0,0.002804036364706523,0.0030746179549030216,0.0005914567734327147,0.0005743236847643463,,,
+men,best_uniform_window,40,714,,,0.002197145159742558,,0.00031260077267240903,competition,ALG,Ligue Professionnelle 1
+men,best_uniform_window,40,1512,,,-0.0017225627848034566,,-0.000525707569314939,competition,BRA,Série A
+men,best_uniform_window,40,1487,,,0.009689780597863896,,0.0020404081176515604,competition,BRB,Série B
+men,best_uniform_window,40,948,,,0.001462407568992014,,0.0008193525879646831,competition,CHL,Primera División
+men,best_uniform_window,40,430,,,0.0,,0.0,competition,CHN,Super League
+men,best_uniform_window,40,1208,,,-0.003916490631698727,,-0.0012400955182918832,competition,D2,2. Bundesliga
+men,best_uniform_window,40,1497,,,-0.006352289325883426,,-0.0018845562286411066,competition,E0,Premier League
+men,best_uniform_window,40,2183,,,0.011203875814475083,,0.0024509027666789634,competition,E2,League One
+men,best_uniform_window,40,470,,,0.0016706896780165092,,0.0010945070439528615,competition,ECU,Serie A
+men,best_uniform_window,40,1281,,,0.0007257518202244534,,-0.00012281265031501468,competition,F1,Ligue 1
+men,best_uniform_window,40,1132,,,-0.0012741983135656251,,-0.0004940220203363072,competition,I1,Serie A
+men,best_uniform_window,40,1495,,,0.002106144516246407,,-0.0004631016939007241,competition,I2,Serie B
+men,best_uniform_window,40,1662,,,0.021006325492799047,,0.0042722654950845,competition,J2,J2 League
+men,best_uniform_window,40,1365,,,-0.00023061575718254685,,-0.0002533070017032902,competition,JPN,J1 League
+men,best_uniform_window,40,674,,,0.00587991806135948,,0.0013986199808348934,competition,K1,K League 1
+men,best_uniform_window,40,713,,,0.008241811963537661,,0.002140923791592954,competition,MAR,Botola Pro
+men,best_uniform_window,40,911,,,0.003902397190037672,,0.0006632016328644564,competition,N1,Eredivisie
+men,best_uniform_window,40,1200,,,0.004027585640428693,,0.0013920857928365563,competition,P1,Primeira Liga
+men,best_uniform_window,40,1145,,,0.007845141627727353,,0.003244943506425597,competition,SAU,Saudi Pro League
+men,best_uniform_window,40,1482,,,0.00020252578759012937,,-5.652325316931866e-05,competition,SP1,La Liga
+men,best_uniform_window,40,1818,,,-0.0006027459949682134,,-0.0006387333838130344,competition,SP2,Segunda División
+men,best_uniform_window,40,950,,,-0.0005162060092812106,,4.373548697258864e-05,competition,THA,Thai League 1
+men,best_uniform_window,40,1969,,,-0.001053555713407739,,-0.0005911818670939689,competition,USA,MLS
+men,best_uniform_window,100,28246,23.0,0.002804036364706523,0.0030746179549030216,0.0005914567734327147,0.0005743236847643463,,,
+men,best_uniform_window,100,714,,,0.002197145159742558,,0.00031260077267240903,competition,ALG,Ligue Professionnelle 1
+men,best_uniform_window,100,1512,,,-0.0017225627848034566,,-0.000525707569314939,competition,BRA,Série A
+men,best_uniform_window,100,1487,,,0.009689780597863896,,0.0020404081176515604,competition,BRB,Série B
+men,best_uniform_window,100,948,,,0.001462407568992014,,0.0008193525879646831,competition,CHL,Primera División
+men,best_uniform_window,100,430,,,0.0,,0.0,competition,CHN,Super League
+men,best_uniform_window,100,1208,,,-0.003916490631698727,,-0.0012400955182918832,competition,D2,2. Bundesliga
+men,best_uniform_window,100,1497,,,-0.006352289325883426,,-0.0018845562286411066,competition,E0,Premier League
+men,best_uniform_window,100,2183,,,0.011203875814475083,,0.0024509027666789634,competition,E2,League One
+men,best_uniform_window,100,470,,,0.0016706896780165092,,0.0010945070439528615,competition,ECU,Serie A
+men,best_uniform_window,100,1281,,,0.0007257518202244534,,-0.00012281265031501468,competition,F1,Ligue 1
+men,best_uniform_window,100,1132,,,-0.0012741983135656251,,-0.0004940220203363072,competition,I1,Serie A
+men,best_uniform_window,100,1495,,,0.002106144516246407,,-0.0004631016939007241,competition,I2,Serie B
+men,best_uniform_window,100,1662,,,0.021006325492799047,,0.0042722654950845,competition,J2,J2 League
+men,best_uniform_window,100,1365,,,-0.00023061575718254685,,-0.0002533070017032902,competition,JPN,J1 League
+men,best_uniform_window,100,674,,,0.00587991806135948,,0.0013986199808348934,competition,K1,K League 1
+men,best_uniform_window,100,713,,,0.008241811963537661,,0.002140923791592954,competition,MAR,Botola Pro
+men,best_uniform_window,100,911,,,0.003902397190037672,,0.0006632016328644564,competition,N1,Eredivisie
+men,best_uniform_window,100,1200,,,0.004027585640428693,,0.0013920857928365563,competition,P1,Primeira Liga
+men,best_uniform_window,100,1145,,,0.007845141627727353,,0.003244943506425597,competition,SAU,Saudi Pro League
+men,best_uniform_window,100,1482,,,0.00020252578759012937,,-5.652325316931866e-05,competition,SP1,La Liga
+men,best_uniform_window,100,1818,,,-0.0006027459949682134,,-0.0006387333838130344,competition,SP2,Segunda División
+men,best_uniform_window,100,950,,,-0.0005162060092812106,,4.373548697258864e-05,competition,THA,Thai League 1
+men,best_uniform_window,100,1969,,,-0.001053555713407739,,-0.0005911818670939689,competition,USA,MLS
+women,best_linear_horizon,40,1218,2.0,0.01940626958777199,0.015888166059858398,0.006331219114290544,0.005295681822900395,,,
+women,best_linear_horizon,40,710,,,-0.00180684970430107,,8.72368325420225e-05,competition,ESP,Spain — Liga F
+women,best_linear_horizon,40,508,,,0.04061938887984505,,0.012575201396039066,competition,SWE,Sweden — Damallsvenskan
+women,best_linear_horizon,100,1218,2.0,0.01940626958777199,0.015888166059858398,0.006331219114290544,0.005295681822900395,,,
+women,best_linear_horizon,100,710,,,-0.00180684970430107,,8.72368325420225e-05,competition,ESP,Spain — Liga F
+women,best_linear_horizon,100,508,,,0.04061938887984505,,0.012575201396039066,competition,SWE,Sweden — Damallsvenskan
+women,best_overall_expanding_weight,40,881,2.0,0.0006161763545169262,0.000991757174466517,-0.0005110903950076639,-0.0008226176845866828,,,
+women,best_overall_expanding_weight,40,709,,,0.0012323527090338524,,-0.0010221807900153278,competition,ESP,Spain — Liga F
+women,best_overall_expanding_weight,40,172,,,0.0,,0.0,competition,SWE,Sweden — Damallsvenskan
+women,best_overall_expanding_weight,100,881,2.0,0.0006161763545169262,0.000991757174466517,-0.0005110903950076639,-0.0008226176845866828,,,
+women,best_overall_expanding_weight,100,709,,,0.0012323527090338524,,-0.0010221807900153278,competition,ESP,Spain — Liga F
+women,best_overall_expanding_weight,100,172,,,0.0,,0.0,competition,SWE,Sweden — Damallsvenskan
+women,best_positive_exponential,40,2421,6.0,-0.0012644938052427297,0.00573552000666427,0.0005159146518819162,0.0016088593085883827,,,
+women,best_positive_exponential,40,118,,,0.0,,0.0,competition,AUSW,Australia — A-League Women
+women,best_positive_exponential,40,233,,,0.003129639386025076,,0.0007623088667758605,competition,BRAW,Brazil — Brasileirão Feminino A1
+women,best_positive_exponential,40,947,,,0.000714814637132798,,-0.001181308145401811,competition,ESP,Spain — Liga F
+women,best_positive_exponential,40,195,,,-0.05000922360020471,,-0.006816232965395723,competition,NWSL,USA — NWSL
+women,best_positive_exponential,40,683,,,0.029177612893141216,,0.008297416036597383,competition,SWE,Sweden — Damallsvenskan
+women,best_positive_exponential,40,245,,,0.00940019385244924,,0.0020333041187157877,competition,WSL,England — WSL
+women,best_positive_exponential,100,2303,5.0,-0.0015173925662912758,0.006029393806397824,0.0006190975822582994,0.0016912932636094118,,,
+women,best_positive_exponential,100,233,,,0.003129639386025076,,0.0007623088667758605,competition,BRAW,Brazil — Brasileirão Feminino A1
+women,best_positive_exponential,100,947,,,0.000714814637132798,,-0.001181308145401811,competition,ESP,Spain — Liga F
+women,best_positive_exponential,100,195,,,-0.05000922360020471,,-0.006816232965395723,competition,NWSL,USA — NWSL
+women,best_positive_exponential,100,683,,,0.029177612893141216,,0.008297416036597383,competition,SWE,Sweden — Damallsvenskan
+women,best_positive_exponential,100,245,,,0.00940019385244924,,0.0020333041187157877,competition,WSL,England — WSL
+women,best_season_geometric,40,2131,6.0,-0.01225647327591975,-0.006300409277587686,-0.002542427374789672,-0.0013274238196372809,,,
+women,best_season_geometric,40,105,,,-0.033746973459237106,,-0.009194613647367112,competition,AUSW,Australia — A-League Women
+women,best_season_geometric,40,233,,,0.0030936071027169256,,0.0008035810110989177,competition,BRAW,Brazil — Brasileirão Feminino A1
+women,best_season_geometric,40,947,,,-0.003243474881694619,,-0.000986088633936958,competition,ESP,Spain — Liga F
+women,best_season_geometric,40,190,,,-0.039641998417303696,,-0.005877442978532879,competition,NWSL,USA — NWSL
+women,best_season_geometric,40,537,,,0.0,,0.0,competition,SWE,Sweden — Damallsvenskan
+women,best_season_geometric,40,119,,,0.0,,0.0,competition,WSL,England — WSL
+women,best_season_geometric,100,2026,5.0,-0.007958373239256277,-0.004877956543593021,-0.0012119901202741839,-0.0009196968048733952,,,
+women,best_season_geometric,100,233,,,0.0030936071027169256,,0.0008035810110989177,competition,BRAW,Brazil — Brasileirão Feminino A1
+women,best_season_geometric,100,947,,,-0.003243474881694619,,-0.000986088633936958,competition,ESP,Spain — Liga F
+women,best_season_geometric,100,190,,,-0.039641998417303696,,-0.005877442978532879,competition,NWSL,USA — NWSL
+women,best_season_geometric,100,537,,,0.0,,0.0,competition,SWE,Sweden — Damallsvenskan
+women,best_season_geometric,100,119,,,0.0,,0.0,competition,WSL,England — WSL
+women,best_uniform_window,40,444,1.0,0.003997802800244992,0.003997802800244991,0.0015699322694216603,0.0015699322694216603,,,
+women,best_uniform_window,40,444,,,0.003997802800244992,,0.0015699322694216603,competition,ESP,Spain — Liga F
+women,best_uniform_window,100,444,1.0,0.003997802800244992,0.003997802800244991,0.0015699322694216603,0.0015699322694216603,,,
+women,best_uniform_window,100,444,,,0.003997802800244992,,0.0015699322694216603,competition,ESP,Spain — Liga F
