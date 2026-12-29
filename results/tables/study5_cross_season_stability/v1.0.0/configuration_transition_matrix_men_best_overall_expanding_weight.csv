@@ -1,0 +1,12 @@
+fixed_configuration,,exponential_xi_0.0009,exponential_xi_0.0018,exponential_xi_0.0036,exponential_xi_0.005,exponential_xi_0.007,linear_T_1460,linear_T_365,linear_T_730,season_gamma_0.25,season_gamma_0.5,season_gamma_0.75,season_gamma_0.9,uniform_expanding
+,11,0,0,0,0,0,0,0,1,0,0,0,0,0
+exponential_xi_0.0009,0,2,0,0,0,0,1,0,2,0,2,0,0,1
+exponential_xi_0.005,1,0,0,1,2,0,0,0,1,0,0,2,1,0
+exponential_xi_0.007,1,1,0,1,0,4,1,1,0,1,1,1,0,0
+linear_T_1460,0,1,0,1,0,0,1,0,0,1,0,0,0,0
+linear_T_365,0,0,0,1,1,0,0,3,2,0,4,1,0,0
+linear_T_730,0,0,1,1,2,0,1,0,4,1,1,1,0,0
+season_gamma_0.25,2,0,2,1,0,0,0,0,1,4,0,0,1,1
+season_gamma_0.5,1,0,0,0,0,2,1,0,0,0,5,0,0,3
+season_gamma_0.9,0,1,3,0,0,0,1,0,1,1,1,0,3,1
+uniform_expanding,0,0,2,0,1,0,0,1,3,1,0,1,0,7

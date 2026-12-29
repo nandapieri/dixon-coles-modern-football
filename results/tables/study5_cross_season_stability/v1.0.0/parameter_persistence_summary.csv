@@ -1,0 +1,11 @@
+gender,strategy,competition_cycles,fixed_available,rolling_available,configuration_changes,both_available,unchanged_selected,change_frequency_among_both_available
+men,best_linear_horizon,120,112,112,53,110,57,0.4818181818181818
+men,best_overall_expanding_weight,120,108,104,68,103,35,0.6601941747572816
+men,best_positive_exponential,120,116,113,66,113,47,0.584070796460177
+men,best_season_geometric,120,112,112,58,109,51,0.5321100917431193
+men,best_uniform_window,120,92,87,44,83,39,0.5301204819277109
+women,best_linear_horizon,24,8,8,3,6,3,0.5
+women,best_overall_expanding_weight,24,8,5,2,4,2,0.5
+women,best_positive_exponential,24,16,19,9,16,7,0.5625
+women,best_season_geometric,24,16,16,4,14,10,0.2857142857142857
+women,best_uniform_window,24,4,2,1,2,1,0.5

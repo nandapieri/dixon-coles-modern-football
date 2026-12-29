@@ -1,0 +1,11 @@
+gender,strategy,both_available,same_family_available,weighting_family_changes,mean_absolute_within_family_parameter_change,median_absolute_within_family_parameter_change,mean_relative_within_family_parameter_change
+men,best_linear_horizon,110,110,0,363.40909090909093,0.0,0.7123737373737374
+men,best_overall_expanding_weight,103,44,59,39.505700000000004,0.0,0.22712998712998714
+men,best_positive_exponential,113,113,0,0.0015920353982300886,0.0009,0.7754347520719203
+men,best_season_geometric,109,109,0,0.21238532110091746,0.15000000000000002,0.4551478083588176
+men,best_uniform_window,83,83,0,5.3478260869565215,0.0,0.46014492753623193
+women,best_linear_horizon,6,6,0,425.8333333333333,182.5,0.3333333333333333
+women,best_overall_expanding_weight,4,4,0,0.00135,0.001,0.19285714285714287
+women,best_positive_exponential,16,16,0,0.001925,0.00115,0.8962896825396827
+women,best_season_geometric,14,14,0,0.15714285714285717,0.0,0.49444444444444446
+women,best_uniform_window,2,2,0,3.0,3.0,0.16666666666666666

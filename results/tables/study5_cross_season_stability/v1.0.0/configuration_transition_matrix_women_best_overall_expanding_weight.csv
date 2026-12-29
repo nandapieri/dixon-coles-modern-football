@@ -1,0 +1,4 @@
+fixed_configuration,,exponential_xi_0.0036,exponential_xi_0.005,exponential_xi_0.007,season_gamma_0.5,season_gamma_0.75
+,15,0,0,0,0,1
+exponential_xi_0.007,1,1,1,1,0,0
+season_gamma_0.5,3,0,0,0,1,0

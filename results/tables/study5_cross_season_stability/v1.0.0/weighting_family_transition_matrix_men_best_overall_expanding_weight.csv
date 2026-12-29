@@ -1,0 +1,6 @@
+fixed_family,UNAVAILABLE,exponential,linear,season,uniform
+UNAVAILABLE,11,0,1,0,0
+exponential,2,11,6,8,1
+linear,0,8,11,9,0
+season,3,9,4,15,5
+uniform,0,3,4,2,7
