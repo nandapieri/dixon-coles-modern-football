@@ -567,6 +567,9 @@ def main() -> None:
     for g,marker in [("men","o"),("women","s")]:
         z=cov[cov.gender.eq(g)]; ax.scatter(z.candidate_full_denominator_coverage,z.equal_competition_log_loss_difference,label=g.title(),marker=marker,alpha=.7)
     ax.axhline(0,color="#555",lw=.8); ax.set_xlabel("Candidate full-denominator prediction coverage"); ax.set_ylabel("Reference − candidate Log Loss"); ax.legend(); fig.tight_layout(); fig.savefig(FIG/"coverage_vs_effect.svg"); plt.close(fig)
+    # Matplotlib SVG paths often end with whitespace that Git reports as a diff error.
+    for svg in FIG.glob("*.svg"):
+        svg.write_text("\n".join(line.rstrip() for line in svg.read_text().splitlines()) + "\n")
     # Notebook with reproducible tables and paths.
     import nbformat as nbf
     nb=nbf.v4.new_notebook(); nb.metadata={"kernelspec":{"display_name":"Python 3","language":"python","name":"python3"}}
