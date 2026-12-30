@@ -1,0 +1,82 @@
+configuration_id,status,failure_reason,forecast_rows,diagnostic_level
+exponential_xi_0.0009,fit_failed,ValueError: Optimization failed with message: Iteration limit reached,54,forecast_row
+exponential_xi_0.0009,prediction_failed,ValueError: Both teams must have been in the training data.,2,forecast_row
+exponential_xi_0.0009,prediction_failed,ValueError: goal_matrix contains negative probabilities,2,forecast_row
+exponential_xi_0.0018,fit_failed,ValueError: Optimization failed with message: Iteration limit reached,8,forecast_row
+exponential_xi_0.0018,prediction_failed,ValueError: Both teams must have been in the training data.,2,forecast_row
+exponential_xi_0.0018,prediction_failed,ValueError: goal_matrix contains negative probabilities,3,forecast_row
+exponential_xi_0.0036,fit_failed,ValueError: Optimization failed with message: Iteration limit reached,5,forecast_row
+exponential_xi_0.0036,prediction_failed,ValueError: Both teams must have been in the training data.,2,forecast_row
+exponential_xi_0.0036,prediction_failed,ValueError: goal_matrix contains negative probabilities,3,forecast_row
+exponential_xi_0.005,fit_failed,ValueError: Optimization failed with message: Iteration limit reached,4,forecast_row
+exponential_xi_0.005,prediction_failed,ValueError: Both teams must have been in the training data.,2,forecast_row
+exponential_xi_0.005,prediction_failed,ValueError: goal_matrix contains negative probabilities,4,forecast_row
+exponential_xi_0.007,fit_failed,ValueError: Optimization failed with message: Iteration limit reached,3,forecast_row
+exponential_xi_0.007,prediction_failed,ValueError: Both teams must have been in the training data.,2,forecast_row
+exponential_xi_0.007,prediction_failed,ValueError: goal_matrix contains negative probabilities,5,forecast_row
+linear_T_1460,fit_failed,ValueError: Optimization failed with message: Iteration limit reached,28,forecast_row
+linear_T_1460,prediction_failed,ValueError: Both teams must have been in the training data.,2,forecast_row
+linear_T_1460,prediction_failed,ValueError: goal_matrix contains negative probabilities,2,forecast_row
+linear_T_180,fit_failed,ValueError: Optimization failed with message: Iteration limit reached,5,forecast_row
+linear_T_180,prediction_failed,ValueError: Both teams must have been in the training data.,2,forecast_row
+linear_T_180,prediction_failed,ValueError: goal_matrix contains negative probabilities,34,forecast_row
+linear_T_365,fit_failed,ValueError: Optimization failed with message: Iteration limit reached,10,forecast_row
+linear_T_365,prediction_failed,ValueError: Both teams must have been in the training data.,2,forecast_row
+linear_T_365,prediction_failed,ValueError: goal_matrix contains negative probabilities,5,forecast_row
+linear_T_730,fit_failed,ValueError: Optimization failed with message: Iteration limit reached,17,forecast_row
+linear_T_730,prediction_failed,ValueError: Both teams must have been in the training data.,2,forecast_row
+linear_T_730,prediction_failed,ValueError: goal_matrix contains negative probabilities,3,forecast_row
+season_gamma_0.25,fit_failed,ValueError: Optimization failed with message: Iteration limit reached,20,forecast_row
+season_gamma_0.25,prediction_failed,ValueError: Both teams must have been in the training data.,2,forecast_row
+season_gamma_0.25,prediction_failed,ValueError: goal_matrix contains negative probabilities,3,forecast_row
+season_gamma_0.5,fit_failed,ValueError: Optimization failed with message: Iteration limit reached,16,forecast_row
+season_gamma_0.5,prediction_failed,ValueError: Both teams must have been in the training data.,2,forecast_row
+season_gamma_0.5,prediction_failed,ValueError: goal_matrix contains negative probabilities,3,forecast_row
+season_gamma_0.75,fit_failed,ValueError: Optimization failed with message: Iteration limit reached,40,forecast_row
+season_gamma_0.75,prediction_failed,ValueError: Both teams must have been in the training data.,2,forecast_row
+season_gamma_0.75,prediction_failed,ValueError: goal_matrix contains negative probabilities,2,forecast_row
+season_gamma_0.9,fit_failed,ValueError: Optimization failed with message: Iteration limit reached,49,forecast_row
+season_gamma_0.9,prediction_failed,ValueError: Both teams must have been in the training data.,2,forecast_row
+season_gamma_0.9,prediction_failed,ValueError: goal_matrix contains negative probabilities,2,forecast_row
+uniform_12_months,fit_failed,ValueError: Optimization failed with message: Iteration limit reached,23,forecast_row
+uniform_12_months,prediction_failed,ValueError: Both teams must have been in the training data.,1,forecast_row
+uniform_12_months,prediction_failed,ValueError: goal_matrix contains negative probabilities,4,forecast_row
+uniform_18_months,fit_failed,ValueError: Optimization failed with message: Iteration limit reached,47,forecast_row
+uniform_18_months,prediction_failed,ValueError: Both teams must have been in the training data.,2,forecast_row
+uniform_18_months,prediction_failed,ValueError: goal_matrix contains negative probabilities,5,forecast_row
+uniform_24_months,fit_failed,ValueError: Optimization failed with message: Iteration limit reached,67,forecast_row
+uniform_24_months,prediction_failed,ValueError: Both teams must have been in the training data.,1,forecast_row
+uniform_24_months,prediction_failed,ValueError: goal_matrix contains negative probabilities,2,forecast_row
+uniform_36_months,fit_failed,ValueError: Optimization failed with message: Iteration limit reached,62,forecast_row
+uniform_36_months,prediction_failed,ValueError: Both teams must have been in the training data.,1,forecast_row
+uniform_36_months,prediction_failed,ValueError: goal_matrix contains negative probabilities,2,forecast_row
+uniform_3_months,empty_positive_support,ValueError: No positive-weight training observations,7,forecast_row
+uniform_3_months,fit_failed,ValueError: Optimization failed with message: Iteration limit reached,22,forecast_row
+uniform_3_months,prediction_failed,ValueError: Both teams must have been in the training data.,5,forecast_row
+uniform_3_months,prediction_failed,ValueError: Invalid unnormalized score probability grid,1,forecast_row
+uniform_3_months,prediction_failed,ValueError: goal_matrix contains negative probabilities,35,forecast_row
+uniform_6_months,fit_failed,ValueError: Optimization failed with message: Iteration limit reached,10,forecast_row
+uniform_6_months,prediction_failed,ValueError: Both teams must have been in the training data.,2,forecast_row
+uniform_6_months,prediction_failed,ValueError: goal_matrix contains negative probabilities,35,forecast_row
+uniform_expanding,fit_failed,ValueError: Optimization failed with message: Iteration limit reached,68,forecast_row
+uniform_expanding,prediction_failed,ValueError: goal_matrix contains negative probabilities,2,forecast_row
+exponential_xi_0.0009,fit_failed_unique_fit_key,ValueError: Optimization failed with message: Iteration limit reached,18,unique_fit_key
+exponential_xi_0.0018,fit_failed_unique_fit_key,ValueError: Optimization failed with message: Iteration limit reached,5,unique_fit_key
+exponential_xi_0.0036,fit_failed_unique_fit_key,ValueError: Optimization failed with message: Iteration limit reached,2,unique_fit_key
+exponential_xi_0.005,fit_failed_unique_fit_key,ValueError: Optimization failed with message: Iteration limit reached,1,unique_fit_key
+exponential_xi_0.007,fit_failed_unique_fit_key,ValueError: Optimization failed with message: Iteration limit reached,3,unique_fit_key
+linear_T_1460,fit_failed_unique_fit_key,ValueError: Optimization failed with message: Iteration limit reached,12,unique_fit_key
+linear_T_180,fit_failed_unique_fit_key,ValueError: Optimization failed with message: Iteration limit reached,1,unique_fit_key
+linear_T_365,fit_failed_unique_fit_key,ValueError: Optimization failed with message: Iteration limit reached,4,unique_fit_key
+linear_T_730,fit_failed_unique_fit_key,ValueError: Optimization failed with message: Iteration limit reached,5,unique_fit_key
+season_gamma_0.25,fit_failed_unique_fit_key,ValueError: Optimization failed with message: Iteration limit reached,5,unique_fit_key
+season_gamma_0.5,fit_failed_unique_fit_key,ValueError: Optimization failed with message: Iteration limit reached,4,unique_fit_key
+season_gamma_0.75,fit_failed_unique_fit_key,ValueError: Optimization failed with message: Iteration limit reached,15,unique_fit_key
+season_gamma_0.9,fit_failed_unique_fit_key,ValueError: Optimization failed with message: Iteration limit reached,15,unique_fit_key
+uniform_12_months,fit_failed_unique_fit_key,ValueError: Optimization failed with message: Iteration limit reached,9,unique_fit_key
+uniform_18_months,fit_failed_unique_fit_key,ValueError: Optimization failed with message: Iteration limit reached,17,unique_fit_key
+uniform_24_months,fit_failed_unique_fit_key,ValueError: Optimization failed with message: Iteration limit reached,24,unique_fit_key
+uniform_36_months,fit_failed_unique_fit_key,ValueError: Optimization failed with message: Iteration limit reached,18,unique_fit_key
+uniform_3_months,fit_failed_unique_fit_key,ValueError: Optimization failed with message: Iteration limit reached,7,unique_fit_key
+uniform_6_months,fit_failed_unique_fit_key,ValueError: Optimization failed with message: Iteration limit reached,5,unique_fit_key
+uniform_expanding,fit_failed_unique_fit_key,ValueError: Optimization failed with message: Iteration limit reached,15,unique_fit_key

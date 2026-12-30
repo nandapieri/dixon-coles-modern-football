@@ -1,0 +1,35 @@
+{
+  "block_lengths": [
+    28,
+    7,
+    14,
+    56
+  ],
+  "bootstrap_metrics": [
+    "log_loss",
+    "rps"
+  ],
+  "bootstrap_modes": [
+    "fixed_competition",
+    "hierarchical"
+  ],
+  "bootstrap_replicates_per_available_group": 10000,
+  "bootstrap_rows": 800,
+  "chronological_leakage_checks": "PASS",
+  "contrasts": 100,
+  "execution_wall_seconds": 60.4807875410188,
+  "first_fold_fixed_rolling_agreement": true,
+  "oos_cycles": [
+    "2023/24",
+    "2024/25"
+  ],
+  "preflight": "PASS",
+  "primary_artifacts_modified": false,
+  "protocol_modified": false,
+  "protocol_version": "1.0.0",
+  "selection_rows": 20,
+  "validation_selection_cycles": [
+    "2022/23",
+    "2023/24"
+  ]
+}

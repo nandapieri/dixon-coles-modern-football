@@ -1,0 +1,184 @@
+{
+  "artifact_count": 27,
+  "artifacts": [
+    {
+      "bytes": 10270,
+      "path": "docs/study5_flagged_cycle_exclusion_v1.0.0.md",
+      "sha256": "c6866f07229419127d918f247112fec57b6c2641137b43d11e63ff68e018f8ed"
+    },
+    {
+      "bytes": 4982,
+      "path": "notebooks/29_study5_flagged_cycle_exclusion.ipynb",
+      "sha256": "9511292f3bd7efa21aa50a4ffd551870a55935eeefb4e0adf85bcd48b23c0272"
+    },
+    {
+      "bytes": 245235,
+      "path": "results/figures/study5_flagged_cycle_exclusion_v1.0.0/wsl_performance_coverage.png",
+      "sha256": "56a120477e5a1ca526b51ca397cfd989d4aee3bd47f89afd3b9510cc0837289e"
+    },
+    {
+      "bytes": 687,
+      "path": "results/tables/study5_flagged_cycle_exclusion/v1.0.0/analysis_summary.json",
+      "sha256": "93a548aeb91c9232f87c4b7ac8d9e95527de353def6442c2e91896a0fceacb6b"
+    },
+    {
+      "bytes": 202505,
+      "path": "results/tables/study5_flagged_cycle_exclusion/v1.0.0/bootstrap_inference_flagged_cycle_exclusion.csv",
+      "sha256": "51e2b459ab83255f900ebe60f1d4b62e220cdaff695f1a28872176a8ae91102b"
+    },
+    {
+      "bytes": 496928,
+      "path": "results/tables/study5_flagged_cycle_exclusion/v1.0.0/competition_level_effect_estimates.csv",
+      "sha256": "7c5728382bd2864ac4247ac00901936e1062b3ab80f4ebf72883472dc18d4cd0"
+    },
+    {
+      "bytes": 984942,
+      "path": "results/tables/study5_flagged_cycle_exclusion/v1.0.0/competition_season_effect_estimates.csv",
+      "sha256": "c914f9aff0bc391607ee6e477c38abda35cf649d7d72cb8486a39902f3fc5c68"
+    },
+    {
+      "bytes": 1424,
+      "path": "results/tables/study5_flagged_cycle_exclusion/v1.0.0/execution_summary.json",
+      "sha256": "2e9ee8d6b87a6a53d21d971ac48ac0fc7c5877820dc9cd2050c0f575f12f837b"
+    },
+    {
+      "bytes": 9439,
+      "path": "results/tables/study5_flagged_cycle_exclusion/v1.0.0/failure_reason_diagnostics.csv",
+      "sha256": "40a01a3fa461183c58b22d5ae9c62e03987cf0c2db9bda5e934a4057505c4126"
+    },
+    {
+      "bytes": 2735,
+      "path": "results/tables/study5_flagged_cycle_exclusion/v1.0.0/final_validation_report.json",
+      "sha256": "2471fca182fa9fb8cafd0c078908acf04731a3f0c210fb2b6111e155fc84f2a7"
+    },
+    {
+      "bytes": 20090121,
+      "path": "results/tables/study5_flagged_cycle_exclusion/v1.0.0/fixed_rolling_selected_forecasts.parquet",
+      "sha256": "48146715bcd8b6c5335df25fbbd300eb6dc2bec9f659e55afcfa9bc54605824a"
+    },
+    {
+      "bytes": 2518,
+      "path": "results/tables/study5_flagged_cycle_exclusion/v1.0.0/flagged_cycle_exclusion_completion_record.json",
+      "sha256": "9d9df842d8a632da4b3e29a623a774ed4a60d9dfdc082664aa1df28c082f5e3a"
+    },
+    {
+      "bytes": 72020,
+      "path": "results/tables/study5_flagged_cycle_exclusion/v1.0.0/primary_vs_flagged_exclusion_registered_inference.csv",
+      "sha256": "ecd0cbca48d033ccad01f7ee86ea9ad0b42abddc9023d8c06583289cbf54ed05"
+    },
+    {
+      "bytes": 5883,
+      "path": "results/tables/study5_flagged_cycle_exclusion/v1.0.0/primary_vs_sensitivity_selection_eligibility.csv",
+      "sha256": "4bdbae662cf614ec76513810c54f2a66d0359236f1bf7960cbb5bb0002c3715b"
+    },
+    {
+      "bytes": 81036,
+      "path": "results/tables/study5_flagged_cycle_exclusion/v1.0.0/registered_common_sample_and_temporal_sensitivities.csv",
+      "sha256": "982d3006b1dc9865041a0157384b399960ab962d61400034cdf25b10ca4600a4"
+    },
+    {
+      "bytes": 32619,
+      "path": "results/tables/study5_flagged_cycle_exclusion/v1.0.0/registered_contrast_effects_and_coverage.csv",
+      "sha256": "1060e683d98e86d92868d8cbffebd6ea627f470d8711738790c74720b4ad7a0c"
+    },
+    {
+      "bytes": 4046,
+      "path": "results/tables/study5_flagged_cycle_exclusion/v1.0.0/selection_100_sensitivity_effects.csv",
+      "sha256": "267b74cd2c5fd54f112473d0ca8e3e0c6e2c846cd248b420c81ed1c6fc21689e"
+    },
+    {
+      "bytes": 4897,
+      "path": "results/tables/study5_flagged_cycle_exclusion/v1.0.0/wsl_chronological_selection_ledger.csv",
+      "sha256": "724e8c2d38dd57e70a94dbeefd85cabfc79feae59af5b9fa4a08440aa907655e"
+    },
+    {
+      "bytes": 2161,
+      "path": "results/tables/study5_flagged_cycle_exclusion/v1.0.0/wsl_configuration_performance_coverage.csv",
+      "sha256": "0e8b2dcd3318cbcca041957a4a3d8ca39ae27b740d3a0aa5e65e7ae1fd632624"
+    },
+    {
+      "bytes": 4671,
+      "path": "results/tables/study5_flagged_cycle_exclusion/v1.0.0/wsl_fixed_rolling_selection_ledger.csv",
+      "sha256": "4e0924428f05e4f049f78397b7cf256e5dd1168014e18c4b9a8256c35c30c483"
+    },
+    {
+      "bytes": 2969,
+      "path": "results/tables/study5_flagged_cycle_exclusion/v1.0.0/wsl_primary_sensitivity_matched_fixtures.csv",
+      "sha256": "8973877b5d280e99ebc17df8bf9727baeb9e3ba491104bc5e24a8830550e4b1e"
+    },
+    {
+      "bytes": 4897,
+      "path": "results/tables/study5_flagged_cycle_exclusion/v1.0.0/wsl_selection_eligibility_and_configuration.csv",
+      "sha256": "724e8c2d38dd57e70a94dbeefd85cabfc79feae59af5b9fa4a08440aa907655e"
+    },
+    {
+      "bytes": 25951,
+      "path": "results/tables/study5_flagged_cycle_exclusion/v1.0.0/wsl_training_support_diagnostics.csv",
+      "sha256": "f76206e52f18bf4ccb98c7a00560d447c6f3c3306ed1aa87227f96ef8970dcad"
+    },
+    {
+      "bytes": 655346,
+      "path": "results/tables/study5_flagged_cycle_exclusion/v1.0.0/wsl_validation_oos_predictions.parquet",
+      "sha256": "53726d1336ffb70accda8e36ef9b11099b08f2721757e11c909e114caa8f3dfd"
+    },
+    {
+      "bytes": 27048,
+      "path": "scripts/study5_flagged_cycle_exclusion_analysis_v1_0_0.py",
+      "sha256": "98466df399eeeca0d6a7f055a60db2c9caf742d9316f88955ea393e84c1614ad"
+    },
+    {
+      "bytes": 17945,
+      "path": "scripts/study5_flagged_cycle_exclusion_execution_v1_0_0.py",
+      "sha256": "9c81a48ee730903c833b700e566b9b73ff117c9c35a8e722fd8dd55ff8f00c80"
+    },
+    {
+      "bytes": 9394,
+      "path": "scripts/study5_flagged_cycle_exclusion_finalize_v1_0_0.py",
+      "sha256": "02dee53f2be42da0a20c4e2e5e45146cbc052cc0e88bfc82f28b80b7a0f72993"
+    }
+  ],
+  "bootstrap_replicates": 10000,
+  "fitting_retries": 0,
+  "generated_utc": "2026-12-30T20:50:35.707452+00:00",
+  "protocol_version": "1.0.0",
+  "rng": "PCG64",
+  "scientific_manifest": {
+    "path": "results/tables/study5_research_protocol/v1.0.0/reproducibility_manifest.json",
+    "sha256": "83f90d853724b19c39afd6e0c6c40e965a49480cd6c51e6ea5ffe7dbb0d1a431",
+    "status": "PASS"
+  },
+  "task": "Task 35C flagged-cycle exclusion sensitivity",
+  "verified_input_manifests": [
+    {
+      "path": "results/tables/study5_historical_window_evaluation/v1.0.0/artifact_integrity_manifest.json",
+      "sha256": "08d9cb70f61d896180aaec09740c2639946b0f2f0cd09afbfd509fa61538ebcf",
+      "status": "PASS"
+    },
+    {
+      "path": "results/tables/study5_temporal_weighting_evaluation/v1.0.0/artifact_integrity_manifest.json",
+      "sha256": "d83cc9a97f61cb7a5b99df17e58e025e94fa7c04f87f9d56b3a7ec0dc507baa0",
+      "status": "PASS"
+    },
+    {
+      "path": "results/tables/study5_cross_season_stability/v1.0.0/artifact_integrity_manifest.json",
+      "sha256": "1f7d52e2fca49f97e92091db5745b4818f3801967c4fdec7b70a6e56498d3097",
+      "status": "PASS"
+    },
+    {
+      "path": "results/tables/study5_explanatory_analysis/v1.0.0/artifact_integrity_manifest.json",
+      "sha256": "78fc657037f6c083dda7140cd1ae2c180430188e7efbb08bc295704447b41d9b",
+      "status": "PASS"
+    },
+    {
+      "path": "results/tables/study5_statistical_inference/v1.0.0/artifact_integrity_manifest.json",
+      "sha256": "4e2c61639fa079093d71e9fb0d72a4e82ec900761a48f050f85ad94cf156ef87",
+      "status": "PASS"
+    },
+    {
+      "path": "results/tables/study5_flagged_cycle_exclusion_preflight/v1.0.0/artifact_integrity_manifest.json",
+      "sha256": "f8c242284a35c22564aa2e9d0897f8f612d8c3c6a38eeb6d662eafdcd77cde3c",
+      "status": "PASS"
+    }
+  ],
+  "workers": 2
+}

@@ -1,0 +1,60 @@
+{
+  "completion_record_is_separate_from_frozen_task35_registry": true,
+  "cycle_excluded_from_training_only": "women / WSL / 2020/21",
+  "evaluation_fixtures_preserved": true,
+  "exact_equivalent_forecast_rows_reused": 150,
+  "fit_failures": 115,
+  "new_data_acquired": false,
+  "new_prediction_rows": 4726,
+  "new_unique_fit_keys": 1562,
+  "no_fit_retries": true,
+  "prediction_failure_calls": 70,
+  "primary_analysis_modified": false,
+  "protocol_modified": false,
+  "registered_inference_complete": true,
+  "registered_sensitivity": "flagged_cycle_exclusion",
+  "rolling_selection_and_leakage_checks_passed": true,
+  "scientific_manifest_sha256": "83f90d853724b19c39afd6e0c6c40e965a49480cd6c51e6ea5ffe7dbb0d1a431",
+  "status": "complete",
+  "task": "Task 35C \u2014 Execute Flagged-Cycle Exclusion Sensitivity",
+  "unchanged_forecast_rows_reused": 3044,
+  "validation_reselection_complete": true,
+  "verified_input_manifests": {
+    "task31": {
+      "artifact_count": 27,
+      "path": "results/tables/study5_historical_window_evaluation/v1.0.0/artifact_integrity_manifest.json",
+      "sha256": "08d9cb70f61d896180aaec09740c2639946b0f2f0cd09afbfd509fa61538ebcf",
+      "status": "PASS"
+    },
+    "task32": {
+      "artifact_count": 23,
+      "path": "results/tables/study5_temporal_weighting_evaluation/v1.0.0/artifact_integrity_manifest.json",
+      "sha256": "d83cc9a97f61cb7a5b99df17e58e025e94fa7c04f87f9d56b3a7ec0dc507baa0",
+      "status": "PASS"
+    },
+    "task33": {
+      "artifact_count": 45,
+      "path": "results/tables/study5_cross_season_stability/v1.0.0/artifact_integrity_manifest.json",
+      "sha256": "1f7d52e2fca49f97e92091db5745b4818f3801967c4fdec7b70a6e56498d3097",
+      "status": "PASS"
+    },
+    "task34": {
+      "artifact_count": 24,
+      "path": "results/tables/study5_explanatory_analysis/v1.0.0/artifact_integrity_manifest.json",
+      "sha256": "78fc657037f6c083dda7140cd1ae2c180430188e7efbb08bc295704447b41d9b",
+      "status": "PASS"
+    },
+    "task35": {
+      "artifact_count": 19,
+      "path": "results/tables/study5_statistical_inference/v1.0.0/artifact_integrity_manifest.json",
+      "sha256": "4e2c61639fa079093d71e9fb0d72a4e82ec900761a48f050f85ad94cf156ef87",
+      "status": "PASS"
+    },
+    "task35b": {
+      "artifact_count": 9,
+      "path": "results/tables/study5_flagged_cycle_exclusion_preflight/v1.0.0/artifact_integrity_manifest.json",
+      "sha256": "f8c242284a35c22564aa2e9d0897f8f612d8c3c6a38eeb6d662eafdcd77cde3c",
+      "status": "PASS"
+    }
+  }
+}
