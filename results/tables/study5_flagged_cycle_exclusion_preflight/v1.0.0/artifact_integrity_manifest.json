@@ -1,0 +1,58 @@
+{
+  "artifact_count": 9,
+  "artifacts": [
+    {
+      "bytes": 6550,
+      "path": "docs/study5_flagged_cycle_exclusion_preflight_v1.0.0.md",
+      "sha256": "694a0c7186b742d440e8c9ae2c46c11e493a4f07e2db7753cefdb321de0493b2"
+    },
+    {
+      "bytes": 5786,
+      "path": "results/tables/study5_flagged_cycle_exclusion_preflight/v1.0.0/execution_preflight.json",
+      "sha256": "87960faed7dc15beb469b240df629185f6ebe9f5a41c2f4127e5a612127d0cb8"
+    },
+    {
+      "bytes": 185944,
+      "path": "results/tables/study5_flagged_cycle_exclusion_preflight/v1.0.0/new_fit_runtime_estimate.csv",
+      "sha256": "1687492f2ca599ada6fde0715cb65b2afdd2a9c434e541edace59a08173ab10d"
+    },
+    {
+      "bytes": 1037,
+      "path": "results/tables/study5_flagged_cycle_exclusion_preflight/v1.0.0/selection_recomputation_workload.csv",
+      "sha256": "8b6fc352395247162cace5de0093f947eb7f766baf6763ca434018c03c509216"
+    },
+    {
+      "bytes": 1439,
+      "path": "results/tables/study5_flagged_cycle_exclusion_preflight/v1.0.0/workload_summary.json",
+      "sha256": "5a3e9aefce75763d9f86658a34b38541537e10d0f832d329eaf3fe6c5387daef"
+    },
+    {
+      "bytes": 1231,
+      "path": "results/tables/study5_flagged_cycle_exclusion_preflight/v1.0.0/wsl_configuration_workload.csv",
+      "sha256": "143321dea9a9cede67a63bc9d23704e57f4ea45c120d4730819d0b8638a87adf"
+    },
+    {
+      "bytes": 326,
+      "path": "results/tables/study5_flagged_cycle_exclusion_preflight/v1.0.0/wsl_cycle_stage_workload.csv",
+      "sha256": "109422d65f3bc17dc252c8720eda0b4bd308225b41b1f045525c7c83e9df0818"
+    },
+    {
+      "bytes": 1395026,
+      "path": "results/tables/study5_flagged_cycle_exclusion_preflight/v1.0.0/wsl_date_configuration_fingerprint_changes.csv",
+      "sha256": "92919d615ff8282a6b5b8ac2ecdff468c43b5824be2aa759144343f450cc085b"
+    },
+    {
+      "bytes": 29916,
+      "path": "scripts/study5_flagged_cycle_exclusion_preflight_v1_0_0.py",
+      "sha256": "bb2e5d1b81afde86454f7cfff78fcc4cc7fe7366d94350b4ab6297fa4354d78e"
+    }
+  ],
+  "fitting_started": false,
+  "generated_utc": "2026-12-30T20:19:11.830956+00:00",
+  "protocol_version": "1.0.0",
+  "source_code": {
+    "path": "scripts/study5_flagged_cycle_exclusion_preflight_v1_0_0.py",
+    "sha256": "bb2e5d1b81afde86454f7cfff78fcc4cc7fe7366d94350b4ab6297fa4354d78e"
+  },
+  "task": "Task 35B flagged-cycle exclusion sensitivity preflight"
+}

@@ -1,0 +1,4 @@
+cycle,stage,prediction_dates,date_configuration_jobs,configs,stored_forecast_rows,changed_date_configuration_jobs,changed_forecast_rows,changed_positive_input_rows
+2022/23,initial_validation,50,1000,20,2640,703,1853,84957
+2023/24,out_of_sample,47,940,20,2640,562,1577,70482
+2024/25,out_of_sample,43,860,20,2640,472,1446,59209

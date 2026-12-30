@@ -1,0 +1,6 @@
+selection_strategy,candidate_configuration_count,initial_fixed_selection_cycle,rolling_preceding_cycles,unique_selection_cycles_affected,changed_candidate_date_configuration_jobs,changed_candidate_configurations,candidate_forecast_rows_to_refresh,candidate_forecast_rows_directly_reusable,candidate_forecast_rows_requiring_new_predictions,selection_thresholds_to_recompute
+best_linear_horizon,4,2022/23,,1,95,2,248,0,248,40-fixture primary and 100-fixture sensitivity; same 80% fraction; no fallback
+best_overall_expanding_weight,14,2022/23,,1,595,12,1568,53,1515,40-fixture primary and 100-fixture sensitivity; same 80% fraction; no fallback
+best_positive_exponential,5,2022/23,,1,250,5,660,0,660,40-fixture primary and 100-fixture sensitivity; same 80% fraction; no fallback
+best_season_geometric,4,2022/23,,1,200,4,528,0,528,40-fixture primary and 100-fixture sensitivity; same 80% fraction; no fallback
+best_uniform_window,7,2022/23,,1,158,4,417,143,274,40-fixture primary and 100-fixture sensitivity; same 80% fraction; no fallback
