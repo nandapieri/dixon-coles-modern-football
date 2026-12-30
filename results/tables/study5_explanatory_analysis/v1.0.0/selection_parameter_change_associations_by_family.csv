@@ -1,0 +1,27 @@
+gender,strategy,parameter_family,parameter_units,n_competition_seasons,n_competitions,spearman_rho_parameter_change_vs_performance,unit_warning
+men,best_linear_horizon,linear,days,110,28,0.34716133357026785,within-family only; no parameter units pooled; descriptive; no p-values
+men,best_linear_horizon,linear,days,110,28,0.16029403699900394,within-family only; no parameter units pooled; descriptive; no p-values
+men,best_overall_expanding_weight,exponential,xi per day,11,7,0.1911764705882353,within-family only; no parameter units pooled; descriptive; no p-values
+men,best_overall_expanding_weight,exponential,xi per day,11,7,0.1911764705882353,within-family only; no parameter units pooled; descriptive; no p-values
+men,best_overall_expanding_weight,linear,days,11,7,0.974176374094105,within-family only; no parameter units pooled; descriptive; no p-values
+men,best_overall_expanding_weight,linear,days,11,7,0.974176374094105,within-family only; no parameter units pooled; descriptive; no p-values
+men,best_overall_expanding_weight,season_geometric,gamma per cycle,15,9,-0.4277886490530139,within-family only; no parameter units pooled; descriptive; no p-values
+men,best_overall_expanding_weight,season_geometric,gamma per cycle,15,9,-0.4277886490530139,within-family only; no parameter units pooled; descriptive; no p-values
+men,best_positive_exponential,exponential,xi per day,113,29,0.2108668543640404,within-family only; no parameter units pooled; descriptive; no p-values
+men,best_positive_exponential,exponential,xi per day,113,29,0.13704097486174735,within-family only; no parameter units pooled; descriptive; no p-values
+men,best_season_geometric,season_geometric,gamma per cycle,109,28,0.078162877494204,within-family only; no parameter units pooled; descriptive; no p-values
+men,best_season_geometric,season_geometric,gamma per cycle,109,28,0.0020128224907248397,within-family only; no parameter units pooled; descriptive; no p-values
+men,best_uniform_window,uniform,calendar months (expanding is non-finite support),46,16,0.23822705222445506,within-family only; no parameter units pooled; descriptive; no p-values
+men,best_uniform_window,uniform,calendar months (expanding is non-finite support),46,16,0.2669081363391528,within-family only; no parameter units pooled; descriptive; no p-values
+women,best_linear_horizon,linear,days,6,2,0.5902432522055577,within-family only; no parameter units pooled; descriptive; no p-values
+women,best_linear_horizon,linear,days,6,2,0.9837387536759294,within-family only; no parameter units pooled; descriptive; no p-values
+women,best_overall_expanding_weight,exponential,xi per day,3,1,-0.5,within-family only; no parameter units pooled; descriptive; no p-values
+women,best_overall_expanding_weight,exponential,xi per day,3,1,-1.0,within-family only; no parameter units pooled; descriptive; no p-values
+women,best_overall_expanding_weight,season_geometric,gamma per cycle,1,1,,within-family only; no parameter units pooled; descriptive; no p-values
+women,best_overall_expanding_weight,season_geometric,gamma per cycle,1,1,,within-family only; no parameter units pooled; descriptive; no p-values
+women,best_positive_exponential,exponential,xi per day,16,6,0.15088301941251053,within-family only; no parameter units pooled; descriptive; no p-values
+women,best_positive_exponential,exponential,xi per day,16,6,0.019261662052660916,within-family only; no parameter units pooled; descriptive; no p-values
+women,best_season_geometric,season_geometric,gamma per cycle,14,6,-0.6111258471550749,within-family only; no parameter units pooled; descriptive; no p-values
+women,best_season_geometric,season_geometric,gamma per cycle,14,6,-0.6111258471550749,within-family only; no parameter units pooled; descriptive; no p-values
+women,best_uniform_window,uniform,calendar months (expanding is non-finite support),2,1,,within-family only; no parameter units pooled; descriptive; no p-values
+women,best_uniform_window,uniform,calendar months (expanding is non-finite support),2,1,,within-family only; no parameter units pooled; descriptive; no p-values

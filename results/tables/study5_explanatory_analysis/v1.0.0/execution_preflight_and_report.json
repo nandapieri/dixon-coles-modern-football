@@ -1,0 +1,62 @@
+{
+  "additional_datasets_acquired": 0,
+  "benchmark_script_amendment": {
+    "path": "scripts/study5_runtime_benchmark_v1_0_0.py",
+    "sha256": "1b3ed0910e875c98b9b4b53de2654c11ef00f8c278ce4467a7b96bdf3ae10699",
+    "verified": true
+  },
+  "comparison_rows": 4896,
+  "competition_count": 38,
+  "datasets_acquired": 0,
+  "feature_rows": 2880,
+  "fit_refits": 0,
+  "frozen_entries_verified": 25,
+  "frozen_manifest_sha256": "83f90d853724b19c39afd6e0c6c40e965a49480cd6c51e6ea5ffe7dbb0d1a431",
+  "gender_counts": {
+    "men": 30,
+    "women": 8
+  },
+  "generated_utc": "2026-12-30T09:12:40Z",
+  "input_hashes": {
+    "historical_match_archives": {
+      "data/processed/international_matches_candidates.csv": "88cd29671301a03b36842911e13cee35f761df83c41d2b869d30bc22fa57aec7",
+      "data/processed/matches_extended.csv": "c11b578a13711fb654de25a60ce130218ee34a8a2d3fc3b4dc2db0b73b89e1ff",
+      "data/processed/womens_matches_candidates.csv": "c92bd62c56bd6d1cfa7124097354b34b410908cae0bbf61bfcf249dd50541250"
+    },
+    "oos_predictions": "bbe96aebb6de7e2a09d744855cc027eba4d36c355335ef7e4f87e9222e7e1140",
+    "task31_manifest": "08d9cb70f61d896180aaec09740c2639946b0f2f0cd09afbfd509fa61538ebcf",
+    "task32_manifest": "d83cc9a97f61cb7a5b99df17e58e025e94fa7c04f87f9d56b3a7ec0dc507baa0",
+    "task33_manifest": "1f7d52e2fca49f97e92091db5745b4818f3801967c4fdec7b70a6e56498d3097",
+    "validation_predictions": "a0a2ef8129921b9a584e97432fdc21a72a37d8ba3bd41bc9fb1f32247db1df3a"
+  },
+  "model_refits": 0,
+  "oos_candidate_folds": 144,
+  "prediction_rows": 808480,
+  "preflight_seconds": 0.15683,
+  "previous_artifact_manifests": {
+    "task31": {
+      "artifact_count": 27,
+      "path": "results/tables/study5_historical_window_evaluation/v1.0.0/artifact_integrity_manifest.json",
+      "sha256": "08d9cb70f61d896180aaec09740c2639946b0f2f0cd09afbfd509fa61538ebcf",
+      "status": "PASS"
+    },
+    "task32": {
+      "artifact_count": 23,
+      "path": "results/tables/study5_temporal_weighting_evaluation/v1.0.0/artifact_integrity_manifest.json",
+      "sha256": "d83cc9a97f61cb7a5b99df17e58e025e94fa7c04f87f9d56b3a7ec0dc507baa0",
+      "status": "PASS"
+    },
+    "task33": {
+      "artifact_count": 45,
+      "path": "results/tables/study5_cross_season_stability/v1.0.0/artifact_integrity_manifest.json",
+      "sha256": "1f7d52e2fca49f97e92091db5745b4818f3801967c4fdec7b70a6e56498d3097",
+      "status": "PASS"
+    }
+  },
+  "protocol_version": "1.0.0",
+  "squad_continuity_inferred": false,
+  "task33_contrast_convention": "fixed loss minus rolling loss; positive favors rolling",
+  "task33_contrast_convention_verified": true,
+  "task33_sign_convention": "fixed loss minus rolling loss; positive favors rolling",
+  "wall_seconds_analysis_only": 115.710916
+}

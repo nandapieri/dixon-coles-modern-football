@@ -1,0 +1,146 @@
+{
+  "artifact_count": 24,
+  "artifacts": [
+    {
+      "bytes": 7258,
+      "path": "docs/study5_explanatory_analysis_v1.0.0.md",
+      "sha256": "f2c277aaef8f9ed55c3f9c73d39bdf81eb695827660ee4dd55f7b9f127da721a"
+    },
+    {
+      "bytes": 2432,
+      "path": "notebooks/27_study5_explanatory_analysis.ipynb",
+      "sha256": "5db392a5ee5d359fb53ced0a40c5d77e0e405b5460e7f2c23bd8211e0dbb711d"
+    },
+    {
+      "bytes": 4023329,
+      "path": "results/tables/study5_explanatory_analysis/v1.0.0/comparison_specific_performance_and_coverage.csv",
+      "sha256": "3b4dfa94aa662dc42fe0abe71926d232c492f46769547a61665486912af7cb11"
+    },
+    {
+      "bytes": 2400858,
+      "path": "results/tables/study5_explanatory_analysis/v1.0.0/competition_level_explanatory_features.csv",
+      "sha256": "1567961d0f9c424e488250a90b1954b4c144ae3c97afaf466e48ca2f843468c3"
+    },
+    {
+      "bytes": 224040,
+      "path": "results/tables/study5_explanatory_analysis/v1.0.0/competition_season_configuration_coverage_failures.csv",
+      "sha256": "2c4a2339385dd0154042cfe9bbd2e6cf64f1b69a3cfbad6e9e9e9717d4217a94"
+    },
+    {
+      "bytes": 9030612,
+      "path": "results/tables/study5_explanatory_analysis/v1.0.0/competition_season_configuration_features.csv",
+      "sha256": "548834c5ca102aa5badfec17021adf995bf27b92dbc4327e553fd0501e6f3397"
+    },
+    {
+      "bytes": 453294,
+      "path": "results/tables/study5_explanatory_analysis/v1.0.0/competition_season_explanatory_features.csv",
+      "sha256": "36739964dd54a4abc7e7309176128b001f90543674fbd148c6f02e40f1b00b89"
+    },
+    {
+      "bytes": 3087651,
+      "path": "results/tables/study5_explanatory_analysis/v1.0.0/descriptive_associations_competition_level.csv",
+      "sha256": "c08aabcc57447831a9c06f828801f8adfaf919a436a725aa1560828377082866"
+    },
+    {
+      "bytes": 2861627,
+      "path": "results/tables/study5_explanatory_analysis/v1.0.0/descriptive_associations_competition_season.csv",
+      "sha256": "caaaa8eb399dd5bf6688b85df1c5378185e3cee54a3f344274d1dfadd307c7f1"
+    },
+    {
+      "bytes": 2762,
+      "path": "results/tables/study5_explanatory_analysis/v1.0.0/execution_preflight_and_report.json",
+      "sha256": "f237f401665dd345fcede0292346895a82bba164a2e1dd7a4dcb577c5d98cbf9"
+    },
+    {
+      "bytes": 24318,
+      "path": "results/tables/study5_explanatory_analysis/v1.0.0/feature_definition_and_availability_audit.csv",
+      "sha256": "2569d51bd30c9d5fc51e8c96b7686793b3449fd9c3f30ccd2fac243a442e3fb8"
+    },
+    {
+      "bytes": 13236,
+      "path": "results/tables/study5_explanatory_analysis/v1.0.0/feature_missingness_by_gender.csv",
+      "sha256": "47c4152b075eb1ad6a4bfdfdc2ba70511c72fe48e2d60caf8830684bc3e8b2d2"
+    },
+    {
+      "bytes": 469648,
+      "path": "results/tables/study5_explanatory_analysis/v1.0.0/fit_failure_job_identity_audit.csv",
+      "sha256": "7c0f6593714b8f981dd09428f6fac76a2236f2755f54321e05296205a43e76b1"
+    },
+    {
+      "bytes": 64102,
+      "path": "results/tables/study5_explanatory_analysis/v1.0.0/fit_failure_jobs_and_affected_forecasts.csv",
+      "sha256": "3f4d9dbae46c9a4b3c08b4ce5e99e8b34ead0ee2a689f3067320a95f8af41183"
+    },
+    {
+      "bytes": 34446,
+      "path": "results/tables/study5_explanatory_analysis/v1.0.0/prior_cycle_scoring_changes.csv",
+      "sha256": "fc3f0b9fe74d2f9564c4b61a5718d31db0eb536fb247c5489f9f2db3650e28bb"
+    },
+    {
+      "bytes": 3521607,
+      "path": "results/tables/study5_explanatory_analysis/v1.0.0/prospective_historical_scoring_and_gap_by_prediction_date.csv",
+      "sha256": "43342a17a26e7ff2fd024674d019f87111f18bde972b69fd84244c1bfe7287a9"
+    },
+    {
+      "bytes": 74490,
+      "path": "results/tables/study5_explanatory_analysis/v1.0.0/retrospective_cycle_scoring_and_schedule.csv",
+      "sha256": "203fe2ae18b0f827d43379e93373cfc20444479e9a634a651db42b7aba348b99"
+    },
+    {
+      "bytes": 4089,
+      "path": "results/tables/study5_explanatory_analysis/v1.0.0/selection_parameter_change_associations_by_family.csv",
+      "sha256": "dd32bfb07c868ccc31df50e035be8344498cd5e4d1fc71a2f4e028cfbd7e11cc"
+    },
+    {
+      "bytes": 11656,
+      "path": "results/tables/study5_explanatory_analysis/v1.0.0/selection_stability_associations_competition_level.csv",
+      "sha256": "f9dd8cbccbfaea2730a2a45693d2e44003a7fcd68c8dc60fc8d959c90d9d7913"
+    },
+    {
+      "bytes": 14443,
+      "path": "results/tables/study5_explanatory_analysis/v1.0.0/selection_stability_associations_competition_season.csv",
+      "sha256": "a0cd3d2012ff475d845e7e9e83326f0e4f4f0601ae1bc3a6dfd05f6afbe3c5b1"
+    },
+    {
+      "bytes": 130873,
+      "path": "results/figures/study5_explanatory_analysis_v1.0.0/cold_starts_and_coverage.svg",
+      "sha256": "750fc7ce5872d9a22cbbf1966ce34efc2daf8f3c04fd3df7dc57da5b8baee3e8"
+    },
+    {
+      "bytes": 150196,
+      "path": "results/figures/study5_explanatory_analysis_v1.0.0/season_geometric_gap_association.svg",
+      "sha256": "fa32a342ac3c5c2b1bbc0f32d2e8911872a96fa010a5faf936898d7c3bccd6e7"
+    },
+    {
+      "bytes": 162149,
+      "path": "results/figures/study5_explanatory_analysis_v1.0.0/selection_adequacy_and_performance.svg",
+      "sha256": "c8e0c6d81e957bdb45ab5c46a43281720e4d334deb7d8edeffc7c29696daa62d"
+    },
+    {
+      "bytes": 196553,
+      "path": "results/figures/study5_explanatory_analysis_v1.0.0/uniform_windows_performance_descriptive.svg",
+      "sha256": "6b6ac19a0c429031bb8d828c5fdc1ad050fdc15e0dc8fc7aa2f4358fe40916ce"
+    }
+  ],
+  "datasets_acquired": 0,
+  "generated_utc": "2026-12-30T09:12:40Z",
+  "input_hashes": {
+    "historical_match_archives": {
+      "data/processed/international_matches_candidates.csv": "88cd29671301a03b36842911e13cee35f761df83c41d2b869d30bc22fa57aec7",
+      "data/processed/matches_extended.csv": "c11b578a13711fb654de25a60ce130218ee34a8a2d3fc3b4dc2db0b73b89e1ff",
+      "data/processed/womens_matches_candidates.csv": "c92bd62c56bd6d1cfa7124097354b34b410908cae0bbf61bfcf249dd50541250"
+    },
+    "oos_predictions": "bbe96aebb6de7e2a09d744855cc027eba4d36c355335ef7e4f87e9222e7e1140",
+    "task31_manifest": "08d9cb70f61d896180aaec09740c2639946b0f2f0cd09afbfd509fa61538ebcf",
+    "task32_manifest": "d83cc9a97f61cb7a5b99df17e58e025e94fa7c04f87f9d56b3a7ec0dc507baa0",
+    "task33_manifest": "1f7d52e2fca49f97e92091db5745b4818f3801967c4fdec7b70a6e56498d3097",
+    "validation_predictions": "a0a2ef8129921b9a584e97432fdc21a72a37d8ba3bd41bc9fb1f32247db1df3a"
+  },
+  "model_refits": 0,
+  "protocol_version": "1.0.0",
+  "source_code": {
+    "path": "scripts/study5_explanatory_analysis_v1_0_0.py",
+    "sha256": "0737f42dfbec6e4f456a6fe7abe9684980455520384ddba9771e527553d37fbc"
+  },
+  "task": "Task 34 explanatory analysis"
+}

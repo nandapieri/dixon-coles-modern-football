@@ -1,0 +1,978 @@
+gender,competition_code,competition,cycle,configuration_id,status,forecast_rows_affected,unique_failed_fit_jobs
+men,ALG,Ligue Professionnelle 1,2022/23,linear_T_180,fit_failed,10,2
+men,ALG,Ligue Professionnelle 1,2022/23,uniform_3_months,fit_failed,18,9
+men,ALG,Ligue Professionnelle 1,2022/23,uniform_6_months,fit_failed,1,1
+men,ALG,Ligue Professionnelle 1,2023/24,linear_T_180,fit_failed,7,2
+men,ALG,Ligue Professionnelle 1,2023/24,uniform_3_months,fit_failed,4,2
+men,ALG,Ligue Professionnelle 1,2024/25,linear_T_1460,fit_failed,4,1
+men,ALG,Ligue Professionnelle 1,2024/25,linear_T_180,fit_failed,1,1
+men,ALG,Ligue Professionnelle 1,2024/25,uniform_3_months,empty_positive_support,1,0
+men,ALG,Ligue Professionnelle 1,2024/25,uniform_3_months,fit_failed,6,4
+men,ALG,Ligue Professionnelle 1,2025/26,linear_T_180,fit_failed,1,1
+men,ALG,Ligue Professionnelle 1,2025/26,season_gamma_0.25,fit_failed,2,1
+men,ALG,Ligue Professionnelle 1,2025/26,uniform_18_months,fit_failed,3,1
+men,ALG,Ligue Professionnelle 1,2025/26,uniform_3_months,fit_failed,17,5
+men,AUS,A-League Men,2022/23,exponential_xi_0.0036,fit_failed,1,1
+men,AUS,A-League Men,2022/23,exponential_xi_0.005,fit_failed,1,1
+men,AUS,A-League Men,2022/23,linear_T_180,fit_failed,16,10
+men,AUS,A-League Men,2022/23,linear_T_365,fit_failed,7,4
+men,AUS,A-League Men,2022/23,season_gamma_0.25,fit_failed,9,4
+men,AUS,A-League Men,2022/23,uniform_12_months,fit_failed,1,1
+men,AUS,A-League Men,2022/23,uniform_18_months,fit_failed,1,1
+men,AUS,A-League Men,2022/23,uniform_24_months,fit_failed,1,1
+men,AUS,A-League Men,2022/23,uniform_36_months,fit_failed,1,1
+men,AUS,A-League Men,2022/23,uniform_3_months,empty_positive_support,1,0
+men,AUS,A-League Men,2022/23,uniform_3_months,fit_failed,18,9
+men,AUS,A-League Men,2022/23,uniform_6_months,fit_failed,12,6
+men,AUS,A-League Men,2022/23,uniform_expanding,fit_failed,1,1
+men,AUS,A-League Men,2023/24,linear_T_180,fit_failed,8,4
+men,AUS,A-League Men,2023/24,uniform_24_months,fit_failed,3,2
+men,AUS,A-League Men,2023/24,uniform_3_months,empty_positive_support,1,0
+men,AUS,A-League Men,2023/24,uniform_3_months,fit_failed,9,5
+men,AUS,A-League Men,2023/24,uniform_6_months,fit_failed,7,5
+men,AUS,A-League Men,2024/25,exponential_xi_0.0009,fit_failed,1,1
+men,AUS,A-League Men,2024/25,linear_T_1460,fit_failed,4,2
+men,AUS,A-League Men,2024/25,linear_T_180,fit_failed,1,1
+men,AUS,A-League Men,2024/25,linear_T_365,fit_failed,3,1
+men,AUS,A-League Men,2024/25,season_gamma_0.25,fit_failed,1,1
+men,AUS,A-League Men,2024/25,season_gamma_0.9,fit_failed,2,1
+men,AUS,A-League Men,2024/25,uniform_18_months,fit_failed,3,1
+men,AUS,A-League Men,2024/25,uniform_24_months,fit_failed,6,2
+men,AUS,A-League Men,2024/25,uniform_36_months,fit_failed,11,6
+men,AUS,A-League Men,2024/25,uniform_3_months,empty_positive_support,1,0
+men,AUS,A-League Men,2024/25,uniform_3_months,fit_failed,1,1
+men,AUS,A-League Men,2024/25,uniform_6_months,fit_failed,3,2
+men,AUS,A-League Men,2025/26,exponential_xi_0.0018,fit_failed,4,2
+men,AUS,A-League Men,2025/26,linear_T_180,fit_failed,15,8
+men,AUS,A-League Men,2025/26,season_gamma_0.9,fit_failed,4,2
+men,AUS,A-League Men,2025/26,uniform_24_months,fit_failed,4,2
+men,AUS,A-League Men,2025/26,uniform_36_months,fit_failed,5,3
+men,AUS,A-League Men,2025/26,uniform_3_months,empty_positive_support,2,0
+men,AUS,A-League Men,2025/26,uniform_3_months,fit_failed,10,5
+men,AUS,A-League Men,2025/26,uniform_6_months,fit_failed,6,3
+men,AUS,A-League Men,2025/26,uniform_expanding,fit_failed,4,3
+men,BRA,Série A,2023,linear_T_180,fit_failed,8,3
+men,BRA,Série A,2023,uniform_3_months,empty_positive_support,7,0
+men,BRA,Série A,2023,uniform_3_months,fit_failed,10,3
+men,BRA,Série A,2023,uniform_6_months,fit_failed,6,1
+men,BRA,Série A,2024,linear_T_180,fit_failed,5,1
+men,BRA,Série A,2024,uniform_3_months,empty_positive_support,4,0
+men,BRA,Série A,2024,uniform_3_months,fit_failed,1,1
+men,BRA,Série A,2025,uniform_3_months,empty_positive_support,6,0
+men,BRA,Série A,2025,uniform_3_months,fit_failed,8,1
+men,BRA,Série A,2026,uniform_3_months,fit_failed,1,1
+men,BRB,Série B,2022,linear_T_180,fit_failed,12,4
+men,BRB,Série B,2022,season_gamma_0.25,fit_failed,2,1
+men,BRB,Série B,2022,uniform_18_months,fit_failed,2,1
+men,BRB,Série B,2022,uniform_3_months,empty_positive_support,3,0
+men,BRB,Série B,2022,uniform_3_months,fit_failed,17,6
+men,BRB,Série B,2022,uniform_6_months,fit_failed,2,1
+men,BRB,Série B,2023,linear_T_180,fit_failed,2,1
+men,BRB,Série B,2023,uniform_18_months,fit_failed,3,1
+men,BRB,Série B,2023,uniform_3_months,empty_positive_support,2,0
+men,BRB,Série B,2023,uniform_3_months,fit_failed,10,3
+men,BRB,Série B,2024,linear_T_180,fit_failed,12,5
+men,BRB,Série B,2024,uniform_3_months,empty_positive_support,3,0
+men,BRB,Série B,2024,uniform_3_months,fit_failed,7,3
+men,BRB,Série B,2025,uniform_3_months,empty_positive_support,3,0
+men,BRB,Série B,2025,uniform_3_months,fit_failed,6,2
+men,BRB,Série B,2025,uniform_6_months,fit_failed,3,1
+men,CHL,Primera División,2022,uniform_18_months,fit_failed,3,1
+men,CHL,Primera División,2022,uniform_3_months,fit_failed,2,1
+men,CHL,Primera División,2023,uniform_36_months,fit_failed,4,1
+men,CHL,Primera División,2023,uniform_3_months,fit_failed,5,4
+men,CHL,Primera División,2023,uniform_expanding,fit_failed,4,1
+men,CHL,Primera División,2024,season_gamma_0.25,fit_failed,4,1
+men,CHL,Primera División,2024,uniform_3_months,fit_failed,12,5
+men,CHL,Primera División,2025,linear_T_180,fit_failed,2,1
+men,CHL,Primera División,2025,uniform_18_months,fit_failed,1,1
+men,CHL,Primera División,2025,uniform_24_months,fit_failed,2,2
+men,CHL,Primera División,2025,uniform_3_months,empty_positive_support,1,0
+men,CHL,Primera División,2025,uniform_3_months,fit_failed,17,9
+men,CHN,Super League,2023,exponential_xi_0.0018,fit_failed,2,1
+men,CHN,Super League,2023,season_gamma_0.5,fit_failed,5,2
+men,CHN,Super League,2023,uniform_12_months,fit_failed,4,1
+men,CHN,Super League,2023,uniform_18_months,fit_failed,3,1
+men,CHN,Super League,2023,uniform_24_months,fit_failed,1,1
+men,CHN,Super League,2023,uniform_36_months,fit_failed,5,1
+men,CHN,Super League,2023,uniform_3_months,empty_positive_support,4,0
+men,CHN,Super League,2023,uniform_3_months,fit_failed,21,5
+men,CHN,Super League,2023,uniform_6_months,fit_failed,3,1
+men,CHN,Super League,2023,uniform_expanding,fit_failed,5,1
+men,CHN,Super League,2024,exponential_xi_0.0009,fit_failed,1,1
+men,CHN,Super League,2024,linear_T_1460,fit_failed,6,2
+men,CHN,Super League,2024,linear_T_180,fit_failed,2,1
+men,CHN,Super League,2024,season_gamma_0.25,fit_failed,6,2
+men,CHN,Super League,2024,uniform_18_months,fit_failed,7,2
+men,CHN,Super League,2024,uniform_24_months,fit_failed,4,1
+men,CHN,Super League,2024,uniform_3_months,empty_positive_support,3,0
+men,CHN,Super League,2024,uniform_6_months,fit_failed,3,1
+men,CHN,Super League,2024,uniform_expanding,fit_failed,5,2
+men,CHN,Super League,2025,exponential_xi_0.0036,fit_failed,3,1
+men,CHN,Super League,2025,linear_T_1460,fit_failed,4,1
+men,CHN,Super League,2025,linear_T_180,fit_failed,5,1
+men,CHN,Super League,2025,linear_T_365,fit_failed,3,1
+men,CHN,Super League,2025,season_gamma_0.25,fit_failed,13,3
+men,CHN,Super League,2025,season_gamma_0.9,fit_failed,8,1
+men,CHN,Super League,2025,uniform_12_months,fit_failed,5,1
+men,CHN,Super League,2025,uniform_24_months,fit_failed,6,3
+men,CHN,Super League,2025,uniform_36_months,fit_failed,15,4
+men,CHN,Super League,2025,uniform_3_months,empty_positive_support,3,0
+men,CHN,Super League,2025,uniform_3_months,fit_failed,8,3
+men,CHN,Super League,2025,uniform_6_months,fit_failed,14,4
+men,CHN,Super League,2025,uniform_expanding,fit_failed,5,2
+men,CHN,Super League,2026,linear_T_1460,fit_failed,11,3
+men,CHN,Super League,2026,uniform_18_months,fit_failed,5,2
+men,CHN,Super League,2026,uniform_24_months,fit_failed,8,3
+men,CHN,Super League,2026,uniform_36_months,fit_failed,7,2
+men,CHN,Super League,2026,uniform_3_months,empty_positive_support,1,0
+men,CHN,Super League,2026,uniform_3_months,fit_failed,7,3
+men,CHN,Super League,2026,uniform_expanding,fit_failed,6,1
+men,D1,Bundesliga,2022/23,season_gamma_0.25,fit_failed,2,1
+men,D1,Bundesliga,2022/23,season_gamma_0.75,fit_failed,3,1
+men,D1,Bundesliga,2022/23,uniform_12_months,fit_failed,5,1
+men,D1,Bundesliga,2022/23,uniform_36_months,fit_failed,1,1
+men,D1,Bundesliga,2022/23,uniform_3_months,fit_failed,24,6
+men,D1,Bundesliga,2022/23,uniform_expanding,fit_failed,1,1
+men,D1,Bundesliga,2023/24,exponential_xi_0.0009,fit_failed,6,4
+men,D1,Bundesliga,2023/24,exponential_xi_0.0018,fit_failed,2,1
+men,D1,Bundesliga,2023/24,linear_T_730,fit_failed,2,1
+men,D1,Bundesliga,2023/24,season_gamma_0.75,fit_failed,7,4
+men,D1,Bundesliga,2023/24,season_gamma_0.9,fit_failed,7,2
+men,D1,Bundesliga,2023/24,uniform_24_months,fit_failed,15,4
+men,D1,Bundesliga,2023/24,uniform_36_months,fit_failed,11,4
+men,D1,Bundesliga,2023/24,uniform_3_months,fit_failed,1,1
+men,D1,Bundesliga,2023/24,uniform_expanding,fit_failed,5,3
+men,D1,Bundesliga,2024/25,exponential_xi_0.0009,fit_failed,8,6
+men,D1,Bundesliga,2024/25,exponential_xi_0.0018,fit_failed,15,4
+men,D1,Bundesliga,2024/25,exponential_xi_0.0036,fit_failed,2,1
+men,D1,Bundesliga,2024/25,linear_T_1460,fit_failed,22,7
+men,D1,Bundesliga,2024/25,linear_T_180,fit_failed,2,2
+men,D1,Bundesliga,2024/25,season_gamma_0.5,fit_failed,15,4
+men,D1,Bundesliga,2024/25,season_gamma_0.75,fit_failed,1,1
+men,D1,Bundesliga,2024/25,season_gamma_0.9,fit_failed,20,4
+men,D1,Bundesliga,2024/25,uniform_12_months,fit_failed,8,3
+men,D1,Bundesliga,2024/25,uniform_18_months,fit_failed,17,5
+men,D1,Bundesliga,2024/25,uniform_24_months,fit_failed,5,3
+men,D1,Bundesliga,2024/25,uniform_36_months,fit_failed,34,10
+men,D1,Bundesliga,2024/25,uniform_3_months,empty_positive_support,1,0
+men,D1,Bundesliga,2024/25,uniform_3_months,fit_failed,10,4
+men,D1,Bundesliga,2024/25,uniform_expanding,fit_failed,21,6
+men,D1,Bundesliga,2025/26,exponential_xi_0.0009,fit_failed,25,10
+men,D1,Bundesliga,2025/26,exponential_xi_0.0018,fit_failed,15,7
+men,D1,Bundesliga,2025/26,linear_T_1460,fit_failed,27,10
+men,D1,Bundesliga,2025/26,season_gamma_0.25,fit_failed,1,1
+men,D1,Bundesliga,2025/26,season_gamma_0.5,fit_failed,5,3
+men,D1,Bundesliga,2025/26,season_gamma_0.75,fit_failed,45,14
+men,D1,Bundesliga,2025/26,season_gamma_0.9,fit_failed,38,10
+men,D1,Bundesliga,2025/26,uniform_18_months,fit_failed,4,2
+men,D1,Bundesliga,2025/26,uniform_24_months,fit_failed,17,6
+men,D1,Bundesliga,2025/26,uniform_36_months,fit_failed,36,9
+men,D1,Bundesliga,2025/26,uniform_3_months,empty_positive_support,1,0
+men,D1,Bundesliga,2025/26,uniform_3_months,fit_failed,6,2
+men,D1,Bundesliga,2025/26,uniform_expanding,fit_failed,31,10
+men,D2,2. Bundesliga,2022/23,uniform_12_months,fit_failed,3,1
+men,D2,2. Bundesliga,2022/23,uniform_3_months,fit_failed,5,2
+men,D2,2. Bundesliga,2023/24,uniform_24_months,fit_failed,4,1
+men,D2,2. Bundesliga,2024/25,season_gamma_0.25,fit_failed,4,1
+men,D2,2. Bundesliga,2024/25,uniform_36_months,fit_failed,2,1
+men,D2,2. Bundesliga,2024/25,uniform_3_months,fit_failed,3,1
+men,D2,2. Bundesliga,2024/25,uniform_6_months,fit_failed,6,2
+men,D2,2. Bundesliga,2025/26,uniform_12_months,fit_failed,3,1
+men,E0,Premier League,2022/23,uniform_3_months,fit_failed,1,1
+men,E0,Premier League,2022/23,uniform_6_months,fit_failed,9,2
+men,E0,Premier League,2023/24,uniform_3_months,fit_failed,28,8
+men,E0,Premier League,2024/25,uniform_12_months,fit_failed,11,2
+men,E0,Premier League,2025/26,season_gamma_0.25,fit_failed,5,2
+men,E0,Premier League,2025/26,uniform_3_months,fit_failed,1,1
+men,E0,Premier League,2025/26,uniform_expanding,fit_failed,4,1
+men,E2,League One,2024/25,uniform_3_months,empty_positive_support,1,0
+men,E2,League One,2025/26,uniform_3_months,fit_failed,1,1
+men,ECU,Serie A,2022,exponential_xi_0.0009,fit_failed,4,2
+men,ECU,Serie A,2022,linear_T_1460,fit_failed,5,2
+men,ECU,Serie A,2022,linear_T_180,fit_failed,6,3
+men,ECU,Serie A,2022,season_gamma_0.9,fit_failed,3,2
+men,ECU,Serie A,2022,uniform_18_months,fit_failed,4,2
+men,ECU,Serie A,2022,uniform_36_months,fit_failed,1,1
+men,ECU,Serie A,2022,uniform_3_months,fit_failed,5,3
+men,ECU,Serie A,2022,uniform_expanding,fit_failed,1,1
+men,ECU,Serie A,2023,exponential_xi_0.0018,fit_failed,4,1
+men,ECU,Serie A,2023,linear_T_180,fit_failed,5,2
+men,ECU,Serie A,2023,season_gamma_0.75,fit_failed,1,1
+men,ECU,Serie A,2023,uniform_12_months,fit_failed,2,2
+men,ECU,Serie A,2023,uniform_18_months,fit_failed,3,1
+men,ECU,Serie A,2023,uniform_24_months,fit_failed,3,1
+men,ECU,Serie A,2023,uniform_36_months,fit_failed,1,1
+men,ECU,Serie A,2023,uniform_3_months,empty_positive_support,1,0
+men,ECU,Serie A,2023,uniform_3_months,fit_failed,4,2
+men,ECU,Serie A,2023,uniform_6_months,fit_failed,3,1
+men,ECU,Serie A,2024,exponential_xi_0.0018,fit_failed,1,1
+men,ECU,Serie A,2024,linear_T_1460,fit_failed,3,1
+men,ECU,Serie A,2024,linear_T_180,fit_failed,4,2
+men,ECU,Serie A,2024,season_gamma_0.9,fit_failed,3,1
+men,ECU,Serie A,2024,uniform_12_months,fit_failed,4,1
+men,ECU,Serie A,2024,uniform_18_months,fit_failed,1,1
+men,ECU,Serie A,2024,uniform_36_months,fit_failed,9,3
+men,ECU,Serie A,2024,uniform_3_months,fit_failed,14,6
+men,ECU,Serie A,2024,uniform_expanding,fit_failed,4,2
+men,ECU,Serie A,2025,uniform_12_months,fit_failed,1,1
+men,ECU,Serie A,2025,uniform_36_months,fit_failed,1,1
+men,ECU,Serie A,2025,uniform_3_months,fit_failed,6,4
+men,ECU,Serie A,2025,uniform_expanding,fit_failed,1,1
+men,F1,Ligue 1,2022/23,uniform_3_months,fit_failed,41,9
+men,F1,Ligue 1,2023/24,season_gamma_0.9,fit_failed,1,1
+men,F1,Ligue 1,2023/24,uniform_12_months,fit_failed,1,1
+men,F1,Ligue 1,2023/24,uniform_18_months,fit_failed,9,3
+men,F1,Ligue 1,2023/24,uniform_24_months,fit_failed,6,1
+men,F1,Ligue 1,2023/24,uniform_36_months,fit_failed,1,1
+men,F1,Ligue 1,2024/25,uniform_24_months,fit_failed,5,1
+men,F1,Ligue 1,2024/25,uniform_6_months,fit_failed,2,1
+men,F1,Ligue 1,2025/26,linear_T_180,fit_failed,4,2
+men,F1,Ligue 1,2025/26,uniform_3_months,fit_failed,36,12
+men,I1,Serie A,2022/23,exponential_xi_0.0009,fit_failed,2,1
+men,I1,Serie A,2022/23,season_gamma_0.75,fit_failed,12,3
+men,I1,Serie A,2022/23,season_gamma_0.9,fit_failed,18,5
+men,I1,Serie A,2022/23,uniform_24_months,fit_failed,19,6
+men,I1,Serie A,2022/23,uniform_36_months,fit_failed,40,12
+men,I1,Serie A,2022/23,uniform_3_months,fit_failed,4,2
+men,I1,Serie A,2022/23,uniform_expanding,fit_failed,40,12
+men,I1,Serie A,2023/24,uniform_3_months,fit_failed,8,2
+men,I1,Serie A,2024/25,exponential_xi_0.0018,fit_failed,3,1
+men,I1,Serie A,2024/25,exponential_xi_0.007,fit_failed,4,1
+men,I1,Serie A,2024/25,linear_T_180,fit_failed,8,2
+men,I1,Serie A,2024/25,linear_T_730,fit_failed,4,1
+men,I1,Serie A,2024/25,uniform_3_months,fit_failed,17,6
+men,I1,Serie A,2024/25,uniform_6_months,fit_failed,13,5
+men,I1,Serie A,2024/25,uniform_expanding,fit_failed,5,2
+men,I1,Serie A,2025/26,uniform_3_months,fit_failed,1,1
+men,I1,Serie A,2025/26,uniform_expanding,fit_failed,2,2
+men,I2,Serie B,2022/23,linear_T_1460,fit_failed,6,1
+men,I2,Serie B,2022/23,uniform_24_months,fit_failed,1,1
+men,I2,Serie B,2022/23,uniform_3_months,empty_positive_support,1,0
+men,I2,Serie B,2023/24,exponential_xi_0.0018,fit_failed,6,1
+men,I2,Serie B,2023/24,linear_T_180,fit_failed,1,1
+men,I2,Serie B,2023/24,season_gamma_0.9,fit_failed,1,1
+men,I2,Serie B,2023/24,uniform_36_months,fit_failed,6,1
+men,I2,Serie B,2023/24,uniform_3_months,fit_failed,6,3
+men,I2,Serie B,2023/24,uniform_expanding,fit_failed,6,1
+men,I2,Serie B,2024/25,uniform_3_months,empty_positive_support,1,0
+men,I2,Serie B,2024/25,uniform_3_months,fit_failed,8,2
+men,I2,Serie B,2025/26,linear_T_180,fit_failed,6,1
+men,I2,Serie B,2025/26,uniform_18_months,fit_failed,1,1
+men,I2,Serie B,2025/26,uniform_3_months,empty_positive_support,1,0
+men,I2,Serie B,2025/26,uniform_3_months,fit_failed,15,4
+men,IND,Indian Super League,2022/23,exponential_xi_0.0018,fit_failed,3,2
+men,IND,Indian Super League,2022/23,exponential_xi_0.0036,fit_failed,1,1
+men,IND,Indian Super League,2022/23,exponential_xi_0.005,fit_failed,4,3
+men,IND,Indian Super League,2022/23,exponential_xi_0.007,fit_failed,5,4
+men,IND,Indian Super League,2022/23,linear_T_1460,fit_failed,6,4
+men,IND,Indian Super League,2022/23,linear_T_180,empty_positive_support,1,0
+men,IND,Indian Super League,2022/23,linear_T_180,fit_failed,11,9
+men,IND,Indian Super League,2022/23,linear_T_365,fit_failed,6,5
+men,IND,Indian Super League,2022/23,linear_T_730,fit_failed,10,9
+men,IND,Indian Super League,2022/23,season_gamma_0.25,fit_failed,5,3
+men,IND,Indian Super League,2022/23,season_gamma_0.5,fit_failed,4,3
+men,IND,Indian Super League,2022/23,season_gamma_0.75,fit_failed,2,2
+men,IND,Indian Super League,2022/23,season_gamma_0.9,fit_failed,4,4
+men,IND,Indian Super League,2022/23,uniform_12_months,fit_failed,8,7
+men,IND,Indian Super League,2022/23,uniform_18_months,fit_failed,6,6
+men,IND,Indian Super League,2022/23,uniform_24_months,fit_failed,10,8
+men,IND,Indian Super League,2022/23,uniform_36_months,fit_failed,14,11
+men,IND,Indian Super League,2022/23,uniform_3_months,empty_positive_support,1,0
+men,IND,Indian Super League,2022/23,uniform_3_months,fit_failed,7,7
+men,IND,Indian Super League,2022/23,uniform_6_months,empty_positive_support,1,0
+men,IND,Indian Super League,2022/23,uniform_6_months,fit_failed,8,8
+men,IND,Indian Super League,2022/23,uniform_expanding,fit_failed,14,11
+men,IND,Indian Super League,2023/24,exponential_xi_0.007,fit_failed,2,2
+men,IND,Indian Super League,2023/24,linear_T_1460,fit_failed,3,2
+men,IND,Indian Super League,2023/24,linear_T_180,empty_positive_support,1,0
+men,IND,Indian Super League,2023/24,linear_T_180,fit_failed,11,11
+men,IND,Indian Super League,2023/24,linear_T_730,fit_failed,3,2
+men,IND,Indian Super League,2023/24,uniform_12_months,fit_failed,4,3
+men,IND,Indian Super League,2023/24,uniform_18_months,fit_failed,11,9
+men,IND,Indian Super League,2023/24,uniform_24_months,fit_failed,12,9
+men,IND,Indian Super League,2023/24,uniform_36_months,fit_failed,2,1
+men,IND,Indian Super League,2023/24,uniform_3_months,empty_positive_support,1,0
+men,IND,Indian Super League,2023/24,uniform_3_months,fit_failed,15,13
+men,IND,Indian Super League,2023/24,uniform_6_months,empty_positive_support,1,0
+men,IND,Indian Super League,2023/24,uniform_6_months,fit_failed,15,13
+men,IND,Indian Super League,2024/25,exponential_xi_0.0009,fit_failed,1,1
+men,IND,Indian Super League,2024/25,linear_T_1460,fit_failed,2,1
+men,IND,Indian Super League,2024/25,linear_T_180,fit_failed,5,4
+men,IND,Indian Super League,2024/25,uniform_12_months,fit_failed,5,4
+men,IND,Indian Super League,2024/25,uniform_18_months,fit_failed,1,1
+men,IND,Indian Super League,2024/25,uniform_24_months,fit_failed,8,7
+men,IND,Indian Super League,2024/25,uniform_36_months,fit_failed,25,20
+men,IND,Indian Super League,2024/25,uniform_3_months,empty_positive_support,1,0
+men,IND,Indian Super League,2024/25,uniform_3_months,fit_failed,11,9
+men,IND,Indian Super League,2024/25,uniform_6_months,fit_failed,2,2
+men,IND,Indian Super League,2025/26,exponential_xi_0.0009,fit_failed,7,4
+men,IND,Indian Super League,2025/26,exponential_xi_0.007,fit_failed,5,4
+men,IND,Indian Super League,2025/26,linear_T_1460,fit_failed,1,1
+men,IND,Indian Super League,2025/26,linear_T_180,empty_positive_support,2,0
+men,IND,Indian Super League,2025/26,linear_T_180,fit_failed,14,10
+men,IND,Indian Super League,2025/26,linear_T_365,fit_failed,5,5
+men,IND,Indian Super League,2025/26,season_gamma_0.5,fit_failed,2,1
+men,IND,Indian Super League,2025/26,season_gamma_0.75,fit_failed,11,8
+men,IND,Indian Super League,2025/26,season_gamma_0.9,fit_failed,13,11
+men,IND,Indian Super League,2025/26,uniform_12_months,fit_failed,5,4
+men,IND,Indian Super League,2025/26,uniform_18_months,fit_failed,3,2
+men,IND,Indian Super League,2025/26,uniform_24_months,fit_failed,4,2
+men,IND,Indian Super League,2025/26,uniform_36_months,fit_failed,4,3
+men,IND,Indian Super League,2025/26,uniform_3_months,empty_positive_support,2,0
+men,IND,Indian Super League,2025/26,uniform_3_months,fit_failed,17,12
+men,IND,Indian Super League,2025/26,uniform_6_months,empty_positive_support,2,0
+men,IND,Indian Super League,2025/26,uniform_6_months,fit_failed,17,12
+men,IND,Indian Super League,2025/26,uniform_expanding,fit_failed,7,6
+men,J2,J2 League,2022,uniform_3_months,fit_failed,14,2
+men,J2,J2 League,2023,uniform_3_months,empty_positive_support,7,0
+men,J2,J2 League,2024,uniform_3_months,empty_positive_support,3,0
+men,J2,J2 League,2024,uniform_3_months,fit_failed,8,1
+men,J2,J2 League,2025,uniform_3_months,empty_positive_support,7,0
+men,J2,J2 League,2025,uniform_3_months,fit_failed,6,2
+men,JPN,J1 League,2022,uniform_3_months,fit_failed,14,6
+men,JPN,J1 League,2023,uniform_3_months,empty_positive_support,1,0
+men,JPN,J1 League,2023,uniform_3_months,fit_failed,6,1
+men,JPN,J1 League,2024,uniform_3_months,fit_failed,2,1
+men,K1,K League 1,2022,uniform_18_months,fit_failed,2,1
+men,K1,K League 1,2022,uniform_3_months,fit_failed,8,3
+men,K1,K League 1,2023,exponential_xi_0.0009,fit_failed,3,1
+men,K1,K League 1,2023,season_gamma_0.25,fit_failed,1,1
+men,K1,K League 1,2023,season_gamma_0.5,fit_failed,3,1
+men,K1,K League 1,2023,season_gamma_0.75,fit_failed,2,1
+men,K1,K League 1,2023,season_gamma_0.9,fit_failed,7,2
+men,K1,K League 1,2023,uniform_12_months,fit_failed,6,3
+men,K1,K League 1,2023,uniform_18_months,fit_failed,2,1
+men,K1,K League 1,2023,uniform_36_months,fit_failed,7,3
+men,K1,K League 1,2023,uniform_3_months,empty_positive_support,3,0
+men,K1,K League 1,2023,uniform_3_months,fit_failed,12,4
+men,K1,K League 1,2023,uniform_6_months,fit_failed,4,1
+men,K1,K League 1,2023,uniform_expanding,fit_failed,15,5
+men,K1,K League 1,2024,season_gamma_0.25,fit_failed,2,1
+men,K1,K League 1,2024,season_gamma_0.9,fit_failed,5,2
+men,K1,K League 1,2024,uniform_18_months,fit_failed,4,2
+men,K1,K League 1,2024,uniform_24_months,fit_failed,1,1
+men,K1,K League 1,2024,uniform_36_months,fit_failed,2,1
+men,K1,K League 1,2024,uniform_3_months,fit_failed,3,1
+men,K1,K League 1,2024,uniform_expanding,fit_failed,18,7
+men,K1,K League 1,2025,exponential_xi_0.007,fit_failed,2,1
+men,K1,K League 1,2025,uniform_18_months,fit_failed,7,2
+men,K1,K League 1,2025,uniform_3_months,fit_failed,3,1
+men,K2,K League 2,2022,exponential_xi_0.0009,fit_failed,45,22
+men,K2,K League 2,2022,exponential_xi_0.0018,fit_failed,19,8
+men,K2,K League 2,2022,exponential_xi_0.0036,fit_failed,11,4
+men,K2,K League 2,2022,linear_T_1460,fit_failed,46,20
+men,K2,K League 2,2022,linear_T_180,fit_failed,3,1
+men,K2,K League 2,2022,linear_T_730,fit_failed,5,3
+men,K2,K League 2,2022,season_gamma_0.25,fit_failed,6,3
+men,K2,K League 2,2022,season_gamma_0.5,fit_failed,38,17
+men,K2,K League 2,2022,season_gamma_0.75,fit_failed,34,16
+men,K2,K League 2,2022,season_gamma_0.9,fit_failed,67,28
+men,K2,K League 2,2022,uniform_12_months,fit_failed,17,7
+men,K2,K League 2,2022,uniform_18_months,fit_failed,27,11
+men,K2,K League 2,2022,uniform_24_months,fit_failed,38,18
+men,K2,K League 2,2022,uniform_36_months,fit_failed,75,33
+men,K2,K League 2,2022,uniform_3_months,empty_positive_support,2,0
+men,K2,K League 2,2022,uniform_3_months,fit_failed,6,2
+men,K2,K League 2,2022,uniform_expanding,fit_failed,75,33
+men,K2,K League 2,2023,exponential_xi_0.0009,fit_failed,45,17
+men,K2,K League 2,2023,exponential_xi_0.0018,fit_failed,20,7
+men,K2,K League 2,2023,linear_T_1460,fit_failed,32,12
+men,K2,K League 2,2023,linear_T_180,fit_failed,3,1
+men,K2,K League 2,2023,season_gamma_0.5,fit_failed,15,7
+men,K2,K League 2,2023,season_gamma_0.75,fit_failed,74,27
+men,K2,K League 2,2023,season_gamma_0.9,fit_failed,63,23
+men,K2,K League 2,2023,uniform_18_months,fit_failed,7,3
+men,K2,K League 2,2023,uniform_24_months,fit_failed,36,13
+men,K2,K League 2,2023,uniform_36_months,fit_failed,121,45
+men,K2,K League 2,2023,uniform_3_months,empty_positive_support,6,0
+men,K2,K League 2,2023,uniform_3_months,fit_failed,9,3
+men,K2,K League 2,2023,uniform_expanding,fit_failed,94,37
+men,K2,K League 2,2024,exponential_xi_0.0009,fit_failed,64,25
+men,K2,K League 2,2024,exponential_xi_0.0018,fit_failed,6,3
+men,K2,K League 2,2024,exponential_xi_0.0036,fit_failed,9,3
+men,K2,K League 2,2024,linear_T_180,fit_failed,3,1
+men,K2,K League 2,2024,season_gamma_0.5,fit_failed,26,9
+men,K2,K League 2,2024,season_gamma_0.75,fit_failed,78,29
+men,K2,K League 2,2024,season_gamma_0.9,fit_failed,69,23
+men,K2,K League 2,2024,uniform_24_months,fit_failed,3,1
+men,K2,K League 2,2024,uniform_36_months,fit_failed,45,14
+men,K2,K League 2,2024,uniform_3_months,empty_positive_support,2,0
+men,K2,K League 2,2024,uniform_3_months,fit_failed,5,2
+men,K2,K League 2,2024,uniform_6_months,fit_failed,1,1
+men,K2,K League 2,2024,uniform_expanding,fit_failed,60,23
+men,K2,K League 2,2025,exponential_xi_0.0009,fit_failed,52,15
+men,K2,K League 2,2025,exponential_xi_0.0018,fit_failed,9,3
+men,K2,K League 2,2025,linear_T_1460,fit_failed,24,7
+men,K2,K League 2,2025,season_gamma_0.5,fit_failed,9,3
+men,K2,K League 2,2025,season_gamma_0.75,fit_failed,77,20
+men,K2,K League 2,2025,season_gamma_0.9,fit_failed,58,17
+men,K2,K League 2,2025,uniform_12_months,fit_failed,14,4
+men,K2,K League 2,2025,uniform_18_months,fit_failed,13,4
+men,K2,K League 2,2025,uniform_24_months,fit_failed,16,5
+men,K2,K League 2,2025,uniform_36_months,fit_failed,27,9
+men,K2,K League 2,2025,uniform_3_months,empty_positive_support,4,0
+men,K2,K League 2,2025,uniform_expanding,fit_failed,43,13
+men,MAR,Botola Pro,2021/22,linear_T_1460,fit_failed,3,1
+men,MAR,Botola Pro,2021/22,linear_T_180,fit_failed,2,1
+men,MAR,Botola Pro,2021/22,linear_T_730,fit_failed,2,1
+men,MAR,Botola Pro,2021/22,season_gamma_0.75,fit_failed,3,3
+men,MAR,Botola Pro,2021/22,season_gamma_0.9,fit_failed,1,1
+men,MAR,Botola Pro,2021/22,uniform_12_months,fit_failed,3,3
+men,MAR,Botola Pro,2021/22,uniform_24_months,fit_failed,4,3
+men,MAR,Botola Pro,2021/22,uniform_36_months,fit_failed,3,1
+men,MAR,Botola Pro,2021/22,uniform_3_months,fit_failed,5,3
+men,MAR,Botola Pro,2021/22,uniform_6_months,fit_failed,2,1
+men,MAR,Botola Pro,2021/22,uniform_expanding,fit_failed,3,1
+men,MAR,Botola Pro,2022/23,exponential_xi_0.0009,fit_failed,3,1
+men,MAR,Botola Pro,2022/23,exponential_xi_0.0018,fit_failed,4,1
+men,MAR,Botola Pro,2022/23,uniform_18_months,fit_failed,2,1
+men,MAR,Botola Pro,2022/23,uniform_24_months,fit_failed,22,7
+men,MAR,Botola Pro,2022/23,uniform_3_months,fit_failed,9,3
+men,MAR,Botola Pro,2022/23,uniform_6_months,fit_failed,1,1
+men,MAR,Botola Pro,2023/24,season_gamma_0.25,fit_failed,3,1
+men,MAR,Botola Pro,2023/24,uniform_24_months,fit_failed,3,1
+men,MAR,Botola Pro,2023/24,uniform_3_months,fit_failed,1,1
+men,MEX,Liga MX,2022/23,uniform_3_months,empty_positive_support,1,0
+men,MEX,Liga MX,2022/23,uniform_3_months,fit_failed,2,1
+men,MEX,Liga MX,2023/24,exponential_xi_0.0018,fit_failed,1,1
+men,MEX,Liga MX,2023/24,linear_T_1460,fit_failed,4,1
+men,MEX,Liga MX,2023/24,linear_T_730,fit_failed,2,1
+men,MEX,Liga MX,2023/24,season_gamma_0.5,fit_failed,5,2
+men,MEX,Liga MX,2023/24,uniform_36_months,fit_failed,5,2
+men,MEX,Liga MX,2023/24,uniform_3_months,fit_failed,10,3
+men,MEX,Liga MX,2025/26,season_gamma_0.9,fit_failed,9,4
+men,MEX,Liga MX,2025/26,uniform_3_months,fit_failed,5,2
+men,N1,Eredivisie,2022/23,uniform_12_months,fit_failed,1,1
+men,N1,Eredivisie,2022/23,uniform_3_months,fit_failed,7,2
+men,N1,Eredivisie,2023/24,exponential_xi_0.0018,fit_failed,9,1
+men,N1,Eredivisie,2023/24,exponential_xi_0.007,fit_failed,4,1
+men,N1,Eredivisie,2023/24,season_gamma_0.9,fit_failed,1,1
+men,N1,Eredivisie,2023/24,uniform_18_months,fit_failed,9,2
+men,N1,Eredivisie,2023/24,uniform_3_months,fit_failed,8,2
+men,N1,Eredivisie,2024/25,linear_T_1460,fit_failed,1,1
+men,N1,Eredivisie,2024/25,linear_T_180,fit_failed,3,1
+men,N1,Eredivisie,2024/25,linear_T_730,fit_failed,3,1
+men,N1,Eredivisie,2024/25,season_gamma_0.9,fit_failed,1,1
+men,N1,Eredivisie,2024/25,uniform_18_months,fit_failed,4,1
+men,N1,Eredivisie,2024/25,uniform_24_months,fit_failed,4,1
+men,N1,Eredivisie,2024/25,uniform_3_months,fit_failed,3,1
+men,N1,Eredivisie,2024/25,uniform_expanding,fit_failed,5,2
+men,N1,Eredivisie,2025/26,season_gamma_0.9,fit_failed,1,1
+men,N1,Eredivisie,2025/26,uniform_18_months,fit_failed,4,1
+men,N1,Eredivisie,2025/26,uniform_36_months,fit_failed,1,1
+men,N1,Eredivisie,2025/26,uniform_3_months,fit_failed,15,7
+men,N1,Eredivisie,2025/26,uniform_expanding,fit_failed,1,1
+men,P1,Primeira Liga,2022/23,exponential_xi_0.0009,fit_failed,3,1
+men,P1,Primeira Liga,2022/23,exponential_xi_0.0018,fit_failed,7,2
+men,P1,Primeira Liga,2022/23,exponential_xi_0.0036,fit_failed,6,2
+men,P1,Primeira Liga,2022/23,exponential_xi_0.005,fit_failed,1,1
+men,P1,Primeira Liga,2022/23,linear_T_1460,fit_failed,4,3
+men,P1,Primeira Liga,2022/23,linear_T_730,fit_failed,3,1
+men,P1,Primeira Liga,2022/23,season_gamma_0.9,fit_failed,2,1
+men,P1,Primeira Liga,2022/23,uniform_18_months,fit_failed,6,4
+men,P1,Primeira Liga,2022/23,uniform_3_months,fit_failed,8,3
+men,P1,Primeira Liga,2023/24,exponential_xi_0.0018,fit_failed,1,1
+men,P1,Primeira Liga,2023/24,exponential_xi_0.007,fit_failed,4,1
+men,P1,Primeira Liga,2023/24,linear_T_730,fit_failed,1,1
+men,P1,Primeira Liga,2023/24,season_gamma_0.9,fit_failed,1,1
+men,P1,Primeira Liga,2023/24,uniform_18_months,fit_failed,10,3
+men,P1,Primeira Liga,2023/24,uniform_24_months,fit_failed,4,1
+men,P1,Primeira Liga,2023/24,uniform_3_months,fit_failed,3,1
+men,P1,Primeira Liga,2024/25,uniform_12_months,fit_failed,4,1
+men,P1,Primeira Liga,2024/25,uniform_36_months,fit_failed,4,1
+men,P1,Primeira Liga,2025/26,linear_T_180,fit_failed,4,1
+men,P1,Primeira Liga,2025/26,uniform_36_months,fit_failed,4,1
+men,P1,Primeira Liga,2025/26,uniform_3_months,fit_failed,1,1
+men,QAT,Stars League,2022/23,exponential_xi_0.0009,fit_failed,29,12
+men,QAT,Stars League,2022/23,exponential_xi_0.0018,fit_failed,3,1
+men,QAT,Stars League,2022/23,linear_T_1460,fit_failed,26,11
+men,QAT,Stars League,2022/23,linear_T_180,fit_failed,5,2
+men,QAT,Stars League,2022/23,linear_T_365,fit_failed,3,1
+men,QAT,Stars League,2022/23,linear_T_730,fit_failed,6,2
+men,QAT,Stars League,2022/23,season_gamma_0.25,fit_failed,1,1
+men,QAT,Stars League,2022/23,season_gamma_0.5,fit_failed,19,6
+men,QAT,Stars League,2022/23,season_gamma_0.75,fit_failed,22,8
+men,QAT,Stars League,2022/23,season_gamma_0.9,fit_failed,21,9
+men,QAT,Stars League,2022/23,uniform_12_months,fit_failed,13,6
+men,QAT,Stars League,2022/23,uniform_18_months,fit_failed,44,16
+men,QAT,Stars League,2022/23,uniform_24_months,fit_failed,30,13
+men,QAT,Stars League,2022/23,uniform_36_months,fit_failed,32,13
+men,QAT,Stars League,2022/23,uniform_3_months,empty_positive_support,3,0
+men,QAT,Stars League,2022/23,uniform_3_months,fit_failed,9,4
+men,QAT,Stars League,2022/23,uniform_expanding,fit_failed,32,13
+men,QAT,Stars League,2023/24,exponential_xi_0.0009,fit_failed,13,6
+men,QAT,Stars League,2023/24,exponential_xi_0.0018,fit_failed,16,5
+men,QAT,Stars League,2023/24,exponential_xi_0.0036,fit_failed,2,1
+men,QAT,Stars League,2023/24,exponential_xi_0.007,fit_failed,2,1
+men,QAT,Stars League,2023/24,linear_T_1460,fit_failed,18,7
+men,QAT,Stars League,2023/24,linear_T_180,fit_failed,2,1
+men,QAT,Stars League,2023/24,linear_T_730,fit_failed,2,1
+men,QAT,Stars League,2023/24,season_gamma_0.25,fit_failed,11,5
+men,QAT,Stars League,2023/24,season_gamma_0.5,fit_failed,24,8
+men,QAT,Stars League,2023/24,season_gamma_0.75,fit_failed,24,9
+men,QAT,Stars League,2023/24,season_gamma_0.9,fit_failed,14,6
+men,QAT,Stars League,2023/24,uniform_12_months,fit_failed,9,4
+men,QAT,Stars League,2023/24,uniform_18_months,fit_failed,3,1
+men,QAT,Stars League,2023/24,uniform_24_months,fit_failed,21,8
+men,QAT,Stars League,2023/24,uniform_36_months,fit_failed,16,6
+men,QAT,Stars League,2023/24,uniform_3_months,empty_positive_support,2,0
+men,QAT,Stars League,2023/24,uniform_3_months,fit_failed,2,1
+men,QAT,Stars League,2023/24,uniform_6_months,fit_failed,4,2
+men,QAT,Stars League,2023/24,uniform_expanding,fit_failed,17,6
+men,QAT,Stars League,2024/25,exponential_xi_0.0009,fit_failed,26,10
+men,QAT,Stars League,2024/25,exponential_xi_0.0018,fit_failed,11,4
+men,QAT,Stars League,2024/25,linear_T_1460,fit_failed,8,3
+men,QAT,Stars League,2024/25,linear_T_365,fit_failed,3,1
+men,QAT,Stars League,2024/25,season_gamma_0.5,fit_failed,10,3
+men,QAT,Stars League,2024/25,season_gamma_0.75,fit_failed,17,7
+men,QAT,Stars League,2024/25,season_gamma_0.9,fit_failed,35,12
+men,QAT,Stars League,2024/25,uniform_12_months,fit_failed,6,2
+men,QAT,Stars League,2024/25,uniform_18_months,fit_failed,12,5
+men,QAT,Stars League,2024/25,uniform_24_months,fit_failed,3,1
+men,QAT,Stars League,2024/25,uniform_36_months,fit_failed,8,3
+men,QAT,Stars League,2024/25,uniform_3_months,empty_positive_support,2,0
+men,QAT,Stars League,2024/25,uniform_3_months,fit_failed,12,4
+men,QAT,Stars League,2024/25,uniform_6_months,fit_failed,9,2
+men,QAT,Stars League,2024/25,uniform_expanding,fit_failed,13,5
+men,QAT,Stars League,2025/26,exponential_xi_0.0018,fit_failed,12,5
+men,QAT,Stars League,2025/26,exponential_xi_0.0036,fit_failed,4,2
+men,QAT,Stars League,2025/26,exponential_xi_0.007,fit_failed,3,1
+men,QAT,Stars League,2025/26,linear_T_1460,fit_failed,7,4
+men,QAT,Stars League,2025/26,linear_T_730,fit_failed,9,4
+men,QAT,Stars League,2025/26,season_gamma_0.5,fit_failed,8,3
+men,QAT,Stars League,2025/26,uniform_12_months,fit_failed,12,4
+men,QAT,Stars League,2025/26,uniform_18_months,fit_failed,21,9
+men,QAT,Stars League,2025/26,uniform_24_months,fit_failed,5,2
+men,QAT,Stars League,2025/26,uniform_36_months,fit_failed,5,2
+men,QAT,Stars League,2025/26,uniform_3_months,empty_positive_support,2,0
+men,QAT,Stars League,2025/26,uniform_3_months,fit_failed,9,4
+men,SAU,Saudi Pro League,2022/23,uniform_12_months,fit_failed,5,1
+men,SAU,Saudi Pro League,2022/23,uniform_3_months,fit_failed,1,1
+men,SAU,Saudi Pro League,2023/24,uniform_36_months,fit_failed,4,1
+men,SAU,Saudi Pro League,2024/25,linear_T_180,fit_failed,3,1
+men,SAU,Saudi Pro League,2024/25,season_gamma_0.25,fit_failed,3,1
+men,SAU,Saudi Pro League,2024/25,uniform_24_months,fit_failed,3,1
+men,SAU,Saudi Pro League,2024/25,uniform_3_months,fit_failed,9,3
+men,SAU,Saudi Pro League,2025/26,uniform_3_months,empty_positive_support,3,0
+men,SP1,La Liga,2022/23,season_gamma_0.9,fit_failed,3,1
+men,SP1,La Liga,2022/23,uniform_12_months,fit_failed,5,1
+men,SP1,La Liga,2022/23,uniform_24_months,fit_failed,3,1
+men,SP1,La Liga,2022/23,uniform_36_months,fit_failed,3,1
+men,SP1,La Liga,2022/23,uniform_3_months,fit_failed,17,5
+men,SP1,La Liga,2022/23,uniform_expanding,fit_failed,3,1
+men,SP1,La Liga,2023/24,exponential_xi_0.0009,fit_failed,2,1
+men,SP1,La Liga,2023/24,season_gamma_0.9,fit_failed,17,9
+men,SP1,La Liga,2023/24,uniform_36_months,fit_failed,7,2
+men,SP1,La Liga,2023/24,uniform_6_months,fit_failed,1,1
+men,SP1,La Liga,2023/24,uniform_expanding,fit_failed,25,13
+men,SP1,La Liga,2024/25,uniform_3_months,fit_failed,2,1
+men,SP1,La Liga,2024/25,uniform_6_months,fit_failed,6,1
+men,SP1,La Liga,2025/26,uniform_24_months,fit_failed,1,1
+men,SP1,La Liga,2025/26,uniform_36_months,fit_failed,4,1
+men,SP1,La Liga,2025/26,uniform_3_months,fit_failed,10,4
+men,SP2,Segunda División,2022/23,linear_T_1460,fit_failed,5,1
+men,SP2,Segunda División,2022/23,uniform_18_months,fit_failed,10,3
+men,SP2,Segunda División,2023/24,uniform_36_months,fit_failed,1,1
+men,SP2,Segunda División,2023/24,uniform_3_months,fit_failed,1,1
+men,SP2,Segunda División,2024/25,uniform_expanding,fit_failed,4,1
+men,SP2,Segunda División,2025/26,uniform_3_months,fit_failed,3,1
+men,THA,Thai League 1,2022/23,linear_T_730,fit_failed,4,1
+men,THA,Thai League 1,2022/23,season_gamma_0.9,fit_failed,6,3
+men,THA,Thai League 1,2022/23,uniform_3_months,empty_positive_support,1,0
+men,THA,Thai League 1,2022/23,uniform_3_months,fit_failed,8,3
+men,THA,Thai League 1,2023/24,season_gamma_0.25,fit_failed,4,1
+men,THA,Thai League 1,2023/24,uniform_12_months,fit_failed,3,1
+men,THA,Thai League 1,2023/24,uniform_3_months,fit_failed,10,5
+men,THA,Thai League 1,2024/25,exponential_xi_0.007,fit_failed,4,2
+men,THA,Thai League 1,2024/25,linear_T_180,fit_failed,2,1
+men,THA,Thai League 1,2024/25,season_gamma_0.5,fit_failed,2,2
+men,THA,Thai League 1,2024/25,uniform_36_months,fit_failed,4,1
+men,THA,Thai League 1,2024/25,uniform_3_months,fit_failed,13,4
+men,THA,Thai League 1,2025/26,linear_T_180,fit_failed,5,2
+men,THA,Thai League 1,2025/26,season_gamma_0.25,fit_failed,5,2
+men,THA,Thai League 1,2025/26,uniform_12_months,fit_failed,3,1
+men,THA,Thai League 1,2025/26,uniform_18_months,fit_failed,1,1
+men,THA,Thai League 1,2025/26,uniform_24_months,fit_failed,2,2
+men,THA,Thai League 1,2025/26,uniform_3_months,empty_positive_support,1,0
+men,THA,Thai League 1,2025/26,uniform_3_months,fit_failed,2,2
+men,UAE,Pro League,2022/23,exponential_xi_0.0009,fit_failed,3,1
+men,UAE,Pro League,2022/23,linear_T_1460,fit_failed,4,1
+men,UAE,Pro League,2022/23,season_gamma_0.75,fit_failed,3,1
+men,UAE,Pro League,2022/23,season_gamma_0.9,fit_failed,6,2
+men,UAE,Pro League,2022/23,uniform_12_months,fit_failed,5,2
+men,UAE,Pro League,2022/23,uniform_18_months,fit_failed,3,1
+men,UAE,Pro League,2022/23,uniform_24_months,fit_failed,3,1
+men,UAE,Pro League,2022/23,uniform_3_months,empty_positive_support,4,0
+men,UAE,Pro League,2022/23,uniform_3_months,fit_failed,20,6
+men,UAE,Pro League,2022/23,uniform_6_months,fit_failed,3,1
+men,UAE,Pro League,2023/24,exponential_xi_0.0009,fit_failed,1,1
+men,UAE,Pro League,2023/24,exponential_xi_0.005,fit_failed,5,2
+men,UAE,Pro League,2023/24,season_gamma_0.25,fit_failed,1,1
+men,UAE,Pro League,2023/24,season_gamma_0.5,fit_failed,4,1
+men,UAE,Pro League,2023/24,season_gamma_0.9,fit_failed,6,3
+men,UAE,Pro League,2023/24,uniform_12_months,fit_failed,16,5
+men,UAE,Pro League,2023/24,uniform_18_months,fit_failed,6,2
+men,UAE,Pro League,2023/24,uniform_24_months,fit_failed,8,3
+men,UAE,Pro League,2023/24,uniform_3_months,empty_positive_support,4,0
+men,UAE,Pro League,2023/24,uniform_3_months,fit_failed,10,4
+men,UAE,Pro League,2023/24,uniform_6_months,fit_failed,1,1
+men,UAE,Pro League,2023/24,uniform_expanding,fit_failed,7,2
+men,UAE,Pro League,2024/25,exponential_xi_0.0009,fit_failed,7,3
+men,UAE,Pro League,2024/25,linear_T_1460,fit_failed,7,2
+men,UAE,Pro League,2024/25,season_gamma_0.75,fit_failed,7,3
+men,UAE,Pro League,2024/25,season_gamma_0.9,fit_failed,29,11
+men,UAE,Pro League,2024/25,uniform_18_months,fit_failed,24,9
+men,UAE,Pro League,2024/25,uniform_24_months,fit_failed,24,9
+men,UAE,Pro League,2024/25,uniform_3_months,fit_failed,21,7
+men,UAE,Pro League,2024/25,uniform_expanding,fit_failed,35,12
+men,UAE,Pro League,2025/26,exponential_xi_0.0009,fit_failed,3,1
+men,UAE,Pro League,2025/26,exponential_xi_0.0036,fit_failed,9,3
+men,UAE,Pro League,2025/26,linear_T_365,fit_failed,3,1
+men,UAE,Pro League,2025/26,season_gamma_0.25,fit_failed,3,1
+men,UAE,Pro League,2025/26,uniform_36_months,fit_failed,3,1
+men,UAE,Pro League,2025/26,uniform_3_months,fit_failed,8,3
+men,UAE,Pro League,2025/26,uniform_expanding,fit_failed,2,1
+men,USA,MLS,2022,uniform_3_months,empty_positive_support,9,0
+men,USA,MLS,2023,uniform_3_months,empty_positive_support,11,0
+men,USA,MLS,2023,uniform_3_months,fit_failed,29,4
+men,USA,MLS,2024,linear_T_180,fit_failed,10,1
+men,USA,MLS,2024,uniform_3_months,empty_positive_support,1,0
+men,USA,MLS,2024,uniform_3_months,fit_failed,10,1
+men,USA,MLS,2025,uniform_3_months,empty_positive_support,13,0
+men,USA,MLS,2025,uniform_3_months,fit_failed,6,3
+women,AUSW,Australia — A-League Women,2021,exponential_xi_0.0018,fit_failed,2,2
+women,AUSW,Australia — A-League Women,2021,exponential_xi_0.007,fit_failed,6,5
+women,AUSW,Australia — A-League Women,2021,linear_T_180,empty_positive_support,1,0
+women,AUSW,Australia — A-League Women,2021,linear_T_180,fit_failed,8,7
+women,AUSW,Australia — A-League Women,2021,linear_T_365,fit_failed,13,9
+women,AUSW,Australia — A-League Women,2021,linear_T_730,fit_failed,1,1
+women,AUSW,Australia — A-League Women,2021,season_gamma_0.9,fit_failed,1,1
+women,AUSW,Australia — A-League Women,2021,uniform_12_months,fit_failed,8,6
+women,AUSW,Australia — A-League Women,2021,uniform_18_months,fit_failed,13,11
+women,AUSW,Australia — A-League Women,2021,uniform_24_months,fit_failed,13,11
+women,AUSW,Australia — A-League Women,2021,uniform_36_months,fit_failed,6,5
+women,AUSW,Australia — A-League Women,2021,uniform_3_months,empty_positive_support,1,0
+women,AUSW,Australia — A-League Women,2021,uniform_3_months,fit_failed,10,8
+women,AUSW,Australia — A-League Women,2021,uniform_6_months,empty_positive_support,1,0
+women,AUSW,Australia — A-League Women,2021,uniform_6_months,fit_failed,10,8
+women,AUSW,Australia — A-League Women,2021,uniform_expanding,fit_failed,6,5
+women,AUSW,Australia — A-League Women,2022,exponential_xi_0.0009,fit_failed,6,3
+women,AUSW,Australia — A-League Women,2022,exponential_xi_0.0018,fit_failed,3,3
+women,AUSW,Australia — A-League Women,2022,exponential_xi_0.0036,fit_failed,3,3
+women,AUSW,Australia — A-League Women,2022,exponential_xi_0.005,fit_failed,7,6
+women,AUSW,Australia — A-League Women,2022,exponential_xi_0.007,fit_failed,2,2
+women,AUSW,Australia — A-League Women,2022,linear_T_1460,fit_failed,18,11
+women,AUSW,Australia — A-League Women,2022,linear_T_180,empty_positive_support,2,0
+women,AUSW,Australia — A-League Women,2022,linear_T_180,fit_failed,17,11
+women,AUSW,Australia — A-League Women,2022,linear_T_365,fit_failed,14,9
+women,AUSW,Australia — A-League Women,2022,linear_T_730,fit_failed,2,2
+women,AUSW,Australia — A-League Women,2022,season_gamma_0.25,fit_failed,5,3
+women,AUSW,Australia — A-League Women,2022,season_gamma_0.5,fit_failed,10,8
+women,AUSW,Australia — A-League Women,2022,season_gamma_0.75,fit_failed,9,7
+women,AUSW,Australia — A-League Women,2022,season_gamma_0.9,fit_failed,12,9
+women,AUSW,Australia — A-League Women,2022,uniform_12_months,fit_failed,4,3
+women,AUSW,Australia — A-League Women,2022,uniform_18_months,fit_failed,2,1
+women,AUSW,Australia — A-League Women,2022,uniform_24_months,fit_failed,5,5
+women,AUSW,Australia — A-League Women,2022,uniform_36_months,fit_failed,6,4
+women,AUSW,Australia — A-League Women,2022,uniform_3_months,empty_positive_support,2,0
+women,AUSW,Australia — A-League Women,2022,uniform_3_months,fit_failed,15,11
+women,AUSW,Australia — A-League Women,2022,uniform_6_months,empty_positive_support,2,0
+women,AUSW,Australia — A-League Women,2022,uniform_6_months,fit_failed,19,13
+women,AUSW,Australia — A-League Women,2022,uniform_expanding,fit_failed,11,9
+women,BRAW,Brazil — Brasileirão Feminino A1,2021,linear_T_180,empty_positive_support,3,0
+women,BRAW,Brazil — Brasileirão Feminino A1,2021,uniform_12_months,fit_failed,5,1
+women,BRAW,Brazil — Brasileirão Feminino A1,2021,uniform_3_months,empty_positive_support,3,0
+women,BRAW,Brazil — Brasileirão Feminino A1,2021,uniform_6_months,empty_positive_support,3,0
+women,BRAW,Brazil — Brasileirão Feminino A1,2022,linear_T_180,empty_positive_support,1,0
+women,BRAW,Brazil — Brasileirão Feminino A1,2022,linear_T_180,fit_failed,10,4
+women,BRAW,Brazil — Brasileirão Feminino A1,2022,uniform_18_months,fit_failed,7,2
+women,BRAW,Brazil — Brasileirão Feminino A1,2022,uniform_24_months,fit_failed,4,2
+women,BRAW,Brazil — Brasileirão Feminino A1,2022,uniform_3_months,empty_positive_support,1,0
+women,BRAW,Brazil — Brasileirão Feminino A1,2022,uniform_3_months,fit_failed,5,1
+women,BRAW,Brazil — Brasileirão Feminino A1,2022,uniform_6_months,empty_positive_support,1,0
+women,BRAW,Brazil — Brasileirão Feminino A1,2022,uniform_6_months,fit_failed,5,1
+women,ESP,Spain — Liga F,2022/23,exponential_xi_0.007,fit_failed,3,1
+women,ESP,Spain — Liga F,2022/23,linear_T_180,fit_failed,21,5
+women,ESP,Spain — Liga F,2022/23,season_gamma_0.75,fit_failed,4,1
+women,ESP,Spain — Liga F,2022/23,season_gamma_0.9,fit_failed,5,2
+women,ESP,Spain — Liga F,2022/23,uniform_18_months,fit_failed,17,5
+women,ESP,Spain — Liga F,2022/23,uniform_24_months,fit_failed,7,3
+women,ESP,Spain — Liga F,2022/23,uniform_36_months,fit_failed,9,3
+women,ESP,Spain — Liga F,2022/23,uniform_3_months,empty_positive_support,5,0
+women,ESP,Spain — Liga F,2022/23,uniform_3_months,fit_failed,5,1
+women,ESP,Spain — Liga F,2022/23,uniform_6_months,fit_failed,16,4
+women,ESP,Spain — Liga F,2022/23,uniform_expanding,fit_failed,9,3
+women,ESP,Spain — Liga F,2023/24,season_gamma_0.25,fit_failed,7,3
+women,ESP,Spain — Liga F,2023/24,season_gamma_0.9,fit_failed,3,1
+women,ESP,Spain — Liga F,2023/24,uniform_12_months,fit_failed,2,1
+women,ESP,Spain — Liga F,2023/24,uniform_18_months,fit_failed,7,2
+women,ESP,Spain — Liga F,2023/24,uniform_24_months,fit_failed,4,1
+women,ESP,Spain — Liga F,2023/24,uniform_36_months,fit_failed,13,4
+women,ESP,Spain — Liga F,2023/24,uniform_3_months,empty_positive_support,1,0
+women,ESP,Spain — Liga F,2023/24,uniform_3_months,fit_failed,8,3
+women,ESP,Spain — Liga F,2023/24,uniform_expanding,fit_failed,13,4
+women,ESP,Spain — Liga F,2024/25,exponential_xi_0.0009,fit_failed,8,2
+women,ESP,Spain — Liga F,2024/25,season_gamma_0.75,fit_failed,1,1
+women,ESP,Spain — Liga F,2024/25,uniform_12_months,fit_failed,4,1
+women,ESP,Spain — Liga F,2024/25,uniform_18_months,fit_failed,5,2
+women,ESP,Spain — Liga F,2024/25,uniform_24_months,fit_failed,6,2
+women,ESP,Spain — Liga F,2024/25,uniform_36_months,fit_failed,4,1
+women,ESP,Spain — Liga F,2024/25,uniform_3_months,fit_failed,9,3
+women,ESP,Spain — Liga F,2024/25,uniform_expanding,fit_failed,4,2
+women,ESP,Spain — Liga F,2025/26,exponential_xi_0.0009,fit_failed,1,1
+women,ESP,Spain — Liga F,2025/26,exponential_xi_0.0018,fit_failed,11,3
+women,ESP,Spain — Liga F,2025/26,linear_T_1460,fit_failed,3,1
+women,ESP,Spain — Liga F,2025/26,season_gamma_0.5,fit_failed,5,1
+women,ESP,Spain — Liga F,2025/26,season_gamma_0.75,fit_failed,4,1
+women,ESP,Spain — Liga F,2025/26,uniform_12_months,fit_failed,8,2
+women,ESP,Spain — Liga F,2025/26,uniform_18_months,fit_failed,8,2
+women,ESP,Spain — Liga F,2025/26,uniform_24_months,fit_failed,56,13
+women,ESP,Spain — Liga F,2025/26,uniform_36_months,fit_failed,16,4
+women,ESP,Spain — Liga F,2025/26,uniform_3_months,empty_positive_support,4,0
+women,ESP,Spain — Liga F,2025/26,uniform_3_months,fit_failed,7,2
+women,ESP,Spain — Liga F,2025/26,uniform_6_months,fit_failed,4,1
+women,GERW,Germany — Frauen-Bundesliga,2019,exponential_xi_0.0009,fit_failed,81,17
+women,GERW,Germany — Frauen-Bundesliga,2019,exponential_xi_0.0018,fit_failed,31,9
+women,GERW,Germany — Frauen-Bundesliga,2019,exponential_xi_0.0036,fit_failed,7,2
+women,GERW,Germany — Frauen-Bundesliga,2019,exponential_xi_0.005,fit_failed,18,3
+women,GERW,Germany — Frauen-Bundesliga,2019,exponential_xi_0.007,fit_failed,6,1
+women,GERW,Germany — Frauen-Bundesliga,2019,linear_T_1460,fit_failed,47,12
+women,GERW,Germany — Frauen-Bundesliga,2019,linear_T_180,fit_failed,6,1
+women,GERW,Germany — Frauen-Bundesliga,2019,linear_T_730,fit_failed,28,8
+women,GERW,Germany — Frauen-Bundesliga,2019,season_gamma_0.25,fit_failed,11,3
+women,GERW,Germany — Frauen-Bundesliga,2019,season_gamma_0.5,fit_failed,18,7
+women,GERW,Germany — Frauen-Bundesliga,2019,season_gamma_0.75,fit_failed,41,11
+women,GERW,Germany — Frauen-Bundesliga,2019,season_gamma_0.9,fit_failed,60,16
+women,GERW,Germany — Frauen-Bundesliga,2019,uniform_12_months,fit_failed,18,5
+women,GERW,Germany — Frauen-Bundesliga,2019,uniform_18_months,fit_failed,47,13
+women,GERW,Germany — Frauen-Bundesliga,2019,uniform_24_months,fit_failed,44,14
+women,GERW,Germany — Frauen-Bundesliga,2019,uniform_36_months,fit_failed,53,14
+women,GERW,Germany — Frauen-Bundesliga,2019,uniform_3_months,empty_positive_support,1,0
+women,GERW,Germany — Frauen-Bundesliga,2019,uniform_3_months,fit_failed,9,4
+women,GERW,Germany — Frauen-Bundesliga,2019,uniform_6_months,fit_failed,12,3
+women,GERW,Germany — Frauen-Bundesliga,2019,uniform_expanding,fit_failed,53,14
+women,GERW,Germany — Frauen-Bundesliga,2020,exponential_xi_0.0009,fit_failed,28,10
+women,GERW,Germany — Frauen-Bundesliga,2020,exponential_xi_0.0018,fit_failed,20,7
+women,GERW,Germany — Frauen-Bundesliga,2020,exponential_xi_0.007,fit_failed,5,2
+women,GERW,Germany — Frauen-Bundesliga,2020,linear_T_1460,fit_failed,24,10
+women,GERW,Germany — Frauen-Bundesliga,2020,linear_T_180,fit_failed,11,3
+women,GERW,Germany — Frauen-Bundesliga,2020,season_gamma_0.25,fit_failed,4,1
+women,GERW,Germany — Frauen-Bundesliga,2020,season_gamma_0.5,fit_failed,35,10
+women,GERW,Germany — Frauen-Bundesliga,2020,season_gamma_0.75,fit_failed,36,15
+women,GERW,Germany — Frauen-Bundesliga,2020,season_gamma_0.9,fit_failed,38,15
+women,GERW,Germany — Frauen-Bundesliga,2020,uniform_12_months,fit_failed,11,3
+women,GERW,Germany — Frauen-Bundesliga,2020,uniform_18_months,fit_failed,11,4
+women,GERW,Germany — Frauen-Bundesliga,2020,uniform_24_months,fit_failed,21,11
+women,GERW,Germany — Frauen-Bundesliga,2020,uniform_36_months,fit_failed,20,12
+women,GERW,Germany — Frauen-Bundesliga,2020,uniform_3_months,empty_positive_support,1,0
+women,GERW,Germany — Frauen-Bundesliga,2020,uniform_3_months,fit_failed,14,6
+women,GERW,Germany — Frauen-Bundesliga,2020,uniform_6_months,fit_failed,3,2
+women,GERW,Germany — Frauen-Bundesliga,2020,uniform_expanding,fit_failed,42,24
+women,GERW,Germany — Frauen-Bundesliga,2021,exponential_xi_0.0009,fit_failed,9,4
+women,GERW,Germany — Frauen-Bundesliga,2021,exponential_xi_0.0018,fit_failed,6,2
+women,GERW,Germany — Frauen-Bundesliga,2021,exponential_xi_0.005,fit_failed,2,1
+women,GERW,Germany — Frauen-Bundesliga,2021,exponential_xi_0.007,fit_failed,16,4
+women,GERW,Germany — Frauen-Bundesliga,2021,linear_T_1460,fit_failed,1,1
+women,GERW,Germany — Frauen-Bundesliga,2021,linear_T_180,fit_failed,6,2
+women,GERW,Germany — Frauen-Bundesliga,2021,linear_T_365,fit_failed,3,2
+women,GERW,Germany — Frauen-Bundesliga,2021,linear_T_730,fit_failed,8,2
+women,GERW,Germany — Frauen-Bundesliga,2021,season_gamma_0.25,fit_failed,3,1
+women,GERW,Germany — Frauen-Bundesliga,2021,season_gamma_0.5,fit_failed,1,1
+women,GERW,Germany — Frauen-Bundesliga,2021,season_gamma_0.75,fit_failed,15,8
+women,GERW,Germany — Frauen-Bundesliga,2021,season_gamma_0.9,fit_failed,27,7
+women,GERW,Germany — Frauen-Bundesliga,2021,uniform_12_months,fit_failed,19,9
+women,GERW,Germany — Frauen-Bundesliga,2021,uniform_18_months,fit_failed,11,2
+women,GERW,Germany — Frauen-Bundesliga,2021,uniform_24_months,fit_failed,7,3
+women,GERW,Germany — Frauen-Bundesliga,2021,uniform_3_months,fit_failed,11,7
+women,GERW,Germany — Frauen-Bundesliga,2021,uniform_6_months,fit_failed,15,5
+women,GERW,Germany — Frauen-Bundesliga,2021,uniform_expanding,fit_failed,32,8
+women,GERW,Germany — Frauen-Bundesliga,2022,exponential_xi_0.0009,fit_failed,2,2
+women,GERW,Germany — Frauen-Bundesliga,2022,exponential_xi_0.0036,fit_failed,4,2
+women,GERW,Germany — Frauen-Bundesliga,2022,exponential_xi_0.005,fit_failed,2,2
+women,GERW,Germany — Frauen-Bundesliga,2022,exponential_xi_0.007,fit_failed,5,3
+women,GERW,Germany — Frauen-Bundesliga,2022,linear_T_180,fit_failed,8,2
+women,GERW,Germany — Frauen-Bundesliga,2022,linear_T_730,fit_failed,1,1
+women,GERW,Germany — Frauen-Bundesliga,2022,season_gamma_0.25,fit_failed,5,3
+women,GERW,Germany — Frauen-Bundesliga,2022,season_gamma_0.5,fit_failed,2,2
+women,GERW,Germany — Frauen-Bundesliga,2022,season_gamma_0.75,fit_failed,1,1
+women,GERW,Germany — Frauen-Bundesliga,2022,season_gamma_0.9,fit_failed,12,8
+women,GERW,Germany — Frauen-Bundesliga,2022,uniform_12_months,fit_failed,5,2
+women,GERW,Germany — Frauen-Bundesliga,2022,uniform_18_months,fit_failed,7,4
+women,GERW,Germany — Frauen-Bundesliga,2022,uniform_24_months,fit_failed,4,4
+women,GERW,Germany — Frauen-Bundesliga,2022,uniform_36_months,fit_failed,6,3
+women,GERW,Germany — Frauen-Bundesliga,2022,uniform_3_months,fit_failed,7,4
+women,GERW,Germany — Frauen-Bundesliga,2022,uniform_6_months,fit_failed,6,3
+women,GERW,Germany — Frauen-Bundesliga,2022,uniform_expanding,fit_failed,4,1
+women,NORW,Norway — Toppserien,2019,exponential_xi_0.0009,fit_failed,7,3
+women,NORW,Norway — Toppserien,2019,linear_T_1460,fit_failed,6,2
+women,NORW,Norway — Toppserien,2019,linear_T_180,fit_failed,5,2
+women,NORW,Norway — Toppserien,2019,linear_T_365,fit_failed,4,1
+women,NORW,Norway — Toppserien,2019,linear_T_730,fit_failed,1,1
+women,NORW,Norway — Toppserien,2019,season_gamma_0.5,fit_failed,3,2
+women,NORW,Norway — Toppserien,2019,season_gamma_0.75,fit_failed,9,2
+women,NORW,Norway — Toppserien,2019,season_gamma_0.9,fit_failed,2,1
+women,NORW,Norway — Toppserien,2019,uniform_18_months,fit_failed,4,1
+women,NORW,Norway — Toppserien,2019,uniform_24_months,fit_failed,1,1
+women,NORW,Norway — Toppserien,2019,uniform_36_months,fit_failed,6,1
+women,NORW,Norway — Toppserien,2019,uniform_3_months,empty_positive_support,4,0
+women,NORW,Norway — Toppserien,2019,uniform_3_months,fit_failed,6,2
+women,NORW,Norway — Toppserien,2019,uniform_6_months,fit_failed,19,4
+women,NORW,Norway — Toppserien,2019,uniform_expanding,fit_failed,6,1
+women,NORW,Norway — Toppserien,2020,exponential_xi_0.0036,fit_failed,1,1
+women,NORW,Norway — Toppserien,2020,linear_T_1460,fit_failed,3,2
+women,NORW,Norway — Toppserien,2020,linear_T_180,empty_positive_support,1,0
+women,NORW,Norway — Toppserien,2020,linear_T_180,fit_failed,7,4
+women,NORW,Norway — Toppserien,2020,linear_T_730,fit_failed,5,1
+women,NORW,Norway — Toppserien,2020,season_gamma_0.25,fit_failed,3,2
+women,NORW,Norway — Toppserien,2020,uniform_24_months,fit_failed,2,2
+women,NORW,Norway — Toppserien,2020,uniform_36_months,fit_failed,6,2
+women,NORW,Norway — Toppserien,2020,uniform_3_months,empty_positive_support,1,0
+women,NORW,Norway — Toppserien,2020,uniform_3_months,fit_failed,2,2
+women,NORW,Norway — Toppserien,2020,uniform_6_months,empty_positive_support,1,0
+women,NORW,Norway — Toppserien,2020,uniform_6_months,fit_failed,2,2
+women,NORW,Norway — Toppserien,2021,exponential_xi_0.0018,fit_failed,5,2
+women,NORW,Norway — Toppserien,2021,linear_T_1460,fit_failed,7,3
+women,NORW,Norway — Toppserien,2021,linear_T_180,fit_failed,15,4
+women,NORW,Norway — Toppserien,2021,linear_T_365,fit_failed,13,4
+women,NORW,Norway — Toppserien,2021,season_gamma_0.25,fit_failed,6,2
+women,NORW,Norway — Toppserien,2021,season_gamma_0.5,fit_failed,13,3
+women,NORW,Norway — Toppserien,2021,season_gamma_0.75,fit_failed,4,1
+women,NORW,Norway — Toppserien,2021,season_gamma_0.9,fit_failed,2,1
+women,NORW,Norway — Toppserien,2021,uniform_12_months,fit_failed,2,2
+women,NORW,Norway — Toppserien,2021,uniform_18_months,fit_failed,5,3
+women,NORW,Norway — Toppserien,2021,uniform_24_months,fit_failed,3,1
+women,NORW,Norway — Toppserien,2021,uniform_3_months,empty_positive_support,4,0
+women,NORW,Norway — Toppserien,2021,uniform_3_months,fit_failed,18,5
+women,NORW,Norway — Toppserien,2021,uniform_6_months,fit_failed,18,5
+women,NORW,Norway — Toppserien,2021,uniform_expanding,fit_failed,9,2
+women,NORW,Norway — Toppserien,2022,exponential_xi_0.0009,fit_failed,29,7
+women,NORW,Norway — Toppserien,2022,exponential_xi_0.0018,fit_failed,22,8
+women,NORW,Norway — Toppserien,2022,exponential_xi_0.005,fit_failed,5,1
+women,NORW,Norway — Toppserien,2022,exponential_xi_0.007,fit_failed,2,1
+women,NORW,Norway — Toppserien,2022,linear_T_1460,fit_failed,9,2
+women,NORW,Norway — Toppserien,2022,linear_T_365,fit_failed,4,1
+women,NORW,Norway — Toppserien,2022,linear_T_730,fit_failed,9,2
+women,NORW,Norway — Toppserien,2022,season_gamma_0.5,fit_failed,16,6
+women,NORW,Norway — Toppserien,2022,season_gamma_0.75,fit_failed,22,7
+women,NORW,Norway — Toppserien,2022,season_gamma_0.9,fit_failed,18,8
+women,NORW,Norway — Toppserien,2022,uniform_12_months,fit_failed,41,12
+women,NORW,Norway — Toppserien,2022,uniform_18_months,fit_failed,42,12
+women,NORW,Norway — Toppserien,2022,uniform_24_months,fit_failed,2,1
+women,NORW,Norway — Toppserien,2022,uniform_36_months,fit_failed,16,6
+women,NORW,Norway — Toppserien,2022,uniform_3_months,empty_positive_support,4,0
+women,NORW,Norway — Toppserien,2022,uniform_6_months,fit_failed,5,1
+women,NORW,Norway — Toppserien,2022,uniform_expanding,fit_failed,26,8
+women,NWSL,USA — NWSL,2023,linear_T_730,fit_failed,3,1
+women,NWSL,USA — NWSL,2023,uniform_18_months,fit_failed,3,1
+women,NWSL,USA — NWSL,2023,uniform_3_months,empty_positive_support,2,0
+women,NWSL,USA — NWSL,2023,uniform_3_months,fit_failed,6,2
+women,NWSL,USA — NWSL,2024,exponential_xi_0.0009,fit_failed,41,18
+women,NWSL,USA — NWSL,2024,exponential_xi_0.0018,fit_failed,54,21
+women,NWSL,USA — NWSL,2024,exponential_xi_0.0036,fit_failed,67,32
+women,NWSL,USA — NWSL,2024,exponential_xi_0.005,fit_failed,98,42
+women,NWSL,USA — NWSL,2024,exponential_xi_0.007,fit_failed,65,29
+women,NWSL,USA — NWSL,2024,linear_T_1460,fit_failed,58,24
+women,NWSL,USA — NWSL,2024,linear_T_180,fit_failed,51,23
+women,NWSL,USA — NWSL,2024,linear_T_365,fit_failed,72,31
+women,NWSL,USA — NWSL,2024,linear_T_730,fit_failed,88,39
+women,NWSL,USA — NWSL,2024,season_gamma_0.25,fit_failed,111,48
+women,NWSL,USA — NWSL,2024,season_gamma_0.5,fit_failed,53,27
+women,NWSL,USA — NWSL,2024,season_gamma_0.75,fit_failed,68,30
+women,NWSL,USA — NWSL,2024,season_gamma_0.9,fit_failed,66,30
+women,NWSL,USA — NWSL,2024,uniform_12_months,fit_failed,65,30
+women,NWSL,USA — NWSL,2024,uniform_18_months,fit_failed,75,33
+women,NWSL,USA — NWSL,2024,uniform_24_months,fit_failed,52,24
+women,NWSL,USA — NWSL,2024,uniform_36_months,fit_failed,61,28
+women,NWSL,USA — NWSL,2024,uniform_3_months,empty_positive_support,4,0
+women,NWSL,USA — NWSL,2024,uniform_3_months,fit_failed,26,12
+women,NWSL,USA — NWSL,2024,uniform_6_months,fit_failed,37,15
+women,NWSL,USA — NWSL,2024,uniform_expanding,fit_failed,68,28
+women,SWE,Sweden — Damallsvenskan,2022,exponential_xi_0.0009,fit_failed,17,8
+women,SWE,Sweden — Damallsvenskan,2022,exponential_xi_0.0018,fit_failed,2,1
+women,SWE,Sweden — Damallsvenskan,2022,exponential_xi_0.0036,fit_failed,1,1
+women,SWE,Sweden — Damallsvenskan,2022,linear_T_1460,fit_failed,19,10
+women,SWE,Sweden — Damallsvenskan,2022,linear_T_730,fit_failed,2,2
+women,SWE,Sweden — Damallsvenskan,2022,season_gamma_0.25,fit_failed,3,2
+women,SWE,Sweden — Damallsvenskan,2022,season_gamma_0.5,fit_failed,7,4
+women,SWE,Sweden — Damallsvenskan,2022,season_gamma_0.75,fit_failed,14,6
+women,SWE,Sweden — Damallsvenskan,2022,season_gamma_0.9,fit_failed,27,12
+women,SWE,Sweden — Damallsvenskan,2022,uniform_18_months,fit_failed,3,2
+women,SWE,Sweden — Damallsvenskan,2022,uniform_24_months,fit_failed,24,10
+women,SWE,Sweden — Damallsvenskan,2022,uniform_36_months,fit_failed,29,9
+women,SWE,Sweden — Damallsvenskan,2022,uniform_3_months,empty_positive_support,1,0
+women,SWE,Sweden — Damallsvenskan,2022,uniform_expanding,fit_failed,29,9
+women,SWE,Sweden — Damallsvenskan,2023,exponential_xi_0.0009,fit_failed,9,6
+women,SWE,Sweden — Damallsvenskan,2023,linear_T_1460,fit_failed,1,1
+women,SWE,Sweden — Damallsvenskan,2023,linear_T_180,fit_failed,5,1
+women,SWE,Sweden — Damallsvenskan,2023,season_gamma_0.5,fit_failed,6,2
+women,SWE,Sweden — Damallsvenskan,2023,season_gamma_0.9,fit_failed,10,5
+women,SWE,Sweden — Damallsvenskan,2023,uniform_18_months,fit_failed,2,2
+women,SWE,Sweden — Damallsvenskan,2023,uniform_24_months,fit_failed,13,4
+women,SWE,Sweden — Damallsvenskan,2023,uniform_36_months,fit_failed,11,6
+women,SWE,Sweden — Damallsvenskan,2023,uniform_3_months,empty_positive_support,1,0
+women,SWE,Sweden — Damallsvenskan,2023,uniform_3_months,fit_failed,5,1
+women,SWE,Sweden — Damallsvenskan,2023,uniform_expanding,fit_failed,15,8
+women,SWE,Sweden — Damallsvenskan,2024,exponential_xi_0.0036,fit_failed,2,1
+women,SWE,Sweden — Damallsvenskan,2024,exponential_xi_0.005,fit_failed,1,1
+women,SWE,Sweden — Damallsvenskan,2024,linear_T_365,fit_failed,4,1
+women,SWE,Sweden — Damallsvenskan,2024,linear_T_730,fit_failed,3,1
+women,SWE,Sweden — Damallsvenskan,2024,season_gamma_0.9,fit_failed,6,3
+women,SWE,Sweden — Damallsvenskan,2024,uniform_12_months,fit_failed,3,1
+women,SWE,Sweden — Damallsvenskan,2024,uniform_18_months,fit_failed,16,6
+women,SWE,Sweden — Damallsvenskan,2024,uniform_24_months,fit_failed,7,2
+women,SWE,Sweden — Damallsvenskan,2024,uniform_36_months,fit_failed,5,2
+women,SWE,Sweden — Damallsvenskan,2024,uniform_3_months,empty_positive_support,4,0
+women,SWE,Sweden — Damallsvenskan,2024,uniform_3_months,fit_failed,12,3
+women,SWE,Sweden — Damallsvenskan,2024,uniform_expanding,fit_failed,28,9
+women,SWE,Sweden — Damallsvenskan,2025,exponential_xi_0.0009,fit_failed,6,4
+women,SWE,Sweden — Damallsvenskan,2025,exponential_xi_0.0018,fit_failed,1,1
+women,SWE,Sweden — Damallsvenskan,2025,exponential_xi_0.007,fit_failed,4,1
+women,SWE,Sweden — Damallsvenskan,2025,linear_T_180,fit_failed,10,2
+women,SWE,Sweden — Damallsvenskan,2025,linear_T_365,fit_failed,4,1
+women,SWE,Sweden — Damallsvenskan,2025,linear_T_730,fit_failed,6,3
+women,SWE,Sweden — Damallsvenskan,2025,season_gamma_0.5,fit_failed,12,5
+women,SWE,Sweden — Damallsvenskan,2025,season_gamma_0.75,fit_failed,8,2
+women,SWE,Sweden — Damallsvenskan,2025,season_gamma_0.9,fit_failed,4,3
+women,SWE,Sweden — Damallsvenskan,2025,uniform_12_months,fit_failed,8,3
+women,SWE,Sweden — Damallsvenskan,2025,uniform_18_months,fit_failed,13,3
+women,SWE,Sweden — Damallsvenskan,2025,uniform_24_months,fit_failed,14,5
+women,SWE,Sweden — Damallsvenskan,2025,uniform_36_months,fit_failed,1,1
+women,SWE,Sweden — Damallsvenskan,2025,uniform_3_months,empty_positive_support,3,0
+women,SWE,Sweden — Damallsvenskan,2025,uniform_3_months,fit_failed,7,2
+women,SWE,Sweden — Damallsvenskan,2025,uniform_6_months,fit_failed,1,1
+women,SWE,Sweden — Damallsvenskan,2025,uniform_expanding,fit_failed,13,7
+women,WSL,England — WSL,2023/24,exponential_xi_0.0009,fit_failed,2,2
+women,WSL,England — WSL,2023/24,exponential_xi_0.0018,fit_failed,1,1
+women,WSL,England — WSL,2023/24,exponential_xi_0.0036,fit_failed,2,2
+women,WSL,England — WSL,2023/24,linear_T_1460,fit_failed,13,6
+women,WSL,England — WSL,2023/24,linear_T_365,fit_failed,10,4
+women,WSL,England — WSL,2023/24,linear_T_730,fit_failed,11,3
+women,WSL,England — WSL,2023/24,season_gamma_0.25,fit_failed,7,3
+women,WSL,England — WSL,2023/24,season_gamma_0.5,fit_failed,9,3
+women,WSL,England — WSL,2023/24,season_gamma_0.75,fit_failed,17,7
+women,WSL,England — WSL,2023/24,season_gamma_0.9,fit_failed,30,13
+women,WSL,England — WSL,2023/24,uniform_12_months,fit_failed,20,8
+women,WSL,England — WSL,2023/24,uniform_18_months,fit_failed,24,10
+women,WSL,England — WSL,2023/24,uniform_24_months,fit_failed,37,14
+women,WSL,England — WSL,2023/24,uniform_36_months,fit_failed,18,10
+women,WSL,England — WSL,2023/24,uniform_3_months,empty_positive_support,6,0
+women,WSL,England — WSL,2023/24,uniform_3_months,fit_failed,14,5
+women,WSL,England — WSL,2023/24,uniform_6_months,fit_failed,3,3
+women,WSL,England — WSL,2023/24,uniform_expanding,fit_failed,19,6
+women,WSL,England — WSL,2024/25,exponential_xi_0.0009,fit_failed,14,4
+women,WSL,England — WSL,2024/25,exponential_xi_0.0018,fit_failed,2,2
+women,WSL,England — WSL,2024/25,linear_T_1460,fit_failed,26,7
+women,WSL,England — WSL,2024/25,linear_T_180,fit_failed,5,1
+women,WSL,England — WSL,2024/25,linear_T_730,fit_failed,6,2
+women,WSL,England — WSL,2024/25,season_gamma_0.5,fit_failed,1,1
+women,WSL,England — WSL,2024/25,season_gamma_0.75,fit_failed,2,2
+women,WSL,England — WSL,2024/25,season_gamma_0.9,fit_failed,27,6
+women,WSL,England — WSL,2024/25,uniform_12_months,fit_failed,3,1
+women,WSL,England — WSL,2024/25,uniform_18_months,fit_failed,23,7
+women,WSL,England — WSL,2024/25,uniform_24_months,fit_failed,30,10
+women,WSL,England — WSL,2024/25,uniform_36_months,fit_failed,42,12
+women,WSL,England — WSL,2024/25,uniform_3_months,empty_positive_support,1,0
+women,WSL,England — WSL,2024/25,uniform_3_months,fit_failed,8,2
+women,WSL,England — WSL,2024/25,uniform_6_months,fit_failed,7,2
+women,WSL,England — WSL,2024/25,uniform_expanding,fit_failed,27,7
