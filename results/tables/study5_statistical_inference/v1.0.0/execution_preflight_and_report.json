@@ -1,0 +1,48 @@
+{
+  "benchmark_amendment_verified": true,
+  "bootstrap_rows": 1600,
+  "contrast_convention": "reference loss minus candidate loss; positive favors candidate; H3 fixed minus rolling; verified in Task33 report",
+  "contrast_rows": 100,
+  "datasets_acquired": 0,
+  "flagged_cycle_exclusion": "pending; requires refit; no refit started",
+  "frozen_entries_verified": 25,
+  "frozen_manifest_sha256": "83f90d853724b19c39afd6e0c6c40e965a49480cd6c51e6ea5ffe7dbb0d1a431",
+  "model_refits": 0,
+  "previous_manifests": {
+    "task31": {
+      "artifact_count": 27,
+      "path": "results/tables/study5_historical_window_evaluation/v1.0.0/artifact_integrity_manifest.json",
+      "sha256": "08d9cb70f61d896180aaec09740c2639946b0f2f0cd09afbfd509fa61538ebcf",
+      "status": "PASS"
+    },
+    "task32": {
+      "artifact_count": 23,
+      "path": "results/tables/study5_temporal_weighting_evaluation/v1.0.0/artifact_integrity_manifest.json",
+      "sha256": "d83cc9a97f61cb7a5b99df17e58e025e94fa7c04f87f9d56b3a7ec0dc507baa0",
+      "status": "PASS"
+    },
+    "task33": {
+      "artifact_count": 45,
+      "path": "results/tables/study5_cross_season_stability/v1.0.0/artifact_integrity_manifest.json",
+      "sha256": "1f7d52e2fca49f97e92091db5745b4818f3801967c4fdec7b70a6e56498d3097",
+      "status": "PASS"
+    },
+    "task34": {
+      "artifact_count": 24,
+      "path": "results/tables/study5_explanatory_analysis/v1.0.0/artifact_integrity_manifest.json",
+      "sha256": "78fc657037f6c083dda7140cd1ae2c180430188e7efbb08bc295704447b41d9b",
+      "status": "PASS"
+    }
+  },
+  "registered_contrast_counts": {
+    "C1": 21,
+    "C2": 13,
+    "H1": 7,
+    "H2": 4,
+    "H3": 5
+  },
+  "registry_rows": 20,
+  "replicates_requested": 10000,
+  "status": "complete",
+  "wall_seconds": 58.70859849988483
+}

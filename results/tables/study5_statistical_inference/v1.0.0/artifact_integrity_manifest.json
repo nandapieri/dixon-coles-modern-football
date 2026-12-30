@@ -1,0 +1,155 @@
+{
+  "artifact_count": 19,
+  "artifacts": [
+    {
+      "bytes": 5415,
+      "path": "docs/study5_statistical_inference_v1.0.0.md",
+      "sha256": "664f912747face27923eb2663c525029ae673bcac9445da4a6fd413863180d5c"
+    },
+    {
+      "bytes": 1521,
+      "path": "notebooks/28_study5_statistical_inference.ipynb",
+      "sha256": "f27bce6271d154eb526f32821fb6cdf3dd3e3cbea759d7d688565ec26c0871cd"
+    },
+    {
+      "bytes": 44549,
+      "path": "results/tables/study5_statistical_inference/v1.0.0/all20_configuration_common_sample_effects.csv",
+      "sha256": "2423af1ae3f00ff6298dea1e9c1b38a3d8381e9807411176303862450baf1d05"
+    },
+    {
+      "bytes": 412743,
+      "path": "results/tables/study5_statistical_inference/v1.0.0/bootstrap_inference_all_registered_and_sensitivities.csv",
+      "sha256": "25767f70bb5bd7099e5894913a3b815fbaff5cc1a9d76a0cc4b01169de224c38"
+    },
+    {
+      "bytes": 381392,
+      "path": "results/tables/study5_statistical_inference/v1.0.0/bootstrap_raw_checkpoint.csv",
+      "sha256": "d0247e3701fd500f1796df9ec1d1a054b56f51e52d0b76eba57b5cbced0590d5"
+    },
+    {
+      "bytes": 496963,
+      "path": "results/tables/study5_statistical_inference/v1.0.0/competition_level_effect_estimates.csv",
+      "sha256": "ca642e2a6432f724272d89ca62159000596722f74d155ca60bfd3ac233008ecb"
+    },
+    {
+      "bytes": 2791,
+      "path": "results/tables/study5_statistical_inference/v1.0.0/oos_coverage_by_gender_configuration.csv",
+      "sha256": "2245af635fefd969ff5c8f3f418a565fbcae9bd0dbe85638f6eafdaa802d0e3a"
+    },
+    {
+      "bytes": 14857,
+      "path": "results/tables/study5_statistical_inference/v1.0.0/oos_failure_reasons.csv",
+      "sha256": "b5323ece36708a9b394d98739115aec4453cf4ed7be7ee5ca9c80b289f78cf04"
+    },
+    {
+      "bytes": 90636,
+      "path": "results/tables/study5_statistical_inference/v1.0.0/primary_hypothesis_results.csv",
+      "sha256": "83bc6cfefd135b6cdd0fd0c4f452b4081eace4d33f1e8232fc3b85bbba01fa07"
+    },
+    {
+      "bytes": 32530,
+      "path": "results/tables/study5_statistical_inference/v1.0.0/registered_contrast_effects_and_coverage.csv",
+      "sha256": "1426c0950395fd3d459490ccff362cdea722ce246ff6a5313ee15736511979c0"
+    },
+    {
+      "bytes": 1020,
+      "path": "results/tables/study5_statistical_inference/v1.0.0/registered_family_common_fixture_intersections.csv",
+      "sha256": "f75379cf28abb57d70de39bad1808bb5cb6a2dca559c48d003391ae123b17aeb"
+    },
+    {
+      "bytes": 41536,
+      "path": "results/tables/study5_statistical_inference/v1.0.0/registered_sensitivity_effects_and_coverage.csv",
+      "sha256": "9bda8c2b9ceb811eb954fe28bc81af3c988323a7e578d979d4e461305244ab00"
+    },
+    {
+      "bytes": 43428,
+      "path": "results/tables/study5_statistical_inference/v1.0.0/registered_sensitivity_feasibility.csv",
+      "sha256": "552018cfc8cec7f45441673bcec9ff46b3858ff15af5246e729ccfbc769720a1"
+    },
+    {
+      "bytes": 7456,
+      "path": "results/tables/study5_statistical_inference/v1.0.0/selection_100_fixture_sensitivity_effects_and_coverage.csv",
+      "sha256": "c1e26d6bf12a5b21a8aaff6a3a7c72733e8ae9919ede2b952e9259e3bb0161be"
+    },
+    {
+      "bytes": 4636,
+      "path": "results/tables/study5_statistical_inference/v1.0.0/strategy_availability_and_coverage.csv",
+      "sha256": "91dd0ba2903637b647d8476a131b70921339ef800522164c4fdca94fda5300c0"
+    },
+    {
+      "bytes": 142,
+      "path": "results/tables/study5_statistical_inference/v1.0.0/bootstrap_raw_checkpoint_meta.json",
+      "sha256": "f10076d56d1912419bafc8565170d23a7ff472b499ccd12c38cac8a7cab2ea43"
+    },
+    {
+      "bytes": 1788,
+      "path": "results/tables/study5_statistical_inference/v1.0.0/execution_preflight_and_report.json",
+      "sha256": "88dfd775a6b54683b20390d482fedf557e3b3bf9d2dd303ce78a8724a7883df1"
+    },
+    {
+      "bytes": 34045,
+      "path": "results/figures/study5_statistical_inference_v1.0.0/coverage_vs_effect.svg",
+      "sha256": "8a371107bd7cc9f8484030d119eda9d5263475c10fae97e6843456f650392208"
+    },
+    {
+      "bytes": 89479,
+      "path": "results/figures/study5_statistical_inference_v1.0.0/primary_log_loss_effects.svg",
+      "sha256": "3e441170b4046a279038b38090c4597ee21bfa291ef0410879fb448f67dadac0"
+    }
+  ],
+  "generated_utc": "2026-12-30T20:09:11.203164+00:00",
+  "preflight": {
+    "benchmark_amendment_verified": true,
+    "bootstrap_rows": 1600,
+    "contrast_convention": "reference loss minus candidate loss; positive favors candidate; H3 fixed minus rolling; verified in Task33 report",
+    "contrast_rows": 100,
+    "datasets_acquired": 0,
+    "flagged_cycle_exclusion": "pending; requires refit; no refit started",
+    "frozen_entries_verified": 25,
+    "frozen_manifest_sha256": "83f90d853724b19c39afd6e0c6c40e965a49480cd6c51e6ea5ffe7dbb0d1a431",
+    "model_refits": 0,
+    "previous_manifests": {
+      "task31": {
+        "artifact_count": 27,
+        "path": "results/tables/study5_historical_window_evaluation/v1.0.0/artifact_integrity_manifest.json",
+        "sha256": "08d9cb70f61d896180aaec09740c2639946b0f2f0cd09afbfd509fa61538ebcf",
+        "status": "PASS"
+      },
+      "task32": {
+        "artifact_count": 23,
+        "path": "results/tables/study5_temporal_weighting_evaluation/v1.0.0/artifact_integrity_manifest.json",
+        "sha256": "d83cc9a97f61cb7a5b99df17e58e025e94fa7c04f87f9d56b3a7ec0dc507baa0",
+        "status": "PASS"
+      },
+      "task33": {
+        "artifact_count": 45,
+        "path": "results/tables/study5_cross_season_stability/v1.0.0/artifact_integrity_manifest.json",
+        "sha256": "1f7d52e2fca49f97e92091db5745b4818f3801967c4fdec7b70a6e56498d3097",
+        "status": "PASS"
+      },
+      "task34": {
+        "artifact_count": 24,
+        "path": "results/tables/study5_explanatory_analysis/v1.0.0/artifact_integrity_manifest.json",
+        "sha256": "78fc657037f6c083dda7140cd1ae2c180430188e7efbb08bc295704447b41d9b",
+        "status": "PASS"
+      }
+    },
+    "registered_contrast_counts": {
+      "C1": 21,
+      "C2": 13,
+      "H1": 7,
+      "H2": 4,
+      "H3": 5
+    },
+    "registry_rows": 20,
+    "replicates_requested": 10000,
+    "status": "complete",
+    "wall_seconds": 58.70859849988483
+  },
+  "protocol_version": "1.0.0",
+  "source_code": {
+    "path": "scripts/study5_statistical_inference_v1_0_0.py",
+    "sha256": "1c69dc453e30e7dcd7bf376e0552e544bf6f7a086ec9036374591377136641b9"
+  },
+  "task": "Task 35 statistical inference"
+}
